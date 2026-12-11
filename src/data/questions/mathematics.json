@@ -1,0 +1,627 @@
+[
+  {
+    "id": "math-0001",
+    "field": "Mathematics",
+    "subfield": "Analysis",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Which property of the real numbers fails for the rationals and is needed to prove the Intermediate Value Theorem?",
+    "choices": [
+      "Completeness (the least-upper-bound property)",
+      "The Archimedean property",
+      "Density",
+      "Commutativity of multiplication"
+    ],
+    "answer": "Completeness (the least-upper-bound property)",
+    "explanation": "The rationals are Archimedean, dense and commutative, but not complete. Over the rationals, f(x) = x² − 2 changes sign on [1, 2] yet has no rational root, so the IVT fails there.",
+    "source": "Abbott, Understanding Analysis, §4.5",
+    "url": "https://en.wikipedia.org/wiki/Intermediate_value_theorem",
+    "tags": [
+      "real numbers"
+    ]
+  },
+  {
+    "id": "math-0002",
+    "field": "Mathematics",
+    "subfield": "Probability",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Two fair six-sided dice are rolled. Given that at least one shows a 6, what is the probability that both show a 6?",
+    "choices": [
+      "1/11",
+      "1/6",
+      "1/36",
+      "1/12"
+    ],
+    "answer": "1/11",
+    "explanation": "11 of the 36 equally likely outcomes contain at least one 6, and only one of those is (6, 6). So the conditional probability is 1/11, not the tempting 1/6.",
+    "source": "Blitzstein and Hwang, Introduction to Probability, ch. 2",
+    "url": "https://en.wikipedia.org/wiki/Conditional_probability",
+    "tags": [
+      "conditioning"
+    ]
+  },
+  {
+    "id": "math-0003",
+    "field": "Mathematics",
+    "subfield": "Number theory",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "Which composite numbers n satisfy aⁿ⁻¹ ≡ 1 (mod n) for every a coprime to n, fooling the Fermat primality test?",
+    "choices": [
+      "Carmichael numbers",
+      "Mersenne numbers",
+      "Perfect numbers",
+      "Sophie Germain numbers"
+    ],
+    "answer": "Carmichael numbers",
+    "explanation": "Carmichael numbers such as 561 = 3 × 11 × 17 pass Fermat's test for every base coprime to them. Korselt's criterion: n is squarefree and p − 1 divides n − 1 for every prime p dividing n.",
+    "source": "Hardy and Wright, An Introduction to the Theory of Numbers",
+    "url": "https://en.wikipedia.org/wiki/Carmichael_number",
+    "tags": [
+      "primality"
+    ]
+  },
+  {
+    "id": "math-0004",
+    "field": "Mathematics",
+    "subfield": "Algebra",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "Why is there no general formula in radicals for the roots of a degree-5 polynomial?",
+    "choices": [
+      "The symmetric group S₅ is not solvable",
+      "Some quintics have no real roots",
+      "The complex numbers are not algebraically closed in degree 5",
+      "Every quintic is irreducible over the rationals"
+    ],
+    "answer": "The symmetric group S₅ is not solvable",
+    "explanation": "By Galois theory, a polynomial is solvable by radicals exactly when its Galois group is solvable. The general quintic has Galois group S₅, whose subgroup A₅ is simple and non-abelian.",
+    "source": "Dummit and Foote, Abstract Algebra, §14.7",
+    "url": "https://en.wikipedia.org/wiki/Abel%E2%80%93Ruffini_theorem",
+    "tags": [
+      "galois theory"
+    ]
+  },
+  {
+    "id": "math-0005",
+    "field": "Mathematics",
+    "subfield": "Geometry and topology",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "What is the fundamental group of the real projective plane ℝP²?",
+    "choices": [
+      "ℤ/2ℤ",
+      "ℤ",
+      "The trivial group",
+      "ℤ × ℤ"
+    ],
+    "answer": "ℤ/2ℤ",
+    "explanation": "ℝP² is the 2-sphere with antipodal points identified, and S² is its simply connected double cover. The deck group has two elements, so π₁(ℝP²) ≅ ℤ/2ℤ: a loop that goes 'once around' is not contractible, but going twice around is.",
+    "source": "Hatcher, Algebraic Topology, §1.3",
+    "url": "https://en.wikipedia.org/wiki/Real_projective_plane",
+    "tags": [
+      "covering spaces"
+    ]
+  },
+  {
+    "id": "math-0006",
+    "field": "Mathematics",
+    "subfield": "Analysis",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What is the derivative of xˣ (for x > 0)?",
+    "choices": [
+      "xˣ (ln x + 1)",
+      "x · xˣ⁻¹",
+      "xˣ ln x",
+      "xˣ⁻¹"
+    ],
+    "answer": "xˣ (ln x + 1)",
+    "explanation": "Write xˣ = e^(x ln x) and differentiate: e^(x ln x) · (ln x + 1). The power rule (x · xˣ⁻¹) does not apply because the exponent is not constant.",
+    "source": "Spivak, Calculus, ch. 18",
+    "url": "https://en.wikipedia.org/wiki/Logarithmic_differentiation",
+    "tags": [
+      "derivatives"
+    ]
+  },
+  {
+    "id": "math-0007",
+    "field": "Mathematics",
+    "subfield": "Algebra",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "A square matrix is invertible exactly when which condition holds?",
+    "choices": [
+      "Its determinant is nonzero",
+      "All of its entries are nonzero",
+      "It is symmetric",
+      "Its trace is nonzero"
+    ],
+    "answer": "Its determinant is nonzero",
+    "explanation": "det(A) ≠ 0 is equivalent to the columns being linearly independent, to Ax = 0 having only the trivial solution, and to 0 not being an eigenvalue. A matrix with no zero entries, like [[1,1],[1,1]], can still be singular.",
+    "source": "Strang, Introduction to Linear Algebra, ch. 5",
+    "url": "https://en.wikipedia.org/wiki/Invertible_matrix",
+    "tags": [
+      "linear algebra"
+    ]
+  },
+  {
+    "id": "math-0008",
+    "field": "Mathematics",
+    "subfield": "Probability",
+    "tier": 1,
+    "format": "numeric",
+    "prompt": "How many distinct arrangements are there of the letters in MISSISSIPPI?",
+    "answer": "34650",
+    "explanation": "There are 11 letters: one M, four I, four S and two P. The count is 11! / (4! · 4! · 2!) = 39,916,800 / 1,152 = 34,650.",
+    "source": "Blitzstein and Hwang, Introduction to Probability, ch. 1",
+    "url": "https://en.wikipedia.org/wiki/Permutation#Permutations_of_multisets",
+    "tags": [
+      "combinatorics"
+    ]
+  },
+  {
+    "id": "math-0009",
+    "field": "Mathematics",
+    "subfield": "History of math",
+    "tier": 1,
+    "format": "ordering",
+    "prompt": "Put these mathematicians in order of birth, earliest first.",
+    "answer": "Euclid → Al-Khwarizmi → Fibonacci → René Descartes → Carl Friedrich Gauss",
+    "items": [
+      "Euclid",
+      "Al-Khwarizmi",
+      "Fibonacci",
+      "René Descartes",
+      "Carl Friedrich Gauss"
+    ],
+    "explanation": "Euclid flourished around 300 BCE in Alexandria; al-Khwarizmi was born around 780 and worked in Baghdad; Fibonacci was born around 1170 in Pisa; Descartes in 1596; Gauss in 1777.",
+    "source": "MacTutor History of Mathematics archive",
+    "url": "https://en.wikipedia.org/wiki/Timeline_of_mathematics",
+    "tags": [
+      "history"
+    ]
+  },
+  {
+    "id": "math-0010",
+    "field": "Mathematics",
+    "subfield": "Analysis",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "Which of these functions is continuous everywhere but differentiable nowhere?",
+    "choices": [
+      "The Weierstrass function",
+      "The Dirichlet function",
+      "Thomae's function",
+      "The Cantor function"
+    ],
+    "answer": "The Weierstrass function",
+    "explanation": "Weierstrass's 1872 example, a sum of cosines Σ aⁿ cos(bⁿπx), is continuous yet has no derivative anywhere. The Dirichlet function is continuous nowhere, Thomae's is continuous only at irrationals, and the Cantor function is differentiable almost everywhere.",
+    "source": "Abbott, Understanding Analysis, §5.4",
+    "url": "https://en.wikipedia.org/wiki/Weierstrass_function",
+    "tags": [
+      "pathological functions"
+    ]
+  },
+  {
+    "id": "math-0011",
+    "field": "Mathematics",
+    "subfield": "Number theory",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What does the prime number theorem state?",
+    "choices": [
+      "The number of primes up to x is asymptotic to x / ln x",
+      "There are infinitely many primes",
+      "Every even number greater than 2 is a sum of two primes",
+      "There is always a prime between n and 2n"
+    ],
+    "answer": "The number of primes up to x is asymptotic to x / ln x",
+    "explanation": "Proved independently by Hadamard and de la Vallée Poussin in 1896, it says π(x) ln x / x → 1. Infinitely many primes is Euclid's theorem, a prime between n and 2n is Bertrand's postulate, and the even-sum claim is Goldbach's unproved conjecture.",
+    "source": "Hardy and Wright, An Introduction to the Theory of Numbers, ch. 22",
+    "url": "https://en.wikipedia.org/wiki/Prime_number_theorem",
+    "tags": [
+      "primes"
+    ]
+  },
+  {
+    "id": "math-0012",
+    "field": "Mathematics",
+    "subfield": "Geometry and topology",
+    "tier": 2,
+    "format": "free_text",
+    "prompt": "Which theorem says that every continuous map from a closed disk to itself has a fixed point?",
+    "answer": "Brouwer fixed-point theorem",
+    "accepted": [
+      "Brouwer fixed-point theorem",
+      "Brouwer's fixed-point theorem",
+      "Brouwer fixed point",
+      "Brouwer's theorem",
+      "Brouwer"
+    ],
+    "explanation": "Brouwer's theorem holds for closed balls in any dimension. In 2D it follows from the fact that a disk cannot retract onto its boundary circle, which can be shown with the fundamental group.",
+    "source": "Hatcher, Algebraic Topology, §1.1",
+    "url": "https://en.wikipedia.org/wiki/Brouwer_fixed-point_theorem",
+    "tags": [
+      "fixed points"
+    ]
+  },
+  {
+    "id": "math-0013",
+    "field": "Mathematics",
+    "subfield": "Probability",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "A continuous random variable is memoryless: P(X > s + t | X > s) = P(X > t). Which distribution must it have?",
+    "choices": [
+      "Exponential",
+      "Normal",
+      "Uniform",
+      "Poisson"
+    ],
+    "answer": "Exponential",
+    "explanation": "The exponential is the only continuous memoryless distribution; the geometric plays that role among discrete ones. The Poisson distribution is discrete and counts events, while exponential gaps separate them.",
+    "source": "Ross, A First Course in Probability, ch. 5",
+    "url": "https://en.wikipedia.org/wiki/Memorylessness",
+    "tags": [
+      "distributions"
+    ]
+  },
+  {
+    "id": "math-0014",
+    "field": "Mathematics",
+    "subfield": "Foundations",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "Which statement did Gödel and Cohen together show to be independent of ZFC set theory?",
+    "choices": [
+      "The continuum hypothesis",
+      "The axiom of choice",
+      "The well-ordering of the natural numbers",
+      "Fermat's Last Theorem"
+    ],
+    "answer": "The continuum hypothesis",
+    "explanation": "Gödel (1940) showed CH is consistent with ZFC; Cohen (1963) used forcing to show its negation is too. The axiom of choice is independent of ZF, but is an axiom of ZFC. Fermat's Last Theorem is provable in ZFC.",
+    "source": "Kunen, Set Theory",
+    "url": "https://en.wikipedia.org/wiki/Continuum_hypothesis",
+    "tags": [
+      "set theory",
+      "independence"
+    ]
+  },
+  {
+    "id": "math-0015",
+    "field": "Mathematics",
+    "subfield": "Algebra",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "In 1837 Pierre Wantzel proved which construction impossible with compass and straightedge?",
+    "choices": [
+      "Trisecting an arbitrary angle",
+      "Squaring the circle",
+      "Constructing a regular 17-gon",
+      "Bisecting an arbitrary angle"
+    ],
+    "answer": "Trisecting an arbitrary angle",
+    "explanation": "Constructible lengths lie in field extensions of degree a power of 2. Trisecting 60° needs a root of an irreducible cubic, so it fails; Wantzel's paper also disposed of doubling the cube. Squaring the circle fell in 1882 with Lindemann's proof that π is transcendental. Gauss showed the 17-gon is constructible.",
+    "source": "Stewart, Galois Theory, ch. 7",
+    "url": "https://en.wikipedia.org/wiki/Angle_trisection",
+    "tags": [
+      "constructions"
+    ]
+  },
+  {
+    "id": "math-0016",
+    "field": "Mathematics",
+    "subfield": "Analysis",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What is the sum of the infinite series 1 + 1/2 + 1/4 + 1/8 + …?",
+    "choices": [
+      "2",
+      "1",
+      "1.5",
+      "It diverges"
+    ],
+    "answer": "2",
+    "explanation": "This geometric series has first term 1 and ratio 1/2, so it sums to 1 / (1 − 1/2) = 2. Any geometric series with |r| < 1 converges to a / (1 − r).",
+    "source": "Stewart, Calculus, §11.2",
+    "url": "https://en.wikipedia.org/wiki/Geometric_series",
+    "tags": [
+      "series"
+    ]
+  },
+  {
+    "id": "math-0017",
+    "field": "Mathematics",
+    "subfield": "Probability",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Bayes' theorem lets you compute P(A | B) from which quantities?",
+    "choices": [
+      "P(B | A), P(A) and P(B)",
+      "P(A) and P(B) only",
+      "P(A and B) and P(A)",
+      "P(A | B) and P(B | A)"
+    ],
+    "answer": "P(B | A), P(A) and P(B)",
+    "explanation": "P(A | B) = P(B | A) · P(A) / P(B). It turns the probability of the evidence given a hypothesis into the probability of the hypothesis given the evidence.",
+    "source": "Blitzstein and Hwang, Introduction to Probability, ch. 2",
+    "url": "https://en.wikipedia.org/wiki/Bayes%27_theorem",
+    "tags": [
+      "conditional probability"
+    ]
+  },
+  {
+    "id": "math-0018",
+    "field": "Mathematics",
+    "subfield": "Number theory",
+    "tier": 2,
+    "format": "free_text",
+    "prompt": "What is the name of the statement, proved by Andrew Wiles in 1994, that xⁿ + yⁿ = zⁿ has no positive integer solutions for n > 2?",
+    "answer": "Fermat's Last Theorem",
+    "accepted": [
+      "Fermat's Last Theorem",
+      "Fermat's last",
+      "FLT",
+      "Fermat's conjecture"
+    ],
+    "explanation": "Fermat claimed around 1637 to have a proof too large for the margin. Wiles, with a gap closed by Richard Taylor, proved it by establishing the modularity of semistable elliptic curves; the proof appeared in 1995.",
+    "source": "Singh, Fermat's Last Theorem; Wiles, Annals of Mathematics 141 (1995)",
+    "url": "https://en.wikipedia.org/wiki/Fermat%27s_Last_Theorem",
+    "tags": [
+      "diophantine equations"
+    ]
+  },
+  {
+    "id": "math-0019",
+    "field": "Mathematics",
+    "subfield": "Analysis",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "Which of these series diverges?",
+    "choices": [
+      "Σ 1/n",
+      "Σ 1/n²",
+      "Σ (−1)ⁿ/n",
+      "Σ 1/2ⁿ"
+    ],
+    "answer": "Σ 1/n",
+    "explanation": "The harmonic series grows like ln n without bound, though its terms go to zero. Σ 1/n² converges to π²/6, the alternating harmonic series converges to −ln 2, and the geometric series to 1.",
+    "source": "Abbott, Understanding Analysis, ch. 2",
+    "url": "https://en.wikipedia.org/wiki/Harmonic_series_(mathematics)",
+    "tags": [
+      "series",
+      "convergence"
+    ]
+  },
+  {
+    "id": "math-0020",
+    "field": "Mathematics",
+    "subfield": "Geometry and topology",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "What is the Euler characteristic of a closed orientable surface of genus g?",
+    "choices": [
+      "2 − 2g",
+      "2g − 2",
+      "2 + 2g",
+      "1 − g"
+    ],
+    "answer": "2 − 2g",
+    "explanation": "A sphere (g = 0) has χ = 2 and a torus (g = 1) has χ = 0. Each handle lowers χ by 2. By Gauss–Bonnet, χ also equals the total curvature divided by 2π.",
+    "source": "Hatcher, Algebraic Topology, §2.2",
+    "url": "https://en.wikipedia.org/wiki/Euler_characteristic",
+    "tags": [
+      "surfaces"
+    ]
+  },
+  {
+    "id": "math-0021",
+    "field": "Mathematics",
+    "subfield": "Analysis",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What is the value of e^(iπ) + 1?",
+    "choices": [
+      "0",
+      "1",
+      "2",
+      "−1"
+    ],
+    "answer": "0",
+    "explanation": "Euler's formula e^(iθ) = cos θ + i sin θ gives e^(iπ) = −1, so e^(iπ) + 1 = 0. The identity links five fundamental constants: 0, 1, e, i and π.",
+    "source": "Needham, Visual Complex Analysis, ch. 1",
+    "url": "https://en.wikipedia.org/wiki/Euler%27s_identity",
+    "tags": [
+      "complex numbers"
+    ]
+  },
+  {
+    "id": "math-0022",
+    "field": "Mathematics",
+    "subfield": "Number theory",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Which of these numbers is irrational?",
+    "choices": [
+      "√2",
+      "0.333…",
+      "22/7",
+      "√16"
+    ],
+    "answer": "√2",
+    "explanation": "If √2 = p/q in lowest terms then p² = 2q², so p and then q are both even, a contradiction. 0.333… is 1/3, 22/7 is a ratio of integers, and √16 = 4.",
+    "source": "Hardy and Wright, An Introduction to the Theory of Numbers, ch. 4",
+    "url": "https://en.wikipedia.org/wiki/Square_root_of_2",
+    "tags": [
+      "irrationality"
+    ]
+  },
+  {
+    "id": "math-0023",
+    "field": "Mathematics",
+    "subfield": "Geometry and topology",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What is the sum of the interior angles of a hexagon?",
+    "choices": [
+      "720°",
+      "540°",
+      "1080°",
+      "360°"
+    ],
+    "answer": "720°",
+    "explanation": "A polygon with n sides splits into n − 2 triangles, so its angles sum to (n − 2) × 180°. For a hexagon that is 4 × 180° = 720°.",
+    "source": "Jacobs, Geometry",
+    "url": "https://en.wikipedia.org/wiki/Hexagon",
+    "tags": [
+      "polygons"
+    ]
+  },
+  {
+    "id": "math-0024",
+    "field": "Mathematics",
+    "subfield": "Number theory",
+    "tier": 1,
+    "format": "numeric",
+    "prompt": "How many prime numbers are less than 50?",
+    "answer": "15",
+    "explanation": "They are 2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 37, 41, 43 and 47. The prime number theorem's estimate 50 / ln 50 ≈ 12.8 undercounts at this size.",
+    "source": "OEIS A000040",
+    "url": "https://en.wikipedia.org/wiki/List_of_prime_numbers",
+    "tags": [
+      "primes"
+    ]
+  },
+  {
+    "id": "math-0025",
+    "field": "Mathematics",
+    "subfield": "Algebra",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What does Lagrange's theorem say about a finite group?",
+    "choices": [
+      "The order of every subgroup divides the order of the group",
+      "Every group is isomorphic to a group of permutations",
+      "Every group of prime order is cyclic and nothing else",
+      "For every divisor of the group's order there is a subgroup of that order"
+    ],
+    "answer": "The order of every subgroup divides the order of the group",
+    "explanation": "The cosets of a subgroup H partition G into pieces of size |H|. The converse fails: A₄ has order 12 but no subgroup of order 6. 'Every group is a permutation group' is Cayley's theorem.",
+    "source": "Dummit and Foote, Abstract Algebra, §3.2",
+    "url": "https://en.wikipedia.org/wiki/Lagrange%27s_theorem_(group_theory)",
+    "tags": [
+      "group theory"
+    ]
+  },
+  {
+    "id": "math-0026",
+    "field": "Mathematics",
+    "subfield": "Analysis",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What does the Bolzano–Weierstrass theorem state?",
+    "choices": [
+      "Every bounded sequence in ℝⁿ has a convergent subsequence",
+      "Every continuous function on [a, b] is bounded",
+      "Every Cauchy sequence converges",
+      "Every monotone sequence converges"
+    ],
+    "answer": "Every bounded sequence in ℝⁿ has a convergent subsequence",
+    "explanation": "It is equivalent to the completeness of the reals and underlies the extreme value theorem. Only bounded monotone sequences converge, so the last option is false as stated.",
+    "source": "Abbott, Understanding Analysis, §2.5",
+    "url": "https://en.wikipedia.org/wiki/Bolzano%E2%80%93Weierstrass_theorem",
+    "tags": [
+      "sequences",
+      "compactness"
+    ]
+  },
+  {
+    "id": "math-0027",
+    "field": "Mathematics",
+    "subfield": "Analysis",
+    "tier": 2,
+    "format": "ordering",
+    "prompt": "Put these numbers in order, smallest first.",
+    "answer": "φ (the golden ratio) → e → π → 22/7 → √10",
+    "items": [
+      "φ (the golden ratio)",
+      "e",
+      "π",
+      "22/7",
+      "√10"
+    ],
+    "explanation": "φ ≈ 1.618, e ≈ 2.718, π ≈ 3.14159, 22/7 ≈ 3.14286 and √10 ≈ 3.16228. The familiar approximation 22/7 is slightly larger than π.",
+    "source": "Finch, Mathematical Constants",
+    "url": "https://en.wikipedia.org/wiki/Mathematical_constant",
+    "tags": [
+      "constants"
+    ]
+  },
+  {
+    "id": "math-0028",
+    "field": "Mathematics",
+    "subfield": "Probability",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "In the birthday problem, about how many people do you need for a better than even chance that two share a birthday?",
+    "choices": [
+      "23",
+      "57",
+      "183",
+      "365"
+    ],
+    "answer": "23",
+    "explanation": "With 23 people the chance of a shared birthday is about 50.7%, because there are 253 pairs. With 57 it exceeds 99%. You would need 253 people for an even chance that someone shares your own birthday.",
+    "source": "Feller, An Introduction to Probability Theory and Its Applications, vol. 1",
+    "url": "https://en.wikipedia.org/wiki/Birthday_problem",
+    "tags": [
+      "paradoxes"
+    ]
+  },
+  {
+    "id": "math-0029",
+    "field": "Mathematics",
+    "subfield": "Number theory",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "What does the law of quadratic reciprocity relate, for distinct odd primes p and q?",
+    "choices": [
+      "Whether p is a square mod q and whether q is a square mod p",
+      "The number of primes below p and below q",
+      "Whether p + q is prime",
+      "The orders of p and q modulo each other"
+    ],
+    "answer": "Whether p is a square mod q and whether q is a square mod p",
+    "explanation": "(p/q)(q/p) = (−1)^((p−1)(q−1)/4): the two questions have the same answer unless both primes are 3 mod 4. Gauss called it the 'golden theorem' and gave eight proofs.",
+    "source": "Ireland and Rosen, A Classical Introduction to Modern Number Theory, ch. 5",
+    "url": "https://en.wikipedia.org/wiki/Quadratic_reciprocity",
+    "tags": [
+      "legendre symbol"
+    ]
+  },
+  {
+    "id": "math-0030",
+    "field": "Mathematics",
+    "subfield": "Foundations",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "The Banach–Tarski paradox, which splits a ball into pieces that reassemble into two identical balls, depends essentially on which axiom?",
+    "choices": [
+      "The axiom of choice",
+      "The axiom of infinity",
+      "The axiom of extensionality",
+      "The axiom of foundation"
+    ],
+    "answer": "The axiom of choice",
+    "explanation": "The pieces are non-measurable sets whose existence needs the axiom of choice; in ZF without choice the paradox cannot be proved. It works only in three or more dimensions.",
+    "source": "Wagon, The Banach–Tarski Paradox",
+    "url": "https://en.wikipedia.org/wiki/Banach%E2%80%93Tarski_paradox",
+    "tags": [
+      "set theory",
+      "measure"
+    ]
+  }
+]

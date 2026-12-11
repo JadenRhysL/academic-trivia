@@ -1,0 +1,625 @@
+[
+  {
+    "id": "law-0001",
+    "field": "Law",
+    "subfield": "Constitutional law",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Which principle did the US Supreme Court establish in Marbury v. Madison (1803)?",
+    "choices": [
+      "Judicial review of acts of Congress",
+      "Separate but equal",
+      "Executive privilege",
+      "Incorporation of the Bill of Rights against the states"
+    ],
+    "answer": "Judicial review of acts of Congress",
+    "explanation": "Chief Justice Marshall held that part of the Judiciary Act of 1789 was unconstitutional and that it is 'emphatically the province and duty of the judicial department to say what the law is.'",
+    "source": "Marbury v. Madison, 5 U.S. 137 (1803)",
+    "url": "https://en.wikipedia.org/wiki/Marbury_v._Madison",
+    "tags": [
+      "supreme court"
+    ]
+  },
+  {
+    "id": "law-0002",
+    "field": "Law",
+    "subfield": "Legal history",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Which English king sealed Magna Carta at Runnymede in 1215?",
+    "choices": [
+      "John",
+      "Henry II",
+      "Richard I",
+      "Henry III"
+    ],
+    "answer": "John",
+    "explanation": "Rebel barons forced King John to seal it. Pope Innocent III annulled it within months, but it was reissued in revised form under Henry III, and the 1225 version entered English statute law.",
+    "source": "Holt, Magna Carta",
+    "url": "https://en.wikipedia.org/wiki/Magna_Carta",
+    "tags": [
+      "england"
+    ]
+  },
+  {
+    "id": "law-0003",
+    "field": "Law",
+    "subfield": "Landmark cases",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "Which case applied the exclusionary rule for illegally seized evidence to state courts?",
+    "choices": [
+      "Mapp v. Ohio (1961)",
+      "Weeks v. United States (1914)",
+      "Miranda v. Arizona (1966)",
+      "Terry v. Ohio (1968)"
+    ],
+    "answer": "Mapp v. Ohio (1961)",
+    "explanation": "Weeks created the exclusionary rule for federal courts. Mapp extended it to the states through the Fourteenth Amendment. Miranda concerns custodial interrogation and Terry permits stop-and-frisk on reasonable suspicion.",
+    "source": "Mapp v. Ohio, 367 U.S. 643 (1961)",
+    "url": "https://en.wikipedia.org/wiki/Mapp_v._Ohio",
+    "tags": [
+      "fourth amendment"
+    ]
+  },
+  {
+    "id": "law-0004",
+    "field": "Law",
+    "subfield": "International law",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "Under the UN Convention on the Law of the Sea, how far from the baseline can a coastal state's exclusive economic zone extend?",
+    "choices": [
+      "200 nautical miles",
+      "12 nautical miles",
+      "24 nautical miles",
+      "350 nautical miles"
+    ],
+    "answer": "200 nautical miles",
+    "explanation": "UNCLOS sets the territorial sea at up to 12 nautical miles, the contiguous zone at 24 and the EEZ at 200. A continental shelf claim can sometimes extend to 350.",
+    "source": "UNCLOS (1982), Article 57",
+    "url": "https://en.wikipedia.org/wiki/Exclusive_economic_zone",
+    "tags": [
+      "law of the sea"
+    ]
+  },
+  {
+    "id": "law-0005",
+    "field": "Law",
+    "subfield": "Jurisprudence",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "In H. L. A. Hart's The Concept of Law, what is the 'rule of recognition'?",
+    "choices": [
+      "A secondary rule setting the criteria of legal validity in a system",
+      "A primary rule imposing duties on citizens",
+      "The habit of obedience owed to a sovereign",
+      "A moral principle judges apply in hard cases"
+    ],
+    "answer": "A secondary rule setting the criteria of legal validity in a system",
+    "explanation": "Hart distinguished primary rules of obligation from secondary rules about rules. The rule of recognition, accepted by officials, identifies which rules count as law. The sovereign's habit of obedience is Austin's account, which Hart rejected; principles in hard cases are Dworkin's reply.",
+    "source": "Hart, The Concept of Law (1961), ch. 5–6",
+    "url": "https://en.wikipedia.org/wiki/The_Concept_of_Law",
+    "tags": [
+      "legal positivism"
+    ]
+  },
+  {
+    "id": "law-0006",
+    "field": "Law",
+    "subfield": "Landmark cases",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Brown v. Board of Education (1954) rejected which doctrine for public schools?",
+    "choices": [
+      "Separate but equal",
+      "Judicial review",
+      "Executive privilege",
+      "Sovereign immunity"
+    ],
+    "answer": "Separate but equal",
+    "explanation": "A unanimous Court held that 'separate educational facilities are inherently unequal', rejecting the doctrine of Plessy v. Ferguson (1896) for public education under the Equal Protection Clause.",
+    "source": "Brown v. Board of Education, 347 U.S. 483 (1954)",
+    "url": "https://en.wikipedia.org/wiki/Brown_v._Board_of_Education",
+    "tags": [
+      "equal protection"
+    ]
+  },
+  {
+    "id": "law-0007",
+    "field": "Law",
+    "subfield": "Legal history",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "The Napoleonic Code of 1804 is a model of which legal tradition?",
+    "choices": [
+      "Civil law",
+      "Common law",
+      "Canon law",
+      "Customary law"
+    ],
+    "answer": "Civil law",
+    "explanation": "The civil law tradition rests on comprehensive written codes descended from Roman law. The Code civil spread across Europe and beyond; common law systems, by contrast, develop largely through judicial precedent.",
+    "source": "Merryman and Pérez-Perdomo, The Civil Law Tradition",
+    "url": "https://en.wikipedia.org/wiki/Napoleonic_Code",
+    "tags": [
+      "codification"
+    ]
+  },
+  {
+    "id": "law-0008",
+    "field": "Law",
+    "subfield": "Jurisprudence",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What does the doctrine of stare decisis require?",
+    "choices": [
+      "Courts follow precedent set in earlier decisions",
+      "Judges defer to the legislature on every question",
+      "Statutes are read by their literal words only",
+      "Cases are decided by juries"
+    ],
+    "answer": "Courts follow precedent set in earlier decisions",
+    "explanation": "'Stare decisis et non quieta movere' means 'to stand by decisions and not disturb settled matters'. Lower courts are bound by higher courts' rulings; top courts may overrule their own precedents, but only with strong reasons.",
+    "source": "Black's Law Dictionary, 'stare decisis'",
+    "url": "https://en.wikipedia.org/wiki/Precedent",
+    "tags": [
+      "precedent"
+    ]
+  },
+  {
+    "id": "law-0009",
+    "field": "Law",
+    "subfield": "Landmark cases",
+    "tier": 1,
+    "format": "ordering",
+    "prompt": "Put these US Supreme Court decisions in order, earliest first.",
+    "answer": "Marbury v. Madison → Dred Scott v. Sandford → Plessy v. Ferguson → Brown v. Board of Education → Roe v. Wade",
+    "items": [
+      "Marbury v. Madison",
+      "Dred Scott v. Sandford",
+      "Plessy v. Ferguson",
+      "Brown v. Board of Education",
+      "Roe v. Wade"
+    ],
+    "explanation": "Marbury was decided in 1803, Dred Scott in 1857, Plessy in 1896, Brown in 1954 and Roe in 1973. Roe was itself overruled in 2022 by Dobbs v. Jackson Women's Health Organization.",
+    "source": "Oyez, Supreme Court case archive",
+    "url": "https://en.wikipedia.org/wiki/List_of_landmark_court_decisions_in_the_United_States",
+    "tags": [
+      "supreme court"
+    ]
+  },
+  {
+    "id": "law-0010",
+    "field": "Law",
+    "subfield": "Landmark cases",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "Which case held that a public official suing for defamation must prove 'actual malice'?",
+    "choices": [
+      "New York Times Co. v. Sullivan (1964)",
+      "Brandenburg v. Ohio (1969)",
+      "Tinker v. Des Moines (1969)",
+      "Schenck v. United States (1919)"
+    ],
+    "answer": "New York Times Co. v. Sullivan (1964)",
+    "explanation": "The official must show the statement was made knowing it was false or with reckless disregard for the truth. Brandenburg set the incitement test, Tinker protected student speech, and Schenck gave the 'clear and present danger' test.",
+    "source": "New York Times Co. v. Sullivan, 376 U.S. 254 (1964)",
+    "url": "https://en.wikipedia.org/wiki/New_York_Times_Co._v._Sullivan",
+    "tags": [
+      "first amendment"
+    ]
+  },
+  {
+    "id": "law-0011",
+    "field": "Law",
+    "subfield": "International law",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "Which court decides legal disputes between states under the UN Charter?",
+    "choices": [
+      "The International Court of Justice",
+      "The International Criminal Court",
+      "The European Court of Human Rights",
+      "The Permanent Court of Arbitration"
+    ],
+    "answer": "The International Court of Justice",
+    "explanation": "The ICJ in The Hague is the UN's principal judicial organ and hears cases between states that accept its jurisdiction. The ICC, a separate treaty body, tries individuals for crimes such as genocide.",
+    "source": "Statute of the International Court of Justice (1945)",
+    "url": "https://en.wikipedia.org/wiki/International_Court_of_Justice",
+    "tags": [
+      "united nations"
+    ]
+  },
+  {
+    "id": "law-0012",
+    "field": "Law",
+    "subfield": "Legal history",
+    "tier": 2,
+    "format": "free_text",
+    "prompt": "What is the Latin name of the writ requiring that a detained person be brought before a court to test whether the detention is lawful?",
+    "answer": "Habeas corpus",
+    "accepted": [
+      "habeas corpus",
+      "habeas"
+    ],
+    "explanation": "Habeas corpus ('you shall have the body') was strengthened in England by the Habeas Corpus Act 1679. The US Constitution says it may be suspended only in cases of rebellion or invasion.",
+    "source": "Halliday, Habeas Corpus: From England to Empire",
+    "url": "https://en.wikipedia.org/wiki/Habeas_corpus",
+    "tags": [
+      "civil liberties"
+    ]
+  },
+  {
+    "id": "law-0013",
+    "field": "Law",
+    "subfield": "Constitutional law",
+    "tier": 2,
+    "format": "numeric",
+    "prompt": "How many amendments to the US Constitution have been ratified?",
+    "answer": "27",
+    "explanation": "The first ten, the Bill of Rights, were ratified in 1791. The most recent, the 27th, on congressional pay, was proposed in 1789 but not ratified until 1992.",
+    "source": "National Archives, 'The Constitution: Amendments 11–27'",
+    "url": "https://en.wikipedia.org/wiki/List_of_amendments_to_the_Constitution_of_the_United_States",
+    "tags": [
+      "amendments"
+    ]
+  },
+  {
+    "id": "law-0014",
+    "field": "Law",
+    "subfield": "Landmark cases",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "In Erie Railroad Co. v. Tompkins (1938), what did the Supreme Court hold federal courts must apply in diversity cases?",
+    "choices": [
+      "State substantive law, including state judge-made law",
+      "Federal general common law",
+      "The law of the state where the court sits, for procedure only",
+      "Whichever law the parties choose"
+    ],
+    "answer": "State substantive law, including state judge-made law",
+    "explanation": "Erie overruled Swift v. Tyson (1842), declaring there is 'no federal general common law'. Federal courts hearing state-law claims apply state substantive law but their own procedural rules.",
+    "source": "Erie Railroad Co. v. Tompkins, 304 U.S. 64 (1938)",
+    "url": "https://en.wikipedia.org/wiki/Erie_Railroad_Co._v._Tompkins",
+    "tags": [
+      "federal courts",
+      "civil procedure"
+    ]
+  },
+  {
+    "id": "law-0015",
+    "field": "Law",
+    "subfield": "Jurisprudence",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "Who is 'Hercules' in Ronald Dworkin's legal philosophy?",
+    "choices": [
+      "An ideal judge who finds the right answer by building the best interpretation of the whole law",
+      "A legislator with unlimited power to make law",
+      "Hart's model of a judge using discretion in hard cases",
+      "A citizen who disobeys unjust laws"
+    ],
+    "answer": "An ideal judge who finds the right answer by building the best interpretation of the whole law",
+    "explanation": "Dworkin's superhuman judge fits and justifies all of a legal system's rules and principles, showing that even hard cases have right answers. This 'law as integrity' rejects Hart's view that judges have discretion when rules run out.",
+    "source": "Dworkin, Taking Rights Seriously (1977); Law's Empire (1986)",
+    "url": "https://en.wikipedia.org/wiki/Law%27s_Empire",
+    "tags": [
+      "interpretivism"
+    ]
+  },
+  {
+    "id": "law-0016",
+    "field": "Law",
+    "subfield": "Constitutional law",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "In a criminal trial, what does the presumption of innocence place on the prosecution?",
+    "choices": [
+      "The burden of proving guilt",
+      "The duty to call the defendant as a witness",
+      "The burden of proving the defendant's alibi false only if raised",
+      "Nothing; it applies only to juries"
+    ],
+    "answer": "The burden of proving guilt",
+    "explanation": "The accused need prove nothing: the prosecution must prove each element of the offence, in common law systems beyond reasonable doubt. Woolmington v DPP (1935) called this the 'golden thread' of English criminal law.",
+    "source": "Woolmington v DPP [1935] AC 462",
+    "url": "https://en.wikipedia.org/wiki/Presumption_of_innocence",
+    "tags": [
+      "criminal procedure"
+    ]
+  },
+  {
+    "id": "law-0017",
+    "field": "Law",
+    "subfield": "International law",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Which body of law governs the conduct of armed conflict?",
+    "choices": [
+      "International humanitarian law",
+      "International trade law",
+      "The law of the sea",
+      "Private international law"
+    ],
+    "answer": "International humanitarian law",
+    "explanation": "Also called the law of armed conflict, it rests mainly on the Geneva Conventions of 1949, their Additional Protocols and the Hague Conventions. It protects people not taking part in fighting and limits methods of war.",
+    "source": "International Committee of the Red Cross, 'What is international humanitarian law?'",
+    "url": "https://en.wikipedia.org/wiki/International_humanitarian_law",
+    "tags": [
+      "geneva conventions"
+    ]
+  },
+  {
+    "id": "law-0018",
+    "field": "Law",
+    "subfield": "Legal history",
+    "tier": 2,
+    "format": "ordering",
+    "prompt": "Put these rights documents in order, earliest first.",
+    "answer": "Magna Carta → Petition of Right → English Bill of Rights → US Bill of Rights → Universal Declaration of Human Rights",
+    "items": [
+      "Magna Carta",
+      "Petition of Right",
+      "English Bill of Rights",
+      "US Bill of Rights",
+      "Universal Declaration of Human Rights"
+    ],
+    "explanation": "Magna Carta dates from 1215, the Petition of Right from 1628, the English Bill of Rights from 1689, the US Bill of Rights was ratified in 1791 and the UN adopted the Universal Declaration in 1948.",
+    "source": "Encyclopaedia Britannica",
+    "url": "https://en.wikipedia.org/wiki/Human_rights#History",
+    "tags": [
+      "rights",
+      "chronology"
+    ]
+  },
+  {
+    "id": "law-0019",
+    "field": "Law",
+    "subfield": "Contract law",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "In common law contract, what is 'consideration'?",
+    "choices": [
+      "Something of value each party gives or promises in exchange",
+      "Careful thought before signing",
+      "A cooling-off period after agreement",
+      "A written record of the terms"
+    ],
+    "answer": "Something of value each party gives or promises in exchange",
+    "explanation": "A bare promise with nothing given in return is generally unenforceable unless made by deed. Consideration must be sufficient but need not be adequate: a peppercorn will do. Civil law systems have no such requirement.",
+    "source": "Chappell & Co v Nestlé [1960] AC 87; Treitel, The Law of Contract",
+    "url": "https://en.wikipedia.org/wiki/Consideration",
+    "tags": [
+      "contracts"
+    ]
+  },
+  {
+    "id": "law-0020",
+    "field": "Law",
+    "subfield": "Landmark cases",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "Donoghue v Stevenson (1932), the snail-in-the-bottle case, is best known for establishing what?",
+    "choices": [
+      "The neighbour principle and a general duty of care in negligence",
+      "Strict liability for dangerous things that escape from land",
+      "Parliamentary sovereignty",
+      "That ambiguous contract terms are read against their drafter"
+    ],
+    "answer": "The neighbour principle and a general duty of care in negligence",
+    "explanation": "Lord Atkin held that you must take reasonable care to avoid acts you can reasonably foresee would injure your 'neighbour', anyone closely and directly affected. Strict liability for escapes is Rylands v Fletcher (1868).",
+    "source": "Donoghue v Stevenson [1932] AC 562",
+    "url": "https://en.wikipedia.org/wiki/Donoghue_v_Stevenson",
+    "tags": [
+      "tort",
+      "negligence"
+    ]
+  },
+  {
+    "id": "law-0021",
+    "field": "Law",
+    "subfield": "Jurisprudence",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What does mens rea refer to in criminal law?",
+    "choices": [
+      "The mental element of a crime, such as intent or recklessness",
+      "The physical act of the crime",
+      "The punishment set by statute",
+      "The victim's consent"
+    ],
+    "answer": "The mental element of a crime, such as intent or recklessness",
+    "explanation": "Most crimes need both an actus reus (guilty act) and a mens rea (guilty mind). The maxim is 'actus non facit reum nisi mens sit rea'. Strict liability offences dispense with mens rea.",
+    "source": "Ormerod, Smith, Hogan and Ormerod's Criminal Law",
+    "url": "https://en.wikipedia.org/wiki/Mens_rea",
+    "tags": [
+      "criminal law"
+    ]
+  },
+  {
+    "id": "law-0022",
+    "field": "Law",
+    "subfield": "Constitutional law",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Which amendment to the US Constitution protects against unreasonable searches and seizures?",
+    "choices": [
+      "The Fourth",
+      "The First",
+      "The Fifth",
+      "The Eighth"
+    ],
+    "answer": "The Fourth",
+    "explanation": "The Fourth Amendment requires warrants to rest on probable cause. The Fifth covers self-incrimination and due process, and the Eighth bans cruel and unusual punishment.",
+    "source": "US Constitution, Amendment IV",
+    "url": "https://en.wikipedia.org/wiki/Fourth_Amendment_to_the_United_States_Constitution",
+    "tags": [
+      "bill of rights"
+    ]
+  },
+  {
+    "id": "law-0023",
+    "field": "Law",
+    "subfield": "Jurisprudence",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What is the usual standard of proof in a US civil case?",
+    "choices": [
+      "A preponderance of the evidence",
+      "Beyond a reasonable doubt",
+      "Clear and convincing evidence",
+      "Probable cause"
+    ],
+    "answer": "A preponderance of the evidence",
+    "explanation": "The plaintiff must show a claim is more likely true than not. Criminal cases need proof beyond reasonable doubt, and some civil matters, such as fraud, require clear and convincing evidence.",
+    "source": "Black's Law Dictionary, 'preponderance of the evidence'",
+    "url": "https://en.wikipedia.org/wiki/Burden_of_proof_(law)",
+    "tags": [
+      "evidence"
+    ]
+  },
+  {
+    "id": "law-0024",
+    "field": "Law",
+    "subfield": "Constitutional law",
+    "tier": 1,
+    "format": "numeric",
+    "prompt": "How many justices sit on the US Supreme Court?",
+    "answer": "9",
+    "explanation": "Congress sets the number by statute. It has been nine since 1869; it began at six in 1789, and Roosevelt's 1937 plan to add justices failed.",
+    "source": "Judiciary Act of 1869",
+    "url": "https://en.wikipedia.org/wiki/Supreme_Court_of_the_United_States",
+    "tags": [
+      "courts"
+    ]
+  },
+  {
+    "id": "law-0025",
+    "field": "Law",
+    "subfield": "Landmark cases",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What did Miranda v. Arizona (1966) require?",
+    "choices": [
+      "Police must warn suspects of their rights before custodial interrogation",
+      "States must provide lawyers for poor defendants at trial",
+      "Evidence from illegal searches is excluded",
+      "Juries must be unanimous"
+    ],
+    "answer": "Police must warn suspects of their rights before custodial interrogation",
+    "explanation": "Suspects must be told they may remain silent, that what they say can be used against them, and that they may have a lawyer. Free counsel at trial came from Gideon v. Wainwright (1963).",
+    "source": "Miranda v. Arizona, 384 U.S. 436 (1966)",
+    "url": "https://en.wikipedia.org/wiki/Miranda_v._Arizona",
+    "tags": [
+      "fifth amendment",
+      "criminal procedure"
+    ]
+  },
+  {
+    "id": "law-0026",
+    "field": "Law",
+    "subfield": "International law",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What is jus cogens in international law?",
+    "choices": [
+      "A peremptory norm that no treaty can override",
+      "Law agreed between two states only",
+      "The law of the state where a contract is signed",
+      "Customary law that states can opt out of"
+    ],
+    "answer": "A peremptory norm that no treaty can override",
+    "explanation": "Under Article 53 of the Vienna Convention on the Law of Treaties (1969), a treaty that conflicts with such a norm is void. Prohibitions of genocide, slavery and torture are widely accepted examples.",
+    "source": "Vienna Convention on the Law of Treaties (1969), art. 53",
+    "url": "https://en.wikipedia.org/wiki/Jus_cogens",
+    "tags": [
+      "treaties"
+    ]
+  },
+  {
+    "id": "law-0027",
+    "field": "Law",
+    "subfield": "Jurisprudence",
+    "tier": 2,
+    "format": "free_text",
+    "prompt": "What Latin maxim states that there is no crime without a pre-existing law?",
+    "answer": "Nullum crimen sine lege",
+    "accepted": [
+      "nullum crimen sine lege",
+      "nullum crimen nulla poena sine lege",
+      "nulla poena sine lege"
+    ],
+    "explanation": "The principle of legality bars punishing conduct that was not a crime when committed. It appears in Article 7 of the European Convention on Human Rights and Article 22 of the Rome Statute.",
+    "source": "Rome Statute of the International Criminal Court, art. 22",
+    "url": "https://en.wikipedia.org/wiki/Nullum_crimen,_nulla_poena_sine_praevia_lege_poenali",
+    "tags": [
+      "legality"
+    ]
+  },
+  {
+    "id": "law-0028",
+    "field": "Law",
+    "subfield": "Landmark cases",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "Which case required state legislative districts to follow 'one person, one vote'?",
+    "choices": [
+      "Reynolds v. Sims (1964)",
+      "Baker v. Carr (1962)",
+      "Shelby County v. Holder (2013)",
+      "Bush v. Gore (2000)"
+    ],
+    "answer": "Reynolds v. Sims (1964)",
+    "explanation": "Reynolds held that both houses of a state legislature must have districts of roughly equal population. Baker v. Carr had made apportionment challenges justiciable; Shelby County struck down the Voting Rights Act's coverage formula.",
+    "source": "Reynolds v. Sims, 377 U.S. 533 (1964)",
+    "url": "https://en.wikipedia.org/wiki/Reynolds_v._Sims",
+    "tags": [
+      "equal protection",
+      "voting"
+    ]
+  },
+  {
+    "id": "law-0029",
+    "field": "Law",
+    "subfield": "Constitutional law",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "What was the Chevron doctrine, and what happened to it in 2024?",
+    "choices": [
+      "Courts deferred to reasonable agency readings of ambiguous statutes; Loper Bright v. Raimondo overruled it",
+      "Agencies had to give notice before rules; Dobbs overruled it",
+      "Federal law displaced state tort law; Erie overruled it",
+      "States could not tax federal banks; McCulloch overruled it"
+    ],
+    "answer": "Courts deferred to reasonable agency readings of ambiguous statutes; Loper Bright v. Raimondo overruled it",
+    "explanation": "Chevron v. NRDC (1984) told courts to accept an agency's reasonable interpretation where Congress was ambiguous. In June 2024, Loper Bright held that the Administrative Procedure Act requires courts to use their own independent judgment.",
+    "source": "Loper Bright Enterprises v. Raimondo, 603 U.S. 369 (2024)",
+    "url": "https://en.wikipedia.org/wiki/Chevron_U.S.A.,_Inc._v._Natural_Resources_Defense_Council,_Inc.",
+    "tags": [
+      "administrative law"
+    ]
+  },
+  {
+    "id": "law-0030",
+    "field": "Law",
+    "subfield": "International law",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "What does Article 2(4) of the UN Charter require of member states?",
+    "choices": [
+      "Refrain from the threat or use of force against any state's territorial integrity or political independence",
+      "Contribute troops to UN peacekeeping",
+      "Accept the jurisdiction of the International Court of Justice",
+      "Hold free elections"
+    ],
+    "answer": "Refrain from the threat or use of force against any state's territorial integrity or political independence",
+    "explanation": "The two recognized exceptions are self-defence against an armed attack (Article 51) and action authorized by the Security Council under Chapter VII.",
+    "source": "Charter of the United Nations (1945), art. 2(4)",
+    "url": "https://en.wikipedia.org/wiki/Use_of_force_by_states",
+    "tags": [
+      "united nations",
+      "use of force"
+    ]
+  }
+]

@@ -1,0 +1,636 @@
+[
+  {
+    "id": "phys-0001",
+    "field": "Physics",
+    "subfield": "Classical mechanics",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "A satellite is moved from one circular orbit to a circular orbit of larger radius around the same planet. What happens to its orbital speed?",
+    "choices": [
+      "It decreases",
+      "It increases",
+      "It stays the same",
+      "It depends on the satellite's mass"
+    ],
+    "answer": "It decreases",
+    "explanation": "For a circular orbit gravity supplies the centripetal force, so v = √(GM/r). A larger radius means a lower speed, regardless of the satellite's mass.",
+    "source": "Kleppner and Kolenkow, An Introduction to Mechanics, ch. 10",
+    "url": "https://en.wikipedia.org/wiki/Circular_orbit",
+    "tags": [
+      "orbits",
+      "gravity"
+    ]
+  },
+  {
+    "id": "phys-0002",
+    "field": "Physics",
+    "subfield": "Thermodynamics",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "In a reversible adiabatic process on an ideal gas, which quantity stays constant?",
+    "choices": [
+      "Entropy",
+      "Temperature",
+      "Internal energy",
+      "Enthalpy"
+    ],
+    "answer": "Entropy",
+    "explanation": "Adiabatic means no heat flows, and reversible means no entropy is generated, so dS = δQ/T = 0. Such a process is isentropic; temperature and internal energy change as the gas does work.",
+    "source": "Schroeder, An Introduction to Thermal Physics, ch. 3",
+    "url": "https://en.wikipedia.org/wiki/Isentropic_process",
+    "tags": [
+      "entropy",
+      "ideal gas"
+    ]
+  },
+  {
+    "id": "phys-0003",
+    "field": "Physics",
+    "subfield": "Quantum",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "The Stern–Gerlach experiment (1922) is most directly evidence for which property?",
+    "choices": [
+      "Quantized spatial orientation of angular momentum",
+      "The wave nature of electrons",
+      "Quantized photon energy",
+      "The Pauli exclusion principle"
+    ],
+    "answer": "Quantized spatial orientation of angular momentum",
+    "explanation": "A beam of silver atoms passing through an inhomogeneous magnetic field split into two discrete spots instead of a continuous smear, showing that the component of angular momentum along the field takes only discrete values.",
+    "source": "Griffiths, Introduction to Quantum Mechanics, §4.4",
+    "url": "https://en.wikipedia.org/wiki/Stern%E2%80%93Gerlach_experiment",
+    "tags": [
+      "spin"
+    ]
+  },
+  {
+    "id": "phys-0004",
+    "field": "Physics",
+    "subfield": "Electromagnetism",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "Which term did Maxwell add to Ampère's law to make it consistent with conservation of charge?",
+    "choices": [
+      "The displacement current",
+      "The Lorentz force term",
+      "The magnetization current",
+      "The eddy current"
+    ],
+    "answer": "The displacement current",
+    "explanation": "Ampère's original law implies ∇·J = 0, which fails when charge accumulates, as in a charging capacitor. Adding the displacement current ε₀ ∂E/∂t fixes this and predicts electromagnetic waves.",
+    "source": "Griffiths, Introduction to Electrodynamics, §7.3",
+    "url": "https://en.wikipedia.org/wiki/Displacement_current",
+    "tags": [
+      "maxwell"
+    ]
+  },
+  {
+    "id": "phys-0005",
+    "field": "Physics",
+    "subfield": "Quantum",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "In the Aharonov–Bohm effect, an electron's phase is shifted even though it travels only where the magnetic field is zero. What causes the shift?",
+    "choices": [
+      "The magnetic vector potential, through the enclosed flux",
+      "The electric field along the path",
+      "Precession of the electron's spin",
+      "The Lorentz force at the edge of the solenoid"
+    ],
+    "answer": "The magnetic vector potential, through the enclosed flux",
+    "explanation": "The phase picks up (q/ħ)∮A·dl, which equals the magnetic flux enclosed by the two paths. The effect shows that potentials, not just fields, have physical consequences in quantum mechanics.",
+    "source": "Aharonov and Bohm, Physical Review 115 (1959)",
+    "url": "https://en.wikipedia.org/wiki/Aharonov%E2%80%93Bohm_effect",
+    "tags": [
+      "gauge",
+      "potentials"
+    ]
+  },
+  {
+    "id": "phys-0006",
+    "field": "Physics",
+    "subfield": "Classical mechanics",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "In a collision between two objects with no external forces, which quantity is always conserved, whether the collision is elastic or inelastic?",
+    "choices": [
+      "Total linear momentum",
+      "Total kinetic energy",
+      "Each object's speed",
+      "Total mechanical energy"
+    ],
+    "answer": "Total linear momentum",
+    "explanation": "With no external force, Newton's third law makes the internal forces cancel, so total momentum is conserved. Kinetic energy is conserved only in elastic collisions; in inelastic ones some becomes heat, sound or deformation.",
+    "source": "Halliday, Resnick and Walker, Fundamentals of Physics, ch. 9",
+    "url": "https://en.wikipedia.org/wiki/Inelastic_collision",
+    "tags": [
+      "momentum",
+      "collisions"
+    ]
+  },
+  {
+    "id": "phys-0007",
+    "field": "Physics",
+    "subfield": "Electromagnetism",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "According to Lenz's law, the current induced in a loop by a changing magnetic flux flows in which direction?",
+    "choices": [
+      "So that its own field opposes the change in flux",
+      "So that its own field reinforces the change in flux",
+      "Always clockwise when viewed along the field",
+      "Perpendicular to the plane of the loop"
+    ],
+    "answer": "So that its own field opposes the change in flux",
+    "explanation": "Lenz's law is the minus sign in Faraday's law, EMF = −dΦ/dt. If induced currents reinforced the change, they would amplify themselves without limit, violating conservation of energy.",
+    "source": "Griffiths, Introduction to Electrodynamics, §7.2",
+    "url": "https://en.wikipedia.org/wiki/Lenz%27s_law",
+    "tags": [
+      "induction"
+    ]
+  },
+  {
+    "id": "phys-0008",
+    "field": "Physics",
+    "subfield": "Thermodynamics",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What is the maximum possible efficiency of a heat engine running between a hot reservoir at temperature T_h and a cold one at T_c (in kelvin)?",
+    "choices": [
+      "1 − T_c / T_h",
+      "1 − T_h / T_c",
+      "T_c / T_h",
+      "100%, if friction is eliminated"
+    ],
+    "answer": "1 − T_c / T_h",
+    "explanation": "This is the Carnot efficiency. The second law forbids any engine between the same two reservoirs from doing better, because some heat must always be rejected to the cold reservoir.",
+    "source": "Schroeder, An Introduction to Thermal Physics, ch. 4",
+    "url": "https://en.wikipedia.org/wiki/Carnot_cycle",
+    "tags": [
+      "carnot",
+      "second law"
+    ]
+  },
+  {
+    "id": "phys-0009",
+    "field": "Physics",
+    "subfield": "Electromagnetism",
+    "tier": 1,
+    "format": "ordering",
+    "prompt": "Put these parts of the electromagnetic spectrum in order from longest to shortest wavelength.",
+    "answer": "Radio waves → Microwaves → Infrared → Ultraviolet → X-rays",
+    "items": [
+      "Radio waves",
+      "Microwaves",
+      "Infrared",
+      "Ultraviolet",
+      "X-rays"
+    ],
+    "explanation": "Wavelength falls and photon energy rises along the spectrum: radio (metres to kilometres), microwaves (millimetres to centimetres), infrared (micrometres), then visible light, ultraviolet and X-rays (nanometres and below).",
+    "source": "NASA Science, 'Tour of the Electromagnetic Spectrum'",
+    "url": "https://en.wikipedia.org/wiki/Electromagnetic_spectrum",
+    "tags": [
+      "light"
+    ]
+  },
+  {
+    "id": "phys-0010",
+    "field": "Physics",
+    "subfield": "Quantum",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "Classical theory predicted that free electrons should add a large amount to a metal's heat capacity, yet at room temperature they add very little. Why?",
+    "choices": [
+      "The Pauli exclusion principle lets only electrons near the Fermi level absorb thermal energy",
+      "Electrons are too light to store much heat",
+      "At room temperature the electrons are bound to the ions",
+      "Electron spins cancel out their kinetic energy"
+    ],
+    "answer": "The Pauli exclusion principle lets only electrons near the Fermi level absorb thermal energy",
+    "explanation": "Electrons fill states up to the Fermi energy, which is far above kT at room temperature. An electron deep in the 'Fermi sea' has no empty state within reach, so only a fraction of about kT/E_F can be excited, giving a small heat capacity proportional to T.",
+    "source": "Ashcroft and Mermin, Solid State Physics, ch. 2",
+    "url": "https://en.wikipedia.org/wiki/Free_electron_model",
+    "tags": [
+      "fermi gas",
+      "solid state"
+    ]
+  },
+  {
+    "id": "phys-0011",
+    "field": "Physics",
+    "subfield": "Astrophysics",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "Which process produces most of the Sun's energy?",
+    "choices": [
+      "The proton–proton chain",
+      "The CNO cycle",
+      "The triple-alpha process",
+      "Gravitational contraction"
+    ],
+    "answer": "The proton–proton chain",
+    "explanation": "In a star of the Sun's mass and core temperature, the proton–proton chain supplies about 99% of the energy. The CNO cycle dominates in stars above about 1.3 solar masses; triple-alpha fuses helium in red giants.",
+    "source": "Carroll and Ostlie, An Introduction to Modern Astrophysics, ch. 10",
+    "url": "https://en.wikipedia.org/wiki/Proton%E2%80%93proton_chain",
+    "tags": [
+      "fusion",
+      "stars"
+    ]
+  },
+  {
+    "id": "phys-0012",
+    "field": "Physics",
+    "subfield": "Relativity",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "Muons made in the upper atmosphere live about 2.2 μs at rest, yet many reach the ground. In Earth's frame of reference, what explains this?",
+    "choices": [
+      "Time dilation slows the muons' decay",
+      "Length contraction shortens the muons",
+      "The muons travel faster than light",
+      "Air resistance slows their decay"
+    ],
+    "answer": "Time dilation slows the muons' decay",
+    "explanation": "At speeds near c the muon's clock runs slow by the Lorentz factor, so in Earth's frame it lives long enough to cross the atmosphere. In the muon's own frame the same result appears as length contraction of the atmosphere.",
+    "source": "Taylor and Wheeler, Spacetime Physics",
+    "url": "https://en.wikipedia.org/wiki/Time_dilation#Muon_lifetime",
+    "tags": [
+      "special relativity"
+    ]
+  },
+  {
+    "id": "phys-0013",
+    "field": "Physics",
+    "subfield": "Quantum",
+    "tier": 2,
+    "format": "free_text",
+    "prompt": "What is the name of the dimensionless constant, about 1/137, that sets the strength of the electromagnetic interaction?",
+    "answer": "Fine-structure constant",
+    "accepted": [
+      "fine-structure constant",
+      "fine structure",
+      "alpha",
+      "Sommerfeld constant"
+    ],
+    "explanation": "The fine-structure constant α = e²/(4πε₀ħc) ≈ 1/137.036. Sommerfeld introduced it in 1916 to explain the fine structure of hydrogen's spectral lines.",
+    "source": "CODATA, NIST Reference on Constants",
+    "url": "https://en.wikipedia.org/wiki/Fine-structure_constant",
+    "tags": [
+      "constants",
+      "QED"
+    ]
+  },
+  {
+    "id": "phys-0014",
+    "field": "Physics",
+    "subfield": "Quantum",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "Experimental violations of Bell inequalities rule out which class of theories?",
+    "choices": [
+      "Local hidden-variable theories",
+      "All hidden-variable theories",
+      "Quantum field theories",
+      "Many-worlds interpretations"
+    ],
+    "answer": "Local hidden-variable theories",
+    "explanation": "Bell showed that any theory in which outcomes are fixed by local hidden variables must satisfy certain correlation limits, and entangled particles break them. Nonlocal hidden-variable theories such as Bohmian mechanics survive.",
+    "source": "Bell, Physics 1 (1964); Aspect et al., PRL 49 (1982)",
+    "url": "https://en.wikipedia.org/wiki/Bell%27s_theorem",
+    "tags": [
+      "entanglement",
+      "nonlocality"
+    ]
+  },
+  {
+    "id": "phys-0015",
+    "field": "Physics",
+    "subfield": "Astrophysics",
+    "tier": 3,
+    "format": "numeric",
+    "prompt": "What is the temperature of the cosmic microwave background, in kelvin? Answer to two decimal places.",
+    "answer": "2.725",
+    "toleranceAbs": 0.05,
+    "unit": "K",
+    "explanation": "The CMB is a near-perfect blackbody at 2.7255 K, as measured by COBE's FIRAS instrument. It is light released at recombination, about 380,000 years after the Big Bang, and stretched by cosmic expansion.",
+    "source": "Fixsen, Astrophysical Journal 707 (2009)",
+    "url": "https://en.wikipedia.org/wiki/Cosmic_microwave_background",
+    "tags": [
+      "cosmology"
+    ]
+  },
+  {
+    "id": "phys-0016",
+    "field": "Physics",
+    "subfield": "Classical mechanics",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "One ball is thrown horizontally off a cliff at the same moment another is dropped from the same height. Ignoring air resistance, which lands first?",
+    "choices": [
+      "They land at the same time",
+      "The dropped ball",
+      "The thrown ball",
+      "It depends on how fast the first is thrown"
+    ],
+    "answer": "They land at the same time",
+    "explanation": "Horizontal and vertical motion are independent. Both balls start with zero vertical velocity and fall with the same acceleration g, so they reach the ground together; the thrown one simply lands farther away.",
+    "source": "Halliday, Resnick and Walker, Fundamentals of Physics, ch. 4",
+    "url": "https://en.wikipedia.org/wiki/Projectile_motion",
+    "tags": [
+      "kinematics"
+    ]
+  },
+  {
+    "id": "phys-0017",
+    "field": "Physics",
+    "subfield": "Thermodynamics",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Absolute zero, 0 K, corresponds to which Celsius temperature?",
+    "choices": [
+      "−273.15 °C",
+      "−459.67 °C",
+      "−373.15 °C",
+      "−173.15 °C"
+    ],
+    "answer": "−273.15 °C",
+    "explanation": "The kelvin and Celsius scales share the same degree size, offset by 273.15. −459.67 is absolute zero in degrees Fahrenheit. The third law of thermodynamics says 0 K cannot be reached in a finite number of steps.",
+    "source": "BIPM, The International System of Units (SI Brochure)",
+    "url": "https://en.wikipedia.org/wiki/Absolute_zero",
+    "tags": [
+      "temperature"
+    ]
+  },
+  {
+    "id": "phys-0018",
+    "field": "Physics",
+    "subfield": "Quantum",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What does the Heisenberg uncertainty principle say about a particle's position and momentum?",
+    "choices": [
+      "The product of their uncertainties cannot be smaller than ħ/2",
+      "Measuring one always shifts the other by exactly ħ",
+      "Neither can ever be measured precisely",
+      "Their sum is conserved"
+    ],
+    "answer": "The product of their uncertainties cannot be smaller than ħ/2",
+    "explanation": "Δx · Δp ≥ ħ/2 follows from the fact that the position and momentum operators do not commute. Either one can be measured precisely; it is their joint spread in a quantum state that is bounded.",
+    "source": "Griffiths, Introduction to Quantum Mechanics, §3.5",
+    "url": "https://en.wikipedia.org/wiki/Uncertainty_principle",
+    "tags": [
+      "commutators"
+    ]
+  },
+  {
+    "id": "phys-0019",
+    "field": "Physics",
+    "subfield": "Quantum",
+    "tier": 2,
+    "format": "free_text",
+    "prompt": "What is the name of the effect, explained by Einstein in 1905, in which light ejects electrons from a metal only above a threshold frequency?",
+    "answer": "Photoelectric effect",
+    "accepted": [
+      "photoelectric effect",
+      "photoelectric",
+      "photoemission"
+    ],
+    "explanation": "Einstein proposed that light comes in quanta of energy hf, so electrons escape only when hf exceeds the metal's work function, however bright the light. It earned him the 1921 Nobel Prize in Physics.",
+    "source": "Einstein, Annalen der Physik 17 (1905)",
+    "url": "https://en.wikipedia.org/wiki/Photoelectric_effect",
+    "tags": [
+      "photons"
+    ]
+  },
+  {
+    "id": "phys-0020",
+    "field": "Physics",
+    "subfield": "Astrophysics",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "What sets the Eddington luminosity, the maximum luminosity of a star or accreting object?",
+    "choices": [
+      "Radiation pressure on its matter balancing gravity",
+      "Neutron degeneracy pressure",
+      "The rate of hydrogen fusion in the core",
+      "The surface temperature alone"
+    ],
+    "answer": "Radiation pressure on its matter balancing gravity",
+    "explanation": "Above this luminosity, radiation pushing on electrons through Thomson scattering outweighs gravity and drives material off. It scales with mass: about 3.2 × 10⁴ solar luminosities per solar mass for ionized hydrogen.",
+    "source": "Carroll and Ostlie, An Introduction to Modern Astrophysics, ch. 10",
+    "url": "https://en.wikipedia.org/wiki/Eddington_luminosity",
+    "tags": [
+      "accretion",
+      "stars"
+    ]
+  },
+  {
+    "id": "phys-0021",
+    "field": "Physics",
+    "subfield": "Classical mechanics",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "For small swings, the period of a simple pendulum is proportional to which quantity?",
+    "choices": [
+      "√(L/g), independent of the bob's mass",
+      "L/g",
+      "√(m/g), where m is the bob's mass",
+      "√(L·m)"
+    ],
+    "answer": "√(L/g), independent of the bob's mass",
+    "explanation": "T = 2π√(L/g) for small angles. Mass cancels because both gravity's pull and the bob's inertia scale with it, which is why Galileo found pendulums keep time regardless of weight.",
+    "source": "Halliday, Resnick and Walker, Fundamentals of Physics, ch. 15",
+    "url": "https://en.wikipedia.org/wiki/Pendulum_(mechanics)",
+    "tags": [
+      "oscillations"
+    ]
+  },
+  {
+    "id": "phys-0022",
+    "field": "Physics",
+    "subfield": "Electromagnetism",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "A battery drives a current through one resistor. A second identical resistor is added in series. What happens to the current?",
+    "choices": [
+      "It halves",
+      "It doubles",
+      "It stays the same",
+      "It falls to a quarter"
+    ],
+    "answer": "It halves",
+    "explanation": "Series resistances add, so the total doubles to 2R and, by Ohm's law I = V/R, the current halves. In parallel the total resistance would halve and the current double.",
+    "source": "Halliday, Resnick and Walker, Fundamentals of Physics, ch. 27",
+    "url": "https://en.wikipedia.org/wiki/Series_and_parallel_circuits",
+    "tags": [
+      "circuits"
+    ]
+  },
+  {
+    "id": "phys-0023",
+    "field": "Physics",
+    "subfield": "Thermodynamics",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Which mode of heat transfer can cross a vacuum?",
+    "choices": [
+      "Radiation",
+      "Conduction",
+      "Convection",
+      "All three"
+    ],
+    "answer": "Radiation",
+    "explanation": "Conduction needs matter in contact and convection needs a moving fluid. Electromagnetic radiation needs no medium, which is how sunlight warms Earth across empty space.",
+    "source": "Schroeder, An Introduction to Thermal Physics, ch. 1",
+    "url": "https://en.wikipedia.org/wiki/Thermal_radiation",
+    "tags": [
+      "heat transfer"
+    ]
+  },
+  {
+    "id": "phys-0024",
+    "field": "Physics",
+    "subfield": "Classical mechanics",
+    "tier": 1,
+    "format": "numeric",
+    "prompt": "What is the acceleration due to gravity at Earth's surface, in m/s², to one decimal place?",
+    "answer": "9.8",
+    "toleranceAbs": 0.05,
+    "unit": "m/s²",
+    "explanation": "The standard value is 9.80665 m/s². It varies from about 9.78 at the equator to 9.83 at the poles, because of Earth's rotation and its slightly flattened shape.",
+    "source": "BIPM / CGPM 1901, standard acceleration of gravity",
+    "url": "https://en.wikipedia.org/wiki/Standard_gravity",
+    "tags": [
+      "gravity"
+    ]
+  },
+  {
+    "id": "phys-0025",
+    "field": "Physics",
+    "subfield": "Quantum",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What does the Pauli exclusion principle forbid?",
+    "choices": [
+      "Two identical fermions occupying the same quantum state",
+      "Two identical bosons occupying the same quantum state",
+      "Electrons having half-integer spin",
+      "Photons interfering with each other"
+    ],
+    "answer": "Two identical fermions occupying the same quantum state",
+    "explanation": "Fermions such as electrons have antisymmetric wavefunctions, so two in the same state would cancel. This gives atoms their shell structure; bosons, by contrast, can pile into one state, as in a laser or a Bose–Einstein condensate.",
+    "source": "Griffiths, Introduction to Quantum Mechanics, §5.1",
+    "url": "https://en.wikipedia.org/wiki/Pauli_exclusion_principle",
+    "tags": [
+      "fermions"
+    ]
+  },
+  {
+    "id": "phys-0026",
+    "field": "Physics",
+    "subfield": "Relativity",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "In general relativity, how does a clock deep in a gravitational well run compared with one far away?",
+    "choices": [
+      "Slower",
+      "Faster",
+      "At the same rate",
+      "It stops"
+    ],
+    "answer": "Slower",
+    "explanation": "Gravitational time dilation means clocks lower in a potential tick slower. GPS satellites' clocks gain about 45 μs a day from weaker gravity and lose about 7 μs from their speed, so the system corrects for both.",
+    "source": "Ashby, 'Relativity in the Global Positioning System', Living Reviews in Relativity 6 (2003)",
+    "url": "https://en.wikipedia.org/wiki/Gravitational_time_dilation",
+    "tags": [
+      "general relativity",
+      "GPS"
+    ]
+  },
+  {
+    "id": "phys-0027",
+    "field": "Physics",
+    "subfield": "Particle physics",
+    "tier": 2,
+    "format": "ordering",
+    "prompt": "Put these particles in order of rest mass, lightest first.",
+    "answer": "Electron → Muon → Charged pion → Proton → Neutron",
+    "items": [
+      "Electron",
+      "Muon",
+      "Charged pion",
+      "Proton",
+      "Neutron"
+    ],
+    "explanation": "Rest energies are about 0.511 MeV for the electron, 105.7 MeV for the muon, 139.6 MeV for the charged pion, 938.3 MeV for the proton and 939.6 MeV for the neutron. The neutron's slight excess lets a free neutron decay into a proton.",
+    "source": "Particle Data Group, Review of Particle Physics",
+    "url": "https://en.wikipedia.org/wiki/List_of_particles",
+    "tags": [
+      "particles"
+    ]
+  },
+  {
+    "id": "phys-0028",
+    "field": "Physics",
+    "subfield": "Thermodynamics",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What does Boltzmann's formula S = k ln W relate?",
+    "choices": [
+      "Entropy to the number of microstates consistent with a macrostate",
+      "Energy to temperature",
+      "Pressure to volume",
+      "Heat to work"
+    ],
+    "answer": "Entropy to the number of microstates consistent with a macrostate",
+    "explanation": "It links thermodynamic entropy to counting: a macrostate that many microscopic arrangements can produce has high entropy. The formula is carved on Boltzmann's tombstone in Vienna.",
+    "source": "Schroeder, An Introduction to Thermal Physics, ch. 2",
+    "url": "https://en.wikipedia.org/wiki/Boltzmann%27s_entropy_formula",
+    "tags": [
+      "statistical mechanics"
+    ]
+  },
+  {
+    "id": "phys-0029",
+    "field": "Physics",
+    "subfield": "Condensed matter",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "How does BCS theory explain conventional superconductivity?",
+    "choices": [
+      "Electrons form Cooper pairs bound by an attraction carried by lattice vibrations (phonons)",
+      "Electrons stop interacting with the lattice entirely at low temperature",
+      "Magnetic fields align all electron spins",
+      "Nuclei condense into a superfluid"
+    ],
+    "answer": "Electrons form Cooper pairs bound by an attraction carried by lattice vibrations (phonons)",
+    "explanation": "Bardeen, Cooper and Schrieffer (1957) showed that a weak phonon-mediated attraction pairs electrons near the Fermi surface, opening an energy gap so current flows without scattering. They shared the 1972 Nobel Prize.",
+    "source": "Tinkham, Introduction to Superconductivity, ch. 3",
+    "url": "https://en.wikipedia.org/wiki/BCS_theory",
+    "tags": [
+      "superconductivity"
+    ]
+  },
+  {
+    "id": "phys-0030",
+    "field": "Physics",
+    "subfield": "Particle physics",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "Why does the weak interaction have such a short range?",
+    "choices": [
+      "Its carrier bosons, the W and Z, are very massive",
+      "Its carriers are confined like quarks",
+      "It acts only on neutrinos",
+      "Its carrier is massless but decays quickly"
+    ],
+    "answer": "Its carrier bosons, the W and Z, are very massive",
+    "explanation": "A force carried by a particle of mass m has a range of about ħ/(mc). With masses of about 80 and 91 GeV, the W and Z reach only about 10⁻¹⁸ m. Confinement is what limits the strong force.",
+    "source": "Griffiths, Introduction to Elementary Particles, ch. 9",
+    "url": "https://en.wikipedia.org/wiki/Weak_interaction",
+    "tags": [
+      "electroweak"
+    ]
+  }
+]

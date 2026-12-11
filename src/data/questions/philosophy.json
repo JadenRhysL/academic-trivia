@@ -1,0 +1,639 @@
+[
+  {
+    "id": "phil-0001",
+    "field": "Philosophy",
+    "subfield": "Ethics",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Kant's 'formula of humanity' says we must always treat humanity, in ourselves or others, as an end and never merely as what?",
+    "choices": [
+      "A means",
+      "A cause",
+      "A rule",
+      "A duty"
+    ],
+    "answer": "A means",
+    "explanation": "In the Groundwork, Kant states: act so that you treat humanity always at the same time as an end, never merely as a means. 'Merely' matters: using a cashier's service is fine, using them as a mere tool is not.",
+    "source": "Kant, Groundwork of the Metaphysics of Morals, 4:429",
+    "url": "https://en.wikipedia.org/wiki/Categorical_imperative",
+    "tags": [
+      "kant"
+    ]
+  },
+  {
+    "id": "phil-0002",
+    "field": "Philosophy",
+    "subfield": "Logic",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Which inference form is valid: If P then Q; not Q; therefore not P?",
+    "choices": [
+      "Modus tollens",
+      "Modus ponens",
+      "Affirming the consequent",
+      "Denying the antecedent"
+    ],
+    "answer": "Modus tollens",
+    "explanation": "Modus tollens denies the consequent and concludes the denial of the antecedent, which is valid. Denying the antecedent (not P, so not Q) and affirming the consequent (Q, so P) are fallacies.",
+    "source": "Copi, Introduction to Logic",
+    "url": "https://en.wikipedia.org/wiki/Modus_tollens",
+    "tags": [
+      "inference"
+    ]
+  },
+  {
+    "id": "phil-0003",
+    "field": "Philosophy",
+    "subfield": "Ancient",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "In Plato's Republic, which part of the soul corresponds to the auxiliary class of the ideal city?",
+    "choices": [
+      "Spirit",
+      "Reason",
+      "Appetite",
+      "Wisdom"
+    ],
+    "answer": "Spirit",
+    "explanation": "Plato pairs the guardian-rulers with reason, the auxiliaries (soldiers) with spirit (thumos) and the producers with appetite. Wisdom is a virtue of reason, not a part of the soul.",
+    "source": "Plato, Republic, Book IV",
+    "url": "https://en.wikipedia.org/wiki/Plato%27s_tripartite_theory_of_soul",
+    "tags": [
+      "plato",
+      "soul"
+    ]
+  },
+  {
+    "id": "phil-0004",
+    "field": "Philosophy",
+    "subfield": "Early modern",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "In Descartes' Meditations, what does the evil demon hypothesis cast into doubt that the dream argument leaves standing?",
+    "choices": [
+      "Simple truths of arithmetic and geometry",
+      "The existence of his own body",
+      "The existence of the external world",
+      "The reliability of the senses"
+    ],
+    "answer": "Simple truths of arithmetic and geometry",
+    "explanation": "Descartes grants that, dreaming or awake, 2 + 3 = 5 and a square has four sides. Only the hypothesis of a powerful deceiver who makes him err even about these extends doubt to mathematics.",
+    "source": "Descartes, Meditations on First Philosophy, Meditation I",
+    "url": "https://en.wikipedia.org/wiki/Evil_demon",
+    "tags": [
+      "skepticism",
+      "descartes"
+    ]
+  },
+  {
+    "id": "phil-0005",
+    "field": "Philosophy",
+    "subfield": "Philosophy of language",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "In Kripke's Naming and Necessity, 'Hesperus is Phosphorus' is a standard example of which kind of truth?",
+    "choices": [
+      "Necessary a posteriori",
+      "Contingent a priori",
+      "Necessary a priori",
+      "Contingent a posteriori"
+    ],
+    "answer": "Necessary a posteriori",
+    "explanation": "Both names rigidly designate Venus, so the identity holds in every possible world, yet it was discovered by astronomy, not by reflection. Kripke's 'standard meter' example illustrates the reverse, the contingent a priori.",
+    "source": "Kripke, Naming and Necessity (1980), Lecture III",
+    "url": "https://en.wikipedia.org/wiki/Naming_and_Necessity",
+    "tags": [
+      "kripke",
+      "modality"
+    ]
+  },
+  {
+    "id": "phil-0006",
+    "field": "Philosophy",
+    "subfield": "Ethics",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Classical utilitarianism judges whether an action is right mainly by what?",
+    "choices": [
+      "Its consequences for overall well-being",
+      "Whether it follows a universal rule",
+      "Whether it expresses a virtuous character",
+      "Whether God commands it"
+    ],
+    "answer": "Its consequences for overall well-being",
+    "explanation": "Bentham and Mill held that the right act is the one that produces the greatest happiness overall. Universal rules point to Kant, character to virtue ethics, and divine command to divine command theory.",
+    "source": "Mill, Utilitarianism (1863), ch. 2",
+    "url": "https://en.wikipedia.org/wiki/Utilitarianism",
+    "tags": [
+      "consequentialism"
+    ]
+  },
+  {
+    "id": "phil-0007",
+    "field": "Philosophy",
+    "subfield": "Epistemology",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What does Hume's problem of induction question?",
+    "choices": [
+      "Whether we are justified in inferring unobserved cases from observed ones",
+      "Whether we can know our own minds",
+      "Whether mathematics is certain",
+      "Whether other people have minds"
+    ],
+    "answer": "Whether we are justified in inferring unobserved cases from observed ones",
+    "explanation": "Inductive inference assumes that nature is uniform, that the future will resemble the past. Hume argued that this assumption cannot be justified without circularly appealing to past experience, so induction rests on custom or habit.",
+    "source": "Hume, An Enquiry Concerning Human Understanding (1748), §4",
+    "url": "https://en.wikipedia.org/wiki/Problem_of_induction",
+    "tags": [
+      "hume",
+      "induction"
+    ]
+  },
+  {
+    "id": "phil-0008",
+    "field": "Philosophy",
+    "subfield": "History of philosophy",
+    "tier": 1,
+    "format": "ordering",
+    "prompt": "Put these philosophers in order of birth, earliest first.",
+    "answer": "Socrates → Aristotle → Augustine of Hippo → Thomas Aquinas → Thomas Hobbes",
+    "items": [
+      "Socrates",
+      "Aristotle",
+      "Augustine of Hippo",
+      "Thomas Aquinas",
+      "Thomas Hobbes"
+    ],
+    "explanation": "Socrates was born around 470 BCE and Aristotle in 384 BCE. Augustine was born in 354 CE, Aquinas around 1225 and Hobbes in 1588.",
+    "source": "Stanford Encyclopedia of Philosophy",
+    "url": "https://en.wikipedia.org/wiki/Timeline_of_Western_philosophers",
+    "tags": [
+      "history"
+    ]
+  },
+  {
+    "id": "phil-0009",
+    "field": "Philosophy",
+    "subfield": "Ancient",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "In Aristotle's ethics, where does a virtue such as courage lie?",
+    "choices": [
+      "At a mean between a vice of excess and a vice of deficiency",
+      "At the extreme of the relevant feeling",
+      "Wherever the law places it",
+      "In following one's strongest desire"
+    ],
+    "answer": "At a mean between a vice of excess and a vice of deficiency",
+    "explanation": "Courage lies between rashness (excess) and cowardice (deficiency). The mean is 'relative to us': not an arithmetic midpoint, but what practical wisdom judges right for the situation.",
+    "source": "Aristotle, Nicomachean Ethics, Book II",
+    "url": "https://en.wikipedia.org/wiki/Golden_mean_(philosophy)",
+    "tags": [
+      "aristotle",
+      "virtue"
+    ]
+  },
+  {
+    "id": "phil-0010",
+    "field": "Philosophy",
+    "subfield": "Logic",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "Russell's paradox concerns which set?",
+    "choices": [
+      "The set of all sets that are not members of themselves",
+      "The set of all natural numbers",
+      "The empty set",
+      "The set of all finite sets"
+    ],
+    "answer": "The set of all sets that are not members of themselves",
+    "explanation": "If R contains exactly the sets that do not contain themselves, then R ∈ R if and only if R ∉ R. Russell's 1901 discovery broke Frege's naive comprehension principle and led to type theory and ZF set theory.",
+    "source": "Russell, letter to Frege (1902)",
+    "url": "https://en.wikipedia.org/wiki/Russell%27s_paradox",
+    "tags": [
+      "set theory",
+      "paradox"
+    ]
+  },
+  {
+    "id": "phil-0011",
+    "field": "Philosophy",
+    "subfield": "Philosophy of mind",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "Searle's Chinese Room argument is aimed against which claim?",
+    "choices": [
+      "Running the right program is enough for a computer to understand",
+      "Computers can simulate the weather",
+      "Brains are made of neurons",
+      "Consciousness is non-physical"
+    ],
+    "answer": "Running the right program is enough for a computer to understand",
+    "explanation": "Searle imagines following rules to manipulate Chinese symbols well enough to fool native speakers without understanding a word. He concludes that syntax alone is not sufficient for semantics, against 'strong AI'.",
+    "source": "Searle, 'Minds, Brains, and Programs', Behavioral and Brain Sciences 3 (1980)",
+    "url": "https://en.wikipedia.org/wiki/Chinese_room",
+    "tags": [
+      "AI",
+      "understanding"
+    ]
+  },
+  {
+    "id": "phil-0012",
+    "field": "Philosophy",
+    "subfield": "Early modern",
+    "tier": 2,
+    "format": "free_text",
+    "prompt": "Which philosopher wrote the Ethics, set out 'in geometrical order' with definitions, axioms and propositions?",
+    "answer": "Baruch Spinoza",
+    "accepted": [
+      "Spinoza",
+      "Baruch Spinoza",
+      "Benedict de Spinoza",
+      "Baruch de Spinoza"
+    ],
+    "explanation": "Spinoza's Ethics (published 1677, after his death) proves its claims like Euclid. It argues that God and Nature are one substance, and that freedom lies in understanding the necessity of things.",
+    "source": "Spinoza, Ethics (1677)",
+    "url": "https://en.wikipedia.org/wiki/Ethics_(Spinoza_book)",
+    "tags": [
+      "rationalism"
+    ]
+  },
+  {
+    "id": "phil-0013",
+    "field": "Philosophy",
+    "subfield": "Ethics",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "Behind Rawls's 'veil of ignorance', what do the parties choosing principles of justice not know?",
+    "choices": [
+      "Their own place in society, talents and conception of the good",
+      "The general facts of economics and psychology",
+      "That they will live in a society at all",
+      "Which principles other philosophers prefer"
+    ],
+    "answer": "Their own place in society, talents and conception of the good",
+    "explanation": "In Rawls's original position, people know general facts about society but not their own class, abilities or values. Rawls argued they would then choose equal basic liberties and the difference principle.",
+    "source": "Rawls, A Theory of Justice (1971), §24",
+    "url": "https://en.wikipedia.org/wiki/Original_position",
+    "tags": [
+      "justice",
+      "rawls"
+    ]
+  },
+  {
+    "id": "phil-0014",
+    "field": "Philosophy",
+    "subfield": "Early modern",
+    "tier": 3,
+    "format": "numeric",
+    "prompt": "In what year was the first edition of Kant's Critique of Pure Reason published?",
+    "answer": "1781",
+    "explanation": "The A edition appeared in 1781; Kant substantially revised it for the B edition of 1787, especially the Transcendental Deduction. Scholars cite both editions with A and B page numbers.",
+    "source": "Kant, Critique of Pure Reason, trans. Guyer and Wood (1998)",
+    "url": "https://en.wikipedia.org/wiki/Critique_of_Pure_Reason",
+    "tags": [
+      "kant"
+    ]
+  },
+  {
+    "id": "phil-0015",
+    "field": "Philosophy",
+    "subfield": "Epistemology",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "Quine's 'Two Dogmas of Empiricism' attacks the analytic–synthetic distinction and which other dogma?",
+    "choices": [
+      "Reductionism: that each statement has its own empirical content",
+      "Foundationalism about perception",
+      "The correspondence theory of truth",
+      "Nominalism about universals"
+    ],
+    "answer": "Reductionism: that each statement has its own empirical content",
+    "explanation": "Quine argued that statements face experience 'not individually but only as a corporate body'. Confirmation holism means any claim can be kept true by revising others, so no statement is immune to revision.",
+    "source": "Quine, 'Two Dogmas of Empiricism', Philosophical Review 60 (1951)",
+    "url": "https://en.wikipedia.org/wiki/Two_Dogmas_of_Empiricism",
+    "tags": [
+      "quine",
+      "holism"
+    ]
+  },
+  {
+    "id": "phil-0016",
+    "field": "Philosophy",
+    "subfield": "Ethics",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What is the is–ought problem, associated with Hume?",
+    "choices": [
+      "Statements about what ought to be cannot be derived from purely factual premises",
+      "We cannot know what is, only what ought to be",
+      "Moral claims are always false",
+      "Laws ought to follow custom"
+    ],
+    "answer": "Statements about what ought to be cannot be derived from purely factual premises",
+    "explanation": "In the Treatise, Hume notes that authors slide from 'is' to 'ought' without explaining how the new relation follows. The gap is often linked to, but is distinct from, G. E. Moore's 'naturalistic fallacy'.",
+    "source": "Hume, A Treatise of Human Nature (1739–40), 3.1.1",
+    "url": "https://en.wikipedia.org/wiki/Is%E2%80%93ought_problem",
+    "tags": [
+      "metaethics"
+    ]
+  },
+  {
+    "id": "phil-0017",
+    "field": "Philosophy",
+    "subfield": "Political philosophy",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Who described life in the state of nature as 'solitary, poor, nasty, brutish, and short'?",
+    "choices": [
+      "Thomas Hobbes",
+      "John Locke",
+      "Jean-Jacques Rousseau",
+      "Niccolò Machiavelli"
+    ],
+    "answer": "Thomas Hobbes",
+    "explanation": "In Leviathan (1651), Hobbes argues that without a common power people live in a war of all against all, so rational agents would hand authority to a sovereign. Locke's state of nature is governed by natural law, and Rousseau's is comparatively peaceful.",
+    "source": "Hobbes, Leviathan (1651), ch. 13",
+    "url": "https://en.wikipedia.org/wiki/Leviathan_(Hobbes_book)",
+    "tags": [
+      "social contract"
+    ]
+  },
+  {
+    "id": "phil-0018",
+    "field": "Philosophy",
+    "subfield": "Epistemology",
+    "tier": 2,
+    "format": "free_text",
+    "prompt": "Whose three-page 1963 paper gave counterexamples to the analysis of knowledge as justified true belief?",
+    "answer": "Edmund Gettier",
+    "accepted": [
+      "Gettier",
+      "Edmund Gettier"
+    ],
+    "explanation": "In 'Is Justified True Belief Knowledge?', Gettier described people whose justified beliefs are true only by luck, which seems not to be knowledge. 'Gettier cases' started decades of work on what a fourth condition might be.",
+    "source": "Gettier, Analysis 23 (1963)",
+    "url": "https://en.wikipedia.org/wiki/Gettier_problem",
+    "tags": [
+      "knowledge"
+    ]
+  },
+  {
+    "id": "phil-0019",
+    "field": "Philosophy",
+    "subfield": "Philosophy of mind",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What is David Chalmers's 'hard problem of consciousness'?",
+    "choices": [
+      "Explaining why physical processing is accompanied by subjective experience at all",
+      "Explaining how the brain stores memories",
+      "Explaining how neurons fire",
+      "Explaining how we can know other people's minds"
+    ],
+    "answer": "Explaining why physical processing is accompanied by subjective experience at all",
+    "explanation": "Chalmers (1995) contrasted 'easy' problems of explaining functions like attention and report with the hard problem of why there is something it is like to undergo them. Knowing other minds is a separate, older problem.",
+    "source": "Chalmers, 'Facing Up to the Problem of Consciousness', Journal of Consciousness Studies 2 (1995)",
+    "url": "https://en.wikipedia.org/wiki/Hard_problem_of_consciousness",
+    "tags": [
+      "consciousness",
+      "qualia"
+    ]
+  },
+  {
+    "id": "phil-0020",
+    "field": "Philosophy",
+    "subfield": "Metaphysics",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "What does Leibniz's principle of the identity of indiscernibles state?",
+    "choices": [
+      "If two things have all the same properties, they are one and the same thing",
+      "If two things are identical, they have all the same properties",
+      "Everything has a sufficient reason for being as it is",
+      "Monads cannot interact with one another"
+    ],
+    "answer": "If two things have all the same properties, they are one and the same thing",
+    "explanation": "The converse, that identical things share all properties, is the uncontroversial indiscernibility of identicals. Max Black's two qualitatively identical spheres in an otherwise empty universe are a famous challenge to Leibniz's principle.",
+    "source": "Leibniz, Discourse on Metaphysics (1686), §9; Black, Mind 61 (1952)",
+    "url": "https://en.wikipedia.org/wiki/Identity_of_indiscernibles",
+    "tags": [
+      "identity",
+      "leibniz"
+    ]
+  },
+  {
+    "id": "phil-0021",
+    "field": "Philosophy",
+    "subfield": "Ethics",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Philosophers use the trolley problem mainly to explore what?",
+    "choices": [
+      "Whether there is a moral difference between doing harm and allowing it",
+      "Whether machines can think",
+      "Whether we can know the external world",
+      "What makes a society just"
+    ],
+    "answer": "Whether there is a moral difference between doing harm and allowing it",
+    "explanation": "Philippa Foot (1967) and Judith Jarvis Thomson asked why many people would divert a trolley to kill one instead of five, yet would not push a man off a bridge to the same effect. The doctrine of double effect is one proposed answer.",
+    "source": "Foot, 'The Problem of Abortion and the Doctrine of the Double Effect', Oxford Review 5 (1967)",
+    "url": "https://en.wikipedia.org/wiki/Trolley_problem",
+    "tags": [
+      "applied ethics"
+    ]
+  },
+  {
+    "id": "phil-0022",
+    "field": "Philosophy",
+    "subfield": "Epistemology",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What makes a proposition a priori?",
+    "choices": [
+      "It can be known independently of experience",
+      "It is known through the five senses",
+      "It is true by definition only in mathematics",
+      "It was believed before any other proposition"
+    ],
+    "answer": "It can be known independently of experience",
+    "explanation": "'7 + 5 = 12' and 'all bachelors are unmarried' are standard examples; empirical facts are a posteriori. Kant argued some a priori truths are also synthetic.",
+    "source": "Kant, Critique of Pure Reason, Introduction",
+    "url": "https://en.wikipedia.org/wiki/A_priori_and_a_posteriori",
+    "tags": [
+      "knowledge"
+    ]
+  },
+  {
+    "id": "phil-0023",
+    "field": "Philosophy",
+    "subfield": "Ancient",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "In which work does Plato's allegory of the cave appear?",
+    "choices": [
+      "The Republic",
+      "The Symposium",
+      "The Apology",
+      "The Phaedo"
+    ],
+    "answer": "The Republic",
+    "explanation": "In Book VII, prisoners who see only shadows on a wall stand for people who take appearances for reality; the escape into sunlight stands for philosophical education and knowledge of the Form of the Good.",
+    "source": "Plato, Republic, Book VII",
+    "url": "https://en.wikipedia.org/wiki/Allegory_of_the_cave",
+    "tags": [
+      "plato",
+      "forms"
+    ]
+  },
+  {
+    "id": "phil-0024",
+    "field": "Philosophy",
+    "subfield": "Modern",
+    "tier": 1,
+    "format": "free_text",
+    "prompt": "Which philosopher wrote Thus Spoke Zarathustra?",
+    "answer": "Friedrich Nietzsche",
+    "accepted": [
+      "Nietzsche",
+      "Friedrich Nietzsche"
+    ],
+    "explanation": "Published in parts from 1883 to 1885, it introduces the Übermensch and the eternal recurrence. Nietzsche had announced the 'death of God' earlier, in The Gay Science (1882).",
+    "source": "Nietzsche, Thus Spoke Zarathustra (1883–85)",
+    "url": "https://en.wikipedia.org/wiki/Thus_Spoke_Zarathustra",
+    "tags": [
+      "nietzsche"
+    ]
+  },
+  {
+    "id": "phil-0025",
+    "field": "Philosophy",
+    "subfield": "Philosophy of religion",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What does Pascal's Wager argue?",
+    "choices": [
+      "Believing in God is a rational bet, because the possible gain is infinite and the cost finite",
+      "God's existence can be proved from the concept of God",
+      "The order in nature shows a designer",
+      "Faith must be based on evidence"
+    ],
+    "answer": "Believing in God is a rational bet, because the possible gain is infinite and the cost finite",
+    "explanation": "In the Pensées, Pascal argues from decision theory rather than evidence. A standard objection is the 'many gods' problem: the same reasoning seems to back incompatible religions.",
+    "source": "Pascal, Pensées (1670), §233",
+    "url": "https://en.wikipedia.org/wiki/Pascal%27s_wager",
+    "tags": [
+      "decision theory"
+    ]
+  },
+  {
+    "id": "phil-0026",
+    "field": "Philosophy",
+    "subfield": "Philosophy of language",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What does Wittgenstein's private language argument target?",
+    "choices": [
+      "The idea of a language whose words refer to sensations only the speaker can know",
+      "The claim that animals can think",
+      "The use of logic in mathematics",
+      "Translation between natural languages"
+    ],
+    "answer": "The idea of a language whose words refer to sensations only the speaker can know",
+    "explanation": "In the Philosophical Investigations, Wittgenstein argues that such a language would have no criterion for using a word correctly, so meaning must rest on public practice.",
+    "source": "Wittgenstein, Philosophical Investigations (1953), §§243–315",
+    "url": "https://en.wikipedia.org/wiki/Private_language_argument",
+    "tags": [
+      "wittgenstein",
+      "meaning"
+    ]
+  },
+  {
+    "id": "phil-0027",
+    "field": "Philosophy",
+    "subfield": "History of philosophy",
+    "tier": 2,
+    "format": "ordering",
+    "prompt": "Put these works in order of publication, earliest first.",
+    "answer": "Hobbes, Leviathan → Locke, An Essay Concerning Human Understanding → Hume, A Treatise of Human Nature → Kant, Critique of Pure Reason → Mill, Utilitarianism",
+    "items": [
+      "Hobbes, Leviathan",
+      "Locke, An Essay Concerning Human Understanding",
+      "Hume, A Treatise of Human Nature",
+      "Kant, Critique of Pure Reason",
+      "Mill, Utilitarianism"
+    ],
+    "explanation": "Leviathan appeared in 1651, Locke's Essay in 1689 (dated 1690), Hume's Treatise in 1739–40, Kant's first Critique in 1781 and Mill's Utilitarianism in 1863.",
+    "source": "Stanford Encyclopedia of Philosophy",
+    "url": "https://en.wikipedia.org/wiki/Modern_philosophy",
+    "tags": [
+      "chronology"
+    ]
+  },
+  {
+    "id": "phil-0028",
+    "field": "Philosophy",
+    "subfield": "Philosophy of religion",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "Kierkegaard's 'teleological suspension of the ethical' in Fear and Trembling centres on which figure?",
+    "choices": [
+      "Abraham, called to sacrifice Isaac",
+      "Job, in his suffering",
+      "Socrates, at his trial",
+      "Antigone, burying her brother"
+    ],
+    "answer": "Abraham, called to sacrifice Isaac",
+    "explanation": "Writing as Johannes de silentio, Kierkegaard asks whether Abraham's obedience can be justified if the ethical is the highest, universal standard, and concludes that faith would place the individual above it.",
+    "source": "Kierkegaard, Fear and Trembling (1843), Problema I",
+    "url": "https://en.wikipedia.org/wiki/Fear_and_Trembling",
+    "tags": [
+      "existentialism",
+      "faith"
+    ]
+  },
+  {
+    "id": "phil-0029",
+    "field": "Philosophy",
+    "subfield": "Metaphysics",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "In Reasons and Persons (1984), what does Derek Parfit conclude matters in survival?",
+    "choices": [
+      "Psychological connectedness and continuity, not personal identity as such",
+      "The persistence of an immaterial soul",
+      "Having the same body and brain",
+      "Being remembered by others"
+    ],
+    "answer": "Psychological connectedness and continuity, not personal identity as such",
+    "explanation": "Using cases such as fission, where one person splits into two, Parfit argues that identity is not what matters. What we care about is 'Relation R', psychological connectedness and continuity, which can come in degrees.",
+    "source": "Parfit, Reasons and Persons (1984), Part III",
+    "url": "https://en.wikipedia.org/wiki/Reasons_and_Persons",
+    "tags": [
+      "personal identity"
+    ]
+  },
+  {
+    "id": "phil-0030",
+    "field": "Philosophy",
+    "subfield": "Philosophy of language",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "What was Frege's distinction between sense (Sinn) and reference (Bedeutung) introduced to explain?",
+    "choices": [
+      "Why 'Hesperus is Phosphorus' is informative while 'Hesperus is Hesperus' is not",
+      "Why some sentences are neither true nor false",
+      "How words get their emotional colour",
+      "Why there is no private language"
+    ],
+    "answer": "Why 'Hesperus is Phosphorus' is informative while 'Hesperus is Hesperus' is not",
+    "explanation": "Both names refer to Venus but present it in different ways, so the first identity can be a discovery. Frege set this out in 'Über Sinn und Bedeutung' (1892).",
+    "source": "Frege, 'On Sense and Reference' (1892)",
+    "url": "https://en.wikipedia.org/wiki/Sense_and_reference",
+    "tags": [
+      "frege",
+      "meaning"
+    ]
+  }
+]

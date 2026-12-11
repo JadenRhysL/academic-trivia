@@ -1,0 +1,635 @@
+[
+  {
+    "id": "geog-0001",
+    "field": "Geography",
+    "subfield": "Physical geography",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What mainly makes the Atacama Desert one of the driest places on Earth?",
+    "choices": [
+      "The cold Humboldt Current and the Andes' rain shadow",
+      "Its high altitude alone",
+      "Its great distance from any ocean",
+      "Prevailing westerly winds off the Pacific"
+    ],
+    "answer": "The cold Humboldt Current and the Andes' rain shadow",
+    "explanation": "The cold offshore current cools the air above it, creating a stable inversion that blocks rain clouds, while the Andes block moisture from the Amazon side. A subtropical high adds sinking dry air. The desert lies right on the Pacific coast.",
+    "source": "Encyclopaedia Britannica, 'Atacama Desert'",
+    "url": "https://en.wikipedia.org/wiki/Atacama_Desert",
+    "tags": [
+      "climate",
+      "deserts"
+    ]
+  },
+  {
+    "id": "geog-0002",
+    "field": "Geography",
+    "subfield": "Physical geography",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "The East African Rift is forming mainly through what process?",
+    "choices": [
+      "Divergence of the Nubian and Somali plates",
+      "Subduction of the Indian Plate",
+      "Glacial erosion",
+      "Collision of the African and Eurasian plates"
+    ],
+    "answer": "Divergence of the Nubian and Somali plates",
+    "explanation": "The African Plate is splitting into the Nubian and Somali plates, thinning the crust and forming rift valleys and volcanoes such as Kilimanjaro. Africa's collision with Eurasia is what raises the Alps.",
+    "source": "USGS, 'This Dynamic Earth'",
+    "url": "https://en.wikipedia.org/wiki/East_African_Rift",
+    "tags": [
+      "plate tectonics"
+    ]
+  },
+  {
+    "id": "geog-0003",
+    "field": "Geography",
+    "subfield": "Political geography",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "Besides Liechtenstein, which country is doubly landlocked, surrounded only by landlocked countries?",
+    "choices": [
+      "Uzbekistan",
+      "Kazakhstan",
+      "Mongolia",
+      "Paraguay"
+    ],
+    "answer": "Uzbekistan",
+    "explanation": "Uzbekistan borders Kazakhstan, Kyrgyzstan, Tajikistan, Afghanistan and Turkmenistan, all landlocked. The Aral and Caspian are inland seas with no outlet to the ocean.",
+    "source": "Encyclopaedia Britannica, 'Uzbekistan'",
+    "url": "https://en.wikipedia.org/wiki/Landlocked_country#Doubly_landlocked",
+    "tags": [
+      "borders"
+    ]
+  },
+  {
+    "id": "geog-0004",
+    "field": "Geography",
+    "subfield": "Rivers and mountains",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "Which major river crosses the equator twice?",
+    "choices": [
+      "Congo",
+      "Nile",
+      "Amazon",
+      "Niger"
+    ],
+    "answer": "Congo",
+    "explanation": "The Congo rises south of the equator, arcs north across it, then turns southwest and crosses it again before reaching the Atlantic. Its basin straddling the equator gives it a fairly steady flow year-round.",
+    "source": "Encyclopaedia Britannica, 'Congo River'",
+    "url": "https://en.wikipedia.org/wiki/Congo_River",
+    "tags": [
+      "rivers",
+      "africa"
+    ]
+  },
+  {
+    "id": "geog-0005",
+    "field": "Geography",
+    "subfield": "Historical borders",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "The Caprivi Strip was added to German South West Africa in 1890 to give the colony access to which river?",
+    "choices": [
+      "Zambezi",
+      "Orange",
+      "Okavango",
+      "Limpopo"
+    ],
+    "answer": "Zambezi",
+    "explanation": "Under the Heligoland–Zanzibar Treaty, Germany gained the strip hoping to reach the Zambezi and, through it, the Indian Ocean. Victoria Falls downstream made the river unnavigable for that purpose. It is now Namibia's Zambezi Region.",
+    "source": "Encyclopaedia Britannica, 'Caprivi Strip'",
+    "url": "https://en.wikipedia.org/wiki/Caprivi_Strip",
+    "tags": [
+      "colonial borders",
+      "namibia"
+    ]
+  },
+  {
+    "id": "geog-0006",
+    "field": "Geography",
+    "subfield": "Physical geography",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Where is the deepest known point in Earth's oceans?",
+    "choices": [
+      "The Challenger Deep, in the Mariana Trench",
+      "The Puerto Rico Trench",
+      "The Tonga Trench",
+      "The Java Trench"
+    ],
+    "answer": "The Challenger Deep, in the Mariana Trench",
+    "explanation": "The Challenger Deep, southwest of Guam, is about 10,900 metres deep. The Tonga Trench's Horizon Deep is the second deepest, and the Puerto Rico Trench is the deepest point in the Atlantic.",
+    "source": "NOAA Ocean Exploration, 'How deep is the ocean?'",
+    "url": "https://en.wikipedia.org/wiki/Challenger_Deep",
+    "tags": [
+      "oceans"
+    ]
+  },
+  {
+    "id": "geog-0007",
+    "field": "Geography",
+    "subfield": "Physical geography",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What causes Earth's seasons?",
+    "choices": [
+      "The tilt of Earth's axis relative to its orbit",
+      "Changes in Earth's distance from the Sun",
+      "Changes in the Sun's output",
+      "Ocean currents moving warm water around"
+    ],
+    "answer": "The tilt of Earth's axis relative to its orbit",
+    "explanation": "Earth's 23.4° tilt changes how directly sunlight strikes each hemisphere and how long days are. Distance is not the cause: Earth is closest to the Sun in early January, during the northern winter.",
+    "source": "NASA Space Place, 'What causes the seasons?'",
+    "url": "https://en.wikipedia.org/wiki/Season",
+    "tags": [
+      "climate",
+      "astronomy"
+    ]
+  },
+  {
+    "id": "geog-0008",
+    "field": "Geography",
+    "subfield": "Rivers and mountains",
+    "tier": 1,
+    "format": "ordering",
+    "prompt": "Put these mountains in order of height, tallest first.",
+    "answer": "Mount Everest → K2 → Kangchenjunga → Aconcagua → Denali",
+    "items": [
+      "Mount Everest",
+      "K2",
+      "Kangchenjunga",
+      "Aconcagua",
+      "Denali"
+    ],
+    "explanation": "Everest (8,849 m) and K2 (8,611 m) lead, followed by Kangchenjunga (8,586 m), the world's third highest. Aconcagua (6,961 m) is the highest peak outside Asia, and Denali (6,190 m) the highest in North America.",
+    "source": "Encyclopaedia Britannica; National Geographic",
+    "url": "https://en.wikipedia.org/wiki/List_of_highest_mountains_on_Earth",
+    "tags": [
+      "mountains"
+    ]
+  },
+  {
+    "id": "geog-0009",
+    "field": "Geography",
+    "subfield": "Political geography",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Which is the largest country in Africa by area?",
+    "choices": [
+      "Algeria",
+      "Democratic Republic of the Congo",
+      "Sudan",
+      "Libya"
+    ],
+    "answer": "Algeria",
+    "explanation": "Algeria covers about 2.38 million km². It became Africa's largest country in 2011, when South Sudan split from Sudan; the DR Congo is second at about 2.34 million km².",
+    "source": "CIA World Factbook",
+    "url": "https://en.wikipedia.org/wiki/Algeria",
+    "tags": [
+      "africa",
+      "countries"
+    ]
+  },
+  {
+    "id": "geog-0010",
+    "field": "Geography",
+    "subfield": "Physical geography",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What are the 'Roaring Forties'?",
+    "choices": [
+      "Strong westerly winds between about 40° and 50° south",
+      "Hurricanes that form between 40° and 50° north",
+      "Monsoon winds over the Indian Ocean",
+      "Trade winds near the equator"
+    ],
+    "answer": "Strong westerly winds between about 40° and 50° south",
+    "explanation": "In the Southern Hemisphere little land interrupts the westerlies, so they blow hard and steadily. Sailing ships used them to run fast from the Cape of Good Hope to Australia.",
+    "source": "Encyclopaedia Britannica, 'Roaring Forties'",
+    "url": "https://en.wikipedia.org/wiki/Roaring_Forties",
+    "tags": [
+      "winds",
+      "climate"
+    ]
+  },
+  {
+    "id": "geog-0011",
+    "field": "Geography",
+    "subfield": "Historical borders",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "After the Second World War, the Oder–Neisse line became the border between which two countries?",
+    "choices": [
+      "Germany and Poland",
+      "Germany and Czechoslovakia",
+      "Poland and the Soviet Union",
+      "Austria and Hungary"
+    ],
+    "answer": "Germany and Poland",
+    "explanation": "Agreed at the Potsdam Conference in 1945, it moved Poland's western border far west, while the Soviet Union took eastern Poland. A reunified Germany confirmed the line in a 1990 treaty with Poland.",
+    "source": "Davies, God's Playground: A History of Poland",
+    "url": "https://en.wikipedia.org/wiki/Oder%E2%80%93Neisse_line",
+    "tags": [
+      "borders",
+      "postwar europe"
+    ]
+  },
+  {
+    "id": "geog-0012",
+    "field": "Geography",
+    "subfield": "Rivers and mountains",
+    "tier": 2,
+    "format": "free_text",
+    "prompt": "Which inland body of water between Kazakhstan and Uzbekistan has shrunk dramatically since the 1960s because Soviet irrigation diverted its rivers?",
+    "answer": "Aral Sea",
+    "accepted": [
+      "Aral Sea",
+      "Aral"
+    ],
+    "explanation": "Once the world's fourth-largest lake, the Aral Sea lost most of its area after the Amu Darya and Syr Darya were diverted to irrigate cotton. Kazakhstan's Kok-Aral dam (2005) has partly revived the northern part.",
+    "source": "NASA Earth Observatory, 'The Shrinking Aral Sea'",
+    "url": "https://en.wikipedia.org/wiki/Aral_Sea",
+    "tags": [
+      "lakes",
+      "environment"
+    ]
+  },
+  {
+    "id": "geog-0013",
+    "field": "Geography",
+    "subfield": "Political geography",
+    "tier": 2,
+    "format": "numeric",
+    "prompt": "How many countries share a land border with Germany?",
+    "answer": "9",
+    "explanation": "Germany borders Denmark, Poland, the Czech Republic, Austria, Switzerland, France, Luxembourg, Belgium and the Netherlands.",
+    "source": "CIA World Factbook, 'Germany'",
+    "url": "https://en.wikipedia.org/wiki/Borders_of_Germany",
+    "tags": [
+      "borders",
+      "europe"
+    ]
+  },
+  {
+    "id": "geog-0014",
+    "field": "Geography",
+    "subfield": "Physical geography",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "What is a tombolo?",
+    "choices": [
+      "A sand or shingle bar connecting an island to the mainland",
+      "A volcanic plug left after erosion",
+      "A steep river gorge cut into limestone",
+      "A lake left by a melting block of glacial ice"
+    ],
+    "answer": "A sand or shingle bar connecting an island to the mainland",
+    "explanation": "Waves bending around an island deposit sediment in its shelter until a bar joins it to the shore. St Ninian's Isle in Shetland and Chesil Beach, which ties the Isle of Portland to the mainland, are examples. A melt-block lake is a kettle.",
+    "source": "Bird, Coastal Geomorphology: An Introduction",
+    "url": "https://en.wikipedia.org/wiki/Tombolo",
+    "tags": [
+      "coasts",
+      "landforms"
+    ]
+  },
+  {
+    "id": "geog-0015",
+    "field": "Geography",
+    "subfield": "Political geography",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "The Darién Gap, the only break in the Pan-American Highway, lies between which two countries?",
+    "choices": [
+      "Panama and Colombia",
+      "Costa Rica and Panama",
+      "Colombia and Venezuela",
+      "Colombia and Ecuador"
+    ],
+    "answer": "Panama and Colombia",
+    "explanation": "About 100 km of roadless rainforest, swamp and mountains separate Yaviza in Panama from Turbo in Colombia. Environmental, health and security concerns have kept a road from being built.",
+    "source": "Encyclopaedia Britannica, 'Darién'",
+    "url": "https://en.wikipedia.org/wiki/Dari%C3%A9n_Gap",
+    "tags": [
+      "central america",
+      "borders"
+    ]
+  },
+  {
+    "id": "geog-0016",
+    "field": "Geography",
+    "subfield": "Political geography",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "The International Date Line roughly follows which meridian?",
+    "choices": [
+      "180°",
+      "0°",
+      "90° W",
+      "90° E"
+    ],
+    "answer": "180°",
+    "explanation": "The line runs down the middle of the Pacific along the 180° meridian, zigzagging around countries such as Kiribati and around Russia's Chukotka so they keep one date. The 0° meridian runs through Greenwich.",
+    "source": "NOAA, 'What is the International Date Line?'",
+    "url": "https://en.wikipedia.org/wiki/International_Date_Line",
+    "tags": [
+      "time zones"
+    ]
+  },
+  {
+    "id": "geog-0017",
+    "field": "Geography",
+    "subfield": "Political geography",
+    "tier": 1,
+    "format": "ordering",
+    "prompt": "Put these countries in order of total area, largest first.",
+    "answer": "Russia → Canada → Brazil → Australia → India",
+    "items": [
+      "Russia",
+      "Canada",
+      "Brazil",
+      "Australia",
+      "India"
+    ],
+    "explanation": "Russia is about 17.1 million km², Canada 9.98 million, Brazil 8.5 million, Australia 7.7 million and India 3.3 million. China and the United States, around 9.6 to 9.8 million each, fall between Canada and Brazil.",
+    "source": "CIA World Factbook",
+    "url": "https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_area",
+    "tags": [
+      "countries"
+    ]
+  },
+  {
+    "id": "geog-0018",
+    "field": "Geography",
+    "subfield": "Physical geography",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "Which country has more lakes than any other?",
+    "choices": [
+      "Canada",
+      "Finland",
+      "Russia",
+      "United States"
+    ],
+    "answer": "Canada",
+    "explanation": "Canada has roughly 60% of the world's lakes larger than 0.1 km², most of them carved by glaciers in the Canadian Shield. Finland, the 'land of a thousand lakes', has about 188,000 in all.",
+    "source": "Messager et al., 'HydroLAKES', Nature Communications 7 (2016)",
+    "url": "https://en.wikipedia.org/wiki/Lakes_of_Canada",
+    "tags": [
+      "lakes",
+      "glaciation"
+    ]
+  },
+  {
+    "id": "geog-0019",
+    "field": "Geography",
+    "subfield": "Physical geography",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What is a fjord?",
+    "choices": [
+      "A long, deep inlet carved by a glacier and later flooded by the sea",
+      "A river delta that empties into a lake",
+      "A sand spit across a bay",
+      "A volcanic crater lake"
+    ],
+    "answer": "A long, deep inlet carved by a glacier and later flooded by the sea",
+    "explanation": "Glaciers cut U-shaped valleys below sea level, and the sea filled them as the ice retreated. Fjords are often deeper inland than at the mouth, where a submerged sill marks the glacier's end moraine.",
+    "source": "Encyclopaedia Britannica, 'Fjord'",
+    "url": "https://en.wikipedia.org/wiki/Fjord",
+    "tags": [
+      "glacial landforms"
+    ]
+  },
+  {
+    "id": "geog-0020",
+    "field": "Geography",
+    "subfield": "Rivers and mountains",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "Where does the Okavango River end?",
+    "choices": [
+      "In an inland delta in Botswana's Kalahari",
+      "In the Indian Ocean, via the Zambezi",
+      "In the Atlantic Ocean",
+      "In Lake Victoria"
+    ],
+    "answer": "In an inland delta in Botswana's Kalahari",
+    "explanation": "The Okavango rises in Angola and spreads into a vast inland delta, where nearly all its water evaporates or is transpired. It never reaches the sea. The delta is a UNESCO World Heritage Site.",
+    "source": "UNESCO World Heritage Centre, 'Okavango Delta'",
+    "url": "https://en.wikipedia.org/wiki/Okavango_Delta",
+    "tags": [
+      "rivers",
+      "africa"
+    ]
+  },
+  {
+    "id": "geog-0021",
+    "field": "Geography",
+    "subfield": "Rivers and mountains",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What is the longest continental mountain range in the world?",
+    "choices": [
+      "The Andes",
+      "The Himalayas",
+      "The Rocky Mountains",
+      "The Urals"
+    ],
+    "answer": "The Andes",
+    "explanation": "The Andes run about 7,000 km down western South America. Including the ocean floor, the mid-ocean ridge system, about 65,000 km long, is far longer.",
+    "source": "Encyclopaedia Britannica, 'Andes Mountains'",
+    "url": "https://en.wikipedia.org/wiki/Andes",
+    "tags": [
+      "mountains"
+    ]
+  },
+  {
+    "id": "geog-0022",
+    "field": "Geography",
+    "subfield": "Physical geography",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Which line of latitude marks the northern limit of the tropics?",
+    "choices": [
+      "The Tropic of Cancer",
+      "The Tropic of Capricorn",
+      "The Arctic Circle",
+      "The equator"
+    ],
+    "answer": "The Tropic of Cancer",
+    "explanation": "At about 23.4° N, it is the farthest north the Sun is ever directly overhead, at the June solstice. Its latitude matches Earth's axial tilt and drifts slowly as the tilt changes.",
+    "source": "NASA Earth Observatory",
+    "url": "https://en.wikipedia.org/wiki/Tropic_of_Cancer",
+    "tags": [
+      "latitude"
+    ]
+  },
+  {
+    "id": "geog-0023",
+    "field": "Geography",
+    "subfield": "Physical geography",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Which is the world's largest hot desert?",
+    "choices": [
+      "The Sahara",
+      "The Arabian Desert",
+      "The Gobi",
+      "The Kalahari"
+    ],
+    "answer": "The Sahara",
+    "explanation": "At about 9 million km², the Sahara is the largest hot desert. Counting cold deserts, Antarctica and the Arctic are larger, since a desert is defined by low precipitation.",
+    "source": "Encyclopaedia Britannica, 'Sahara'",
+    "url": "https://en.wikipedia.org/wiki/Sahara",
+    "tags": [
+      "deserts"
+    ]
+  },
+  {
+    "id": "geog-0024",
+    "field": "Geography",
+    "subfield": "Physical geography",
+    "tier": 1,
+    "format": "numeric",
+    "prompt": "About what percentage of Earth's surface is covered by water?",
+    "answer": "71",
+    "toleranceAbs": 2,
+    "unit": "%",
+    "explanation": "Oceans cover about 70.8% of the surface. They hold about 97% of Earth's water; most of the fresh water is locked in ice caps and glaciers.",
+    "source": "USGS Water Science School",
+    "url": "https://en.wikipedia.org/wiki/Ocean",
+    "tags": [
+      "oceans"
+    ]
+  },
+  {
+    "id": "geog-0025",
+    "field": "Geography",
+    "subfield": "Physical geography",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What is the Pacific Ring of Fire?",
+    "choices": [
+      "A horseshoe-shaped belt of volcanoes and earthquakes around the Pacific, along subduction zones",
+      "A ring of coral atolls in the central Pacific",
+      "A zone of wildfires around the Pacific coast",
+      "Hot ocean currents encircling the Pacific"
+    ],
+    "answer": "A horseshoe-shaped belt of volcanoes and earthquakes around the Pacific, along subduction zones",
+    "explanation": "About 75% of the world's active volcanoes and 90% of its earthquakes lie along it, where oceanic plates sink beneath others, from the Andes through Alaska and Japan to New Zealand.",
+    "source": "USGS, 'Ring of Fire'",
+    "url": "https://en.wikipedia.org/wiki/Ring_of_Fire",
+    "tags": [
+      "plate tectonics"
+    ]
+  },
+  {
+    "id": "geog-0026",
+    "field": "Geography",
+    "subfield": "Political geography",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "Apart from a brief Italian occupation (1936–41), which of these African countries was never colonized?",
+    "choices": [
+      "Ethiopia",
+      "Kenya",
+      "Ghana",
+      "Nigeria"
+    ],
+    "answer": "Ethiopia",
+    "explanation": "Ethiopia defeated Italy at Adwa in 1896 and kept its independence through the Scramble for Africa. Liberia, founded by freed American slaves, is the other usual example.",
+    "source": "Pankhurst, The Ethiopians: A History",
+    "url": "https://en.wikipedia.org/wiki/Ethiopia",
+    "tags": [
+      "africa",
+      "colonialism"
+    ]
+  },
+  {
+    "id": "geog-0027",
+    "field": "Geography",
+    "subfield": "Physical geography",
+    "tier": 2,
+    "format": "free_text",
+    "prompt": "What is the name of the narrow strait between Spain and Morocco that joins the Mediterranean to the Atlantic?",
+    "answer": "Strait of Gibraltar",
+    "accepted": [
+      "Strait of Gibraltar",
+      "Straits of Gibraltar",
+      "Gibraltar"
+    ],
+    "explanation": "About 14 km wide at its narrowest, it was the ancient Pillars of Hercules. The Mediterranean refilled through it in the Zanclean flood about 5.3 million years ago.",
+    "source": "Encyclopaedia Britannica, 'Strait of Gibraltar'",
+    "url": "https://en.wikipedia.org/wiki/Strait_of_Gibraltar",
+    "tags": [
+      "straits"
+    ]
+  },
+  {
+    "id": "geog-0028",
+    "field": "Geography",
+    "subfield": "Physical geography",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "In the strict sense, what is a monsoon?",
+    "choices": [
+      "A seasonal reversal of the prevailing wind",
+      "Any very heavy rainstorm",
+      "A tropical cyclone over the Indian Ocean",
+      "A cold wind off a glacier"
+    ],
+    "answer": "A seasonal reversal of the prevailing wind",
+    "explanation": "Unequal heating of land and sea makes winds blow onshore in summer, bringing rain, and offshore in winter. South Asia's summer monsoon delivers most of the region's annual rainfall.",
+    "source": "Encyclopaedia Britannica, 'Monsoon'",
+    "url": "https://en.wikipedia.org/wiki/Monsoon",
+    "tags": [
+      "climate"
+    ]
+  },
+  {
+    "id": "geog-0029",
+    "field": "Geography",
+    "subfield": "Physical geography",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "What is the Wallace Line?",
+    "choices": [
+      "A boundary between Asian and Australasian fauna, running between Bali and Lombok",
+      "The border between Indonesia and Papua New Guinea",
+      "The line of maximum Pacific typhoon tracks",
+      "The edge of the continental shelf off Australia"
+    ],
+    "answer": "A boundary between Asian and Australasian fauna, running between Bali and Lombok",
+    "explanation": "Alfred Russel Wallace noticed in 1859 that deep water there kept animals apart even in Ice Age low sea levels: tigers and woodpeckers to the west, marsupials and cockatoos to the east.",
+    "source": "Wallace, The Malay Archipelago (1869)",
+    "url": "https://en.wikipedia.org/wiki/Wallace_Line",
+    "tags": [
+      "biogeography"
+    ]
+  },
+  {
+    "id": "geog-0030",
+    "field": "Geography",
+    "subfield": "Rivers and mountains",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "What is an endorheic basin?",
+    "choices": [
+      "A drainage basin with no outflow to the sea",
+      "A river basin fed only by glaciers",
+      "A basin below sea level that floods each year",
+      "A lake formed in a volcanic crater"
+    ],
+    "answer": "A drainage basin with no outflow to the sea",
+    "explanation": "Water leaves only by evaporation or seepage, so lakes in such basins, like the Caspian Sea, the Dead Sea and Great Salt Lake, are often salty. About a fifth of the land surface drains this way.",
+    "source": "Encyclopaedia Britannica, 'Endorheic basin'",
+    "url": "https://en.wikipedia.org/wiki/Endorheic_basin",
+    "tags": [
+      "drainage"
+    ]
+  }
+]

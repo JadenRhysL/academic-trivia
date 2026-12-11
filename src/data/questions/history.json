@@ -1,0 +1,632 @@
+[
+  {
+    "id": "hist-0001",
+    "field": "History",
+    "subfield": "Ancient",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "At the Battle of Actium in 31 BCE, Octavian's fleet defeated whom?",
+    "choices": [
+      "Mark Antony and Cleopatra",
+      "Brutus and Cassius",
+      "Sextus Pompey",
+      "Pompey and the Senate"
+    ],
+    "answer": "Mark Antony and Cleopatra",
+    "explanation": "Agrippa commanded Octavian's fleet off western Greece. The defeat of Antony and Cleopatra left Octavian sole master of the Roman world; he became Augustus in 27 BCE. Brutus and Cassius fell at Philippi in 42 BCE.",
+    "source": "Beard, SPQR, ch. 9",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Actium",
+    "tags": [
+      "rome"
+    ]
+  },
+  {
+    "id": "hist-0002",
+    "field": "History",
+    "subfield": "Early modern",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "The Peace of Westphalia (1648) ended which conflict in the Holy Roman Empire?",
+    "choices": [
+      "The Thirty Years' War",
+      "The Hundred Years' War",
+      "The Seven Years' War",
+      "The War of the Spanish Succession"
+    ],
+    "answer": "The Thirty Years' War",
+    "explanation": "The treaties of Osnabrück and Münster ended the Thirty Years' War (1618–1648) and, through the Peace of Münster, Spain's Eighty Years' War with the Dutch Republic.",
+    "source": "Wilson, The Thirty Years War: Europe's Tragedy",
+    "url": "https://en.wikipedia.org/wiki/Peace_of_Westphalia",
+    "tags": [
+      "treaties"
+    ]
+  },
+  {
+    "id": "hist-0003",
+    "field": "History",
+    "subfield": "Medieval",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "The Investiture Controversy, which brought Emperor Henry IV to Canossa in 1077, was a dispute over what?",
+    "choices": [
+      "Who had the right to appoint bishops and abbots",
+      "Whether the pope could crown the emperor",
+      "Clerical celibacy",
+      "The date of Easter"
+    ],
+    "answer": "Who had the right to appoint bishops and abbots",
+    "explanation": "Pope Gregory VII challenged the emperor's practice of investing bishops with ring and staff. The Concordat of Worms (1122) settled it: the Church chose and spiritually invested bishops, while the emperor kept a role in temporal investiture.",
+    "source": "Tierney, The Crisis of Church and State 1050–1300",
+    "url": "https://en.wikipedia.org/wiki/Investiture_Controversy",
+    "tags": [
+      "papacy",
+      "empire"
+    ]
+  },
+  {
+    "id": "hist-0004",
+    "field": "History",
+    "subfield": "History of science",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "Which 1543 book by Andreas Vesalius corrected Galen's anatomy using human dissection?",
+    "choices": [
+      "De humani corporis fabrica",
+      "De revolutionibus orbium coelestium",
+      "De motu cordis",
+      "Sidereus nuncius"
+    ],
+    "answer": "De humani corporis fabrica",
+    "explanation": "The Fabrica showed that many of Galen's claims came from animal dissection. Copernicus' De revolutionibus appeared the same year; Harvey's De motu cordis (1628) described circulation and Galileo's Sidereus nuncius (1610) his telescope observations.",
+    "source": "O'Malley, Andreas Vesalius of Brussels",
+    "url": "https://en.wikipedia.org/wiki/De_Humani_Corporis_Fabrica",
+    "tags": [
+      "anatomy",
+      "renaissance"
+    ]
+  },
+  {
+    "id": "hist-0005",
+    "field": "History",
+    "subfield": "Early modern",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "The 1494 Treaty of Tordesillas divided new lands between Spain and Portugal along a meridian how far west of the Cape Verde Islands?",
+    "choices": [
+      "370 leagues",
+      "100 leagues",
+      "270 leagues",
+      "1,000 leagues"
+    ],
+    "answer": "370 leagues",
+    "explanation": "Pope Alexander VI's bull Inter caetera (1493) had drawn the line 100 leagues west. Portugal negotiated it out to 370 leagues, which later gave it a claim to Brazil.",
+    "source": "Parry, The Age of Reconnaissance",
+    "url": "https://en.wikipedia.org/wiki/Treaty_of_Tordesillas",
+    "tags": [
+      "exploration"
+    ]
+  },
+  {
+    "id": "hist-0006",
+    "field": "History",
+    "subfield": "Medieval",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "The Ottoman capture of Constantinople in 1453 ended which empire?",
+    "choices": [
+      "The Byzantine Empire",
+      "The Holy Roman Empire",
+      "The Mongol Empire",
+      "The Seljuk Empire"
+    ],
+    "answer": "The Byzantine Empire",
+    "explanation": "Mehmed II took the city on 29 May 1453 and the last emperor, Constantine XI, died in its defence. It ended the eastern Roman state that had lasted since antiquity, and the city became the Ottoman capital.",
+    "source": "Runciman, The Fall of Constantinople 1453",
+    "url": "https://en.wikipedia.org/wiki/Fall_of_Constantinople",
+    "tags": [
+      "ottomans",
+      "byzantium"
+    ]
+  },
+  {
+    "id": "hist-0007",
+    "field": "History",
+    "subfield": "Modern",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "The Meiji Restoration of 1868 returned political authority in Japan to whom?",
+    "choices": [
+      "The emperor",
+      "The Tokugawa shogun",
+      "The daimyo",
+      "An elected parliament"
+    ],
+    "answer": "The emperor",
+    "explanation": "The Tokugawa shogunate fell and power was restored in name to Emperor Meiji. In practice an oligarchy of reformers ruled and rapidly industrialized Japan; the Diet was created only in 1889–90.",
+    "source": "Jansen, The Making of Modern Japan",
+    "url": "https://en.wikipedia.org/wiki/Meiji_Restoration",
+    "tags": [
+      "japan"
+    ]
+  },
+  {
+    "id": "hist-0008",
+    "field": "History",
+    "subfield": "Medieval",
+    "tier": 1,
+    "format": "ordering",
+    "prompt": "Put these events in order, earliest first.",
+    "answer": "Deposition of the last Western Roman emperor → Coronation of Charlemagne → Norman Conquest of England → Magna Carta → Black Death reaches Europe",
+    "items": [
+      "Deposition of the last Western Roman emperor",
+      "Coronation of Charlemagne",
+      "Norman Conquest of England",
+      "Magna Carta",
+      "Black Death reaches Europe"
+    ],
+    "explanation": "Romulus Augustulus was deposed in 476; Charlemagne was crowned emperor in 800; William of Normandy won at Hastings in 1066; Magna Carta was sealed in 1215; and the Black Death reached Europe in 1347.",
+    "source": "Wickham, The Inheritance of Rome; Encyclopaedia Britannica",
+    "url": "https://en.wikipedia.org/wiki/Middle_Ages",
+    "tags": [
+      "chronology"
+    ]
+  },
+  {
+    "id": "hist-0009",
+    "field": "History",
+    "subfield": "Ancient",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Which city-state won the Peloponnesian War (431–404 BCE)?",
+    "choices": [
+      "Sparta",
+      "Athens",
+      "Thebes",
+      "Corinth"
+    ],
+    "answer": "Sparta",
+    "explanation": "With Persian money Sparta built a fleet, destroyed Athens' navy at Aegospotami in 405 BCE and starved the city into surrender. Thebes would later break Spartan power at Leuctra in 371 BCE.",
+    "source": "Thucydides, History of the Peloponnesian War; Kagan, The Peloponnesian War",
+    "url": "https://en.wikipedia.org/wiki/Peloponnesian_War",
+    "tags": [
+      "greece"
+    ]
+  },
+  {
+    "id": "hist-0010",
+    "field": "History",
+    "subfield": "History of science",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "Who first proposed, in the 3rd century BCE, that the Earth orbits the Sun?",
+    "choices": [
+      "Aristarchus of Samos",
+      "Ptolemy",
+      "Eratosthenes",
+      "Hipparchus"
+    ],
+    "answer": "Aristarchus of Samos",
+    "explanation": "Aristarchus's heliocentric model is known through Archimedes' The Sand Reckoner. Ptolemy's geocentric system prevailed for 1,400 years; Eratosthenes measured Earth's circumference and Hipparchus discovered precession.",
+    "source": "Heath, Aristarchus of Samos (1913)",
+    "url": "https://en.wikipedia.org/wiki/Aristarchus_of_Samos",
+    "tags": [
+      "astronomy"
+    ]
+  },
+  {
+    "id": "hist-0011",
+    "field": "History",
+    "subfield": "Modern",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "Which country left the First World War by signing the Treaty of Brest-Litovsk in March 1918?",
+    "choices": [
+      "Soviet Russia",
+      "Romania",
+      "The Ottoman Empire",
+      "Bulgaria"
+    ],
+    "answer": "Soviet Russia",
+    "explanation": "The Bolshevik government gave up Poland, the Baltic lands, Finland and Ukraine to make peace with the Central Powers. The treaty was annulled after Germany's defeat in November 1918.",
+    "source": "Wheeler-Bennett, Brest-Litovsk: The Forgotten Peace",
+    "url": "https://en.wikipedia.org/wiki/Treaty_of_Brest-Litovsk",
+    "tags": [
+      "world war I",
+      "russia"
+    ]
+  },
+  {
+    "id": "hist-0012",
+    "field": "History",
+    "subfield": "Medieval",
+    "tier": 2,
+    "format": "free_text",
+    "prompt": "Which Mongol ruler, a grandson of Genghis Khan, founded the Yuan dynasty in China?",
+    "answer": "Kublai Khan",
+    "accepted": [
+      "Kublai Khan",
+      "Kublai",
+      "Khubilai Khan",
+      "Khubilai",
+      "Qubilai Khan",
+      "Qubilai"
+    ],
+    "explanation": "Kublai proclaimed the Yuan dynasty in 1271 and completed the conquest of the Southern Song in 1279, ruling from Khanbaliq (modern Beijing). Marco Polo claimed to have served at his court.",
+    "source": "Rossabi, Khubilai Khan: His Life and Times",
+    "url": "https://en.wikipedia.org/wiki/Kublai_Khan",
+    "tags": [
+      "mongols",
+      "china"
+    ]
+  },
+  {
+    "id": "hist-0013",
+    "field": "History",
+    "subfield": "Early modern",
+    "tier": 2,
+    "format": "numeric",
+    "prompt": "In what year did Martin Luther issue his Ninety-five Theses?",
+    "answer": "1517",
+    "explanation": "Luther sent the theses against the sale of indulgences to Archbishop Albrecht of Mainz on 31 October 1517; the story that he nailed them to the church door in Wittenberg is traditional. The date is taken as the start of the Reformation.",
+    "source": "MacCulloch, Reformation: Europe's House Divided",
+    "url": "https://en.wikipedia.org/wiki/Ninety-five_Theses",
+    "tags": [
+      "reformation"
+    ]
+  },
+  {
+    "id": "hist-0014",
+    "field": "History",
+    "subfield": "Ancient",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "Ramesses II fought the Battle of Kadesh (c. 1274 BCE) against which empire?",
+    "choices": [
+      "The Hittites",
+      "The Assyrians",
+      "The Mitanni",
+      "The Babylonians"
+    ],
+    "answer": "The Hittites",
+    "explanation": "Ramesses fought the Hittite king Muwatalli II near Kadesh on the Orontes, in one of the largest chariot battles known. Neither side won outright, and about 15 years later the two powers signed one of the earliest surviving peace treaties.",
+    "source": "Bryce, The Kingdom of the Hittites",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Kadesh",
+    "tags": [
+      "egypt",
+      "bronze age"
+    ]
+  },
+  {
+    "id": "hist-0015",
+    "field": "History",
+    "subfield": "History of science",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "Which 11th-century scholar's Book of Optics argued that vision happens when light enters the eye?",
+    "choices": [
+      "Ibn al-Haytham",
+      "Ibn Sina",
+      "Al-Biruni",
+      "Al-Khwarizmi"
+    ],
+    "answer": "Ibn al-Haytham",
+    "explanation": "Ibn al-Haytham (Alhazen) rejected the ancient theory that the eye emits rays and backed his account with experiments on light and the camera obscura. Translated into Latin, his work shaped European optics through Kepler.",
+    "source": "Lindberg, Theories of Vision from al-Kindi to Kepler",
+    "url": "https://en.wikipedia.org/wiki/Book_of_Optics",
+    "tags": [
+      "optics",
+      "islamic golden age"
+    ]
+  },
+  {
+    "id": "hist-0016",
+    "field": "History",
+    "subfield": "Early modern",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Which empire built Machu Picchu?",
+    "choices": [
+      "The Inca",
+      "The Aztec",
+      "The Maya",
+      "The Olmec"
+    ],
+    "answer": "The Inca",
+    "explanation": "Machu Picchu was built in the mid-15th century, probably as an estate for the Inca emperor Pachacuti. The Spanish apparently never found it, and Hiram Bingham brought it to international attention in 1911.",
+    "source": "Burger and Salazar, Machu Picchu: Unveiling the Mystery of the Incas",
+    "url": "https://en.wikipedia.org/wiki/Machu_Picchu",
+    "tags": [
+      "andes"
+    ]
+  },
+  {
+    "id": "hist-0017",
+    "field": "History",
+    "subfield": "Early modern",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "The Glorious Revolution of 1688 replaced James II with whom?",
+    "choices": [
+      "William III and Mary II",
+      "Charles II",
+      "Oliver Cromwell",
+      "George I"
+    ],
+    "answer": "William III and Mary II",
+    "explanation": "William of Orange landed with a Dutch army, James fled to France, and Parliament offered the crown jointly to William and his wife Mary, James's daughter. The Bill of Rights of 1689 set limits on royal power.",
+    "source": "Pincus, 1688: The First Modern Revolution",
+    "url": "https://en.wikipedia.org/wiki/Glorious_Revolution",
+    "tags": [
+      "england",
+      "constitutional history"
+    ]
+  },
+  {
+    "id": "hist-0018",
+    "field": "History",
+    "subfield": "Early modern",
+    "tier": 2,
+    "format": "numeric",
+    "prompt": "In what year did Henry IV of France issue the Edict of Nantes, granting toleration to Huguenots?",
+    "answer": "1598",
+    "explanation": "The edict ended the French Wars of Religion by granting Protestants freedom of worship in set places and the right to hold fortified towns. Louis XIV revoked it in 1685, driving many Huguenots abroad.",
+    "source": "Holt, The French Wars of Religion, 1562–1629",
+    "url": "https://en.wikipedia.org/wiki/Edict_of_Nantes",
+    "tags": [
+      "france",
+      "reformation"
+    ]
+  },
+  {
+    "id": "hist-0019",
+    "field": "History",
+    "subfield": "Early modern",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "Which dynasty built most of the Great Wall of China as it stands today?",
+    "choices": [
+      "Ming",
+      "Qin",
+      "Han",
+      "Tang"
+    ],
+    "answer": "Ming",
+    "explanation": "Qin Shi Huang linked earlier walls in the 3rd century BCE, but those were mostly rammed earth. The brick-and-stone wall most visitors see was built by the Ming from the late 14th to the 17th century against Mongol raids.",
+    "source": "Waldron, The Great Wall of China: From History to Myth",
+    "url": "https://en.wikipedia.org/wiki/Great_Wall_of_China",
+    "tags": [
+      "china"
+    ]
+  },
+  {
+    "id": "hist-0020",
+    "field": "History",
+    "subfield": "Early modern",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "The Treaty of Nerchinsk (1689) settled the border between Qing China and which power?",
+    "choices": [
+      "Russia",
+      "The Mughal Empire",
+      "Joseon Korea",
+      "The Dutch East India Company"
+    ],
+    "answer": "Russia",
+    "explanation": "It was China's first treaty with a European state, setting the border along the Argun River and the Stanovoy Mountains and pushing Russia out of the Amur basin. Jesuit missionaries interpreted, using Latin as the common language.",
+    "source": "Perdue, China Marches West",
+    "url": "https://en.wikipedia.org/wiki/Treaty_of_Nerchinsk",
+    "tags": [
+      "qing",
+      "russia"
+    ]
+  },
+  {
+    "id": "hist-0021",
+    "field": "History",
+    "subfield": "Modern",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "In what year did the storming of the Bastille begin the French Revolution?",
+    "choices": [
+      "1789",
+      "1776",
+      "1799",
+      "1815"
+    ],
+    "answer": "1789",
+    "explanation": "The Bastille fell on 14 July 1789, now France's national day. 1776 is the US Declaration of Independence, 1799 Napoleon's coup and 1815 Waterloo.",
+    "source": "Doyle, The Oxford History of the French Revolution",
+    "url": "https://en.wikipedia.org/wiki/Storming_of_the_Bastille",
+    "tags": [
+      "france",
+      "revolution"
+    ]
+  },
+  {
+    "id": "hist-0022",
+    "field": "History",
+    "subfield": "Early modern",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Which people built the city of Tenochtitlan?",
+    "choices": [
+      "The Aztecs (Mexica)",
+      "The Maya",
+      "The Inca",
+      "The Olmec"
+    ],
+    "answer": "The Aztecs (Mexica)",
+    "explanation": "Founded around 1325 on an island in Lake Texcoco, it may have held 200,000 people when Cortés arrived in 1519. Mexico City stands on its site.",
+    "source": "Townsend, Fifth Sun: A New History of the Aztecs",
+    "url": "https://en.wikipedia.org/wiki/Tenochtitlan",
+    "tags": [
+      "mesoamerica"
+    ]
+  },
+  {
+    "id": "hist-0023",
+    "field": "History",
+    "subfield": "Ancient",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Who was the first emperor of a unified China?",
+    "choices": [
+      "Qin Shi Huang",
+      "Liu Bang",
+      "Kublai Khan",
+      "The Yellow Emperor"
+    ],
+    "answer": "Qin Shi Huang",
+    "explanation": "He unified the warring states in 221 BCE, standardized writing, weights and coinage, and was buried with the terracotta army. Liu Bang founded the Han dynasty in 202 BCE; the Yellow Emperor is legendary.",
+    "source": "Lewis, The Early Chinese Empires: Qin and Han",
+    "url": "https://en.wikipedia.org/wiki/Qin_Shi_Huang",
+    "tags": [
+      "china"
+    ]
+  },
+  {
+    "id": "hist-0024",
+    "field": "History",
+    "subfield": "Modern",
+    "tier": 1,
+    "format": "numeric",
+    "prompt": "In what year did the Berlin Wall fall?",
+    "answer": "1989",
+    "explanation": "East German authorities opened the border crossings on the night of 9 November 1989. Germany reunified on 3 October 1990.",
+    "source": "Sarotte, The Collapse: The Accidental Opening of the Berlin Wall",
+    "url": "https://en.wikipedia.org/wiki/Fall_of_the_Berlin_Wall",
+    "tags": [
+      "cold war"
+    ]
+  },
+  {
+    "id": "hist-0025",
+    "field": "History",
+    "subfield": "Modern",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What was the main purpose of the Congress of Vienna (1814–15)?",
+    "choices": [
+      "To redraw Europe's borders after the Napoleonic Wars",
+      "To end the Thirty Years' War",
+      "To divide Africa among European powers",
+      "To found the League of Nations"
+    ],
+    "answer": "To redraw Europe's borders after the Napoleonic Wars",
+    "explanation": "Led by Metternich, Castlereagh, Talleyrand, Alexander I and Hardenberg, it sought a balance of power that largely kept the peace among the great powers until the Crimean War. Africa was divided at Berlin in 1884–85.",
+    "source": "Zamoyski, Rites of Peace: The Fall of Napoleon and the Congress of Vienna",
+    "url": "https://en.wikipedia.org/wiki/Congress_of_Vienna",
+    "tags": [
+      "diplomacy"
+    ]
+  },
+  {
+    "id": "hist-0026",
+    "field": "History",
+    "subfield": "Medieval",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What was the Hanseatic League?",
+    "choices": [
+      "A confederation of merchant guilds and market towns in northern Europe",
+      "A Crusader military order",
+      "An alliance of Italian city-states against the Holy Roman Empire",
+      "A Byzantine trade monopoly"
+    ],
+    "answer": "A confederation of merchant guilds and market towns in northern Europe",
+    "explanation": "From the 13th to the 15th century the Hansa, centred on Lübeck, dominated Baltic and North Sea trade, with offices in London, Bruges, Bergen and Novgorod.",
+    "source": "Dollinger, The German Hansa",
+    "url": "https://en.wikipedia.org/wiki/Hanseatic_League",
+    "tags": [
+      "trade"
+    ]
+  },
+  {
+    "id": "hist-0027",
+    "field": "History",
+    "subfield": "Medieval",
+    "tier": 2,
+    "format": "ordering",
+    "prompt": "Put these Chinese dynasties in order, earliest first.",
+    "answer": "Han → Tang → Song → Yuan → Ming",
+    "items": [
+      "Han",
+      "Tang",
+      "Song",
+      "Yuan",
+      "Ming"
+    ],
+    "explanation": "The Han ruled from 202 BCE to 220 CE, the Tang from 618 to 907, the Song from 960 to 1279, the Mongol Yuan from 1271 to 1368 and the Ming from 1368 to 1644.",
+    "source": "Fairbank and Goldman, China: A New History",
+    "url": "https://en.wikipedia.org/wiki/Dynasties_of_China",
+    "tags": [
+      "china",
+      "chronology"
+    ]
+  },
+  {
+    "id": "hist-0028",
+    "field": "History",
+    "subfield": "Early modern",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "At the Battle of Lepanto in 1571, the Holy League's fleet defeated which power?",
+    "choices": [
+      "The Ottoman Empire",
+      "England",
+      "The Dutch Republic",
+      "Venice"
+    ],
+    "answer": "The Ottoman Empire",
+    "explanation": "A fleet of Spain, Venice and the Papal States under Don John of Austria destroyed most of the Ottoman galleys in the Gulf of Patras, one of the last great battles between oared ships. Cervantes was wounded there.",
+    "source": "Crowley, Empires of the Sea",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Lepanto",
+    "tags": [
+      "mediterranean"
+    ]
+  },
+  {
+    "id": "hist-0029",
+    "field": "History",
+    "subfield": "Early modern",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "Which Mughal emperor promoted the syncretic Dīn-i Ilāhī and held interfaith debates at Fatehpur Sikri?",
+    "choices": [
+      "Akbar",
+      "Aurangzeb",
+      "Babur",
+      "Shah Jahan"
+    ],
+    "answer": "Akbar",
+    "explanation": "Akbar (r. 1556–1605) abolished the jizya tax on non-Muslims and hosted debates among Muslims, Hindus, Jains, Zoroastrians and Jesuits in his Ibadat Khana. Aurangzeb later reinstated the jizya.",
+    "source": "Richards, The Mughal Empire",
+    "url": "https://en.wikipedia.org/wiki/Din-i_Ilahi",
+    "tags": [
+      "india",
+      "mughals"
+    ]
+  },
+  {
+    "id": "hist-0030",
+    "field": "History",
+    "subfield": "Modern",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "Hong Xiuquan, leader of the Taiping Rebellion (1850–64), claimed to be whom?",
+    "choices": [
+      "The younger brother of Jesus Christ",
+      "A reincarnation of the Buddha",
+      "The rightful heir of the Ming dynasty",
+      "The Mahdi"
+    ],
+    "answer": "The younger brother of Jesus Christ",
+    "explanation": "After failing the imperial exams and reading Christian tracts, Hong had visions he took to mean he was God's second son. His Heavenly Kingdom ruled from Nanjing, and the war cost perhaps 20 million lives.",
+    "source": "Spence, God's Chinese Son",
+    "url": "https://en.wikipedia.org/wiki/Taiping_Rebellion",
+    "tags": [
+      "qing",
+      "religion"
+    ]
+  }
+]

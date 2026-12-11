@@ -1,0 +1,623 @@
+[
+  {
+    "id": "cs-0001",
+    "field": "Computer science",
+    "subfield": "Algorithms and complexity",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What is the worst-case running time of quicksort that always picks the first element as its pivot?",
+    "choices": [
+      "O(n²)",
+      "O(n log n)",
+      "O(n)",
+      "O(n log² n)"
+    ],
+    "answer": "O(n²)",
+    "explanation": "On already sorted input, each partition splits off just one element, giving n + (n−1) + … + 1 comparisons. Randomized or median-of-three pivots make this case unlikely, but the worst case is still quadratic.",
+    "source": "Cormen et al., Introduction to Algorithms, §7.2",
+    "url": "https://en.wikipedia.org/wiki/Quicksort",
+    "tags": [
+      "sorting"
+    ]
+  },
+  {
+    "id": "cs-0002",
+    "field": "Computer science",
+    "subfield": "Theory of computation",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Which kind of machine recognizes exactly the context-free languages?",
+    "choices": [
+      "Nondeterministic pushdown automata",
+      "Deterministic pushdown automata",
+      "Deterministic finite automata",
+      "Linear bounded automata"
+    ],
+    "answer": "Nondeterministic pushdown automata",
+    "explanation": "Nondeterministic PDAs are equivalent to context-free grammars. Deterministic PDAs recognize only the deterministic context-free languages, a proper subset; linear bounded automata recognize the context-sensitive languages.",
+    "source": "Sipser, Introduction to the Theory of Computation, §2.2",
+    "url": "https://en.wikipedia.org/wiki/Pushdown_automaton",
+    "tags": [
+      "automata"
+    ]
+  },
+  {
+    "id": "cs-0003",
+    "field": "Computer science",
+    "subfield": "Systems",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "Requiring every thread to acquire locks in one global order prevents deadlock by breaking which Coffman condition?",
+    "choices": [
+      "Circular wait",
+      "Mutual exclusion",
+      "Hold and wait",
+      "No preemption"
+    ],
+    "answer": "Circular wait",
+    "explanation": "Deadlock needs all four Coffman conditions. With a global lock order, a cycle of threads each waiting on the next is impossible, because some thread in the cycle would have to wait on a lower-ordered lock.",
+    "source": "Silberschatz, Galvin and Gagne, Operating System Concepts, ch. 8",
+    "url": "https://en.wikipedia.org/wiki/Deadlock_(computer_science)",
+    "tags": [
+      "concurrency"
+    ]
+  },
+  {
+    "id": "cs-0004",
+    "field": "Computer science",
+    "subfield": "Cryptography",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "The security of Diffie–Hellman key exchange rests most directly on the hardness of which problem?",
+    "choices": [
+      "Computing discrete logarithms",
+      "Factoring large integers",
+      "Finding short vectors in a lattice",
+      "Subset sum"
+    ],
+    "answer": "Computing discrete logarithms",
+    "explanation": "An eavesdropper sees g, gᵃ and gᵇ and must find gᵃᵇ (the computational Diffie–Hellman problem). Taking discrete logarithms would solve it. RSA rests on factoring; lattice problems underpin post-quantum schemes.",
+    "source": "Katz and Lindell, Introduction to Modern Cryptography, ch. 11",
+    "url": "https://en.wikipedia.org/wiki/Diffie%E2%80%93Hellman_key_exchange",
+    "tags": [
+      "key exchange"
+    ]
+  },
+  {
+    "id": "cs-0005",
+    "field": "Computer science",
+    "subfield": "Theory of computation",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "Savitch's theorem implies that NPSPACE equals which class?",
+    "choices": [
+      "PSPACE",
+      "NP",
+      "EXPTIME",
+      "P"
+    ],
+    "answer": "PSPACE",
+    "explanation": "Savitch showed NSPACE(f(n)) ⊆ DSPACE(f(n)²). Squaring a polynomial gives a polynomial, so nondeterminism adds nothing to polynomial space. The analogous question for time, P vs NP, is open.",
+    "source": "Sipser, Introduction to the Theory of Computation, §8.1",
+    "url": "https://en.wikipedia.org/wiki/Savitch%27s_theorem",
+    "tags": [
+      "space complexity"
+    ]
+  },
+  {
+    "id": "cs-0006",
+    "field": "Computer science",
+    "subfield": "Algorithms and complexity",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Which data structure gives O(1) average-case lookup by key?",
+    "choices": [
+      "Hash table",
+      "Balanced binary search tree",
+      "Sorted array",
+      "Linked list"
+    ],
+    "answer": "Hash table",
+    "explanation": "A hash function maps a key straight to a bucket, so a lookup does constant expected work if the table is kept below a fixed load factor. Balanced trees and binary search on sorted arrays take O(log n); a linked list takes O(n).",
+    "source": "Cormen et al., Introduction to Algorithms, ch. 11",
+    "url": "https://en.wikipedia.org/wiki/Hash_table",
+    "tags": [
+      "data structures"
+    ]
+  },
+  {
+    "id": "cs-0007",
+    "field": "Computer science",
+    "subfield": "Systems",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What range of integers can an 8-bit two's complement number represent?",
+    "choices": [
+      "−128 to 127",
+      "−127 to 127",
+      "−255 to 255",
+      "0 to 255"
+    ],
+    "answer": "−128 to 127",
+    "explanation": "In two's complement the top bit has weight −128, so the range is −2⁷ to 2⁷ − 1. Unlike sign-magnitude, there is only one zero, which leaves room for one extra negative value.",
+    "source": "Bryant and O'Hallaron, Computer Systems: A Programmer's Perspective, ch. 2",
+    "url": "https://en.wikipedia.org/wiki/Two%27s_complement",
+    "tags": [
+      "integers"
+    ]
+  },
+  {
+    "id": "cs-0008",
+    "field": "Computer science",
+    "subfield": "Algorithms and complexity",
+    "tier": 1,
+    "format": "ordering",
+    "prompt": "Put these growth rates in order from slowest-growing to fastest-growing.",
+    "answer": "O(log n) → O(√n) → O(n log n) → O(n²) → O(2ⁿ)",
+    "items": [
+      "O(log n)",
+      "O(√n)",
+      "O(n log n)",
+      "O(n²)",
+      "O(2ⁿ)"
+    ],
+    "explanation": "Logarithms grow slower than any positive power of n, so log n < √n. n log n sits just above linear, polynomials follow, and exponentials eventually outgrow every polynomial.",
+    "source": "Cormen et al., Introduction to Algorithms, ch. 3",
+    "url": "https://en.wikipedia.org/wiki/Big_O_notation#Orders_of_common_functions",
+    "tags": [
+      "asymptotics"
+    ]
+  },
+  {
+    "id": "cs-0009",
+    "field": "Computer science",
+    "subfield": "Programming languages",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What makes a function 'pure'?",
+    "choices": [
+      "Its result depends only on its arguments and it has no side effects",
+      "It is written without loops",
+      "It never calls another function",
+      "It is compiled rather than interpreted"
+    ],
+    "answer": "Its result depends only on its arguments and it has no side effects",
+    "explanation": "A pure function always gives the same output for the same input and does not change state or perform I/O. That makes it referentially transparent: a call can be replaced by its value, which helps reasoning, caching and parallelism.",
+    "source": "Abelson and Sussman, Structure and Interpretation of Computer Programs, §3.1",
+    "url": "https://en.wikipedia.org/wiki/Pure_function",
+    "tags": [
+      "functional programming"
+    ]
+  },
+  {
+    "id": "cs-0010",
+    "field": "Computer science",
+    "subfield": "Algorithms and complexity",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "Dijkstra's shortest-path algorithm can give wrong answers on graphs that have what?",
+    "choices": [
+      "Negative edge weights",
+      "Cycles",
+      "Undirected edges",
+      "More than one shortest path"
+    ],
+    "answer": "Negative edge weights",
+    "explanation": "Dijkstra finalizes a vertex once it is the closest unvisited one, assuming no later path can be shorter. A negative edge breaks that assumption. Bellman–Ford handles negative weights and detects negative cycles.",
+    "source": "Cormen et al., Introduction to Algorithms, §24.3",
+    "url": "https://en.wikipedia.org/wiki/Dijkstra%27s_algorithm",
+    "tags": [
+      "graphs",
+      "shortest paths"
+    ]
+  },
+  {
+    "id": "cs-0011",
+    "field": "Computer science",
+    "subfield": "Systems",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What does TCP's three-way handshake mainly accomplish?",
+    "choices": [
+      "Both sides agree on initial sequence numbers",
+      "It encrypts the connection",
+      "It chooses a route through the network",
+      "It sets the final congestion window size"
+    ],
+    "answer": "Both sides agree on initial sequence numbers",
+    "explanation": "SYN, SYN-ACK and ACK let each side announce its initial sequence number and confirm the other's, so bytes can be ordered and stale segments rejected. Encryption is TLS's job and routing is IP's.",
+    "source": "Kurose and Ross, Computer Networking: A Top-Down Approach, §3.5",
+    "url": "https://en.wikipedia.org/wiki/Transmission_Control_Protocol#Connection_establishment",
+    "tags": [
+      "networking"
+    ]
+  },
+  {
+    "id": "cs-0012",
+    "field": "Computer science",
+    "subfield": "Algorithms and complexity",
+    "tier": 2,
+    "format": "free_text",
+    "prompt": "Which hybrid sorting algorithm, which merges natural runs, did Tim Peters design for Python in 2002?",
+    "answer": "Timsort",
+    "accepted": [
+      "Timsort",
+      "Tim sort"
+    ],
+    "explanation": "Timsort finds already-sorted runs, extends short ones with insertion sort and merges them with a galloping strategy. It is stable and O(n log n) in the worst case, and Java also uses it to sort objects.",
+    "source": "Peters, 'listsort.txt', CPython source (2002)",
+    "url": "https://en.wikipedia.org/wiki/Timsort",
+    "tags": [
+      "sorting"
+    ]
+  },
+  {
+    "id": "cs-0013",
+    "field": "Computer science",
+    "subfield": "Systems",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "Why do databases on disk use B-trees rather than binary search trees for indexes?",
+    "choices": [
+      "High fan-out keeps the tree shallow, so a lookup reads few disk blocks",
+      "B-trees never need rebalancing",
+      "B-trees keep keys unsorted for faster inserts",
+      "B-trees use less memory per key than any binary tree"
+    ],
+    "answer": "High fan-out keeps the tree shallow, so a lookup reads few disk blocks",
+    "explanation": "Each B-tree node fills a disk page with hundreds of keys, so even billions of keys need only a few levels and a few block reads. A binary tree would need about 30 levels for a billion keys. B-trees do rebalance, by splitting and merging nodes.",
+    "source": "Comer, 'The Ubiquitous B-Tree', ACM Computing Surveys 11 (1979)",
+    "url": "https://en.wikipedia.org/wiki/B-tree",
+    "tags": [
+      "databases",
+      "indexes"
+    ]
+  },
+  {
+    "id": "cs-0014",
+    "field": "Computer science",
+    "subfield": "Algorithms and complexity",
+    "tier": 3,
+    "format": "numeric",
+    "prompt": "What is the minimum number of comparisons needed in the worst case to sort 5 distinct elements?",
+    "answer": "7",
+    "explanation": "There are 5! = 120 orderings, so any comparison sort needs at least ⌈log₂ 120⌉ = 7 comparisons, and a clever method achieves 7. Merge-insertion (Ford–Johnson) also meets the bound here.",
+    "source": "Knuth, The Art of Computer Programming, vol. 3, §5.3.1",
+    "url": "https://en.wikipedia.org/wiki/Comparison_sort#Number_of_comparisons_required_to_sort_a_list",
+    "tags": [
+      "lower bounds"
+    ]
+  },
+  {
+    "id": "cs-0015",
+    "field": "Computer science",
+    "subfield": "Programming languages",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "What does the Curry–Howard correspondence relate?",
+    "choices": [
+      "Propositions to types, and proofs to programs",
+      "Turing machines to the lambda calculus",
+      "Regular expressions to finite automata",
+      "Recursion to iteration"
+    ],
+    "answer": "Propositions to types, and proofs to programs",
+    "explanation": "Under Curry–Howard, a type is a logical proposition and a program of that type is a proof of it: function types are implications and product types are conjunctions. Proof assistants such as Coq and Lean are built on it.",
+    "source": "Wadler, 'Propositions as Types', Communications of the ACM 58 (2015)",
+    "url": "https://en.wikipedia.org/wiki/Curry%E2%80%93Howard_correspondence",
+    "tags": [
+      "type theory",
+      "logic"
+    ]
+  },
+  {
+    "id": "cs-0016",
+    "field": "Computer science",
+    "subfield": "Algorithms and complexity",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Which traversal of a binary search tree visits its keys in sorted order?",
+    "choices": [
+      "In-order",
+      "Pre-order",
+      "Post-order",
+      "Level-order"
+    ],
+    "answer": "In-order",
+    "explanation": "In-order visits the left subtree, then the node, then the right subtree. Since every left key is smaller and every right key larger, this lists keys in ascending order.",
+    "source": "Cormen et al., Introduction to Algorithms, §12.1",
+    "url": "https://en.wikipedia.org/wiki/Tree_traversal#In-order,_LNR",
+    "tags": [
+      "trees"
+    ]
+  },
+  {
+    "id": "cs-0017",
+    "field": "Computer science",
+    "subfield": "History of computing",
+    "tier": 1,
+    "format": "ordering",
+    "prompt": "Put these milestones in order, earliest first.",
+    "answer": "Turing's 'On Computable Numbers' → ENIAC completed → Transistor invented at Bell Labs → First version of Unix → World Wide Web proposed",
+    "items": [
+      "Turing's 'On Computable Numbers'",
+      "ENIAC completed",
+      "Transistor invented at Bell Labs",
+      "First version of Unix",
+      "World Wide Web proposed"
+    ],
+    "explanation": "Turing's paper appeared in 1936; ENIAC was completed in late 1945; Bardeen, Brattain and Shockley's transistor came in 1947; Thompson and Ritchie began Unix in 1969; and Tim Berners-Lee proposed the Web at CERN in 1989.",
+    "source": "Ceruzzi, A History of Modern Computing",
+    "url": "https://en.wikipedia.org/wiki/Timeline_of_computing",
+    "tags": [
+      "history"
+    ]
+  },
+  {
+    "id": "cs-0018",
+    "field": "Computer science",
+    "subfield": "Theory of computation",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "Which problem was the first to be proved NP-complete?",
+    "choices": [
+      "Boolean satisfiability (SAT)",
+      "The travelling salesman problem",
+      "Graph isomorphism",
+      "Integer factorization"
+    ],
+    "answer": "Boolean satisfiability (SAT)",
+    "explanation": "The Cook–Levin theorem (Cook 1971, Levin independently) shows every NP problem reduces to SAT. Karp then showed 21 more problems NP-complete in 1972. Graph isomorphism and factoring are not known to be NP-complete.",
+    "source": "Cook, 'The Complexity of Theorem-Proving Procedures' (1971)",
+    "url": "https://en.wikipedia.org/wiki/Cook%E2%80%93Levin_theorem",
+    "tags": [
+      "NP-completeness"
+    ]
+  },
+  {
+    "id": "cs-0019",
+    "field": "Computer science",
+    "subfield": "Systems",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What does a CPU's translation lookaside buffer (TLB) cache?",
+    "choices": [
+      "Recent virtual-to-physical page translations",
+      "Recently used instructions",
+      "Pending writes to disk",
+      "Branch prediction history"
+    ],
+    "answer": "Recent virtual-to-physical page translations",
+    "explanation": "Without a TLB, every memory access would need extra memory reads to walk the page table. On a TLB hit the translation is immediate, which is why context switches that flush it are costly.",
+    "source": "Hennessy and Patterson, Computer Architecture: A Quantitative Approach, appendix B",
+    "url": "https://en.wikipedia.org/wiki/Translation_lookaside_buffer",
+    "tags": [
+      "virtual memory"
+    ]
+  },
+  {
+    "id": "cs-0020",
+    "field": "Computer science",
+    "subfield": "Cryptography",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "What does it mean for a cryptographic hash function to be collision-resistant?",
+    "choices": [
+      "It is hard to find any two different inputs with the same hash",
+      "It is hard to find an input that hashes to a given value",
+      "Given one input, it is hard to find a second with the same hash",
+      "Its outputs are indistinguishable from random"
+    ],
+    "answer": "It is hard to find any two different inputs with the same hash",
+    "explanation": "Collision resistance lets the attacker choose both inputs, so it is the strongest of the three classic properties and implies second-preimage resistance. The second option is preimage resistance. Practical collisions broke MD5 and SHA-1.",
+    "source": "Katz and Lindell, Introduction to Modern Cryptography, ch. 6",
+    "url": "https://en.wikipedia.org/wiki/Collision_resistance",
+    "tags": [
+      "hash functions"
+    ]
+  },
+  {
+    "id": "cs-0021",
+    "field": "Computer science",
+    "subfield": "Algorithms and complexity",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Which element does a stack's pop operation remove?",
+    "choices": [
+      "The most recently pushed",
+      "The first one pushed",
+      "The smallest",
+      "A random one"
+    ],
+    "answer": "The most recently pushed",
+    "explanation": "A stack is last-in, first-out (LIFO), like a pile of plates. A queue is first-in, first-out; a priority queue removes the smallest or largest.",
+    "source": "Cormen et al., Introduction to Algorithms, §10.1",
+    "url": "https://en.wikipedia.org/wiki/Stack_(abstract_data_type)",
+    "tags": [
+      "data structures"
+    ]
+  },
+  {
+    "id": "cs-0022",
+    "field": "Computer science",
+    "subfield": "Systems",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Which HTTP status code means the requested resource was not found?",
+    "choices": [
+      "404",
+      "500",
+      "301",
+      "403"
+    ],
+    "answer": "404",
+    "explanation": "4xx codes are client errors: 404 Not Found, 403 Forbidden. 5xx are server errors, such as 500 Internal Server Error, and 3xx are redirects, such as 301 Moved Permanently.",
+    "source": "RFC 9110, HTTP Semantics, §15",
+    "url": "https://en.wikipedia.org/wiki/List_of_HTTP_status_codes",
+    "tags": [
+      "web"
+    ]
+  },
+  {
+    "id": "cs-0023",
+    "field": "Computer science",
+    "subfield": "Algorithms and complexity",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What is the worst-case running time of binary search on a sorted array of n items?",
+    "choices": [
+      "O(log n)",
+      "O(n)",
+      "O(1)",
+      "O(n log n)"
+    ],
+    "answer": "O(log n)",
+    "explanation": "Each comparison halves the remaining range, so at most about log₂ n + 1 comparisons are needed: around 30 for a billion items.",
+    "source": "Knuth, The Art of Computer Programming, vol. 3, §6.2.1",
+    "url": "https://en.wikipedia.org/wiki/Binary_search",
+    "tags": [
+      "searching"
+    ]
+  },
+  {
+    "id": "cs-0024",
+    "field": "Computer science",
+    "subfield": "Systems",
+    "tier": 1,
+    "format": "numeric",
+    "prompt": "How many distinct values can 16 bits represent?",
+    "answer": "65536",
+    "explanation": "Each bit doubles the count, so 16 bits give 2¹⁶ = 65,536 values: 0 to 65,535 unsigned, or −32,768 to 32,767 in two's complement.",
+    "source": "Bryant and O'Hallaron, Computer Systems: A Programmer's Perspective, ch. 2",
+    "url": "https://en.wikipedia.org/wiki/16-bit_computing",
+    "tags": [
+      "binary"
+    ]
+  },
+  {
+    "id": "cs-0025",
+    "field": "Computer science",
+    "subfield": "Systems",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What is a race condition?",
+    "choices": [
+      "A bug where the result depends on the unpredictable timing of concurrent operations",
+      "A loop that never terminates",
+      "Two programs competing for the fastest benchmark",
+      "A deadlock between exactly two threads"
+    ],
+    "answer": "A bug where the result depends on the unpredictable timing of concurrent operations",
+    "explanation": "For example, two threads that each read a counter, add one and write it back can lose an update. Locks, atomic operations or message passing prevent it.",
+    "source": "Silberschatz, Galvin and Gagne, Operating System Concepts, ch. 6",
+    "url": "https://en.wikipedia.org/wiki/Race_condition",
+    "tags": [
+      "concurrency"
+    ]
+  },
+  {
+    "id": "cs-0026",
+    "field": "Computer science",
+    "subfield": "Programming languages",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What is a closure?",
+    "choices": [
+      "A function together with the variables of the scope where it was defined",
+      "A function that never returns",
+      "A class with no public methods",
+      "The final block of a try statement"
+    ],
+    "answer": "A function together with the variables of the scope where it was defined",
+    "explanation": "A closure keeps access to its enclosing scope's variables after that scope has returned, which is how a function like makeCounter() can return functions that each keep their own count.",
+    "source": "Abelson and Sussman, Structure and Interpretation of Computer Programs, §3.2",
+    "url": "https://en.wikipedia.org/wiki/Closure_(computer_programming)",
+    "tags": [
+      "scope"
+    ]
+  },
+  {
+    "id": "cs-0027",
+    "field": "Computer science",
+    "subfield": "Systems",
+    "tier": 2,
+    "format": "free_text",
+    "prompt": "What is the name of the theorem saying a distributed data store cannot guarantee consistency, availability and partition tolerance all at once?",
+    "answer": "CAP theorem",
+    "accepted": [
+      "CAP theorem",
+      "CAP",
+      "Brewer's theorem"
+    ],
+    "explanation": "Eric Brewer conjectured it in 2000 and Gilbert and Lynch proved it in 2002. Since network partitions happen, a system must choose between consistency and availability while one lasts.",
+    "source": "Gilbert and Lynch, ACM SIGACT News 33 (2002)",
+    "url": "https://en.wikipedia.org/wiki/CAP_theorem",
+    "tags": [
+      "distributed systems"
+    ]
+  },
+  {
+    "id": "cs-0028",
+    "field": "Computer science",
+    "subfield": "Algorithms and complexity",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "Which two properties make a problem suitable for dynamic programming?",
+    "choices": [
+      "Overlapping subproblems and optimal substructure",
+      "Sorted input and unique keys",
+      "A greedy choice and no cycles",
+      "Random access and constant memory"
+    ],
+    "answer": "Overlapping subproblems and optimal substructure",
+    "explanation": "Optimal solutions build from optimal solutions to subproblems, and the same subproblems recur, so storing their answers avoids recomputation. Naive recursive Fibonacci takes exponential time; with memoization it is linear.",
+    "source": "Cormen et al., Introduction to Algorithms, ch. 15",
+    "url": "https://en.wikipedia.org/wiki/Dynamic_programming",
+    "tags": [
+      "algorithm design"
+    ]
+  },
+  {
+    "id": "cs-0029",
+    "field": "Computer science",
+    "subfield": "Theory of computation",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "What does the PCP theorem say about NP?",
+    "choices": [
+      "Every NP statement has a proof that can be checked with high confidence by reading only a constant number of its bits",
+      "NP problems can be solved in polynomial time with randomness",
+      "Every NP problem has a polynomial-size circuit",
+      "P equals NP for problems with short proofs"
+    ],
+    "answer": "Every NP statement has a proof that can be checked with high confidence by reading only a constant number of its bits",
+    "explanation": "NP = PCP(log n, 1): a verifier using logarithmic randomness and a constant number of queries suffices. It implies that approximating many NP-hard problems, such as MAX-3SAT beyond a fixed ratio, is itself NP-hard.",
+    "source": "Arora and Barak, Computational Complexity: A Modern Approach, ch. 11",
+    "url": "https://en.wikipedia.org/wiki/PCP_theorem",
+    "tags": [
+      "complexity",
+      "approximation"
+    ]
+  },
+  {
+    "id": "cs-0030",
+    "field": "Computer science",
+    "subfield": "Systems",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "To tolerate f nodes that may behave arbitrarily (Byzantine faults), how many nodes n must a consensus protocol have at minimum?",
+    "choices": [
+      "3f + 1",
+      "2f + 1",
+      "f + 1",
+      "4f"
+    ],
+    "answer": "3f + 1",
+    "explanation": "Lamport, Shostak and Pease showed in 1982 that with n ≤ 3f no protocol can reach agreement. Tolerating f crash faults needs only 2f + 1. Practical BFT protocols such as PBFT use 3f + 1 replicas.",
+    "source": "Lamport, Shostak and Pease, 'The Byzantine Generals Problem', ACM TOPLAS 4 (1982)",
+    "url": "https://en.wikipedia.org/wiki/Byzantine_fault",
+    "tags": [
+      "consensus"
+    ]
+  }
+]

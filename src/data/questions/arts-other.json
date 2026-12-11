@@ -1,0 +1,628 @@
+[
+  {
+    "id": "arts-0001",
+    "field": "Arts and other fields",
+    "subfield": "Music theory",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "How many semitones make up a tritone?",
+    "choices": [
+      "6",
+      "5",
+      "7",
+      "4"
+    ],
+    "answer": "6",
+    "explanation": "A tritone spans three whole tones, six semitones: an augmented fourth or a diminished fifth. It splits the octave exactly in half and was long treated as a dissonance to avoid.",
+    "source": "Kostka and Payne, Tonal Harmony",
+    "url": "https://en.wikipedia.org/wiki/Tritone",
+    "tags": [
+      "intervals"
+    ]
+  },
+  {
+    "id": "arts-0002",
+    "field": "Arts and other fields",
+    "subfield": "Economics",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "In long-run equilibrium under perfect competition, firms earn what?",
+    "choices": [
+      "Zero economic profit",
+      "Zero accounting profit",
+      "Positive economic profit",
+      "Persistent losses"
+    ],
+    "answer": "Zero economic profit",
+    "explanation": "Free entry and exit push price down to the minimum of average total cost. Firms still cover their opportunity costs, so accounting profit can be positive while economic profit is zero.",
+    "source": "Mankiw, Principles of Economics, ch. 14",
+    "url": "https://en.wikipedia.org/wiki/Perfect_competition",
+    "tags": [
+      "markets"
+    ]
+  },
+  {
+    "id": "arts-0003",
+    "field": "Arts and other fields",
+    "subfield": "Linguistics",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "Grimm's law describes a systematic shift in which sounds from Proto-Indo-European to Proto-Germanic?",
+    "choices": [
+      "Stop consonants, as in *p > f",
+      "Long vowels",
+      "Nasal consonants",
+      "Word stress"
+    ],
+    "answer": "Stop consonants, as in *p > f",
+    "explanation": "Voiceless stops became fricatives (*p > f, compare Latin pater, English father), voiced stops became voiceless, and voiced aspirates lost their aspiration. Verner's law later explained its exceptions.",
+    "source": "Campbell, Historical Linguistics, ch. 2",
+    "url": "https://en.wikipedia.org/wiki/Grimm%27s_law",
+    "tags": [
+      "sound change"
+    ]
+  },
+  {
+    "id": "arts-0004",
+    "field": "Arts and other fields",
+    "subfield": "Art history",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "Which painter's 1656 work shows the artist at his easel, with the king and queen of Spain reflected in a mirror on the back wall?",
+    "choices": [
+      "Diego Velázquez",
+      "Francisco Goya",
+      "El Greco",
+      "Bartolomé Esteban Murillo"
+    ],
+    "answer": "Diego Velázquez",
+    "explanation": "Las Meninas, painted for Philip IV, centers on the Infanta Margarita and her maids of honor. The mirror shows Philip and Queen Mariana, apparently standing where the viewer stands.",
+    "source": "Museo del Prado, 'Las Meninas'",
+    "url": "https://en.wikipedia.org/wiki/Las_Meninas",
+    "tags": [
+      "baroque",
+      "spain"
+    ]
+  },
+  {
+    "id": "arts-0005",
+    "field": "Arts and other fields",
+    "subfield": "Economics",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "What is the core claim of the Lucas critique of macroeconometric models?",
+    "choices": [
+      "Estimated relationships shift when policy changes, because people's expectations and decision rules adjust",
+      "Money supply measures stop being reliable once targeted",
+      "Sticky prices make policy effects temporary",
+      "Revisions to official data make forecasts unreliable"
+    ],
+    "answer": "Estimated relationships shift when policy changes, because people's expectations and decision rules adjust",
+    "explanation": "Lucas (1976) argued that a model's parameters reflect behavior under the old policy, so using them to predict a new policy is invalid. The fix is to model deep parameters such as preferences and technology. The second option is Goodhart's law.",
+    "source": "Lucas, 'Econometric Policy Evaluation: A Critique' (1976)",
+    "url": "https://en.wikipedia.org/wiki/Lucas_critique",
+    "tags": [
+      "macroeconomics",
+      "expectations"
+    ]
+  },
+  {
+    "id": "arts-0006",
+    "field": "Arts and other fields",
+    "subfield": "Music theory",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What are the three main sections of sonata form?",
+    "choices": [
+      "Exposition, development, recapitulation",
+      "Introduction, theme, variations",
+      "Prelude, fugue, coda",
+      "Verse, chorus, bridge"
+    ],
+    "answer": "Exposition, development, recapitulation",
+    "explanation": "The exposition presents two key areas, usually tonic then dominant; the development explores and modulates; the recapitulation restates both themes in the tonic. An introduction and coda are optional additions.",
+    "source": "Rosen, Sonata Forms",
+    "url": "https://en.wikipedia.org/wiki/Sonata_form",
+    "tags": [
+      "form",
+      "classical music"
+    ]
+  },
+  {
+    "id": "arts-0007",
+    "field": "Arts and other fields",
+    "subfield": "Art history",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Which technique, developed in Renaissance Florence, uses a vanishing point to create depth on a flat surface?",
+    "choices": [
+      "Linear perspective",
+      "Sfumato",
+      "Chiaroscuro",
+      "Impasto"
+    ],
+    "answer": "Linear perspective",
+    "explanation": "Brunelleschi demonstrated linear perspective around 1415 and Alberti codified it in On Painting (1435). Sfumato is soft blending of tones, chiaroscuro strong light-dark contrast, and impasto thickly applied paint.",
+    "source": "Alberti, On Painting (1435)",
+    "url": "https://en.wikipedia.org/wiki/Perspective_(graphical)",
+    "tags": [
+      "renaissance"
+    ]
+  },
+  {
+    "id": "arts-0008",
+    "field": "Arts and other fields",
+    "subfield": "Economics",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What does the law of diminishing marginal utility say?",
+    "choices": [
+      "Each additional unit of a good adds less satisfaction than the one before",
+      "Total satisfaction falls as you consume more",
+      "Prices fall as supply rises",
+      "Each extra worker adds less output"
+    ],
+    "answer": "Each additional unit of a good adds less satisfaction than the one before",
+    "explanation": "The third slice of pizza adds less enjoyment than the first, though total enjoyment can still rise. The claim about extra workers is the related law of diminishing returns in production.",
+    "source": "Mankiw, Principles of Economics, ch. 21",
+    "url": "https://en.wikipedia.org/wiki/Marginal_utility",
+    "tags": [
+      "consumer theory"
+    ]
+  },
+  {
+    "id": "arts-0009",
+    "field": "Arts and other fields",
+    "subfield": "Art history",
+    "tier": 1,
+    "format": "ordering",
+    "prompt": "Put these art movements in chronological order, earliest first.",
+    "answer": "Renaissance → Baroque → Romanticism → Impressionism → Cubism",
+    "items": [
+      "Renaissance",
+      "Baroque",
+      "Romanticism",
+      "Impressionism",
+      "Cubism"
+    ],
+    "explanation": "The Renaissance flourished in the 15th and 16th centuries, the Baroque in the 17th, Romanticism from the late 18th to the mid-19th, Impressionism from the 1870s and Cubism from about 1907.",
+    "source": "Gombrich, The Story of Art",
+    "url": "https://en.wikipedia.org/wiki/Western_painting",
+    "tags": [
+      "chronology"
+    ]
+  },
+  {
+    "id": "arts-0010",
+    "field": "Arts and other fields",
+    "subfield": "Linguistics",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "In linguistics, what is a minimal pair?",
+    "choices": [
+      "Two words that differ in only one sound, such as 'pat' and 'bat'",
+      "Two words with the same meaning",
+      "A word and its shortest possible root",
+      "Two languages that share most of their vocabulary"
+    ],
+    "answer": "Two words that differ in only one sound, such as 'pat' and 'bat'",
+    "explanation": "Minimal pairs show that two sounds are separate phonemes in a language. English 'light' and 'right' show that /l/ and /r/ contrast, while in Japanese they do not.",
+    "source": "Ladefoged and Johnson, A Course in Phonetics",
+    "url": "https://en.wikipedia.org/wiki/Minimal_pair",
+    "tags": [
+      "phonology"
+    ]
+  },
+  {
+    "id": "arts-0011",
+    "field": "Arts and other fields",
+    "subfield": "Economics",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What does the Coase theorem claim?",
+    "choices": [
+      "With clear property rights and low transaction costs, bargaining reaches an efficient outcome whatever the initial allocation",
+      "Monopolies always produce less than the efficient quantity",
+      "Bad money drives out good",
+      "Externalities always require a government tax"
+    ],
+    "answer": "With clear property rights and low transaction costs, bargaining reaches an efficient outcome whatever the initial allocation",
+    "explanation": "If a factory's smoke harms a laundry, whoever holds the right, the two can bargain to the efficient amount of smoke; the right affects only who pays. Coase's real point was that transaction costs are rarely low. 'Bad money drives out good' is Gresham's law.",
+    "source": "Coase, 'The Problem of Social Cost', Journal of Law and Economics 3 (1960)",
+    "url": "https://en.wikipedia.org/wiki/Coase_theorem",
+    "tags": [
+      "externalities"
+    ]
+  },
+  {
+    "id": "arts-0012",
+    "field": "Arts and other fields",
+    "subfield": "Music theory",
+    "tier": 2,
+    "format": "free_text",
+    "prompt": "What is the Baroque practice of writing a bass line with numbers above it that tell a keyboard player which chords to improvise?",
+    "answer": "Figured bass",
+    "accepted": [
+      "figured bass",
+      "basso continuo",
+      "continuo",
+      "thoroughbass",
+      "thorough bass"
+    ],
+    "explanation": "Figured bass, or thoroughbass, was the shorthand for the basso continuo that underpinned almost all Baroque music. A '6' above a note, for example, calls for a first-inversion chord.",
+    "source": "Williams, Figured Bass Accompaniment",
+    "url": "https://en.wikipedia.org/wiki/Figured_bass",
+    "tags": [
+      "baroque"
+    ]
+  },
+  {
+    "id": "arts-0013",
+    "field": "Arts and other fields",
+    "subfield": "Music theory",
+    "tier": 2,
+    "format": "numeric",
+    "prompt": "How many keys does a standard modern piano have?",
+    "answer": "88",
+    "unit": "keys",
+    "explanation": "The standard keyboard has 52 white and 36 black keys, spanning just over seven octaves, from A0 to C8. It became standard in the late 19th century.",
+    "source": "Encyclopaedia Britannica, 'Piano'",
+    "url": "https://en.wikipedia.org/wiki/Piano",
+    "tags": [
+      "instruments"
+    ]
+  },
+  {
+    "id": "arts-0014",
+    "field": "Arts and other fields",
+    "subfield": "Linguistics",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "In Chomsky's binding theory, what does Principle A require?",
+    "choices": [
+      "Anaphors such as 'himself' must be bound within their local domain",
+      "Pronouns such as 'him' must be free within their local domain",
+      "Names such as 'John' must be free everywhere",
+      "Every clause must have a subject"
+    ],
+    "answer": "Anaphors such as 'himself' must be bound within their local domain",
+    "explanation": "So 'John likes himself' is fine but '*John thinks Mary likes himself' is not. Principle B covers pronouns and Principle C covers names; the subject requirement is the Extended Projection Principle.",
+    "source": "Chomsky, Lectures on Government and Binding (1981)",
+    "url": "https://en.wikipedia.org/wiki/Binding_(linguistics)",
+    "tags": [
+      "syntax"
+    ]
+  },
+  {
+    "id": "arts-0015",
+    "field": "Arts and other fields",
+    "subfield": "Art history",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "Which 15th-century painting includes a convex mirror and the inscription 'Johannes de eyck fuit hic 1434'?",
+    "choices": [
+      "The Arnolfini Portrait",
+      "The Ghent Altarpiece",
+      "The Garden of Earthly Delights",
+      "The Madonna of Chancellor Rolin"
+    ],
+    "answer": "The Arnolfini Portrait",
+    "explanation": "Jan van Eyck's double portrait, in the National Gallery, London, signs itself 'Jan van Eyck was here'. The mirror reflects two figures in the doorway, perhaps the painter himself. The Garden of Earthly Delights is by Hieronymus Bosch.",
+    "source": "National Gallery, London, 'The Arnolfini Portrait'",
+    "url": "https://en.wikipedia.org/wiki/Arnolfini_Portrait",
+    "tags": [
+      "early netherlandish"
+    ]
+  },
+  {
+    "id": "arts-0016",
+    "field": "Arts and other fields",
+    "subfield": "Music theory",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Who composed the Brandenburg Concertos?",
+    "choices": [
+      "Johann Sebastian Bach",
+      "George Frideric Handel",
+      "Antonio Vivaldi",
+      "Georg Philipp Telemann"
+    ],
+    "answer": "Johann Sebastian Bach",
+    "explanation": "Bach presented the six concertos to the Margrave of Brandenburg in 1721. Each uses a different combination of solo instruments, from the high trumpet of No. 2 to the violas and viols of No. 6.",
+    "source": "Wolff, Johann Sebastian Bach: The Learned Musician",
+    "url": "https://en.wikipedia.org/wiki/Brandenburg_Concertos",
+    "tags": [
+      "baroque"
+    ]
+  },
+  {
+    "id": "arts-0017",
+    "field": "Arts and other fields",
+    "subfield": "Economics",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What does gross domestic product (GDP) measure?",
+    "choices": [
+      "The market value of all final goods and services produced within a country in a period",
+      "The total wealth held by a country's residents",
+      "A country's exports minus its imports",
+      "The income earned by a country's citizens anywhere in the world"
+    ],
+    "answer": "The market value of all final goods and services produced within a country in a period",
+    "explanation": "GDP counts final output to avoid double-counting intermediate goods, and counts production inside the borders regardless of who owns it. Income of citizens wherever earned is GNI (formerly GNP); wealth is a stock, not a flow.",
+    "source": "Mankiw, Principles of Economics, ch. 23",
+    "url": "https://en.wikipedia.org/wiki/Gross_domestic_product",
+    "tags": [
+      "macroeconomics"
+    ]
+  },
+  {
+    "id": "arts-0018",
+    "field": "Arts and other fields",
+    "subfield": "Linguistics",
+    "tier": 2,
+    "format": "free_text",
+    "prompt": "What name is given to the hypothesis that the language a person speaks shapes how they think?",
+    "answer": "Sapir–Whorf hypothesis",
+    "accepted": [
+      "Sapir-Whorf hypothesis",
+      "Sapir-Whorf",
+      "Whorfian hypothesis",
+      "Whorf hypothesis",
+      "linguistic relativity"
+    ],
+    "explanation": "Named after Edward Sapir and Benjamin Lee Whorf, it is also called linguistic relativity. The strong version (language determines thought) is widely rejected; weaker effects, as in colour and spatial terms, have experimental support.",
+    "source": "Deutscher, Through the Language Glass (2010)",
+    "url": "https://en.wikipedia.org/wiki/Linguistic_relativity",
+    "tags": [
+      "language and thought"
+    ]
+  },
+  {
+    "id": "arts-0019",
+    "field": "Arts and other fields",
+    "subfield": "Art history",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "Which group did Wassily Kandinsky and Franz Marc found in Munich in 1911?",
+    "choices": [
+      "Der Blaue Reiter",
+      "Die Brücke",
+      "The Bauhaus",
+      "De Stijl"
+    ],
+    "answer": "Der Blaue Reiter",
+    "explanation": "The Blue Rider sought spiritual expression through colour and abstraction, and published an influential almanac in 1912. Die Brücke was founded in Dresden in 1905; the Bauhaus and De Stijl came after the First World War.",
+    "source": "Gombrich, The Story of Art, ch. 27",
+    "url": "https://en.wikipedia.org/wiki/Der_Blaue_Reiter",
+    "tags": [
+      "expressionism"
+    ]
+  },
+  {
+    "id": "arts-0020",
+    "field": "Arts and other fields",
+    "subfield": "Economics",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "What does the Ricardian equivalence proposition claim?",
+    "choices": [
+      "A debt-financed tax cut leaves consumption unchanged, because people save to pay the future taxes",
+      "Trade benefits both countries even when one is better at producing everything",
+      "Rising rents absorb all gains from agricultural growth",
+      "Money is neutral in the long run"
+    ],
+    "answer": "A debt-financed tax cut leaves consumption unchanged, because people save to pay the future taxes",
+    "explanation": "Robert Barro formalized it in 1974, naming it after Ricardo, who raised the idea but doubted it held in practice. It requires strong assumptions such as forward-looking households and no borrowing limits. The second option is Ricardo's comparative advantage.",
+    "source": "Barro, 'Are Government Bonds Net Wealth?', Journal of Political Economy 82 (1974)",
+    "url": "https://en.wikipedia.org/wiki/Ricardian_equivalence",
+    "tags": [
+      "fiscal policy"
+    ]
+  },
+  {
+    "id": "arts-0021",
+    "field": "Arts and other fields",
+    "subfield": "Music theory",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Who composed the opera The Magic Flute (1791)?",
+    "choices": [
+      "Wolfgang Amadeus Mozart",
+      "Ludwig van Beethoven",
+      "Joseph Haydn",
+      "Giuseppe Verdi"
+    ],
+    "answer": "Wolfgang Amadeus Mozart",
+    "explanation": "Mozart wrote it, with a German libretto by Emanuel Schikaneder, in the last year of his life. It is a Singspiel, mixing spoken dialogue with music, and is full of Masonic symbolism.",
+    "source": "Abert, W. A. Mozart",
+    "url": "https://en.wikipedia.org/wiki/The_Magic_Flute",
+    "tags": [
+      "opera"
+    ]
+  },
+  {
+    "id": "arts-0022",
+    "field": "Arts and other fields",
+    "subfield": "Economics",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What is opportunity cost?",
+    "choices": [
+      "The value of the best alternative given up when making a choice",
+      "The price paid in money",
+      "The cost of starting a business",
+      "Costs that cannot be recovered"
+    ],
+    "answer": "The value of the best alternative given up when making a choice",
+    "explanation": "The cost of going to college includes the wages you could have earned instead. Costs that cannot be recovered are sunk costs, which should not affect forward-looking decisions.",
+    "source": "Mankiw, Principles of Economics, ch. 1",
+    "url": "https://en.wikipedia.org/wiki/Opportunity_cost",
+    "tags": [
+      "choice"
+    ]
+  },
+  {
+    "id": "arts-0023",
+    "field": "Arts and other fields",
+    "subfield": "Art history",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Who painted the ceiling of the Sistine Chapel?",
+    "choices": [
+      "Michelangelo",
+      "Raphael",
+      "Leonardo da Vinci",
+      "Botticelli"
+    ],
+    "answer": "Michelangelo",
+    "explanation": "He painted it for Pope Julius II from 1508 to 1512, including The Creation of Adam, and returned in 1536–41 for The Last Judgment on the altar wall. Botticelli painted some of the earlier wall frescoes.",
+    "source": "Vatican Museums, 'Sistine Chapel'",
+    "url": "https://en.wikipedia.org/wiki/Sistine_Chapel_ceiling",
+    "tags": [
+      "renaissance"
+    ]
+  },
+  {
+    "id": "arts-0024",
+    "field": "Arts and other fields",
+    "subfield": "Music theory",
+    "tier": 1,
+    "format": "free_text",
+    "prompt": "What is the name of the interval between two notes whose frequencies are in a 2:1 ratio?",
+    "answer": "Octave",
+    "accepted": [
+      "octave"
+    ],
+    "explanation": "Notes an octave apart sound so alike that they share a letter name, such as A4 at 440 Hz and A5 at 880 Hz. In equal temperament the octave is divided into 12 semitones.",
+    "source": "Kostka and Payne, Tonal Harmony",
+    "url": "https://en.wikipedia.org/wiki/Octave",
+    "tags": [
+      "intervals",
+      "acoustics"
+    ]
+  },
+  {
+    "id": "arts-0025",
+    "field": "Arts and other fields",
+    "subfield": "Linguistics",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What is a morpheme?",
+    "choices": [
+      "The smallest unit of language that carries meaning",
+      "The smallest unit of sound",
+      "A word borrowed from another language",
+      "A rule for sentence structure"
+    ],
+    "answer": "The smallest unit of language that carries meaning",
+    "explanation": "'Unhappiness' has three: un-, happy and -ness. The smallest unit of sound that distinguishes words is a phoneme.",
+    "source": "Aronoff and Fudeman, What Is Morphology?",
+    "url": "https://en.wikipedia.org/wiki/Morpheme",
+    "tags": [
+      "morphology"
+    ]
+  },
+  {
+    "id": "arts-0026",
+    "field": "Arts and other fields",
+    "subfield": "Art history",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "Which architect designed Fallingwater, the house built over a waterfall in Pennsylvania?",
+    "choices": [
+      "Frank Lloyd Wright",
+      "Le Corbusier",
+      "Ludwig Mies van der Rohe",
+      "Frank Gehry"
+    ],
+    "answer": "Frank Lloyd Wright",
+    "explanation": "Built in 1936–39 for the Kaufmann family at Bear Run, its cantilevered terraces are a model of Wright's 'organic architecture'. It is a UNESCO World Heritage Site.",
+    "source": "Western Pennsylvania Conservancy, 'Fallingwater'",
+    "url": "https://en.wikipedia.org/wiki/Fallingwater",
+    "tags": [
+      "architecture"
+    ]
+  },
+  {
+    "id": "arts-0027",
+    "field": "Arts and other fields",
+    "subfield": "Music theory",
+    "tier": 2,
+    "format": "numeric",
+    "prompt": "How many symphonies did Beethoven complete?",
+    "answer": "9",
+    "unit": "symphonies",
+    "explanation": "The Ninth (1824) was the first major symphony to use voices, setting Schiller's 'Ode to Joy'. Sketches for a tenth exist but he did not finish it.",
+    "source": "Cooper, Beethoven",
+    "url": "https://en.wikipedia.org/wiki/List_of_compositions_by_Ludwig_van_Beethoven",
+    "tags": [
+      "classical music"
+    ]
+  },
+  {
+    "id": "arts-0028",
+    "field": "Arts and other fields",
+    "subfield": "Economics",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What is moral hazard?",
+    "choices": [
+      "Taking more risk because someone else bears part of the cost",
+      "Ethical rules for economists",
+      "Being charged more because of your past",
+      "A market where sellers know more than buyers about quality"
+    ],
+    "answer": "Taking more risk because someone else bears part of the cost",
+    "explanation": "Insured drivers may drive less carefully, and banks expecting bailouts may lend riskily. Sellers knowing more about quality is adverse selection, as in Akerlof's 'market for lemons'.",
+    "source": "Mankiw, Principles of Economics, ch. 22",
+    "url": "https://en.wikipedia.org/wiki/Moral_hazard",
+    "tags": [
+      "information economics"
+    ]
+  },
+  {
+    "id": "arts-0029",
+    "field": "Arts and other fields",
+    "subfield": "Music theory",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "What is the 'Tristan chord'?",
+    "choices": [
+      "The unresolved chord F–B–D♯–G♯ that opens Wagner's Tristan und Isolde",
+      "The final major chord of Wagner's Ring cycle",
+      "A chord built from stacked perfect fourths in Scriabin",
+      "The opening chord of Stravinsky's The Rite of Spring"
+    ],
+    "answer": "The unresolved chord F–B–D♯–G♯ that opens Wagner's Tristan und Isolde",
+    "explanation": "Sounding like a half-diminished seventh, it moves to a dominant seventh without resolving, and the delayed resolution runs through the opera. Analysts still argue over how to label it.",
+    "source": "Magee, The Tristan Chord: Wagner and Philosophy",
+    "url": "https://en.wikipedia.org/wiki/Tristan_chord",
+    "tags": [
+      "harmony",
+      "wagner"
+    ]
+  },
+  {
+    "id": "arts-0030",
+    "field": "Arts and other fields",
+    "subfield": "Linguistics",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "In an ergative–absolutive language such as Basque, which argument is marked like the object of a transitive verb?",
+    "choices": [
+      "The subject of an intransitive verb",
+      "The subject of a transitive verb",
+      "The indirect object",
+      "The possessor"
+    ],
+    "answer": "The subject of an intransitive verb",
+    "explanation": "Ergative languages group the intransitive subject with the transitive object (absolutive case) and mark the transitive subject apart (ergative case). Nominative–accusative languages like English group the two subjects together.",
+    "source": "Dixon, Ergativity (1994)",
+    "url": "https://en.wikipedia.org/wiki/Ergative%E2%80%93absolutive_language",
+    "tags": [
+      "morphosyntax",
+      "typology"
+    ]
+  }
+]

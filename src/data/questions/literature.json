@@ -1,0 +1,635 @@
+[
+  {
+    "id": "lit-0001",
+    "field": "Literature",
+    "subfield": "Classical",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "In the Iliad, what finally brings Achilles back into the fighting?",
+    "choices": [
+      "The death of Patroclus",
+      "The return of Briseis",
+      "Agamemnon's embassy of gifts",
+      "Hector's attack on the Greek wall"
+    ],
+    "answer": "The death of Patroclus",
+    "explanation": "Achilles refuses Agamemnon's embassy in Book 9. Only when Hector kills Patroclus, who fought in Achilles' armor, does Achilles return, seeking revenge.",
+    "source": "Homer, Iliad, Books 16–19",
+    "url": "https://en.wikipedia.org/wiki/Patroclus",
+    "tags": [
+      "homer",
+      "epic"
+    ]
+  },
+  {
+    "id": "lit-0002",
+    "field": "Literature",
+    "subfield": "Poetry",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "A Petrarchan (Italian) sonnet is divided into which two parts?",
+    "choices": [
+      "An octave and a sestet",
+      "Three quatrains and a couplet",
+      "Five tercets and a quatrain",
+      "Seven rhymed couplets"
+    ],
+    "answer": "An octave and a sestet",
+    "explanation": "The octave (abbaabba) sets up a problem and the sestet answers it, with the turn (volta) between them. Three quatrains and a couplet is the Shakespearean form; five tercets and a quatrain is a villanelle.",
+    "source": "Princeton Encyclopedia of Poetry and Poetics, 'Sonnet'",
+    "url": "https://en.wikipedia.org/wiki/Petrarchan_sonnet",
+    "tags": [
+      "sonnet",
+      "form"
+    ]
+  },
+  {
+    "id": "lit-0003",
+    "field": "Literature",
+    "subfield": "Classical",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "In Dante's Inferno, which sinners are punished in Cocytus, the frozen lowest circle?",
+    "choices": [
+      "Traitors",
+      "Heretics",
+      "The violent",
+      "Fraudulent counselors"
+    ],
+    "answer": "Traitors",
+    "explanation": "The ninth circle holds traitors to kin, country, guests and lords, frozen in ice; Satan at the center chews Judas, Brutus and Cassius. Heretics are in the sixth circle, the violent in the seventh, fraudulent counselors in the eighth.",
+    "source": "Dante, Inferno, Cantos 32–34",
+    "url": "https://en.wikipedia.org/wiki/Inferno_(Dante)",
+    "tags": [
+      "dante"
+    ]
+  },
+  {
+    "id": "lit-0004",
+    "field": "Literature",
+    "subfield": "Literary movements",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "Flaubert's Madame Bovary is a landmark in the use of which technique, which renders a character's thoughts in the narrator's third-person voice?",
+    "choices": [
+      "Free indirect discourse",
+      "Stream of consciousness",
+      "Epistolary narration",
+      "Unreliable first-person narration"
+    ],
+    "answer": "Free indirect discourse",
+    "explanation": "Flaubert slips Emma's idiom and judgments into third-person narration without quotation marks or 'she thought', blurring narrator and character. Stream of consciousness, associated with Joyce and Woolf, goes further into unedited thought.",
+    "source": "Wood, How Fiction Works",
+    "url": "https://en.wikipedia.org/wiki/Free_indirect_speech",
+    "tags": [
+      "narration",
+      "flaubert"
+    ]
+  },
+  {
+    "id": "lit-0005",
+    "field": "Literature",
+    "subfield": "World literature",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "Dostoevsky's Notes from Underground (1864) is in large part a polemic against which novel?",
+    "choices": [
+      "Chernyshevsky's What Is to Be Done?",
+      "Turgenev's Fathers and Sons",
+      "Goncharov's Oblomov",
+      "Gogol's Dead Souls"
+    ],
+    "answer": "Chernyshevsky's What Is to Be Done?",
+    "explanation": "Chernyshevsky's 1863 novel championed rational egoism and the utopian 'Crystal Palace'. The Underground Man mocks both, insisting people will act against their own interest just to assert free will.",
+    "source": "Frank, Dostoevsky: The Stir of Liberation",
+    "url": "https://en.wikipedia.org/wiki/Notes_from_Underground",
+    "tags": [
+      "russian literature"
+    ]
+  },
+  {
+    "id": "lit-0006",
+    "field": "Literature",
+    "subfield": "Classical",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Which Athenian tragedian wrote Oedipus Rex?",
+    "choices": [
+      "Sophocles",
+      "Aeschylus",
+      "Euripides",
+      "Aristophanes"
+    ],
+    "answer": "Sophocles",
+    "explanation": "Sophocles' Oedipus Rex (c. 429 BCE) was held up by Aristotle in the Poetics as the model tragedy. Aeschylus wrote the Oresteia, Euripides Medea and The Bacchae, and Aristophanes was a comic playwright.",
+    "source": "Aristotle, Poetics; Knox, Oedipus at Thebes",
+    "url": "https://en.wikipedia.org/wiki/Oedipus_Rex",
+    "tags": [
+      "tragedy",
+      "greek drama"
+    ]
+  },
+  {
+    "id": "lit-0007",
+    "field": "Literature",
+    "subfield": "Literary movements",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Which novel is usually called the first Gothic novel?",
+    "choices": [
+      "The Castle of Otranto",
+      "Frankenstein",
+      "Dracula",
+      "The Monk"
+    ],
+    "answer": "The Castle of Otranto",
+    "explanation": "Horace Walpole's 1764 novel, with its haunted castle, supernatural events and persecuted heroine, set the genre's conventions. The Monk (1796), Frankenstein (1818) and Dracula (1897) came later.",
+    "source": "Punter, The Literature of Terror",
+    "url": "https://en.wikipedia.org/wiki/The_Castle_of_Otranto",
+    "tags": [
+      "gothic"
+    ]
+  },
+  {
+    "id": "lit-0008",
+    "field": "Literature",
+    "subfield": "Authors and works",
+    "tier": 1,
+    "format": "ordering",
+    "prompt": "Put these novels in order of first publication, earliest first.",
+    "answer": "Don Quixote → Robinson Crusoe → Pride and Prejudice → Moby-Dick → Ulysses",
+    "items": [
+      "Don Quixote",
+      "Robinson Crusoe",
+      "Pride and Prejudice",
+      "Moby-Dick",
+      "Ulysses"
+    ],
+    "explanation": "Cervantes published Don Quixote's first part in 1605, Defoe's Robinson Crusoe appeared in 1719, Austen's Pride and Prejudice in 1813, Melville's Moby-Dick in 1851 and Joyce's Ulysses in 1922.",
+    "source": "Encyclopaedia Britannica",
+    "url": "https://en.wikipedia.org/wiki/Novel",
+    "tags": [
+      "chronology"
+    ]
+  },
+  {
+    "id": "lit-0009",
+    "field": "Literature",
+    "subfield": "Poetry",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What is iambic pentameter?",
+    "choices": [
+      "A line of five feet, each an unstressed syllable followed by a stressed one",
+      "A line of five stressed syllables only",
+      "A five-line stanza with alternating rhyme",
+      "A line of six feet, each a stressed syllable followed by an unstressed one"
+    ],
+    "answer": "A line of five feet, each an unstressed syllable followed by a stressed one",
+    "explanation": "Each iamb goes da-DUM, five times a line: 'Shall I compare thee to a summer's day?' It is the standard line of English verse drama and the sonnet. Six feet per line is a hexameter.",
+    "source": "Fussell, Poetic Meter and Poetic Form",
+    "url": "https://en.wikipedia.org/wiki/Iambic_pentameter",
+    "tags": [
+      "meter"
+    ]
+  },
+  {
+    "id": "lit-0010",
+    "field": "Literature",
+    "subfield": "World literature",
+    "tier": 2,
+    "format": "free_text",
+    "prompt": "Which Heian-period court lady wrote The Tale of Genji in the early 11th century?",
+    "answer": "Murasaki Shikibu",
+    "accepted": [
+      "Murasaki Shikibu",
+      "Murasaki",
+      "Lady Murasaki"
+    ],
+    "explanation": "Murasaki Shikibu, a lady-in-waiting to Empress Shōshi, wrote the 54-chapter story of the 'shining prince' Genji. It is often called the world's first novel.",
+    "source": "Bowring, Murasaki Shikibu: The Tale of Genji",
+    "url": "https://en.wikipedia.org/wiki/Murasaki_Shikibu",
+    "tags": [
+      "japan"
+    ]
+  },
+  {
+    "id": "lit-0011",
+    "field": "Literature",
+    "subfield": "Classical",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "In Virgil's Aeneid, which queen of Carthage kills herself after Aeneas leaves her?",
+    "choices": [
+      "Dido",
+      "Medea",
+      "Circe",
+      "Lavinia"
+    ],
+    "answer": "Dido",
+    "explanation": "In Book 4 Aeneas obeys the gods' command to sail for Italy, and Dido curses him and dies on a pyre, a mythic origin for the enmity between Rome and Carthage. Lavinia is the Latin princess Aeneas later marries.",
+    "source": "Virgil, Aeneid, Book 4",
+    "url": "https://en.wikipedia.org/wiki/Dido",
+    "tags": [
+      "virgil",
+      "epic"
+    ]
+  },
+  {
+    "id": "lit-0012",
+    "field": "Literature",
+    "subfield": "World literature",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "Borges' story 'The Library of Babel' imagines a universe made of what?",
+    "choices": [
+      "A vast library holding every possible book of a fixed format",
+      "A single book whose pages never end",
+      "A labyrinth of mirrors",
+      "A city in which every language is spoken"
+    ],
+    "answer": "A vast library holding every possible book of a fixed format",
+    "explanation": "Its hexagonal galleries hold every possible 410-page book in a 25-symbol alphabet, so the library contains every truth and every falsehood, almost all of it gibberish. The endless book is a different Borges story, 'The Book of Sand'.",
+    "source": "Borges, Ficciones (1944)",
+    "url": "https://en.wikipedia.org/wiki/The_Library_of_Babel",
+    "tags": [
+      "borges"
+    ]
+  },
+  {
+    "id": "lit-0013",
+    "field": "Literature",
+    "subfield": "Poetry",
+    "tier": 2,
+    "format": "numeric",
+    "prompt": "How many lines are in a villanelle?",
+    "answer": "19",
+    "unit": "lines",
+    "explanation": "A villanelle has five tercets and a closing quatrain, with two refrains that alternate and come together at the end. Dylan Thomas's 'Do not go gentle into that good night' is a famous example.",
+    "source": "Princeton Encyclopedia of Poetry and Poetics, 'Villanelle'",
+    "url": "https://en.wikipedia.org/wiki/Villanelle",
+    "tags": [
+      "form"
+    ]
+  },
+  {
+    "id": "lit-0014",
+    "field": "Literature",
+    "subfield": "Literary movements",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "Which theorist introduced the ideas of 'dialogism' and the 'carnivalesque'?",
+    "choices": [
+      "Mikhail Bakhtin",
+      "Roland Barthes",
+      "Jacques Derrida",
+      "Viktor Shklovsky"
+    ],
+    "answer": "Mikhail Bakhtin",
+    "explanation": "Bakhtin developed polyphony and dialogism in his book on Dostoevsky, and the carnivalesque in Rabelais and His World. Shklovsky coined 'defamiliarization'; Barthes and Derrida belong to French structuralism and deconstruction.",
+    "source": "Bakhtin, Problems of Dostoevsky's Poetics; Rabelais and His World",
+    "url": "https://en.wikipedia.org/wiki/Mikhail_Bakhtin",
+    "tags": [
+      "literary theory"
+    ]
+  },
+  {
+    "id": "lit-0015",
+    "field": "Literature",
+    "subfield": "Classical",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "In which language is the standard version of the Epic of Gilgamesh written?",
+    "choices": [
+      "Akkadian",
+      "Sumerian",
+      "Hittite",
+      "Aramaic"
+    ],
+    "answer": "Akkadian",
+    "explanation": "The standard version, credited to the scribe Sîn-lēqi-unninni, is in the Standard Babylonian dialect of Akkadian, best known from tablets in Ashurbanipal's library at Nineveh. Earlier stand-alone Gilgamesh poems were written in Sumerian.",
+    "source": "George, The Babylonian Gilgamesh Epic (2003)",
+    "url": "https://en.wikipedia.org/wiki/Epic_of_Gilgamesh",
+    "tags": [
+      "mesopotamia",
+      "epic"
+    ]
+  },
+  {
+    "id": "lit-0016",
+    "field": "Literature",
+    "subfield": "World literature",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Who wrote One Hundred Years of Solitude?",
+    "choices": [
+      "Gabriel García Márquez",
+      "Jorge Luis Borges",
+      "Mario Vargas Llosa",
+      "Julio Cortázar"
+    ],
+    "answer": "Gabriel García Márquez",
+    "explanation": "The 1967 novel follows seven generations of the Buendía family in the town of Macondo, and became a landmark of magical realism and the Latin American 'Boom'. García Márquez won the Nobel Prize in Literature in 1982.",
+    "source": "Martin, Gabriel García Márquez: A Life",
+    "url": "https://en.wikipedia.org/wiki/One_Hundred_Years_of_Solitude",
+    "tags": [
+      "magical realism"
+    ]
+  },
+  {
+    "id": "lit-0017",
+    "field": "Literature",
+    "subfield": "Authors and works",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "In Orwell's Nineteen Eighty-Four, what is the official language designed to make dissenting thought impossible?",
+    "choices": [
+      "Newspeak",
+      "Doublethink",
+      "Oldspeak",
+      "Ingsoc"
+    ],
+    "answer": "Newspeak",
+    "explanation": "Newspeak shrinks vocabulary year by year so that heresy cannot be expressed. Doublethink is holding two contradictory beliefs at once, and Ingsoc is the Party's ideology.",
+    "source": "Orwell, Nineteen Eighty-Four (1949), appendix",
+    "url": "https://en.wikipedia.org/wiki/Newspeak",
+    "tags": [
+      "dystopia"
+    ]
+  },
+  {
+    "id": "lit-0018",
+    "field": "Literature",
+    "subfield": "Poetry",
+    "tier": 2,
+    "format": "numeric",
+    "prompt": "How many cantos make up Dante's Divine Comedy?",
+    "answer": "100",
+    "unit": "cantos",
+    "explanation": "Inferno has 34 cantos (an introductory canto plus 33) and Purgatorio and Paradiso 33 each. The number structure of threes and its total of 100 reflect Dante's numerical symbolism.",
+    "source": "Dante, Divine Comedy; Hollander, Dante: A Life in Works",
+    "url": "https://en.wikipedia.org/wiki/Divine_Comedy",
+    "tags": [
+      "dante",
+      "epic"
+    ]
+  },
+  {
+    "id": "lit-0019",
+    "field": "Literature",
+    "subfield": "Authors and works",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "Which novel opens 'Happy families are all alike; every unhappy family is unhappy in its own way'?",
+    "choices": [
+      "Anna Karenina",
+      "War and Peace",
+      "The Brothers Karamazov",
+      "Madame Bovary"
+    ],
+    "answer": "Anna Karenina",
+    "explanation": "Tolstoy's 1878 novel sets Anna's doomed affair against Levin's search for meaning. The opening gave its name to the 'Anna Karenina principle': success needs many factors to go right, while failure can come from any one.",
+    "source": "Tolstoy, Anna Karenina (1878)",
+    "url": "https://en.wikipedia.org/wiki/Anna_Karenina",
+    "tags": [
+      "russian literature"
+    ]
+  },
+  {
+    "id": "lit-0020",
+    "field": "Literature",
+    "subfield": "Poetry",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "T. S. Eliot dedicated The Waste Land to Ezra Pound as 'il miglior fabbro', a phrase Dante used of which poet?",
+    "choices": [
+      "Arnaut Daniel",
+      "Guido Cavalcanti",
+      "Virgil",
+      "Bertran de Born"
+    ],
+    "answer": "Arnaut Daniel",
+    "explanation": "In Purgatorio 26, Guido Guinizelli calls the Provençal troubadour Arnaut Daniel 'the better craftsman' of the mother tongue. Pound had heavily edited Eliot's draft of the poem.",
+    "source": "Dante, Purgatorio 26.117; Eliot, The Waste Land (1922)",
+    "url": "https://en.wikipedia.org/wiki/Arnaut_Daniel",
+    "tags": [
+      "modernism",
+      "troubadours"
+    ]
+  },
+  {
+    "id": "lit-0021",
+    "field": "Literature",
+    "subfield": "World literature",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Who wrote Things Fall Apart (1958)?",
+    "choices": [
+      "Chinua Achebe",
+      "Wole Soyinka",
+      "Ngũgĩ wa Thiong'o",
+      "Ben Okri"
+    ],
+    "answer": "Chinua Achebe",
+    "explanation": "Achebe's novel follows Okonkwo in an Igbo village before and during British colonization. Its title comes from Yeats's 'The Second Coming'.",
+    "source": "Achebe, Things Fall Apart (1958)",
+    "url": "https://en.wikipedia.org/wiki/Things_Fall_Apart",
+    "tags": [
+      "african literature"
+    ]
+  },
+  {
+    "id": "lit-0022",
+    "field": "Literature",
+    "subfield": "Literary movements",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What is a Bildungsroman?",
+    "choices": [
+      "A novel about a protagonist's growth from youth to maturity",
+      "A novel told in letters",
+      "A story within a story",
+      "A historical novel set in Germany"
+    ],
+    "answer": "A novel about a protagonist's growth from youth to maturity",
+    "explanation": "Goethe's Wilhelm Meister's Apprenticeship is the model; Great Expectations, Jane Eyre and A Portrait of the Artist as a Young Man are famous examples. A novel in letters is epistolary.",
+    "source": "Moretti, The Way of the World: The Bildungsroman in European Culture",
+    "url": "https://en.wikipedia.org/wiki/Bildungsroman",
+    "tags": [
+      "genres"
+    ]
+  },
+  {
+    "id": "lit-0023",
+    "field": "Literature",
+    "subfield": "Poetry",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Who wrote the poem 'The Raven' (1845)?",
+    "choices": [
+      "Edgar Allan Poe",
+      "Walt Whitman",
+      "Emily Dickinson",
+      "Henry Wadsworth Longfellow"
+    ],
+    "answer": "Edgar Allan Poe",
+    "explanation": "A grieving narrator is visited by a raven that answers every question with 'Nevermore'. Poe later explained its construction in the essay 'The Philosophy of Composition' (1846).",
+    "source": "Poe, 'The Philosophy of Composition' (1846)",
+    "url": "https://en.wikipedia.org/wiki/The_Raven",
+    "tags": [
+      "american poetry"
+    ]
+  },
+  {
+    "id": "lit-0024",
+    "field": "Literature",
+    "subfield": "World literature",
+    "tier": 1,
+    "format": "free_text",
+    "prompt": "Which Russian novelist wrote Crime and Punishment?",
+    "answer": "Fyodor Dostoevsky",
+    "accepted": [
+      "Dostoevsky",
+      "Fyodor Dostoevsky",
+      "Dostoyevsky",
+      "Dostoevski"
+    ],
+    "explanation": "Published in 1866, it follows the student Raskolnikov, who murders a pawnbroker to test his theory that extraordinary people may transgress moral law, and his torment afterward.",
+    "source": "Frank, Dostoevsky: The Miraculous Years",
+    "url": "https://en.wikipedia.org/wiki/Crime_and_Punishment",
+    "tags": [
+      "russian literature"
+    ]
+  },
+  {
+    "id": "lit-0025",
+    "field": "Literature",
+    "subfield": "Classical",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What is the frame story of Boccaccio's Decameron?",
+    "choices": [
+      "Ten young people fleeing the plague in Florence tell 100 stories over ten days",
+      "Pilgrims tell stories on the road to Canterbury",
+      "A queen tells stories each night to delay her execution",
+      "Shipwrecked sailors tell stories while awaiting rescue"
+    ],
+    "answer": "Ten young people fleeing the plague in Florence tell 100 stories over ten days",
+    "explanation": "Written around 1349–53, after the Black Death of 1348, it influenced Chaucer's Canterbury Tales. The queen who tells stories to survive is Scheherazade in the Thousand and One Nights.",
+    "source": "Boccaccio, Decameron",
+    "url": "https://en.wikipedia.org/wiki/The_Decameron",
+    "tags": [
+      "frame narrative",
+      "italian literature"
+    ]
+  },
+  {
+    "id": "lit-0026",
+    "field": "Literature",
+    "subfield": "Authors and works",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "In Kafka's The Metamorphosis, what is Gregor Samsa's job before he wakes up transformed?",
+    "choices": [
+      "Travelling salesman",
+      "Bank clerk",
+      "Insurance lawyer",
+      "Hotel porter"
+    ],
+    "answer": "Travelling salesman",
+    "explanation": "Gregor's first worry on finding himself a giant insect is missing his train to work, as he supports his family by selling cloth. Kafka himself worked for a workers' accident insurance institute.",
+    "source": "Kafka, The Metamorphosis (1915)",
+    "url": "https://en.wikipedia.org/wiki/The_Metamorphosis",
+    "tags": [
+      "kafka",
+      "modernism"
+    ]
+  },
+  {
+    "id": "lit-0027",
+    "field": "Literature",
+    "subfield": "Poetry",
+    "tier": 2,
+    "format": "ordering",
+    "prompt": "Put these poets in order of birth, earliest first.",
+    "answer": "Geoffrey Chaucer → William Shakespeare → John Milton → William Wordsworth → T. S. Eliot",
+    "items": [
+      "Geoffrey Chaucer",
+      "William Shakespeare",
+      "John Milton",
+      "William Wordsworth",
+      "T. S. Eliot"
+    ],
+    "explanation": "Chaucer was born around 1343, Shakespeare in 1564, Milton in 1608, Wordsworth in 1770 and Eliot in 1888.",
+    "source": "Oxford Dictionary of National Biography",
+    "url": "https://en.wikipedia.org/wiki/English_poetry",
+    "tags": [
+      "chronology"
+    ]
+  },
+  {
+    "id": "lit-0028",
+    "field": "Literature",
+    "subfield": "Classical",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What kind of literary device is Homer's 'rosy-fingered Dawn'?",
+    "choices": [
+      "An epithet",
+      "A kenning",
+      "An apostrophe",
+      "A litotes"
+    ],
+    "answer": "An epithet",
+    "explanation": "Homer's fixed epithets, such as 'swift-footed Achilles' and 'wine-dark sea', fit the metre and helped oral poets compose, as Milman Parry showed. A kenning is the Old English compound metaphor such as 'whale-road' for the sea.",
+    "source": "Parry, The Making of Homeric Verse",
+    "url": "https://en.wikipedia.org/wiki/Homeric_epithet",
+    "tags": [
+      "oral poetry"
+    ]
+  },
+  {
+    "id": "lit-0029",
+    "field": "Literature",
+    "subfield": "Literary movements",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "What does 'defamiliarization' (ostranenie) mean in Russian Formalism?",
+    "choices": [
+      "Art presents familiar things as strange so that they are perceived freshly",
+      "Writers should avoid all foreign words",
+      "A story's events should be told in chronological order",
+      "Characters should be unlike the reader"
+    ],
+    "answer": "Art presents familiar things as strange so that they are perceived freshly",
+    "explanation": "Viktor Shklovsky argued in 'Art as Technique' (1917) that habit makes perception automatic, and art exists 'to make the stone stony'. He cited Tolstoy describing an opera or flogging as if seen for the first time.",
+    "source": "Shklovsky, 'Art as Technique' (1917)",
+    "url": "https://en.wikipedia.org/wiki/Defamiliarization",
+    "tags": [
+      "literary theory",
+      "formalism"
+    ]
+  },
+  {
+    "id": "lit-0030",
+    "field": "Literature",
+    "subfield": "World literature",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "In which language did Rumi write most of the Masnavi?",
+    "choices": [
+      "Persian",
+      "Arabic",
+      "Turkish",
+      "Urdu"
+    ],
+    "answer": "Persian",
+    "explanation": "The Masnavi-ye Ma'navi, about 25,000 couplets of Sufi teaching, is in Persian, though Rumi lived in Konya in Anatolia. It has been called 'the Qur'an in Persian'.",
+    "source": "Lewis, Rumi: Past and Present, East and West",
+    "url": "https://en.wikipedia.org/wiki/Masnavi",
+    "tags": [
+      "persian literature",
+      "sufism"
+    ]
+  }
+]

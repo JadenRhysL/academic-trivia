@@ -1,0 +1,640 @@
+[
+  {
+    "id": "rel-0001",
+    "field": "Religion",
+    "subfield": "Biblical studies",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "The documentary hypothesis holds that the Pentateuch combines sources conventionally labelled J, E, D and which fourth?",
+    "choices": [
+      "P",
+      "Q",
+      "M",
+      "L"
+    ],
+    "answer": "P",
+    "explanation": "J (Yahwist), E (Elohist), D (Deuteronomist) and P (Priestly) were classically set out by Julius Wellhausen in 1878. Many scholars now prefer supplementary or fragmentary models, but the source labels remain standard. Q, M and L are New Testament labels.",
+    "source": "Friedman, Who Wrote the Bible?; Wellhausen, Prolegomena to the History of Israel (1878)",
+    "url": "https://en.wikipedia.org/wiki/Documentary_hypothesis",
+    "tags": [
+      "pentateuch",
+      "source criticism"
+    ]
+  },
+  {
+    "id": "rel-0002",
+    "field": "Religion",
+    "subfield": "Biblical studies",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "In New Testament scholarship, what is 'Q'?",
+    "choices": [
+      "A hypothetical collection of Jesus' sayings used by Matthew and Luke but not by Mark",
+      "A lost fifth gospel found at Qumran",
+      "The oldest surviving manuscript of Mark",
+      "A Gnostic gospel found at Nag Hammadi"
+    ],
+    "answer": "A hypothetical collection of Jesus' sayings used by Matthew and Luke but not by Mark",
+    "explanation": "Q (from German Quelle, 'source') explains the material Matthew and Luke share that is absent from Mark. It is the second half of the two-source hypothesis; no copy survives, and some scholars, following the Farrer hypothesis, doubt it existed.",
+    "source": "Ehrman, The New Testament: A Historical Introduction, ch. 6",
+    "url": "https://en.wikipedia.org/wiki/Q_source",
+    "tags": [
+      "synoptic problem",
+      "source criticism"
+    ]
+  },
+  {
+    "id": "rel-0003",
+    "field": "Religion",
+    "subfield": "Comparative religion",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "In Buddhism, what is the third of the Four Noble Truths?",
+    "choices": [
+      "Suffering can cease (nirodha)",
+      "Suffering arises from craving (samudaya)",
+      "Life involves suffering (dukkha)",
+      "The Eightfold Path leads to the end of suffering (magga)"
+    ],
+    "answer": "Suffering can cease (nirodha)",
+    "explanation": "The truths run in order: dukkha (suffering), samudaya (its origin in craving), nirodha (its cessation) and magga (the path). The structure is often compared to a physician's diagnosis, cause, prognosis and cure.",
+    "source": "Harvey, An Introduction to Buddhism, ch. 3",
+    "url": "https://en.wikipedia.org/wiki/Four_Noble_Truths",
+    "tags": [
+      "buddhism"
+    ]
+  },
+  {
+    "id": "rel-0004",
+    "field": "Religion",
+    "subfield": "Religious thought",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Anselm's ontological argument starts from which definition of God?",
+    "choices": [
+      "That than which nothing greater can be conceived",
+      "The uncaused first cause of all things",
+      "The designer of an orderly universe",
+      "The ground of all moral obligation"
+    ],
+    "answer": "That than which nothing greater can be conceived",
+    "explanation": "In the Proslogion (1078), Anselm argues that such a being must exist in reality, since existing in reality is greater than existing only in the mind. The first-cause and design arguments are cosmological and teleological, not ontological.",
+    "source": "Anselm, Proslogion, ch. 2",
+    "url": "https://en.wikipedia.org/wiki/Ontological_argument",
+    "tags": [
+      "arguments for god"
+    ]
+  },
+  {
+    "id": "rel-0005",
+    "field": "Religion",
+    "subfield": "Sociology of religion",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Max Weber's The Protestant Ethic and the Spirit of Capitalism traces a psychological spur to disciplined work to which doctrine?",
+    "choices": [
+      "Calvinist predestination",
+      "The Catholic doctrine of purgatory",
+      "Anabaptist pacifism",
+      "The Anglican episcopacy"
+    ],
+    "answer": "Calvinist predestination",
+    "explanation": "Weber argued that anxiety over whether one was among the elect pushed Calvinists toward 'worldly asceticism': methodical work and reinvestment taken as signs of grace. The 1905 essay founded much of the sociology of religion.",
+    "source": "Weber, The Protestant Ethic and the Spirit of Capitalism (1905)",
+    "url": "https://en.wikipedia.org/wiki/The_Protestant_Ethic_and_the_Spirit_of_Capitalism",
+    "tags": [
+      "weber",
+      "protestantism"
+    ]
+  },
+  {
+    "id": "rel-0006",
+    "field": "Religion",
+    "subfield": "History of religions",
+    "tier": 1,
+    "format": "ordering",
+    "prompt": "Put these events in order, earliest first.",
+    "answer": "Council of Nicaea → The Hijra of Muhammad to Medina → East–West Schism → Council of Trent opens → Second Vatican Council opens",
+    "items": [
+      "Council of Nicaea",
+      "The Hijra of Muhammad to Medina",
+      "East–West Schism",
+      "Council of Trent opens",
+      "Second Vatican Council opens"
+    ],
+    "explanation": "Nicaea met in 325, the Hijra took place in 622 (year 1 of the Islamic calendar), the mutual excommunications of the East–West Schism came in 1054, Trent opened in 1545 and Vatican II in 1962.",
+    "source": "Encyclopaedia Britannica",
+    "url": "https://en.wikipedia.org/wiki/Ecumenical_council",
+    "tags": [
+      "chronology"
+    ]
+  },
+  {
+    "id": "rel-0007",
+    "field": "Religion",
+    "subfield": "Religious texts",
+    "tier": 1,
+    "format": "free_text",
+    "prompt": "In which Hindu scripture does Krishna counsel the warrior Arjuna on the battlefield of Kurukshetra?",
+    "answer": "Bhagavad Gita",
+    "accepted": [
+      "Bhagavad Gita",
+      "Gita",
+      "Bhagavadgita",
+      "Bhagavad Geeta"
+    ],
+    "explanation": "The Gita is 700 verses in book 6 of the Mahabharata. Krishna teaches Arjuna to act according to his duty (dharma) without attachment to its fruits, and sets out the paths of action, knowledge and devotion.",
+    "source": "Flood, An Introduction to Hinduism, ch. 5",
+    "url": "https://en.wikipedia.org/wiki/Bhagavad_Gita",
+    "tags": [
+      "hinduism"
+    ]
+  },
+  {
+    "id": "rel-0008",
+    "field": "Religion",
+    "subfield": "Religious texts",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "In Judaism, the Mishnah and the Gemara together make up what?",
+    "choices": [
+      "The Talmud",
+      "The Torah",
+      "The Tanakh",
+      "The Midrash"
+    ],
+    "answer": "The Talmud",
+    "explanation": "The Mishnah (c. 200 CE) codified the Oral Torah; the Gemara is the later rabbinic discussion of it. Together they form the Talmud, in Jerusalem and Babylonian versions. The Tanakh is the Hebrew Bible.",
+    "source": "Neusner, Introduction to Rabbinic Literature",
+    "url": "https://en.wikipedia.org/wiki/Talmud",
+    "tags": [
+      "judaism",
+      "rabbinic literature"
+    ]
+  },
+  {
+    "id": "rel-0009",
+    "field": "Religion",
+    "subfield": "Biblical studies",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "Which Gospel do most New Testament scholars consider the earliest?",
+    "choices": [
+      "Mark",
+      "Matthew",
+      "Luke",
+      "John"
+    ],
+    "answer": "Mark",
+    "explanation": "Under Markan priority, Mark was written around 70 CE and used as a source by Matthew and Luke, which reproduce most of it and often smooth its Greek. John, usually dated around 90 to 110 CE, is independent of that tradition.",
+    "source": "Ehrman, The New Testament: A Historical Introduction, ch. 6",
+    "url": "https://en.wikipedia.org/wiki/Markan_priority",
+    "tags": [
+      "synoptic problem"
+    ]
+  },
+  {
+    "id": "rel-0010",
+    "field": "Religion",
+    "subfield": "Biblical studies",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "Why do historical-critical scholars treat Isaiah 40–55 as the work of a later author ('Second Isaiah')?",
+    "choices": [
+      "These chapters address Jews in Babylonian exile and name Cyrus of Persia, about two centuries after Isaiah of Jerusalem",
+      "They are written in Aramaic rather than Hebrew",
+      "They are missing from the Dead Sea Scrolls",
+      "They quote the Gospel of Matthew"
+    ],
+    "answer": "These chapters address Jews in Babylonian exile and name Cyrus of Persia, about two centuries after Isaiah of Jerusalem",
+    "explanation": "Isaiah of Jerusalem worked in the late 8th century BCE, while chapters 40–55 assume the exile is ending and name Cyrus (who took Babylon in 539 BCE) as God's anointed. The Great Isaiah Scroll from Qumran contains the whole book.",
+    "source": "Blenkinsopp, Isaiah 40–55 (Anchor Bible)",
+    "url": "https://en.wikipedia.org/wiki/Deutero-Isaiah",
+    "tags": [
+      "prophets",
+      "historical criticism"
+    ]
+  },
+  {
+    "id": "rel-0011",
+    "field": "Religion",
+    "subfield": "Religious thought",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "Friedrich Schleiermacher located the essence of religion in what?",
+    "choices": [
+      "The feeling of absolute dependence",
+      "Moral duty",
+      "Rational proof of God's existence",
+      "Correct ritual practice"
+    ],
+    "answer": "The feeling of absolute dependence",
+    "explanation": "In On Religion (1799) and The Christian Faith, Schleiermacher grounded religion in immediate self-consciousness of being utterly dependent, rather than in metaphysics or morality. Kant had tied religion to moral duty.",
+    "source": "Schleiermacher, The Christian Faith (1830–31), §4",
+    "url": "https://en.wikipedia.org/wiki/Friedrich_Schleiermacher",
+    "tags": [
+      "liberal theology"
+    ]
+  },
+  {
+    "id": "rel-0012",
+    "field": "Religion",
+    "subfield": "Religious thought",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "In Advaita Vedānta, as taught by Śaṅkara, how is the self (ātman) related to Brahman?",
+    "choices": [
+      "They are identical",
+      "They are eternally distinct",
+      "The self is a part of Brahman's body",
+      "The self is an illusion with no reality at all"
+    ],
+    "answer": "They are identical",
+    "explanation": "Advaita ('non-dual') holds that ātman is Brahman, and the appearance of many separate selves comes from ignorance (avidyā). Madhva's Dvaita keeps them eternally distinct, and Rāmānuja's Viśiṣṭādvaita treats selves as Brahman's body.",
+    "source": "Deutsch, Advaita Vedānta: A Philosophical Reconstruction",
+    "url": "https://en.wikipedia.org/wiki/Advaita_Vedanta",
+    "tags": [
+      "vedanta",
+      "hindu philosophy"
+    ]
+  },
+  {
+    "id": "rel-0013",
+    "field": "Religion",
+    "subfield": "History of religions",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "How did the Council of Chalcedon (451) define Christ?",
+    "choices": [
+      "One person in two natures, divine and human",
+      "One nature uniting the divine and the human",
+      "Two persons, one divine and one human, joined in will",
+      "Fully divine, only appearing to be human"
+    ],
+    "answer": "One person in two natures, divine and human",
+    "explanation": "Chalcedon's definition says Christ is 'acknowledged in two natures, without confusion, without change, without division, without separation'. Churches that rejected it, such as the Coptic and Armenian, hold the miaphysite 'one nature' view; Nestorianism and Docetism had already been condemned.",
+    "source": "Kelly, Early Christian Doctrines, ch. 12",
+    "url": "https://en.wikipedia.org/wiki/Chalcedonian_Definition",
+    "tags": [
+      "christology",
+      "councils"
+    ]
+  },
+  {
+    "id": "rel-0014",
+    "field": "Religion",
+    "subfield": "Study of religion",
+    "tier": 2,
+    "format": "free_text",
+    "prompt": "Which German theologian's 1917 book The Idea of the Holy described the 'numinous' as a mysterium tremendum et fascinans?",
+    "answer": "Rudolf Otto",
+    "accepted": [
+      "Rudolf Otto",
+      "Otto"
+    ],
+    "explanation": "Otto argued that religious experience has a unique, non-rational core: awe before a mystery that is at once terrifying and fascinating. The idea shaped the phenomenology of religion, including Mircea Eliade's work on the sacred.",
+    "source": "Otto, Das Heilige (1917)",
+    "url": "https://en.wikipedia.org/wiki/Rudolf_Otto",
+    "tags": [
+      "phenomenology of religion"
+    ]
+  },
+  {
+    "id": "rel-0015",
+    "field": "Religion",
+    "subfield": "Religious texts",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "Near which site, often linked to the Essenes, were the Dead Sea Scrolls found?",
+    "choices": [
+      "Qumran",
+      "Masada",
+      "Nag Hammadi",
+      "Elephantine"
+    ],
+    "answer": "Qumran",
+    "explanation": "Found in eleven caves from 1947 to 1956, the scrolls include the oldest known manuscripts of the Hebrew Bible and the sect's own rules. Nag Hammadi, in Egypt, yielded Gnostic codices in 1945.",
+    "source": "VanderKam, The Dead Sea Scrolls Today",
+    "url": "https://en.wikipedia.org/wiki/Dead_Sea_Scrolls",
+    "tags": [
+      "second temple judaism"
+    ]
+  },
+  {
+    "id": "rel-0016",
+    "field": "Religion",
+    "subfield": "Religious texts",
+    "tier": 2,
+    "format": "numeric",
+    "prompt": "How many books are in the Protestant Old Testament?",
+    "answer": "39",
+    "unit": "books",
+    "explanation": "Protestants follow the Hebrew Bible's content, divided into 39 books (Jewish tradition counts the same text as 24). Catholic Bibles add the deuterocanonical books, such as Tobit and the Maccabees, for 46.",
+    "source": "Metzger and Coogan, The Oxford Companion to the Bible, 'Canon'",
+    "url": "https://en.wikipedia.org/wiki/Biblical_canon",
+    "tags": [
+      "canon"
+    ]
+  },
+  {
+    "id": "rel-0017",
+    "field": "Religion",
+    "subfield": "Biblical studies",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "Who wrote The Quest of the Historical Jesus (1906), arguing that 19th-century 'lives of Jesus' mirrored their authors and that Jesus was an apocalyptic prophet?",
+    "choices": [
+      "Albert Schweitzer",
+      "Rudolf Bultmann",
+      "David Friedrich Strauss",
+      "Ernest Renan"
+    ],
+    "answer": "Albert Schweitzer",
+    "explanation": "Schweitzer surveyed the liberal lives of Jesus from Reimarus on, including Strauss's (1835) and Renan's (1863), and concluded that the historical Jesus expected the imminent end of the world. The book closed the 'first quest'.",
+    "source": "Schweitzer, Von Reimarus zu Wrede (1906)",
+    "url": "https://en.wikipedia.org/wiki/The_Quest_of_the_Historical_Jesus",
+    "tags": [
+      "historical jesus"
+    ]
+  },
+  {
+    "id": "rel-0018",
+    "field": "Religion",
+    "subfield": "Biblical studies",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "What did Rudolf Bultmann's program of 'demythologization' aim to do?",
+    "choices": [
+      "Reinterpret the New Testament's mythical worldview in existential terms",
+      "Prove that Jesus never existed",
+      "Restore a literal reading of the miracle stories",
+      "Reconstruct the original Aramaic words of Jesus"
+    ],
+    "answer": "Reinterpret the New Testament's mythical worldview in existential terms",
+    "explanation": "Bultmann held that the three-storey cosmos and miracles of the New Testament could not be believed by modern people, but that its proclamation (kerygma) could be heard as a call to authentic existence, drawing on Heidegger. He did not deny that Jesus existed.",
+    "source": "Bultmann, 'New Testament and Mythology' (1941)",
+    "url": "https://en.wikipedia.org/wiki/Demythologization",
+    "tags": [
+      "hermeneutics",
+      "form criticism"
+    ]
+  },
+  {
+    "id": "rel-0019",
+    "field": "Religion",
+    "subfield": "Religious thought",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "Nāgārjuna, founder of Buddhism's Madhyamaka school, is best known for teaching that all phenomena are what?",
+    "choices": [
+      "Empty (śūnya) of inherent existence",
+      "Only mind (citta-mātra)",
+      "Made of momentary atoms with their own essence",
+      "Manifestations of a single Brahman"
+    ],
+    "answer": "Empty (śūnya) of inherent existence",
+    "explanation": "In the Mūlamadhyamakakārikā, Nāgārjuna argues that everything arises dependently and so lacks svabhāva, or own-being. 'Mind-only' is the Yogācāra view, and the essence-bearing momentary dharmas belong to the Abhidharma schools he criticized.",
+    "source": "Garfield, The Fundamental Wisdom of the Middle Way (1995)",
+    "url": "https://en.wikipedia.org/wiki/Madhyamaka",
+    "tags": [
+      "buddhist philosophy",
+      "emptiness"
+    ]
+  },
+  {
+    "id": "rel-0020",
+    "field": "Religion",
+    "subfield": "Religious thought",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "Al-Ghazālī's The Incoherence of the Philosophers attacked the views of which thinkers, including their claim that the world is eternal?",
+    "choices": [
+      "Al-Fārābī and Ibn Sīnā (Avicenna)",
+      "Ibn Rushd (Averroes)",
+      "The Muʿtazilite theologians",
+      "Plotinus and Proclus"
+    ],
+    "answer": "Al-Fārābī and Ibn Sīnā (Avicenna)",
+    "explanation": "Al-Ghazālī (d. 1111) charged the Aristotelian falāsifa, above all Avicenna, with unbelief on three points: the world's eternity, God's knowing only universals, and denial of bodily resurrection. Ibn Rushd replied decades later in The Incoherence of the Incoherence.",
+    "source": "Al-Ghazālī, Tahāfut al-falāsifa; trans. Marmura (2000)",
+    "url": "https://en.wikipedia.org/wiki/The_Incoherence_of_the_Philosophers",
+    "tags": [
+      "islamic philosophy",
+      "kalam"
+    ]
+  },
+  {
+    "id": "rel-0021",
+    "field": "Religion",
+    "subfield": "Religious texts",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What are the Vedas?",
+    "choices": [
+      "The oldest scriptures of Hinduism, composed in Vedic Sanskrit",
+      "Buddhist monastic rules",
+      "Sikh hymns compiled by Guru Arjan",
+      "Commentaries on the Qur'an"
+    ],
+    "answer": "The oldest scriptures of Hinduism, composed in Vedic Sanskrit",
+    "explanation": "There are four: the Rigveda, Samaveda, Yajurveda and Atharvaveda. The Rigveda dates to roughly 1500–1200 BCE and was passed down orally for centuries. Buddhist monastic rules are the Vinaya.",
+    "source": "Flood, An Introduction to Hinduism, ch. 2",
+    "url": "https://en.wikipedia.org/wiki/Vedas",
+    "tags": [
+      "hinduism"
+    ]
+  },
+  {
+    "id": "rel-0022",
+    "field": "Religion",
+    "subfield": "Comparative religion",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "In Sikhism, what is the Guru Granth Sahib?",
+    "choices": [
+      "The scripture, regarded as the eternal living Guru",
+      "The founder of Sikhism",
+      "The Golden Temple in Amritsar",
+      "The Sikh code of conduct"
+    ],
+    "answer": "The scripture, regarded as the eternal living Guru",
+    "explanation": "Guru Gobind Singh, the tenth Guru, named the scripture his successor in 1708. It holds hymns of the Sikh Gurus and of Hindu and Muslim saints such as Kabir. Guru Nanak founded the faith.",
+    "source": "Cole and Sambhi, The Sikhs: Their Religious Beliefs and Practices",
+    "url": "https://en.wikipedia.org/wiki/Guru_Granth_Sahib",
+    "tags": [
+      "sikhism"
+    ]
+  },
+  {
+    "id": "rel-0023",
+    "field": "Religion",
+    "subfield": "Comparative religion",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Which Jewish festival commemorates the Exodus from Egypt?",
+    "choices": [
+      "Passover (Pesach)",
+      "Yom Kippur",
+      "Hanukkah",
+      "Purim"
+    ],
+    "answer": "Passover (Pesach)",
+    "explanation": "The seder meal retells the story with matzah and bitter herbs. Yom Kippur is the Day of Atonement, Hanukkah recalls the Maccabean rededication of the Temple, and Purim the Book of Esther.",
+    "source": "Encyclopaedia Judaica, 'Passover'",
+    "url": "https://en.wikipedia.org/wiki/Passover",
+    "tags": [
+      "judaism",
+      "festivals"
+    ]
+  },
+  {
+    "id": "rel-0024",
+    "field": "Religion",
+    "subfield": "Comparative religion",
+    "tier": 1,
+    "format": "free_text",
+    "prompt": "What is the name of the pilgrimage to Mecca that is one of the Five Pillars of Islam?",
+    "answer": "Hajj",
+    "accepted": [
+      "Hajj",
+      "Haj",
+      "Hadj"
+    ],
+    "explanation": "Every adult Muslim who is able should make it once, during the month of Dhu al-Hijjah. The other pillars are the declaration of faith, prayer, almsgiving and fasting in Ramadan.",
+    "source": "Esposito, Islam: The Straight Path",
+    "url": "https://en.wikipedia.org/wiki/Hajj",
+    "tags": [
+      "islam"
+    ]
+  },
+  {
+    "id": "rel-0025",
+    "field": "Religion",
+    "subfield": "Biblical studies",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What is form criticism, as pioneered by Hermann Gunkel?",
+    "choices": [
+      "Classifying biblical passages by genre and tracing each to its setting in life in oral tradition",
+      "Comparing manuscripts to reconstruct the original wording",
+      "Identifying the written sources of the Pentateuch",
+      "Studying how editors shaped their sources into a book"
+    ],
+    "answer": "Classifying biblical passages by genre and tracing each to its setting in life in oral tradition",
+    "explanation": "Gunkel asked what social setting (Sitz im Leben) produced each form, such as laments or legends; Bultmann and Dibelius applied it to the Gospels. The other options describe textual, source and redaction criticism.",
+    "source": "Gunkel, Genesis (1901); Barton, Reading the Old Testament",
+    "url": "https://en.wikipedia.org/wiki/Form_criticism",
+    "tags": [
+      "historical criticism"
+    ]
+  },
+  {
+    "id": "rel-0026",
+    "field": "Religion",
+    "subfield": "Religious thought",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "In Christian theology, what is kenosis?",
+    "choices": [
+      "Christ's 'self-emptying' in becoming human",
+      "The return of Christ at the end of time",
+      "The bread and wine becoming Christ's body and blood",
+      "The church as a community of believers"
+    ],
+    "answer": "Christ's 'self-emptying' in becoming human",
+    "explanation": "The term comes from Philippians 2:7, where Christ 'emptied himself, taking the form of a slave'. 19th-century kenotic theologians debated whether he set aside divine attributes. The return of Christ is the Parousia.",
+    "source": "Philippians 2:5–11; McGrath, Christian Theology: An Introduction",
+    "url": "https://en.wikipedia.org/wiki/Kenosis",
+    "tags": [
+      "christology"
+    ]
+  },
+  {
+    "id": "rel-0027",
+    "field": "Religion",
+    "subfield": "Religious texts",
+    "tier": 2,
+    "format": "ordering",
+    "prompt": "Put these scriptures in order of composition or compilation, earliest first.",
+    "answer": "Rigveda → Gospel of Mark → Qur'an → Guru Granth Sahib → Book of Mormon",
+    "items": [
+      "Rigveda",
+      "Gospel of Mark",
+      "Qur'an",
+      "Guru Granth Sahib",
+      "Book of Mormon"
+    ],
+    "explanation": "The Rigveda dates to about 1500–1200 BCE, Mark to about 70 CE, the Qur'an to the 7th century CE (610–632), the Adi Granth was compiled in 1604, and the Book of Mormon was published in 1830.",
+    "source": "Encyclopaedia Britannica",
+    "url": "https://en.wikipedia.org/wiki/Religious_text",
+    "tags": [
+      "chronology"
+    ]
+  },
+  {
+    "id": "rel-0028",
+    "field": "Religion",
+    "subfield": "Sociology of religion",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "How did Émile Durkheim define religion in The Elementary Forms of Religious Life (1912)?",
+    "choices": [
+      "A system of beliefs and practices about sacred things that unites adherents into one moral community",
+      "Belief in supernatural beings",
+      "A projection of human ideals onto God",
+      "An illusion born of wish fulfilment"
+    ],
+    "answer": "A system of beliefs and practices about sacred things that unites adherents into one moral community",
+    "explanation": "Durkheim stressed the sacred–profane distinction and the social function of religion, drawing on Australian totemism. 'Belief in spiritual beings' was Tylor's definition, projection was Feuerbach's view and illusion Freud's.",
+    "source": "Durkheim, The Elementary Forms of Religious Life (1912), ch. 1",
+    "url": "https://en.wikipedia.org/wiki/The_Elementary_Forms_of_the_Religious_Life",
+    "tags": [
+      "durkheim",
+      "sacred"
+    ]
+  },
+  {
+    "id": "rel-0029",
+    "field": "Religion",
+    "subfield": "Religious thought",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "Which Muʿtazilite doctrine did Caliph al-Maʾmūn enforce in the miḥna (833–c. 848)?",
+    "choices": [
+      "That the Qur'an is created, not eternal",
+      "That the caliph is infallible",
+      "That free will does not exist",
+      "That philosophy is forbidden"
+    ],
+    "answer": "That the Qur'an is created, not eternal",
+    "explanation": "The Muʿtazila held that an eternal Qur'an would compromise God's unity. Scholars were questioned on it, and Aḥmad ibn Ḥanbal's refusal to affirm it made him a hero of Sunni traditionalism. Al-Mutawakkil ended the inquisition.",
+    "source": "Watt, The Formative Period of Islamic Thought",
+    "url": "https://en.wikipedia.org/wiki/Mihna",
+    "tags": [
+      "kalam",
+      "mutazila"
+    ]
+  },
+  {
+    "id": "rel-0030",
+    "field": "Religion",
+    "subfield": "Biblical studies",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "In historical Jesus research, what does the 'criterion of embarrassment' hold?",
+    "choices": [
+      "Material awkward for the early church, such as Jesus' baptism by John, is unlikely to have been invented",
+      "Stories found in only one Gospel are unreliable",
+      "Sayings in Aramaic are later additions",
+      "Miracle stories are always legendary"
+    ],
+    "answer": "Material awkward for the early church, such as Jesus' baptism by John, is unlikely to have been invented",
+    "explanation": "Early Christians would hardly invent their Messiah submitting to John's baptism of repentance, so the event probably happened. Critics note the criterion is only probabilistic and depends on what we assume embarrassed early believers.",
+    "source": "Meier, A Marginal Jew, vol. 1, ch. 6",
+    "url": "https://en.wikipedia.org/wiki/Criterion_of_embarrassment",
+    "tags": [
+      "historical jesus",
+      "method"
+    ]
+  }
+]

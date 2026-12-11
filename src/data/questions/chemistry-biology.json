@@ -1,0 +1,624 @@
+[
+  {
+    "id": "chbi-0001",
+    "field": "Chemistry and biology",
+    "subfield": "Genetics",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "During which phase of meiosis does crossing over between homologous chromosomes occur?",
+    "choices": [
+      "Prophase I",
+      "Metaphase I",
+      "Prophase II",
+      "Anaphase II"
+    ],
+    "answer": "Prophase I",
+    "explanation": "Homologous chromosomes pair up (synapsis) in prophase I and exchange segments at chiasmata. By meiosis II the homologs have already separated.",
+    "source": "Alberts et al., Molecular Biology of the Cell, ch. 17",
+    "url": "https://en.wikipedia.org/wiki/Chromosomal_crossover",
+    "tags": [
+      "meiosis"
+    ]
+  },
+  {
+    "id": "chbi-0002",
+    "field": "Chemistry and biology",
+    "subfield": "Organic chemistry",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "An SN2 reaction at a chiral carbon gives what stereochemical outcome?",
+    "choices": [
+      "Inversion of configuration",
+      "Retention of configuration",
+      "Racemization",
+      "Loss of chirality at that carbon"
+    ],
+    "answer": "Inversion of configuration",
+    "explanation": "The nucleophile attacks from the side opposite the leaving group (backside attack) in a single concerted step, flipping the carbon like an umbrella in the wind. Racemization is typical of SN1.",
+    "source": "Clayden et al., Organic Chemistry, ch. 15",
+    "url": "https://en.wikipedia.org/wiki/SN2_reaction",
+    "tags": [
+      "substitution",
+      "stereochemistry"
+    ]
+  },
+  {
+    "id": "chbi-0003",
+    "field": "Chemistry and biology",
+    "subfield": "Biochemistry",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "In oxidative phosphorylation, what directly drives ATP synthase?",
+    "choices": [
+      "A proton gradient across the inner mitochondrial membrane",
+      "Direct electron transfer from NADH",
+      "Substrate-level phosphorylation in the matrix",
+      "A sodium gradient across the outer membrane"
+    ],
+    "answer": "A proton gradient across the inner mitochondrial membrane",
+    "explanation": "The electron transport chain pumps protons into the intermembrane space. Their flow back through ATP synthase turns its rotor and drives ATP synthesis, as Mitchell's chemiosmotic theory proposed.",
+    "source": "Berg, Tymoczko and Stryer, Biochemistry, ch. 18",
+    "url": "https://en.wikipedia.org/wiki/Chemiosmosis",
+    "tags": [
+      "mitochondria",
+      "ATP"
+    ]
+  },
+  {
+    "id": "chbi-0004",
+    "field": "Chemistry and biology",
+    "subfield": "Evolution",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "Hamilton's rule says a gene for altruism can spread when which condition holds (r = relatedness, B = benefit to the recipient, C = cost to the actor)?",
+    "choices": [
+      "rB > C",
+      "B > rC",
+      "rC > B",
+      "r > B + C"
+    ],
+    "answer": "rB > C",
+    "explanation": "An altruistic act is favored when the benefit to the recipient, weighted by the genetic relatedness between actor and recipient, exceeds the cost to the actor.",
+    "source": "Hamilton, Journal of Theoretical Biology 7 (1964)",
+    "url": "https://en.wikipedia.org/wiki/Kin_selection#Hamilton's_rule",
+    "tags": [
+      "kin selection"
+    ]
+  },
+  {
+    "id": "chbi-0005",
+    "field": "Chemistry and biology",
+    "subfield": "Organic chemistry",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "Why is the Diels–Alder reaction thermally allowed while the [2+2] cycloaddition of two simple alkenes is thermally forbidden?",
+    "choices": [
+      "It is a 6-electron suprafacial process, symmetry-allowed under the Woodward–Hoffmann rules",
+      "Dienes are much more nucleophilic than alkenes",
+      "It proceeds through a stabilized radical intermediate",
+      "Its six-membered product has less ring strain"
+    ],
+    "answer": "It is a 6-electron suprafacial process, symmetry-allowed under the Woodward–Hoffmann rules",
+    "explanation": "A [4s+2s] cycloaddition has 4n+2 electrons and an aromatic transition state, so it is thermally allowed. A [2s+2s] process has 4n electrons and is thermally forbidden, though allowed photochemically. Product strain affects thermodynamics, not orbital symmetry.",
+    "source": "Woodward and Hoffmann, The Conservation of Orbital Symmetry (1970)",
+    "url": "https://en.wikipedia.org/wiki/Woodward%E2%80%93Hoffmann_rules",
+    "tags": [
+      "pericyclic"
+    ]
+  },
+  {
+    "id": "chbi-0006",
+    "field": "Chemistry and biology",
+    "subfield": "Genetics",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Two heterozygotes (Aa × Aa) are crossed for a gene with complete dominance. What fraction of their offspring show the recessive phenotype?",
+    "choices": [
+      "1/4",
+      "1/2",
+      "3/4",
+      "1/3"
+    ],
+    "answer": "1/4",
+    "explanation": "The Punnett square gives AA, Aa, aA and aa in equal proportions. Only aa shows the recessive trait, giving the classic 3:1 phenotypic ratio Mendel saw in peas.",
+    "source": "Griffiths et al., Introduction to Genetic Analysis, ch. 2",
+    "url": "https://en.wikipedia.org/wiki/Mendelian_inheritance",
+    "tags": [
+      "mendel"
+    ]
+  },
+  {
+    "id": "chbi-0007",
+    "field": "Chemistry and biology",
+    "subfield": "Biochemistry",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Which bond links the amino acids in a protein's primary structure?",
+    "choices": [
+      "Peptide bond",
+      "Glycosidic bond",
+      "Phosphodiester bond",
+      "Hydrogen bond"
+    ],
+    "answer": "Peptide bond",
+    "explanation": "A peptide bond is an amide formed by condensation between one amino acid's carboxyl group and the next one's amino group. Glycosidic bonds join sugars and phosphodiester bonds join nucleotides; hydrogen bonds shape secondary structure.",
+    "source": "Berg, Tymoczko and Stryer, Biochemistry, ch. 2",
+    "url": "https://en.wikipedia.org/wiki/Peptide_bond",
+    "tags": [
+      "proteins"
+    ]
+  },
+  {
+    "id": "chbi-0008",
+    "field": "Chemistry and biology",
+    "subfield": "Physical chemistry",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Why does water boil at a much higher temperature than hydrogen sulfide, a heavier molecule?",
+    "choices": [
+      "Water molecules form strong hydrogen bonds with one another",
+      "Water has a larger molecular mass",
+      "Water molecules are non-polar",
+      "Water is held together by ionic bonds"
+    ],
+    "answer": "Water molecules form strong hydrogen bonds with one another",
+    "explanation": "Oxygen's high electronegativity lets each water molecule hydrogen-bond to its neighbours. Sulfur is less electronegative, so H₂S, though heavier, boils at about −60 °C.",
+    "source": "Atkins, Physical Chemistry",
+    "url": "https://en.wikipedia.org/wiki/Hydrogen_bond",
+    "tags": [
+      "intermolecular forces"
+    ]
+  },
+  {
+    "id": "chbi-0009",
+    "field": "Chemistry and biology",
+    "subfield": "Genetics",
+    "tier": 1,
+    "format": "ordering",
+    "prompt": "Put the phases of mitosis in order.",
+    "answer": "Prophase → Prometaphase → Metaphase → Anaphase → Telophase",
+    "items": [
+      "Prophase",
+      "Prometaphase",
+      "Metaphase",
+      "Anaphase",
+      "Telophase"
+    ],
+    "explanation": "Chromosomes condense (prophase), the nuclear envelope breaks down and spindle fibres attach to kinetochores (prometaphase), chromosomes line up at the plate (metaphase), sister chromatids separate (anaphase) and new nuclei form (telophase).",
+    "source": "Alberts et al., Molecular Biology of the Cell, ch. 17",
+    "url": "https://en.wikipedia.org/wiki/Mitosis",
+    "tags": [
+      "cell division"
+    ]
+  },
+  {
+    "id": "chbi-0010",
+    "field": "Chemistry and biology",
+    "subfield": "Genetics",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "During DNA replication, which enzyme relieves the supercoiling that builds up ahead of the replication fork?",
+    "choices": [
+      "Topoisomerase",
+      "Helicase",
+      "Primase",
+      "DNA ligase"
+    ],
+    "answer": "Topoisomerase",
+    "explanation": "Helicase unwinds the double helix, which over-winds the DNA ahead of it. Topoisomerases (in bacteria, DNA gyrase) cut and rejoin strands to release that tension. Primase lays RNA primers and ligase seals nicks.",
+    "source": "Alberts et al., Molecular Biology of the Cell, ch. 5",
+    "url": "https://en.wikipedia.org/wiki/Topoisomerase",
+    "tags": [
+      "replication"
+    ]
+  },
+  {
+    "id": "chbi-0011",
+    "field": "Chemistry and biology",
+    "subfield": "Evolution",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "According to endosymbiotic theory, which organelle descends from an alphaproteobacterium?",
+    "choices": [
+      "Mitochondrion",
+      "Chloroplast",
+      "Nucleus",
+      "Golgi apparatus"
+    ],
+    "answer": "Mitochondrion",
+    "explanation": "Mitochondria have their own circular DNA, bacterial-type ribosomes and double membranes, and their genes place them among the alphaproteobacteria. Chloroplasts descend from cyanobacteria.",
+    "source": "Margulis, Origin of Eukaryotic Cells (1970)",
+    "url": "https://en.wikipedia.org/wiki/Symbiogenesis",
+    "tags": [
+      "organelles",
+      "origin of life"
+    ]
+  },
+  {
+    "id": "chbi-0012",
+    "field": "Chemistry and biology",
+    "subfield": "Organic chemistry",
+    "tier": 2,
+    "format": "free_text",
+    "prompt": "What is the name of the reaction in which a phosphonium ylide turns an aldehyde or ketone into an alkene?",
+    "answer": "Wittig reaction",
+    "accepted": [
+      "Wittig reaction",
+      "Wittig",
+      "Wittig olefination"
+    ],
+    "explanation": "The ylide attacks the carbonyl to form an oxaphosphetane, which collapses to the alkene and a phosphine oxide. The strong P=O bond drives it. Georg Wittig shared the 1979 Nobel Prize in Chemistry for it.",
+    "source": "Clayden et al., Organic Chemistry, ch. 11",
+    "url": "https://en.wikipedia.org/wiki/Wittig_reaction",
+    "tags": [
+      "named reactions"
+    ]
+  },
+  {
+    "id": "chbi-0013",
+    "field": "Chemistry and biology",
+    "subfield": "Biochemistry",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "How does a competitive inhibitor change an enzyme's Michaelis–Menten parameters?",
+    "choices": [
+      "It raises the apparent Km and leaves Vmax unchanged",
+      "It lowers Vmax and leaves Km unchanged",
+      "It lowers both Km and Vmax",
+      "It raises both Km and Vmax"
+    ],
+    "answer": "It raises the apparent Km and leaves Vmax unchanged",
+    "explanation": "A competitive inhibitor competes with substrate for the active site, so more substrate is needed to reach half-maximal rate. Enough substrate outcompetes it entirely, so Vmax is unchanged. A pure non-competitive inhibitor lowers Vmax instead.",
+    "source": "Berg, Tymoczko and Stryer, Biochemistry, ch. 8",
+    "url": "https://en.wikipedia.org/wiki/Competitive_inhibition",
+    "tags": [
+      "enzyme kinetics"
+    ]
+  },
+  {
+    "id": "chbi-0014",
+    "field": "Chemistry and biology",
+    "subfield": "Genetics",
+    "tier": 3,
+    "format": "numeric",
+    "prompt": "In the standard genetic code, how many codons encode leucine?",
+    "answer": "6",
+    "explanation": "Leucine is one of three amino acids with six codons, along with serine and arginine: UUA, UUG, CUU, CUC, CUA and CUG. Methionine and tryptophan have only one each.",
+    "source": "Crick, 'The Genetic Code', Journal of Molecular Biology 38 (1968)",
+    "url": "https://en.wikipedia.org/wiki/DNA_and_RNA_codon_tables",
+    "tags": [
+      "genetic code"
+    ]
+  },
+  {
+    "id": "chbi-0015",
+    "field": "Chemistry and biology",
+    "subfield": "Biochemistry",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "Which citric acid cycle enzyme is also Complex II of the electron transport chain?",
+    "choices": [
+      "Succinate dehydrogenase",
+      "Isocitrate dehydrogenase",
+      "α-Ketoglutarate dehydrogenase",
+      "Malate dehydrogenase"
+    ],
+    "answer": "Succinate dehydrogenase",
+    "explanation": "Succinate dehydrogenase oxidizes succinate to fumarate and passes the electrons through FAD to ubiquinone. It is the only cycle enzyme bound to the inner mitochondrial membrane, and the only complex that pumps no protons.",
+    "source": "Berg, Tymoczko and Stryer, Biochemistry, ch. 17–18",
+    "url": "https://en.wikipedia.org/wiki/Succinate_dehydrogenase",
+    "tags": [
+      "citric acid cycle",
+      "respiration"
+    ]
+  },
+  {
+    "id": "chbi-0016",
+    "field": "Chemistry and biology",
+    "subfield": "Genetics",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Which molecule carries amino acids to the ribosome during translation?",
+    "choices": [
+      "Transfer RNA (tRNA)",
+      "Messenger RNA (mRNA)",
+      "Ribosomal RNA (rRNA)",
+      "DNA polymerase"
+    ],
+    "answer": "Transfer RNA (tRNA)",
+    "explanation": "Each tRNA carries one amino acid and has an anticodon that pairs with a codon on the mRNA. rRNA forms the ribosome's core and catalyzes peptide bond formation.",
+    "source": "Alberts et al., Molecular Biology of the Cell, ch. 6",
+    "url": "https://en.wikipedia.org/wiki/Transfer_RNA",
+    "tags": [
+      "translation"
+    ]
+  },
+  {
+    "id": "chbi-0017",
+    "field": "Chemistry and biology",
+    "subfield": "Ecology",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Roughly what share of the energy at one trophic level is passed on to the next?",
+    "choices": [
+      "About 10%",
+      "About 50%",
+      "About 90%",
+      "About 1%"
+    ],
+    "answer": "About 10%",
+    "explanation": "Most energy is lost as heat from respiration or never eaten, so transfer efficiency is typically 5–20%, often summarized as the 10% rule. This is why food chains rarely exceed four or five levels.",
+    "source": "Odum, Fundamentals of Ecology",
+    "url": "https://en.wikipedia.org/wiki/Ten_percent_law",
+    "tags": [
+      "food chains"
+    ]
+  },
+  {
+    "id": "chbi-0018",
+    "field": "Chemistry and biology",
+    "subfield": "Organic chemistry",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "Why is benzene unusually stable?",
+    "choices": [
+      "Its 6 π electrons are delocalized around a planar ring, making it aromatic",
+      "Its carbon–carbon bonds alternate between single and double",
+      "It has no hydrogen atoms that can react",
+      "Its ring is highly strained, which locks it in place"
+    ],
+    "answer": "Its 6 π electrons are delocalized around a planar ring, making it aromatic",
+    "explanation": "A cyclic, planar, conjugated ring with 4n + 2 π electrons (Hückel's rule) is aromatic. Benzene's six C–C bonds are all the same length, and its resonance energy is about 150 kJ/mol.",
+    "source": "Clayden et al., Organic Chemistry, ch. 7",
+    "url": "https://en.wikipedia.org/wiki/Aromaticity",
+    "tags": [
+      "aromaticity"
+    ]
+  },
+  {
+    "id": "chbi-0019",
+    "field": "Chemistry and biology",
+    "subfield": "Physical chemistry",
+    "tier": 2,
+    "format": "numeric",
+    "prompt": "How many unpaired electrons does a ground-state O₂ molecule have?",
+    "answer": "2",
+    "explanation": "Molecular orbital theory puts two electrons in the two degenerate π* orbitals with parallel spins (a triplet), which is why liquid oxygen sticks to a magnet. A simple Lewis structure wrongly shows all electrons paired.",
+    "source": "Atkins, Physical Chemistry, ch. 9",
+    "url": "https://en.wikipedia.org/wiki/Triplet_oxygen",
+    "tags": [
+      "molecular orbitals"
+    ]
+  },
+  {
+    "id": "chbi-0020",
+    "field": "Chemistry and biology",
+    "subfield": "Genetics",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "What does Crick's wobble hypothesis explain?",
+    "choices": [
+      "How one tRNA can read several codons through non-standard pairing at the codon's third base",
+      "Why DNA polymerase sometimes inserts the wrong base",
+      "How ribosomes shift reading frame",
+      "Why some codons code for two amino acids"
+    ],
+    "answer": "How one tRNA can read several codons through non-standard pairing at the codon's third base",
+    "explanation": "The first anticodon base, often inosine, can pair loosely with the third codon base, as G with U. Cells therefore need fewer than 61 tRNAs, and synonymous codons mostly differ in the third position.",
+    "source": "Crick, Journal of Molecular Biology 19 (1966)",
+    "url": "https://en.wikipedia.org/wiki/Wobble_base_pair",
+    "tags": [
+      "genetic code"
+    ]
+  },
+  {
+    "id": "chbi-0021",
+    "field": "Chemistry and biology",
+    "subfield": "Biochemistry",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What is the main job of the Calvin cycle in photosynthesis?",
+    "choices": [
+      "Fixing CO₂ into sugar using ATP and NADPH",
+      "Splitting water to release oxygen",
+      "Absorbing light with chlorophyll",
+      "Making ATP from a proton gradient"
+    ],
+    "answer": "Fixing CO₂ into sugar using ATP and NADPH",
+    "explanation": "In the stroma, the enzyme RuBisCO attaches CO₂ to ribulose bisphosphate, and ATP and NADPH from the light reactions reduce the products to sugar. Water splitting and light absorption are part of the light reactions.",
+    "source": "Campbell Biology, ch. 10",
+    "url": "https://en.wikipedia.org/wiki/Calvin_cycle",
+    "tags": [
+      "photosynthesis"
+    ]
+  },
+  {
+    "id": "chbi-0022",
+    "field": "Chemistry and biology",
+    "subfield": "Genetics",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Which bonds hold the two strands of a DNA double helix together?",
+    "choices": [
+      "Hydrogen bonds between paired bases",
+      "Phosphodiester bonds",
+      "Ionic bonds between phosphates",
+      "Peptide bonds"
+    ],
+    "answer": "Hydrogen bonds between paired bases",
+    "explanation": "A–T pairs share two hydrogen bonds and G–C pairs three. Phosphodiester bonds form each strand's backbone; base stacking also stabilizes the helix.",
+    "source": "Alberts et al., Molecular Biology of the Cell, ch. 4",
+    "url": "https://en.wikipedia.org/wiki/Base_pair",
+    "tags": [
+      "DNA"
+    ]
+  },
+  {
+    "id": "chbi-0023",
+    "field": "Chemistry and biology",
+    "subfield": "Physical chemistry",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "About how many particles are in one mole?",
+    "choices": [
+      "6.022 × 10²³",
+      "6.022 × 10²²",
+      "3.14 × 10²³",
+      "1.602 × 10⁻¹⁹"
+    ],
+    "answer": "6.022 × 10²³",
+    "explanation": "Since 2019 the Avogadro constant has been fixed at exactly 6.02214076 × 10²³ per mole, which now defines the mole. 1.602 × 10⁻¹⁹ is the elementary charge in coulombs.",
+    "source": "BIPM, The International System of Units (2019)",
+    "url": "https://en.wikipedia.org/wiki/Avogadro_constant",
+    "tags": [
+      "constants"
+    ]
+  },
+  {
+    "id": "chbi-0024",
+    "field": "Chemistry and biology",
+    "subfield": "Biochemistry",
+    "tier": 1,
+    "format": "free_text",
+    "prompt": "In which organelle do eukaryotic cells make most of their ATP?",
+    "answer": "Mitochondrion",
+    "accepted": [
+      "mitochondrion",
+      "mitochondria"
+    ],
+    "explanation": "Oxidative phosphorylation on the inner mitochondrial membrane yields roughly 30 of the ~32 ATP per glucose; glycolysis in the cytosol yields only 2 net.",
+    "source": "Berg, Tymoczko and Stryer, Biochemistry, ch. 18",
+    "url": "https://en.wikipedia.org/wiki/Mitochondrion",
+    "tags": [
+      "respiration"
+    ]
+  },
+  {
+    "id": "chbi-0025",
+    "field": "Chemistry and biology",
+    "subfield": "Biochemistry",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "Which of the standard amino acids has no chiral centre?",
+    "choices": [
+      "Glycine",
+      "Alanine",
+      "Proline",
+      "Cysteine"
+    ],
+    "answer": "Glycine",
+    "explanation": "Glycine's side chain is a single hydrogen, so its α-carbon carries two identical groups. Every other standard amino acid is chiral, and proteins use the L form.",
+    "source": "Berg, Tymoczko and Stryer, Biochemistry, ch. 2",
+    "url": "https://en.wikipedia.org/wiki/Glycine",
+    "tags": [
+      "amino acids",
+      "chirality"
+    ]
+  },
+  {
+    "id": "chbi-0026",
+    "field": "Chemistry and biology",
+    "subfield": "Evolution",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What is convergent evolution?",
+    "choices": [
+      "Unrelated lineages independently evolving similar traits",
+      "Two species merging into one",
+      "A species splitting into two",
+      "Traits inherited from a common ancestor"
+    ],
+    "answer": "Unrelated lineages independently evolving similar traits",
+    "explanation": "Wings in bats, birds and insects, or camera eyes in vertebrates and octopuses, arose separately under similar pressures. Traits shared by descent from a common ancestor are homologous instead.",
+    "source": "Futuyma and Kirkpatrick, Evolution, ch. 3",
+    "url": "https://en.wikipedia.org/wiki/Convergent_evolution",
+    "tags": [
+      "adaptation"
+    ]
+  },
+  {
+    "id": "chbi-0027",
+    "field": "Chemistry and biology",
+    "subfield": "Biochemistry",
+    "tier": 2,
+    "format": "ordering",
+    "prompt": "Put the stages of aerobic cellular respiration in order.",
+    "answer": "Glycolysis → Pyruvate oxidation → Citric acid cycle → Oxidative phosphorylation",
+    "items": [
+      "Glycolysis",
+      "Pyruvate oxidation",
+      "Citric acid cycle",
+      "Oxidative phosphorylation"
+    ],
+    "explanation": "Glycolysis in the cytosol splits glucose into pyruvate; pyruvate is oxidized to acetyl-CoA in the mitochondrion; the citric acid cycle oxidizes it to CO₂, loading NADH and FADH₂; and the electron transport chain uses those to make most of the ATP.",
+    "source": "Berg, Tymoczko and Stryer, Biochemistry, ch. 16–18",
+    "url": "https://en.wikipedia.org/wiki/Cellular_respiration",
+    "tags": [
+      "metabolism"
+    ]
+  },
+  {
+    "id": "chbi-0028",
+    "field": "Chemistry and biology",
+    "subfield": "Physical chemistry",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "For N₂ + 3H₂ ⇌ 2NH₃, what does raising the pressure do to the equilibrium?",
+    "choices": [
+      "Shifts it toward ammonia",
+      "Shifts it toward nitrogen and hydrogen",
+      "Has no effect",
+      "Stops the reaction"
+    ],
+    "answer": "Shifts it toward ammonia",
+    "explanation": "By Le Chatelier's principle the system relieves the pressure by favouring the side with fewer gas molecules: 2 rather than 4. The Haber–Bosch process runs at about 150–300 atmospheres for this reason.",
+    "source": "Atkins, Physical Chemistry, ch. 6",
+    "url": "https://en.wikipedia.org/wiki/Le_Chatelier%27s_principle",
+    "tags": [
+      "equilibrium",
+      "haber process"
+    ]
+  },
+  {
+    "id": "chbi-0029",
+    "field": "Chemistry and biology",
+    "subfield": "Genetics",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "What is genomic imprinting?",
+    "choices": [
+      "Expression of a gene that depends on which parent it was inherited from",
+      "Permanent mutation caused by radiation",
+      "Copying of DNA into RNA",
+      "Transfer of genes between bacteria"
+    ],
+    "answer": "Expression of a gene that depends on which parent it was inherited from",
+    "explanation": "Imprinted genes are silenced, largely by DNA methylation, on either the maternal or the paternal copy. IGF2, for example, is normally expressed only from the father's copy; imprinting errors cause Prader–Willi and Angelman syndromes.",
+    "source": "Alberts et al., Molecular Biology of the Cell, ch. 7",
+    "url": "https://en.wikipedia.org/wiki/Genomic_imprinting",
+    "tags": [
+      "epigenetics"
+    ]
+  },
+  {
+    "id": "chbi-0030",
+    "field": "Chemistry and biology",
+    "subfield": "Physical chemistry",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "What does Hammond's postulate say about a reaction's transition state?",
+    "choices": [
+      "It resembles whichever species, reactant or product, is closer to it in energy",
+      "It always resembles the reactants",
+      "It is always halfway between reactants and products",
+      "It has the same energy as the products"
+    ],
+    "answer": "It resembles whichever species, reactant or product, is closer to it in energy",
+    "explanation": "So an exothermic step has an early, reactant-like transition state and an endothermic step a late, product-like one. That is why carbocation stability predicts SN1 rates.",
+    "source": "Hammond, Journal of the American Chemical Society 77 (1955)",
+    "url": "https://en.wikipedia.org/wiki/Hammond%27s_postulate",
+    "tags": [
+      "kinetics"
+    ]
+  }
+]
