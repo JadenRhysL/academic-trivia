@@ -1685,5 +1685,1609 @@
     "explanation": "Church used it to show the Entscheidungsproblem unsolvable in 1936, just before Turing.",
     "source": "Pierce, Types and Programming Languages, ch. 5",
     "url": "https://en.wikipedia.org/wiki/Lambda_calculus"
+  },
+  {
+    "id": "cs-0092",
+    "field": "Computer science",
+    "subfield": "Algorithms and complexity",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What is the worst-case running time of insertion sort on n items?",
+    "choices": [
+      "O(n²)",
+      "O(n)",
+      "O(n log n)",
+      "O(log n)"
+    ],
+    "answer": "O(n²)",
+    "explanation": "A reverse-sorted input makes each insertion shift every earlier item. On nearly sorted input it runs in close to linear time.",
+    "source": "Cormen et al., Introduction to Algorithms, §2.2",
+    "url": "https://en.wikipedia.org/wiki/Insertion_sort"
+  },
+  {
+    "id": "cs-0093",
+    "field": "Computer science",
+    "subfield": "Algorithms and complexity",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Which search strategy explores a graph level by level using a queue?",
+    "choices": [
+      "Breadth-first search",
+      "Depth-first search",
+      "Best-first search with a stack",
+      "Binary search"
+    ],
+    "answer": "Breadth-first search",
+    "explanation": "BFS finds shortest paths by edge count in unweighted graphs. DFS uses a stack, explicitly or through recursion.",
+    "source": "Cormen et al., Introduction to Algorithms, §20.2",
+    "url": "https://en.wikipedia.org/wiki/Breadth-first_search"
+  },
+  {
+    "id": "cs-0094",
+    "field": "Computer science",
+    "subfield": "Algorithms and complexity",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What does a hash function map keys to in a hash table?",
+    "choices": [
+      "Encrypted copies of the keys",
+      "Bucket indices",
+      "Sorted positions",
+      "Pointers to the parent node"
+    ],
+    "answer": "Bucket indices",
+    "explanation": "Collisions, two keys in one bucket, are handled by chaining or open addressing.",
+    "source": "Cormen et al., Introduction to Algorithms, §11.2",
+    "url": "https://en.wikipedia.org/wiki/Hash_table"
+  },
+  {
+    "id": "cs-0095",
+    "field": "Computer science",
+    "subfield": "Algorithms and complexity",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What is a greedy algorithm?",
+    "choices": [
+      "One that stores every subproblem's answer in a table",
+      "One that makes the locally best choice at each step",
+      "One that splits a problem in half and recurses on both",
+      "One that tries every possible solution before choosing"
+    ],
+    "answer": "One that makes the locally best choice at each step",
+    "explanation": "Greedy choices are optimal only for problems with the greedy-choice property, such as Huffman coding or Kruskal's algorithm.",
+    "source": "Cormen et al., Introduction to Algorithms, ch. 15",
+    "url": "https://en.wikipedia.org/wiki/Greedy_algorithm"
+  },
+  {
+    "id": "cs-0096",
+    "field": "Computer science",
+    "subfield": "Algorithms and complexity",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What does big-O notation describe?",
+    "choices": [
+      "An upper bound on a function's growth",
+      "The exact running time in seconds",
+      "The average number of loop iterations",
+      "A lower bound on memory use"
+    ],
+    "answer": "An upper bound on a function's growth",
+    "explanation": "f = O(g) means f(n) ≤ c·g(n) for large n. Ω gives lower bounds and Θ tight bounds.",
+    "source": "Cormen et al., Introduction to Algorithms, §3.2",
+    "url": "https://en.wikipedia.org/wiki/Big_O_notation"
+  },
+  {
+    "id": "cs-0097",
+    "field": "Computer science",
+    "subfield": "Data structures",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "In a linked list, what does each node hold besides its value?",
+    "choices": [
+      "A reference to the next node",
+      "The index of the node in memory",
+      "A copy of the whole list's length",
+      "A hash of the previous node's value"
+    ],
+    "answer": "A reference to the next node",
+    "explanation": "Linked lists give O(1) insertion at a known position but O(n) access by index.",
+    "source": "Cormen et al., Introduction to Algorithms, §10.2",
+    "url": "https://en.wikipedia.org/wiki/Linked_list"
+  },
+  {
+    "id": "cs-0098",
+    "field": "Computer science",
+    "subfield": "Data structures",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What property does a max-heap maintain?",
+    "choices": [
+      "Every level of the tree is sorted left to right",
+      "Each parent is at least as large as its children",
+      "The root is the median of all stored keys",
+      "Each left child is smaller than its right sibling"
+    ],
+    "answer": "Each parent is at least as large as its children",
+    "explanation": "A binary heap stored in an array gives O(log n) insert and extract-max, and underlies heapsort.",
+    "source": "Cormen et al., Introduction to Algorithms, §6.1",
+    "url": "https://en.wikipedia.org/wiki/Heap_(data_structure)"
+  },
+  {
+    "id": "cs-0099",
+    "field": "Computer science",
+    "subfield": "Data structures",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What is a graph's adjacency matrix?",
+    "choices": [
+      "A list of every vertex in the graph together with its degree",
+      "A list of every vertex together with its degree",
+      "A sorted array of the edges ordered by weight",
+      "An n × n table marking which vertex pairs share an edge"
+    ],
+    "answer": "An n × n table marking which vertex pairs share an edge",
+    "explanation": "It takes Θ(n²) space, which suits dense graphs. Sparse graphs usually use adjacency lists.",
+    "source": "Cormen et al., Introduction to Algorithms, §20.1",
+    "url": "https://en.wikipedia.org/wiki/Adjacency_matrix"
+  },
+  {
+    "id": "cs-0100",
+    "field": "Computer science",
+    "subfield": "Systems",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What does a compiler do?",
+    "choices": [
+      "Translates source code into another language, often machine code",
+      "Finds and fixes logical errors in a program automatically",
+      "Manages memory for a program while it is running",
+      "Runs source code line by line without producing any output files"
+    ],
+    "answer": "Translates source code into another language, often machine code",
+    "explanation": "An interpreter executes code directly. Many systems mix both, such as Java's bytecode plus JIT compilation.",
+    "source": "Aho, Lam, Sethi and Ullman, Compilers, ch. 1",
+    "url": "https://en.wikipedia.org/wiki/Compiler"
+  },
+  {
+    "id": "cs-0101",
+    "field": "Computer science",
+    "subfield": "Systems",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What is a process, in operating systems?",
+    "choices": [
+      "A program in execution, with its own address space",
+      "A file that stores compiled code on the disk",
+      "A hardware interrupt raised by an input device",
+      "A single machine instruction waiting in the pipeline"
+    ],
+    "answer": "A program in execution, with its own address space",
+    "explanation": "Threads within a process share its address space; separate processes are isolated by virtual memory.",
+    "source": "Silberschatz, Galvin and Gagne, Operating System Concepts, ch. 3",
+    "url": "https://en.wikipedia.org/wiki/Process_(computing)"
+  },
+  {
+    "id": "cs-0102",
+    "field": "Computer science",
+    "subfield": "Systems",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What does a CPU's program counter hold?",
+    "choices": [
+      "The number of instructions run since boot",
+      "The number of processes currently waiting",
+      "The address of the next instruction to run",
+      "The result of the most recent arithmetic operation"
+    ],
+    "answer": "The address of the next instruction to run",
+    "explanation": "It is also called the instruction pointer. Jumps and branches work by changing it.",
+    "source": "Bryant and O'Hallaron, Computer Systems: A Programmer's Perspective, ch. 3",
+    "url": "https://en.wikipedia.org/wiki/Program_counter"
+  },
+  {
+    "id": "cs-0103",
+    "field": "Computer science",
+    "subfield": "Systems",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What is virtual memory?",
+    "choices": [
+      "Giving each process its own address space mapped onto physical memory",
+      "A cache that sits between the CPU registers and main memory",
+      "Memory chips that keep their contents even after the power goes off",
+      "Memory chips that keep their contents when the power goes off"
+    ],
+    "answer": "Giving each process its own address space mapped onto physical memory",
+    "explanation": "Page tables map virtual pages to physical frames. Pages not in RAM can be fetched from disk on a page fault.",
+    "source": "Silberschatz, Galvin and Gagne, Operating System Concepts, ch. 10",
+    "url": "https://en.wikipedia.org/wiki/Virtual_memory"
+  },
+  {
+    "id": "cs-0104",
+    "field": "Computer science",
+    "subfield": "Systems",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Which number base does hexadecimal use?",
+    "choices": [
+      "16",
+      "12",
+      "8",
+      "32"
+    ],
+    "answer": "16",
+    "explanation": "Each hex digit stands for four bits, so a byte is two hex digits.",
+    "source": "Bryant and O'Hallaron, Computer Systems: A Programmer's Perspective, §2.1",
+    "url": "https://en.wikipedia.org/wiki/Hexadecimal"
+  },
+  {
+    "id": "cs-0105",
+    "field": "Computer science",
+    "subfield": "Networks",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What does a router do?",
+    "choices": [
+      "Converts digital signals to analog for phone lines",
+      "Assigns names to websites on the internet",
+      "Forwards packets between networks",
+      "Stores web pages for faster access"
+    ],
+    "answer": "Forwards packets between networks",
+    "explanation": "Routers use forwarding tables built by routing protocols such as OSPF and BGP.",
+    "source": "Kurose and Ross, Computer Networking: A Top-Down Approach, ch. 4",
+    "url": "https://en.wikipedia.org/wiki/Router_(computing)"
+  },
+  {
+    "id": "cs-0106",
+    "field": "Computer science",
+    "subfield": "Networks",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What does HTML stand for?",
+    "choices": [
+      "Home Tool Markup Language",
+      "High Transfer Machine Language",
+      "Hyperlink and Text Management Language",
+      "HyperText Markup Language"
+    ],
+    "answer": "HyperText Markup Language",
+    "explanation": "Tim Berners-Lee designed HTML with HTTP and URLs at CERN around 1990.",
+    "source": "Berners-Lee, Weaving the Web",
+    "url": "https://en.wikipedia.org/wiki/HTML"
+  },
+  {
+    "id": "cs-0107",
+    "field": "Computer science",
+    "subfield": "Networks",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Which port does HTTPS use by default?",
+    "choices": [
+      "25",
+      "80",
+      "21",
+      "443"
+    ],
+    "answer": "443",
+    "explanation": "HTTP uses 80, FTP 21 and SMTP 25.",
+    "source": "Kurose and Ross, Computer Networking: A Top-Down Approach, §2.2",
+    "url": "https://en.wikipedia.org/wiki/HTTPS"
+  },
+  {
+    "id": "cs-0108",
+    "field": "Computer science",
+    "subfield": "Networks",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What is a MAC address?",
+    "choices": [
+      "A code identifying a website's server location",
+      "A hardware address identifying a network interface",
+      "An address the router assigns each time you connect",
+      "The address of the computer's main memory chip"
+    ],
+    "answer": "A hardware address identifying a network interface",
+    "explanation": "MAC addresses are 48 bits and work at the link layer. IP addresses work at the network layer.",
+    "source": "Kurose and Ross, Computer Networking: A Top-Down Approach, §6.4",
+    "url": "https://en.wikipedia.org/wiki/MAC_address"
+  },
+  {
+    "id": "cs-0109",
+    "field": "Computer science",
+    "subfield": "Databases",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Which SQL clause filters rows before grouping?",
+    "choices": [
+      "WHERE",
+      "ORDER BY",
+      "SELECT",
+      "HAVING"
+    ],
+    "answer": "WHERE",
+    "explanation": "HAVING filters groups after GROUP BY; WHERE filters individual rows before it.",
+    "source": "Silberschatz, Korth and Sudarshan, Database System Concepts, ch. 3",
+    "url": "https://en.wikipedia.org/wiki/Where_(SQL)"
+  },
+  {
+    "id": "cs-0110",
+    "field": "Computer science",
+    "subfield": "Databases",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What does a SQL JOIN do?",
+    "choices": [
+      "Combines rows from two tables based on related columns",
+      "Copies a whole table into a new file on disk",
+      "Copies a whole table into a new file stored on the server's disk",
+      "Adds a new column to an existing table"
+    ],
+    "answer": "Combines rows from two tables based on related columns",
+    "explanation": "An inner join keeps only matching rows; outer joins also keep unmatched rows from one or both sides.",
+    "source": "Silberschatz, Korth and Sudarshan, Database System Concepts, §4.1",
+    "url": "https://en.wikipedia.org/wiki/Join_(SQL)"
+  },
+  {
+    "id": "cs-0111",
+    "field": "Computer science",
+    "subfield": "Databases",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What is a foreign key?",
+    "choices": [
+      "A key that encrypts data stored outside the country",
+      "A password used to access a remote database server",
+      "A column whose values must all be unique and never null in its table",
+      "A column that refers to a primary key in another table"
+    ],
+    "answer": "A column that refers to a primary key in another table",
+    "explanation": "Foreign keys enforce referential integrity: a reference must point to an existing row.",
+    "source": "Silberschatz, Korth and Sudarshan, Database System Concepts, §2.3",
+    "url": "https://en.wikipedia.org/wiki/Foreign_key"
+  },
+  {
+    "id": "cs-0112",
+    "field": "Computer science",
+    "subfield": "Programming languages",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What is a variable's scope?",
+    "choices": [
+      "The range of values its type allows it to hold",
+      "The number of times it is read during execution",
+      "The amount of memory it takes up at runtime",
+      "The part of the program where it can be used"
+    ],
+    "answer": "The part of the program where it can be used",
+    "explanation": "Most languages use lexical (static) scope, decided by where the variable appears in the source text.",
+    "source": "Abelson and Sussman, Structure and Interpretation of Computer Programs, §3.2",
+    "url": "https://en.wikipedia.org/wiki/Scope_(computer_science)"
+  },
+  {
+    "id": "cs-0113",
+    "field": "Computer science",
+    "subfield": "Programming languages",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What is an infinite loop?",
+    "choices": [
+      "A loop whose exit condition is never met",
+      "A loop that calls itself recursively",
+      "A loop that runs once for every integer value",
+      "A loop over an array of unknown length"
+    ],
+    "answer": "A loop whose exit condition is never met",
+    "explanation": "Some are deliberate, like an event loop. Whether a given program halts is undecidable in general.",
+    "source": "Abelson and Sussman, Structure and Interpretation of Computer Programs",
+    "url": "https://en.wikipedia.org/wiki/Infinite_loop"
+  },
+  {
+    "id": "cs-0114",
+    "field": "Computer science",
+    "subfield": "Programming languages",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "In object-oriented programming, what is inheritance?",
+    "choices": [
+      "Hiding an object's data behind public methods",
+      "Hiding an object's internal data behind a set of public methods",
+      "Copying an object's values into a new object",
+      "A class taking on the fields and methods of another class"
+    ],
+    "answer": "A class taking on the fields and methods of another class",
+    "explanation": "Simula 67 introduced classes and inheritance. Encapsulation and polymorphism are the other two usual pillars.",
+    "source": "Gamma et al., Design Patterns, ch. 1",
+    "url": "https://en.wikipedia.org/wiki/Inheritance_(object-oriented_programming)"
+  },
+  {
+    "id": "cs-0115",
+    "field": "Computer science",
+    "subfield": "Programming languages",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What is a syntax error?",
+    "choices": [
+      "Code that runs out of memory while executing",
+      "Code that takes too long to finish running",
+      "Code that breaks the rules of the language's grammar",
+      "Code that runs to completion but gives the wrong answer"
+    ],
+    "answer": "Code that breaks the rules of the language's grammar",
+    "explanation": "Syntax errors are caught by the parser before the program runs. Wrong answers are logic errors.",
+    "source": "Aho, Lam, Sethi and Ullman, Compilers, ch. 4",
+    "url": "https://en.wikipedia.org/wiki/Syntax_error"
+  },
+  {
+    "id": "cs-0116",
+    "field": "Computer science",
+    "subfield": "Security and cryptography",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What is phishing?",
+    "choices": [
+      "Flooding a server with so much traffic that it stops responding",
+      "Tricking people into giving up secrets with fake messages",
+      "Guessing passwords by trying every possible combination",
+      "Listening in on unencrypted traffic on a shared network"
+    ],
+    "answer": "Tricking people into giving up secrets with fake messages",
+    "explanation": "Phishing attacks people rather than software, often with spoofed emails and lookalike login pages.",
+    "source": "Anderson, Security Engineering, ch. 3",
+    "url": "https://en.wikipedia.org/wiki/Phishing"
+  },
+  {
+    "id": "cs-0117",
+    "field": "Computer science",
+    "subfield": "Security and cryptography",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What is the main idea of public-key cryptography?",
+    "choices": [
+      "A public key encrypts and only the matching private key decrypts",
+      "Both parties share one secret key agreed on in person",
+      "Each message is encrypted with a key used only once",
+      "Both parties share one secret key, which they agree on in person beforehand"
+    ],
+    "answer": "A public key encrypts and only the matching private key decrypts",
+    "explanation": "Diffie and Hellman published the idea in 1976; RSA followed in 1977.",
+    "source": "Katz and Lindell, Introduction to Modern Cryptography, ch. 12",
+    "url": "https://en.wikipedia.org/wiki/Public-key_cryptography"
+  },
+  {
+    "id": "cs-0118",
+    "field": "Computer science",
+    "subfield": "Artificial intelligence",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What was ELIZA (1966)?",
+    "choices": [
+      "The first program to beat a human champion at checkers",
+      "A mobile robot that planned its moves with logical rules",
+      "An expert system that diagnosed blood infections in hospitals",
+      "An early chatbot that imitated a psychotherapist"
+    ],
+    "answer": "An early chatbot that imitated a psychotherapist",
+    "explanation": "Joseph Weizenbaum wrote it at MIT and was disturbed by how readily users confided in it. The others describe MYCIN, Chinook and Shakey.",
+    "source": "Weizenbaum, Communications of the ACM 9 (1966)",
+    "url": "https://en.wikipedia.org/wiki/ELIZA"
+  },
+  {
+    "id": "cs-0119",
+    "field": "Computer science",
+    "subfield": "Artificial intelligence",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Which program defeated world chess champion Garry Kasparov in a 1997 match?",
+    "choices": [
+      "Watson",
+      "Stockfish",
+      "AlphaZero",
+      "Deep Blue"
+    ],
+    "answer": "Deep Blue",
+    "explanation": "IBM's Deep Blue won 3½–2½. AlphaZero (2017) learned chess by self-play.",
+    "source": "Russell and Norvig, Artificial Intelligence: A Modern Approach, ch. 6",
+    "url": "https://en.wikipedia.org/wiki/Deep_Blue_(chess_computer)"
+  },
+  {
+    "id": "cs-0120",
+    "field": "Computer science",
+    "subfield": "Artificial intelligence",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What is a neural network's training mainly adjusting?",
+    "choices": [
+      "The weights on connections between units",
+      "The order in which the inputs are read",
+      "The number of layers in the network",
+      "The programming language it is written in"
+    ],
+    "answer": "The weights on connections between units",
+    "explanation": "Gradient descent with backpropagation adjusts weights to reduce a loss function.",
+    "source": "Goodfellow, Bengio and Courville, Deep Learning, ch. 6",
+    "url": "https://en.wikipedia.org/wiki/Artificial_neural_network"
+  },
+  {
+    "id": "cs-0121",
+    "field": "Computer science",
+    "subfield": "History of computing",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Who is credited with inventing the World Wide Web?",
+    "choices": [
+      "Tim Berners-Lee",
+      "Bill Gates",
+      "Vint Cerf",
+      "Marc Andreessen"
+    ],
+    "answer": "Tim Berners-Lee",
+    "explanation": "Berners-Lee proposed it at CERN in 1989. Cerf co-designed TCP/IP; Andreessen co-wrote Mosaic.",
+    "source": "Berners-Lee, Weaving the Web",
+    "url": "https://en.wikipedia.org/wiki/Tim_Berners-Lee"
+  },
+  {
+    "id": "cs-0122",
+    "field": "Computer science",
+    "subfield": "Systems",
+    "tier": 1,
+    "format": "numeric",
+    "prompt": "What is the hexadecimal number FF in decimal?",
+    "answer": "255",
+    "toleranceAbs": 0,
+    "explanation": "F is 15, so FF = 15 × 16 + 15 = 255, the largest value of one byte.",
+    "source": "Bryant and O'Hallaron, Computer Systems: A Programmer's Perspective, §2.1",
+    "url": "https://en.wikipedia.org/wiki/Hexadecimal"
+  },
+  {
+    "id": "cs-0123",
+    "field": "Computer science",
+    "subfield": "Algorithms and complexity",
+    "tier": 1,
+    "format": "numeric",
+    "prompt": "At most how many comparisons does binary search need to find an item in a sorted list of 1,000 items?",
+    "answer": "10",
+    "toleranceAbs": 0,
+    "explanation": "Each comparison halves the range and 2¹⁰ = 1,024 ≥ 1,000, so 10 comparisons suffice.",
+    "source": "Cormen et al., Introduction to Algorithms, §2.3",
+    "url": "https://en.wikipedia.org/wiki/Binary_search_algorithm"
+  },
+  {
+    "id": "cs-0124",
+    "field": "Computer science",
+    "subfield": "History of computing",
+    "tier": 1,
+    "format": "free_text",
+    "prompt": "Which company did Bill Gates and Paul Allen found in 1975?",
+    "answer": "Microsoft",
+    "accepted": [
+      "Microsoft",
+      "Micro-Soft",
+      "Microsoft Corporation"
+    ],
+    "explanation": "Its first product was a BASIC interpreter for the Altair 8800.",
+    "source": "Ceruzzi, A History of Modern Computing, ch. 7",
+    "url": "https://en.wikipedia.org/wiki/Microsoft"
+  },
+  {
+    "id": "cs-0125",
+    "field": "Computer science",
+    "subfield": "Data structures",
+    "tier": 1,
+    "format": "free_text",
+    "prompt": "What is the name of a tree in which every node has at most two children?",
+    "answer": "binary tree",
+    "accepted": [
+      "binary tree",
+      "binary trees",
+      "a binary tree"
+    ],
+    "explanation": "A binary search tree adds the rule that left keys are smaller and right keys larger.",
+    "source": "Cormen et al., Introduction to Algorithms, §10.3",
+    "url": "https://en.wikipedia.org/wiki/Binary_tree"
+  },
+  {
+    "id": "cs-0126",
+    "field": "Computer science",
+    "subfield": "Systems",
+    "tier": 1,
+    "format": "ordering",
+    "prompt": "Put these units of data in order, smallest first.",
+    "answer": "Bit → Byte → Kilobyte → Megabyte → Gigabyte",
+    "items": [
+      "Bit",
+      "Byte",
+      "Kilobyte",
+      "Megabyte",
+      "Gigabyte"
+    ],
+    "explanation": "8 bits make a byte; each later unit is 1,000 (or 1,024) times the one before.",
+    "source": "Bryant and O'Hallaron, Computer Systems: A Programmer's Perspective, §1.4",
+    "url": "https://en.wikipedia.org/wiki/Units_of_information"
+  },
+  {
+    "id": "cs-0127",
+    "field": "Computer science",
+    "subfield": "History of computing",
+    "tier": 1,
+    "format": "ordering",
+    "prompt": "Put these programming languages in order of first appearance, earliest first.",
+    "answer": "FORTRAN → C → Java → Rust",
+    "items": [
+      "FORTRAN",
+      "C",
+      "Java",
+      "Rust"
+    ],
+    "explanation": "FORTRAN 1957, C 1972, Java 1995 and Rust 2015 (1.0).",
+    "source": "Ceruzzi, A History of Modern Computing",
+    "url": "https://en.wikipedia.org/wiki/Timeline_of_programming_languages"
+  },
+  {
+    "id": "cs-0128",
+    "field": "Computer science",
+    "subfield": "Networks",
+    "tier": 1,
+    "format": "ordering",
+    "prompt": "Put these network sizes in order, smallest coverage first.",
+    "answer": "Personal area network (PAN) → Local area network (LAN) → Metropolitan area network (MAN) → Wide area network (WAN)",
+    "items": [
+      "Personal area network (PAN)",
+      "Local area network (LAN)",
+      "Metropolitan area network (MAN)",
+      "Wide area network (WAN)"
+    ],
+    "explanation": "A PAN covers a few metres (Bluetooth), a LAN a building, a MAN a city, and a WAN countries.",
+    "source": "Kurose and Ross, Computer Networking: A Top-Down Approach, ch. 1",
+    "url": "https://en.wikipedia.org/wiki/Computer_network"
+  },
+  {
+    "id": "cs-0129",
+    "field": "Computer science",
+    "subfield": "Algorithms and complexity",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What does the master theorem give for T(n) = 2T(n/2) + n?",
+    "choices": [
+      "Θ(n log n)",
+      "Θ(n)",
+      "Θ(log n)",
+      "Θ(n²)"
+    ],
+    "answer": "Θ(n log n)",
+    "explanation": "Here a = 2, b = 2 and f(n) = n = n^(log₂2), case 2, giving Θ(n log n): merge sort's recurrence.",
+    "source": "Cormen et al., Introduction to Algorithms, §4.5",
+    "url": "https://en.wikipedia.org/wiki/Master_theorem_(analysis_of_algorithms)"
+  },
+  {
+    "id": "cs-0130",
+    "field": "Computer science",
+    "subfield": "Algorithms and complexity",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What does the Bellman–Ford algorithm handle that Dijkstra's does not?",
+    "choices": [
+      "Finding paths that visit every vertex once",
+      "Graphs with several connected components, and self-loops",
+      "Undirected graphs with cycles of odd length",
+      "Negative edge weights, and detecting negative cycles"
+    ],
+    "answer": "Negative edge weights, and detecting negative cycles",
+    "explanation": "It relaxes every edge n − 1 times in O(VE). Another improvement after that shows a negative cycle.",
+    "source": "Cormen et al., Introduction to Algorithms, §22.1",
+    "url": "https://en.wikipedia.org/wiki/Bellman–Ford_algorithm"
+  },
+  {
+    "id": "cs-0131",
+    "field": "Computer science",
+    "subfield": "Algorithms and complexity",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What does a topological sort of a directed acyclic graph produce?",
+    "choices": [
+      "An order of vertices by their number of out-edges",
+      "The shortest path from a chosen source to all vertices",
+      "An order where every edge goes from earlier to later",
+      "A partition of the vertices into strongly connected groups"
+    ],
+    "answer": "An order where every edge goes from earlier to later",
+    "explanation": "It can be computed by DFS finishing times or Kahn's algorithm, and exists only if the graph has no cycles.",
+    "source": "Cormen et al., Introduction to Algorithms, §20.4",
+    "url": "https://en.wikipedia.org/wiki/Topological_sorting"
+  },
+  {
+    "id": "cs-0132",
+    "field": "Computer science",
+    "subfield": "Algorithms and complexity",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What is the expected running time of quickselect for finding the kth smallest item?",
+    "choices": [
+      "O(n log n)",
+      "O(n²)",
+      "O(log n)",
+      "O(n)"
+    ],
+    "answer": "O(n)",
+    "explanation": "With random pivots it recurses on one side only, giving linear expected time. Median of medians makes it worst-case linear.",
+    "source": "Cormen et al., Introduction to Algorithms, §9.2",
+    "url": "https://en.wikipedia.org/wiki/Quickselect"
+  },
+  {
+    "id": "cs-0133",
+    "field": "Computer science",
+    "subfield": "Algorithms and complexity",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "Why can no comparison sort beat Ω(n log n) in the worst case?",
+    "choices": [
+      "Memory access costs grow with the logarithm of the input size",
+      "Each element must be compared with every other element once",
+      "A decision tree must have n! leaves, so its height is at least log₂ n!",
+      "Every comparison sort must copy each element at least log n times in memory"
+    ],
+    "answer": "A decision tree must have n! leaves, so its height is at least log₂ n!",
+    "explanation": "log₂ n! = Θ(n log n) by Stirling's approximation. Counting sort and radix sort avoid this by not comparing.",
+    "source": "Cormen et al., Introduction to Algorithms, §8.1",
+    "url": "https://en.wikipedia.org/wiki/Comparison_sort"
+  },
+  {
+    "id": "cs-0134",
+    "field": "Computer science",
+    "subfield": "Algorithms and complexity",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What does the Ford–Fulkerson method compute?",
+    "choices": [
+      "Minimum spanning tree of a graph",
+      "Strongly connected components",
+      "Maximum flow in a network",
+      "Shortest paths between all pairs"
+    ],
+    "answer": "Maximum flow in a network",
+    "explanation": "It repeatedly augments along residual paths. The max-flow min-cut theorem says the result equals the minimum cut capacity.",
+    "source": "Cormen et al., Introduction to Algorithms, ch. 24",
+    "url": "https://en.wikipedia.org/wiki/Ford–Fulkerson_algorithm"
+  },
+  {
+    "id": "cs-0135",
+    "field": "Computer science",
+    "subfield": "Algorithms and complexity",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What does the Knuth–Morris–Pratt algorithm speed up?",
+    "choices": [
+      "Hashing strings so that collisions become impossible",
+      "Compressing text by replacing repeated substrings",
+      "Sorting strings by sharing prefixes between keys",
+      "String matching, by never re-reading text characters"
+    ],
+    "answer": "String matching, by never re-reading text characters",
+    "explanation": "Its prefix (failure) function lets it run in O(n + m) for text length n and pattern length m.",
+    "source": "Cormen et al., Introduction to Algorithms, §32.4",
+    "url": "https://en.wikipedia.org/wiki/Knuth–Morris–Pratt_algorithm"
+  },
+  {
+    "id": "cs-0136",
+    "field": "Computer science",
+    "subfield": "Data structures",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What guarantees a red–black tree's O(log n) height?",
+    "choices": [
+      "No red node has a red child, and every root-to-leaf path has equal black nodes",
+      "Each node's two subtrees differ in height by at most one level after every insertion",
+      "Every node's two subtrees differ in height by at most one level",
+      "Recently used nodes are moved to the root after every operation"
+    ],
+    "answer": "No red node has a red child, and every root-to-leaf path has equal black nodes",
+    "explanation": "Together the rules keep the longest path at most twice the shortest. The second distractor describes AVL trees; the last, splay trees.",
+    "source": "Cormen et al., Introduction to Algorithms, ch. 13",
+    "url": "https://en.wikipedia.org/wiki/Red–black_tree"
+  },
+  {
+    "id": "cs-0137",
+    "field": "Computer science",
+    "subfield": "Data structures",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What is a trie typically used for?",
+    "choices": [
+      "Merging two priority queues in constant time",
+      "Keeping numbers sorted by using balanced rotations on insert",
+      "Storing strings so lookups follow their characters",
+      "Answering range sums over an array in log time"
+    ],
+    "answer": "Storing strings so lookups follow their characters",
+    "explanation": "Lookup costs O(length of key), independent of how many keys are stored. Tries support prefix searches like autocomplete.",
+    "source": "Knuth, The Art of Computer Programming, vol. 3, §6.3",
+    "url": "https://en.wikipedia.org/wiki/Trie"
+  },
+  {
+    "id": "cs-0138",
+    "field": "Computer science",
+    "subfield": "Data structures",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What does a union–find (disjoint-set) structure support efficiently?",
+    "choices": [
+      "Splitting sets and counting how many elements they hold",
+      "Inserting elements and finding the minimum of a set",
+      "Merging sets and finding which set an element belongs to",
+      "Sorting elements and finding the median of each set"
+    ],
+    "answer": "Merging sets and finding which set an element belongs to",
+    "explanation": "With union by rank and path compression, operations take O(α(n)) amortized time. Kruskal's algorithm relies on it.",
+    "source": "Cormen et al., Introduction to Algorithms, ch. 19",
+    "url": "https://en.wikipedia.org/wiki/Disjoint-set_data_structure"
+  },
+  {
+    "id": "cs-0139",
+    "field": "Computer science",
+    "subfield": "Data structures",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What is a skip list?",
+    "choices": [
+      "A list that skips deleted items instead of removing them",
+      "An array that stores only every second element of a list",
+      "A queue that lets high-priority items skip to the front",
+      "A linked list with extra random levels of express pointers"
+    ],
+    "answer": "A linked list with extra random levels of express pointers",
+    "explanation": "Pugh introduced skip lists in 1990. They give expected O(log n) search with simpler code than balanced trees.",
+    "source": "Pugh, Communications of the ACM 33 (1990)",
+    "url": "https://en.wikipedia.org/wiki/Skip_list"
+  },
+  {
+    "id": "cs-0140",
+    "field": "Computer science",
+    "subfield": "Systems",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What is a page fault?",
+    "choices": [
+      "A reference to a page that is not currently in physical memory",
+      "A failed write caused by a damaged sector on the disk",
+      "An error raised when a program divides an integer by zero",
+      "A crash caused by two processes writing the same file at once"
+    ],
+    "answer": "A reference to a page that is not currently in physical memory",
+    "explanation": "The OS handles it by loading the page, possibly evicting another. An access to an invalid address is a segmentation fault instead.",
+    "source": "Silberschatz, Galvin and Gagne, Operating System Concepts, §10.2",
+    "url": "https://en.wikipedia.org/wiki/Page_fault"
+  },
+  {
+    "id": "cs-0141",
+    "field": "Computer science",
+    "subfield": "Systems",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What is a mutex?",
+    "choices": [
+      "A queue that hands messages from producer threads to consumers",
+      "A signal that wakes every waiting thread when data becomes ready",
+      "A lock that lets only one thread at a time into a critical section",
+      "A counter that lets several threads share a fixed pool of resources"
+    ],
+    "answer": "A lock that lets only one thread at a time into a critical section",
+    "explanation": "The second option describes a counting semaphore; the third, a broadcast on a condition variable.",
+    "source": "Silberschatz, Galvin and Gagne, Operating System Concepts, §6.5",
+    "url": "https://en.wikipedia.org/wiki/Lock_(computer_science)"
+  },
+  {
+    "id": "cs-0142",
+    "field": "Computer science",
+    "subfield": "Systems",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "In CPU pipelining, what is a data hazard?",
+    "choices": [
+      "A cache miss that stalls the pipeline while memory is read",
+      "An instruction needing a result an earlier one has not yet produced",
+      "Two instructions trying to use the same functional unit at once",
+      "Two instructions trying to use the same functional unit in the same cycle"
+    ],
+    "answer": "An instruction needing a result an earlier one has not yet produced",
+    "explanation": "Forwarding (bypassing) resolves many data hazards. The other options are structural hazards, control hazards and memory stalls.",
+    "source": "Hennessy and Patterson, Computer Architecture: A Quantitative Approach, App. C",
+    "url": "https://en.wikipedia.org/wiki/Hazard_(computer_architecture)"
+  },
+  {
+    "id": "cs-0143",
+    "field": "Computer science",
+    "subfield": "Systems",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What does a system call do?",
+    "choices": [
+      "Calls a function that is defined in another source file of the program",
+      "Calls a function defined in another source file",
+      "Requests a service from the operating system kernel",
+      "Starts a new program on a remote machine"
+    ],
+    "answer": "Requests a service from the operating system kernel",
+    "explanation": "A trap instruction switches to kernel mode. Examples include read, write, fork and exec on Unix.",
+    "source": "Silberschatz, Galvin and Gagne, Operating System Concepts, §2.3",
+    "url": "https://en.wikipedia.org/wiki/System_call"
+  },
+  {
+    "id": "cs-0144",
+    "field": "Computer science",
+    "subfield": "Systems",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What does Amdahl's law limit?",
+    "choices": [
+      "The bandwidth of a memory bus at a fixed clock",
+      "The number of transistors that fit on one chip",
+      "The power a processor may draw before overheating",
+      "The speedup from improving only part of a system"
+    ],
+    "answer": "The speedup from improving only part of a system",
+    "explanation": "If a fraction p is sped up by s, overall speedup is 1/((1 − p) + p/s), capped at 1/(1 − p).",
+    "source": "Hennessy and Patterson, Computer Architecture: A Quantitative Approach, §1.9",
+    "url": "https://en.wikipedia.org/wiki/Amdahl%27s_law"
+  },
+  {
+    "id": "cs-0145",
+    "field": "Computer science",
+    "subfield": "Systems",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What does the Unix fork() system call do?",
+    "choices": [
+      "Starts a new thread in the same process",
+      "Creates a copy of the calling process",
+      "Replaces the process with a new program",
+      "Splits a file into two smaller files"
+    ],
+    "answer": "Creates a copy of the calling process",
+    "explanation": "fork returns twice: 0 in the child and the child's PID in the parent. exec replaces the program image.",
+    "source": "Bryant and O'Hallaron, Computer Systems: A Programmer's Perspective, §8.4",
+    "url": "https://en.wikipedia.org/wiki/Fork_(system_call)"
+  },
+  {
+    "id": "cs-0146",
+    "field": "Computer science",
+    "subfield": "Networks",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What problem does NAT (network address translation) mainly address?",
+    "choices": [
+      "Too few IPv4 addresses, by sharing one public address",
+      "Congestion, by dropping packets before queues fill",
+      "Lost packets, by retransmitting them at the router",
+      "Slow DNS lookups, by caching names close to the user"
+    ],
+    "answer": "Too few IPv4 addresses, by sharing one public address",
+    "explanation": "A NAT router rewrites source addresses and ports. It breaks the end-to-end principle, one argument for IPv6.",
+    "source": "Kurose and Ross, Computer Networking: A Top-Down Approach, §4.3",
+    "url": "https://en.wikipedia.org/wiki/Network_address_translation"
+  },
+  {
+    "id": "cs-0147",
+    "field": "Computer science",
+    "subfield": "Networks",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What does BGP do?",
+    "choices": [
+      "Assigns IP addresses to hosts as they join a local network",
+      "Exchanges routes between autonomous systems on the internet",
+      "Translates domain names into IP addresses for browsers",
+      "Encrypts traffic between two routers on a shared link"
+    ],
+    "answer": "Exchanges routes between autonomous systems on the internet",
+    "explanation": "BGP is a path-vector protocol. DHCP assigns addresses; DNS resolves names.",
+    "source": "Kurose and Ross, Computer Networking: A Top-Down Approach, §5.4",
+    "url": "https://en.wikipedia.org/wiki/Border_Gateway_Protocol"
+  },
+  {
+    "id": "cs-0148",
+    "field": "Computer science",
+    "subfield": "Networks",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What does TCP's sliding window provide?",
+    "choices": [
+      "Encryption of each segment before it leaves the sending host",
+      "Flow control, limiting unacknowledged data in flight",
+      "Routing of segments along the shortest path",
+      "Encryption of each segment before it is sent"
+    ],
+    "answer": "Flow control, limiting unacknowledged data in flight",
+    "explanation": "The receiver advertises its window so a fast sender cannot overrun it. Congestion control adds a separate congestion window.",
+    "source": "Kurose and Ross, Computer Networking: A Top-Down Approach, §3.5",
+    "url": "https://en.wikipedia.org/wiki/Sliding_window_protocol"
+  },
+  {
+    "id": "cs-0149",
+    "field": "Computer science",
+    "subfield": "Databases",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What does a write-ahead log guarantee?",
+    "choices": [
+      "Each transaction's writes are sent to every replica at once",
+      "All reads see the most recent write, even when they go to different replicas in the cluster",
+      "Writes are spread evenly over disks to keep wear balanced",
+      "Changes are logged before they reach the data pages, so crashes can be recovered"
+    ],
+    "answer": "Changes are logged before they reach the data pages, so crashes can be recovered",
+    "explanation": "ARIES is the classic recovery algorithm built on write-ahead logging.",
+    "source": "Silberschatz, Korth and Sudarshan, Database System Concepts, ch. 19",
+    "url": "https://en.wikipedia.org/wiki/Write-ahead_logging"
+  },
+  {
+    "id": "cs-0150",
+    "field": "Computer science",
+    "subfield": "Databases",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What is a phantom read?",
+    "choices": [
+      "A read of data written by another transaction that later aborts and rolls back",
+      "A read that returns a value overwritten before the commit",
+      "A re-run query returning new rows that another transaction inserted",
+      "A query that returns rows from a table that was dropped"
+    ],
+    "answer": "A re-run query returning new rows that another transaction inserted",
+    "explanation": "Serializable isolation prevents phantoms; repeatable read in the SQL standard does not have to. The second option is a dirty read.",
+    "source": "Silberschatz, Korth and Sudarshan, Database System Concepts, §17.8",
+    "url": "https://en.wikipedia.org/wiki/Isolation_(database_systems)"
+  },
+  {
+    "id": "cs-0151",
+    "field": "Computer science",
+    "subfield": "Databases",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What is eventual consistency?",
+    "choices": [
+      "Writes become visible only after a majority acknowledges them",
+      "If writes stop, all replicas eventually agree on the same value",
+      "Transactions are applied in the same order on every replica",
+      "Every read always returns the result of the most recent write"
+    ],
+    "answer": "If writes stop, all replicas eventually agree on the same value",
+    "explanation": "Systems like Dynamo chose it to stay available under partitions, trading off the strong consistency of the second option.",
+    "source": "Kleppmann, Designing Data-Intensive Applications, ch. 5",
+    "url": "https://en.wikipedia.org/wiki/Eventual_consistency"
+  },
+  {
+    "id": "cs-0152",
+    "field": "Computer science",
+    "subfield": "Programming languages",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What is lazy evaluation?",
+    "choices": [
+      "Skipping all type checks until the program first runs on real input",
+      "Delaying a computation until its value is actually needed",
+      "Compiling a function only after it has been called",
+      "Skipping type checks until the program first runs"
+    ],
+    "answer": "Delaying a computation until its value is actually needed",
+    "explanation": "Haskell is lazy by default, which allows infinite lists. The last option describes just-in-time compilation.",
+    "source": "Abelson and Sussman, Structure and Interpretation of Computer Programs, §3.5",
+    "url": "https://en.wikipedia.org/wiki/Lazy_evaluation"
+  },
+  {
+    "id": "cs-0153",
+    "field": "Computer science",
+    "subfield": "Programming languages",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What is a monad in functional programming?",
+    "choices": [
+      "A data type with exactly one possible value in it",
+      "A function that takes exactly one argument at a time",
+      "A type with bind and return that sequences computations",
+      "A recursive function that never returns a value"
+    ],
+    "answer": "A type with bind and return that sequences computations",
+    "explanation": "Moggi used monads to model effects; Wadler brought them into Haskell for IO, state and exceptions.",
+    "source": "Wadler, 'Monads for functional programming' (1995)",
+    "url": "https://en.wikipedia.org/wiki/Monad_(functional_programming)"
+  },
+  {
+    "id": "cs-0154",
+    "field": "Computer science",
+    "subfield": "Programming languages",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What is currying?",
+    "choices": [
+      "Turning a function of several arguments into a chain of one-argument functions",
+      "Combining two functions so the output of one feeds the other",
+      "Storing a function's results so that later repeated calls can return them immediately",
+      "Passing a function as an argument to another function"
+    ],
+    "answer": "Turning a function of several arguments into a chain of one-argument functions",
+    "explanation": "Named after Haskell Curry, though Schönfinkel described it first. The other options are memoization, higher-order functions and composition.",
+    "source": "Pierce, Types and Programming Languages",
+    "url": "https://en.wikipedia.org/wiki/Currying"
+  },
+  {
+    "id": "cs-0155",
+    "field": "Computer science",
+    "subfield": "Programming languages",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What does the Liskov substitution principle require?",
+    "choices": [
+      "Modules depend on abstractions rather than concrete classes",
+      "Interfaces be small enough that clients use all their methods",
+      "Objects of a subtype be usable wherever the supertype is expected",
+      "Every class have exactly one reason to change"
+    ],
+    "answer": "Objects of a subtype be usable wherever the supertype is expected",
+    "explanation": "Barbara Liskov stated it in 1987. The others are the single-responsibility, dependency-inversion and interface-segregation principles.",
+    "source": "Liskov and Wing, ACM TOPLAS 16 (1994)",
+    "url": "https://en.wikipedia.org/wiki/Liskov_substitution_principle"
+  },
+  {
+    "id": "cs-0156",
+    "field": "Computer science",
+    "subfield": "Security and cryptography",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What does a SQL injection attack exploit?",
+    "choices": [
+      "Unencrypted traffic between the client and server",
+      "A buffer overflow in the database's network code",
+      "Weak hashing of passwords stored in the database",
+      "User input pasted into a query without escaping"
+    ],
+    "answer": "User input pasted into a query without escaping",
+    "explanation": "Parameterized queries prevent it by keeping data separate from code.",
+    "source": "OWASP Top 10 (2021), A03",
+    "url": "https://en.wikipedia.org/wiki/SQL_injection"
+  },
+  {
+    "id": "cs-0157",
+    "field": "Computer science",
+    "subfield": "Security and cryptography",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "Why are passwords stored with a salt before hashing?",
+    "choices": [
+      "So that shorter passwords take as long to check as longer ones",
+      "So the database can enforce rules about length and complexity for every password",
+      "So identical passwords hash differently, defeating precomputed tables",
+      "So the database can enforce rules about password complexity"
+    ],
+    "answer": "So identical passwords hash differently, defeating precomputed tables",
+    "explanation": "Salts defeat rainbow tables. Slow hashes such as bcrypt, scrypt or Argon2 also make guessing costly.",
+    "source": "Katz and Lindell, Introduction to Modern Cryptography, §5.6",
+    "url": "https://en.wikipedia.org/wiki/Salt_(cryptography)"
+  },
+  {
+    "id": "cs-0158",
+    "field": "Computer science",
+    "subfield": "Artificial intelligence",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What does A* search need for its heuristic to guarantee an optimal path?",
+    "choices": [
+      "Monotonicity: it always increases along every path in the graph",
+      "Admissibility: it never overestimates the true remaining cost",
+      "Exactness: it equals the true cost at every single node",
+      "Symmetry: it gives the same value from either end of an edge"
+    ],
+    "answer": "Admissibility: it never overestimates the true remaining cost",
+    "explanation": "With an admissible heuristic, tree-search A* is optimal. Consistency, a stronger condition, ensures it for graph search too.",
+    "source": "Russell and Norvig, Artificial Intelligence: A Modern Approach, §3.5",
+    "url": "https://en.wikipedia.org/wiki/A*_search_algorithm"
+  },
+  {
+    "id": "cs-0159",
+    "field": "Computer science",
+    "subfield": "Algorithms and complexity",
+    "tier": 2,
+    "format": "numeric",
+    "prompt": "How many edges does a spanning tree of a connected graph with 50 vertices have?",
+    "answer": "49",
+    "toleranceAbs": 0,
+    "explanation": "Every tree on n vertices has exactly n − 1 edges.",
+    "source": "Cormen et al., Introduction to Algorithms, App. B.5",
+    "url": "https://en.wikipedia.org/wiki/Spanning_tree"
+  },
+  {
+    "id": "cs-0160",
+    "field": "Computer science",
+    "subfield": "Networks",
+    "tier": 2,
+    "format": "numeric",
+    "prompt": "How many usable host addresses does an IPv4 /24 subnet have?",
+    "answer": "254",
+    "toleranceAbs": 0,
+    "explanation": "A /24 leaves 8 host bits, 256 addresses; the all-zeros network address and the all-ones broadcast address are reserved.",
+    "source": "Kurose and Ross, Computer Networking: A Top-Down Approach, §4.3",
+    "url": "https://en.wikipedia.org/wiki/Subnetwork"
+  },
+  {
+    "id": "cs-0161",
+    "field": "Computer science",
+    "subfield": "Systems",
+    "tier": 2,
+    "format": "free_text",
+    "prompt": "What is the name of the cache replacement policy that evicts the item unused for the longest time?",
+    "answer": "LRU",
+    "accepted": [
+      "LRU",
+      "least recently used",
+      "least-recently-used"
+    ],
+    "explanation": "True LRU is costly in hardware, so CPUs approximate it with pseudo-LRU. Bélády's optimal policy evicts the item used furthest in the future.",
+    "source": "Hennessy and Patterson, Computer Architecture: A Quantitative Approach, App. B",
+    "url": "https://en.wikipedia.org/wiki/Cache_replacement_policies"
+  },
+  {
+    "id": "cs-0162",
+    "field": "Computer science",
+    "subfield": "Algorithms and complexity",
+    "tier": 2,
+    "format": "free_text",
+    "prompt": "Which algorithm, named after two people, computes all-pairs shortest paths in Θ(n³) time?",
+    "answer": "Floyd–Warshall",
+    "accepted": [
+      "Floyd–Warshall",
+      "Floyd-Warshall",
+      "Floyd Warshall",
+      "Floyd's algorithm",
+      "Floyd–Warshall algorithm",
+      "Floyd-Warshall algorithm"
+    ],
+    "explanation": "It is a dynamic program over allowed intermediate vertices, published by Floyd and by Warshall in 1962.",
+    "source": "Cormen et al., Introduction to Algorithms, §23.2",
+    "url": "https://en.wikipedia.org/wiki/Floyd–Warshall_algorithm"
+  },
+  {
+    "id": "cs-0163",
+    "field": "Computer science",
+    "subfield": "Programming languages",
+    "tier": 2,
+    "format": "free_text",
+    "prompt": "Which language did John McCarthy create in 1958, known for its parenthesized prefix syntax?",
+    "answer": "Lisp",
+    "accepted": [
+      "Lisp",
+      "LISP"
+    ],
+    "explanation": "Lisp introduced garbage collection and if-then-else expressions. Scheme and Clojure descend from it.",
+    "source": "McCarthy, Communications of the ACM 3 (1960)",
+    "url": "https://en.wikipedia.org/wiki/Lisp_(programming_language)"
+  },
+  {
+    "id": "cs-0164",
+    "field": "Computer science",
+    "subfield": "Algorithms and complexity",
+    "tier": 2,
+    "format": "ordering",
+    "prompt": "Put these complexity classes in order of inclusion, smallest first.",
+    "answer": "L → P → PSPACE → EXPTIME",
+    "items": [
+      "L",
+      "P",
+      "PSPACE",
+      "EXPTIME"
+    ],
+    "explanation": "L ⊆ NL ⊆ P ⊆ NP ⊆ PSPACE ⊆ EXPTIME. By the hierarchy theorems, L ≠ PSPACE and P ≠ EXPTIME.",
+    "source": "Sipser, Introduction to the Theory of Computation, ch. 8–9",
+    "url": "https://en.wikipedia.org/wiki/Complexity_class"
+  },
+  {
+    "id": "cs-0165",
+    "field": "Computer science",
+    "subfield": "Networks",
+    "tier": 2,
+    "format": "ordering",
+    "prompt": "Put these TCP/IP layers in order, from the top (closest to applications) down.",
+    "answer": "Application → Transport → Network (internet) → Link",
+    "items": [
+      "Application",
+      "Transport",
+      "Network (internet)",
+      "Link"
+    ],
+    "explanation": "HTTP sits at the application layer, TCP and UDP at transport, IP at network and Ethernet at link.",
+    "source": "Kurose and Ross, Computer Networking: A Top-Down Approach, §1.5",
+    "url": "https://en.wikipedia.org/wiki/Internet_protocol_suite"
+  },
+  {
+    "id": "cs-0166",
+    "field": "Computer science",
+    "subfield": "Algorithms and complexity",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "What did Razborov and Rudich's 'natural proofs' barrier show?",
+    "choices": [
+      "Interactive proofs with a polynomial-time verifier capture exactly the class PSPACE",
+      "Most known circuit lower-bound techniques cannot separate P from NP if strong pseudorandom functions exist",
+      "Relativizing proof techniques can never settle P versus NP, because there are oracles making them equal and unequal",
+      "Algebraic methods for proving lower bounds cannot separate NP from the class BPP"
+    ],
+    "answer": "Most known circuit lower-bound techniques cannot separate P from NP if strong pseudorandom functions exist",
+    "explanation": "Their 1994 paper won the Gödel Prize. The second option is Baker–Gill–Solovay (1975); algebrization is Aaronson and Wigderson's barrier.",
+    "source": "Razborov and Rudich, JCSS 55 (1997)",
+    "url": "https://en.wikipedia.org/wiki/Natural_proof"
+  },
+  {
+    "id": "cs-0167",
+    "field": "Computer science",
+    "subfield": "Algorithms and complexity",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "What is the best known approximation ratio for metric TSP from Christofides' algorithm (1976)?",
+    "choices": [
+      "4/3",
+      "2",
+      "log n",
+      "3/2"
+    ],
+    "answer": "3/2",
+    "explanation": "It joins a minimum spanning tree with a minimum-weight matching on odd-degree vertices. Karlin, Klein and Oveis Gharan improved it slightly in 2020.",
+    "source": "Cormen et al., Introduction to Algorithms, §35.2",
+    "url": "https://en.wikipedia.org/wiki/Christofides_algorithm"
+  },
+  {
+    "id": "cs-0168",
+    "field": "Computer science",
+    "subfield": "Algorithms and complexity",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "What does the Unique Games Conjecture, if true, imply about Max-Cut?",
+    "choices": [
+      "Max-Cut can be solved exactly in polynomial time on all planar graphs",
+      "Max-Cut becomes NP-hard to approximate within any constant factor at all",
+      "Goemans–Williamson's ratio of about 0.878 is the best possible in polynomial time",
+      "No polynomial algorithm can do better than a random cut's ratio of one half on dense graphs"
+    ],
+    "answer": "Goemans–Williamson's ratio of about 0.878 is the best possible in polynomial time",
+    "explanation": "Khot, Kindler, Mossel and O'Donnell showed this in 2007.",
+    "source": "Khot et al., SIAM Journal on Computing 37 (2007)",
+    "url": "https://en.wikipedia.org/wiki/Unique_games_conjecture"
+  },
+  {
+    "id": "cs-0169",
+    "field": "Computer science",
+    "subfield": "Algorithms and complexity",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "What did Babai announce in 2015 about graph isomorphism?",
+    "choices": [
+      "A quasi-polynomial-time algorithm",
+      "A proof that it is NP-complete",
+      "A proof that it lies in BQP",
+      "A polynomial-time algorithm"
+    ],
+    "answer": "A quasi-polynomial-time algorithm",
+    "explanation": "The running time is exp((log n)^O(1)). Graph isomorphism is not believed to be NP-complete.",
+    "source": "Babai, STOC 2016",
+    "url": "https://en.wikipedia.org/wiki/Graph_isomorphism_problem"
+  },
+  {
+    "id": "cs-0170",
+    "field": "Computer science",
+    "subfield": "Systems",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "What is the main idea of the Spectre attack (2018)?",
+    "choices": [
+      "A kernel bug lets user programs read physical memory through a malformed system call",
+      "Speculative execution leaves secret-dependent traces in the cache that can be timed",
+      "Repeatedly writing one memory row flips bits in physically adjacent rows",
+      "A compromised compiler inserts a back door into every program it builds"
+    ],
+    "answer": "Speculative execution leaves secret-dependent traces in the cache that can be timed",
+    "explanation": "Spectre trains the branch predictor to run gadgets speculatively. The third option is Rowhammer; the last is Thompson's 'trusting trust' attack.",
+    "source": "Kocher et al., IEEE S&P 2019",
+    "url": "https://en.wikipedia.org/wiki/Spectre_(security_vulnerability)"
+  },
+  {
+    "id": "cs-0171",
+    "field": "Computer science",
+    "subfield": "Systems",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "What does the ABA problem refer to in lock-free programming?",
+    "choices": [
+      "Two threads alternately backing off so neither ever makes progress",
+      "A compare-and-swap succeeding although the value changed and changed back",
+      "A reader seeing writes from two threads in an order neither intended",
+      "A thread that acquires lock A, then B, then A again and deadlocks itself"
+    ],
+    "answer": "A compare-and-swap succeeding although the value changed and changed back",
+    "explanation": "Tagged pointers or hazard pointers prevent it. The third option is livelock.",
+    "source": "Herlihy and Shavit, The Art of Multiprocessor Programming",
+    "url": "https://en.wikipedia.org/wiki/ABA_problem"
+  },
+  {
+    "id": "cs-0172",
+    "field": "Computer science",
+    "subfield": "Systems",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "What does sequential consistency, as Lamport defined it in 1979, require?",
+    "choices": [
+      "Each processor sees its own writes in order, though others may observe them in any order at all",
+      "Writes to different locations may become visible to processors in different orders",
+      "Results as if all operations ran in some single order respecting each processor's program order",
+      "Every read returns the value written most recently in real, wall-clock time"
+    ],
+    "answer": "Results as if all operations ran in some single order respecting each processor's program order",
+    "explanation": "Modern CPUs offer weaker models such as x86-TSO. The last option is closer to linearizability.",
+    "source": "Lamport, IEEE Transactions on Computers C-28 (1979)",
+    "url": "https://en.wikipedia.org/wiki/Sequential_consistency"
+  },
+  {
+    "id": "cs-0173",
+    "field": "Computer science",
+    "subfield": "Distributed systems",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "In Raft, what must a candidate gather to become leader?",
+    "choices": [
+      "Votes from a majority of servers for its term",
+      "Acknowledgements from every server in the cluster",
+      "The lowest server ID among all live servers",
+      "A signed certificate from the previous leader"
+    ],
+    "answer": "Votes from a majority of servers for its term",
+    "explanation": "Voters refuse candidates whose logs are less up to date, which keeps committed entries safe.",
+    "source": "Ongaro and Ousterhout, USENIX ATC 2014",
+    "url": "https://en.wikipedia.org/wiki/Raft_(algorithm)"
+  },
+  {
+    "id": "cs-0174",
+    "field": "Computer science",
+    "subfield": "Distributed systems",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "What do CRDTs (conflict-free replicated data types) guarantee?",
+    "choices": [
+      "Replicas that receive the same updates converge without coordination",
+      "Every update is applied in the same total order on every replica, enforced by a leader",
+      "Conflicting writes are always rejected and must be retried later",
+      "No two replicas ever hold different values at the same moment"
+    ],
+    "answer": "Replicas that receive the same updates converge without coordination",
+    "explanation": "State-based CRDTs merge by a join on a semilattice. Shapiro and colleagues formalized them in 2011.",
+    "source": "Shapiro et al., SSS 2011",
+    "url": "https://en.wikipedia.org/wiki/Conflict-free_replicated_data_type"
+  },
+  {
+    "id": "cs-0175",
+    "field": "Computer science",
+    "subfield": "Programming languages",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "What does Rust's borrow checker enforce?",
+    "choices": [
+      "Every variable's type is inferred without any annotations",
+      "Every heap allocation is freed by a tracing garbage collector that runs concurrently",
+      "Either one mutable reference or any number of shared ones, never both",
+      "All functions are pure and free of observable side effects"
+    ],
+    "answer": "Either one mutable reference or any number of shared ones, never both",
+    "explanation": "This 'aliasing XOR mutability' rule rules out data races in safe Rust at compile time.",
+    "source": "Klabnik and Nichols, The Rust Programming Language, ch. 4",
+    "url": "https://en.wikipedia.org/wiki/Rust_(programming_language)"
+  },
+  {
+    "id": "cs-0176",
+    "field": "Computer science",
+    "subfield": "Programming languages",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "What is the decidability of type inference for System F (the polymorphic lambda calculus) without annotations?",
+    "choices": [
+      "Decidable in linear time",
+      "Undecidable",
+      "Decidable in exponential time",
+      "Decidable but NP-complete"
+    ],
+    "answer": "Undecidable",
+    "explanation": "Wells proved it undecidable in 1994. Hindley–Milner restricts polymorphism to let-bindings to keep inference decidable.",
+    "source": "Wells, Annals of Pure and Applied Logic 98 (1999)",
+    "url": "https://en.wikipedia.org/wiki/System_F"
+  },
+  {
+    "id": "cs-0177",
+    "field": "Computer science",
+    "subfield": "Security and cryptography",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "What does Shor's algorithm threaten?",
+    "choices": [
+      "One-time pads, by guessing the key from patterns",
+      "AES, by halving the effective key length of the block cipher on a quantum machine",
+      "SHA-256, by finding collisions in polynomial time",
+      "RSA and elliptic-curve cryptography, by factoring and discrete logs"
+    ],
+    "answer": "RSA and elliptic-curve cryptography, by factoring and discrete logs",
+    "explanation": "It needs a large fault-tolerant quantum computer. Grover's algorithm gives the quadratic speedup that halves symmetric key strength.",
+    "source": "Shor, SIAM Journal on Computing 26 (1997)",
+    "url": "https://en.wikipedia.org/wiki/Shor%27s_algorithm"
+  },
+  {
+    "id": "cs-0178",
+    "field": "Computer science",
+    "subfield": "Artificial intelligence",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "What problem did residual connections (ResNet, 2015) mainly ease?",
+    "choices": [
+      "Slow inference, by pruning connections whose weights were near zero",
+      "Overfitting on small datasets, by randomly dropping units during training",
+      "Exploding activations, by normalizing each layer's inputs over a batch",
+      "Training very deep networks, whose accuracy degraded as layers were added"
+    ],
+    "answer": "Training very deep networks, whose accuracy degraded as layers were added",
+    "explanation": "Skip connections let layers learn residuals, so networks over 100 layers deep trained well. The other options describe dropout, batch norm and pruning.",
+    "source": "He et al., CVPR 2016",
+    "url": "https://en.wikipedia.org/wiki/Residual_neural_network"
+  },
+  {
+    "id": "cs-0179",
+    "field": "Computer science",
+    "subfield": "Algorithms and complexity",
+    "tier": 3,
+    "format": "numeric",
+    "prompt": "What is the most edges a simple planar graph with 10 vertices can have?",
+    "answer": "24",
+    "toleranceAbs": 0,
+    "explanation": "Euler's formula gives at most 3n − 6 edges for n ≥ 3, so 3 × 10 − 6 = 24.",
+    "source": "West, Introduction to Graph Theory, §6.1",
+    "url": "https://en.wikipedia.org/wiki/Planar_graph"
+  },
+  {
+    "id": "cs-0180",
+    "field": "Computer science",
+    "subfield": "Algorithms and complexity",
+    "tier": 3,
+    "format": "numeric",
+    "prompt": "How many states does the smallest DFA have that recognizes binary strings whose value is divisible by 3?",
+    "answer": "3",
+    "toleranceAbs": 0,
+    "explanation": "One state per remainder mod 3. Reading bit b takes remainder r to (2r + b) mod 3.",
+    "source": "Sipser, Introduction to the Theory of Computation, §1.1",
+    "url": "https://en.wikipedia.org/wiki/Deterministic_finite_automaton"
+  },
+  {
+    "id": "cs-0181",
+    "field": "Computer science",
+    "subfield": "Distributed systems",
+    "tier": 3,
+    "format": "free_text",
+    "prompt": "Which consensus algorithm did Leslie Lamport describe through a fictional Greek parliament?",
+    "answer": "Paxos",
+    "accepted": [
+      "Paxos",
+      "Paxos algorithm"
+    ],
+    "explanation": "'The Part-Time Parliament' was submitted in 1990 and published in 1998. 'Paxos Made Simple' (2001) restated it.",
+    "source": "Lamport, ACM TOCS 16 (1998)",
+    "url": "https://en.wikipedia.org/wiki/Paxos_(computer_science)"
+  },
+  {
+    "id": "cs-0182",
+    "field": "Computer science",
+    "subfield": "History of computing",
+    "tier": 3,
+    "format": "ordering",
+    "prompt": "Put these theoretical milestones in order, earliest first.",
+    "answer": "Turing's 'On Computable Numbers' → Shannon's 'A Mathematical Theory of Communication' → Cook's theorem on NP-completeness → Shor's factoring algorithm",
+    "items": [
+      "Turing's 'On Computable Numbers'",
+      "Shannon's 'A Mathematical Theory of Communication'",
+      "Cook's theorem on NP-completeness",
+      "Shor's factoring algorithm"
+    ],
+    "explanation": "Turing 1936, Shannon 1948, Cook 1971 and Shor 1994.",
+    "source": "Sipser, Introduction to the Theory of Computation",
+    "url": "https://en.wikipedia.org/wiki/Timeline_of_algorithms"
   }
 ]

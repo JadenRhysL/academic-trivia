@@ -1711,5 +1711,1615 @@
     "explanation": "Together with impermanence (anicca) and suffering (dukkha) it forms the three marks of existence. The person is analysed into five aggregates (skandhas).",
     "source": "Harvey, An Introduction to Buddhism",
     "url": "https://en.wikipedia.org/wiki/Anattā"
+  },
+  {
+    "id": "rel-0092",
+    "field": "Religion",
+    "subfield": "Christianity",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What is the first book of the Bible?",
+    "choices": [
+      "Genesis",
+      "Deuteronomy",
+      "Leviticus",
+      "Exodus"
+    ],
+    "answer": "Genesis",
+    "explanation": "Genesis runs from creation to the death of Joseph in Egypt.",
+    "source": "Collins, Introduction to the Hebrew Bible",
+    "url": "https://en.wikipedia.org/wiki/Book_of_Genesis"
+  },
+  {
+    "id": "rel-0093",
+    "field": "Religion",
+    "subfield": "Christianity",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Who, according to the Gospels, baptized Jesus in the Jordan?",
+    "choices": [
+      "Paul of Tarsus",
+      "Peter the Apostle",
+      "John the Evangelist",
+      "John the Baptist"
+    ],
+    "answer": "John the Baptist",
+    "explanation": "Josephus also mentions John and his execution by Herod Antipas.",
+    "source": "Ehrman, The New Testament: A Historical Introduction",
+    "url": "https://en.wikipedia.org/wiki/John_the_Baptist"
+  },
+  {
+    "id": "rel-0094",
+    "field": "Religion",
+    "subfield": "Christianity",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What is Lent?",
+    "choices": [
+      "A period of fasting and penitence before Easter",
+      "A feast day honouring all the saints",
+      "The fifty days after Easter until Pentecost",
+      "The season of waiting and preparation before Christmas"
+    ],
+    "answer": "A period of fasting and penitence before Easter",
+    "explanation": "In the Western church it begins on Ash Wednesday and lasts forty days, not counting Sundays. The second option is Advent.",
+    "source": "Oxford Dictionary of the Christian Church",
+    "url": "https://en.wikipedia.org/wiki/Lent"
+  },
+  {
+    "id": "rel-0095",
+    "field": "Religion",
+    "subfield": "Christianity",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What does Pentecost commemorate in Christianity?",
+    "choices": [
+      "The visit of the Magi to the infant Jesus",
+      "The Holy Spirit coming upon the apostles",
+      "The birth of Jesus in Bethlehem",
+      "The ascension of Jesus into heaven"
+    ],
+    "answer": "The Holy Spirit coming upon the apostles",
+    "explanation": "Acts 2 describes tongues of fire and speaking in other languages. It falls on the 50th day after Easter.",
+    "source": "Oxford Dictionary of the Christian Church",
+    "url": "https://en.wikipedia.org/wiki/Pentecost"
+  },
+  {
+    "id": "rel-0096",
+    "field": "Religion",
+    "subfield": "Christianity",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Which church is led by the Pope?",
+    "choices": [
+      "The Coptic Orthodox Church",
+      "The Eastern Orthodox Church",
+      "The Roman Catholic Church",
+      "The Church of England"
+    ],
+    "answer": "The Roman Catholic Church",
+    "explanation": "The Coptic Church's patriarch is also called Pope of Alexandria, but 'the Pope' usually means the Bishop of Rome.",
+    "source": "Oxford Dictionary of the Christian Church",
+    "url": "https://en.wikipedia.org/wiki/Pope"
+  },
+  {
+    "id": "rel-0097",
+    "field": "Religion",
+    "subfield": "Christianity",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Who posted the Ninety-five Theses, starting the Protestant Reformation?",
+    "choices": [
+      "Ulrich Zwingli",
+      "John Wycliffe",
+      "John Calvin",
+      "Martin Luther"
+    ],
+    "answer": "Martin Luther",
+    "explanation": "Tradition says he nailed them to the Wittenberg church door on 31 October 1517.",
+    "source": "Oxford Dictionary of the Christian Church",
+    "url": "https://en.wikipedia.org/wiki/Ninety-five_Theses"
+  },
+  {
+    "id": "rel-0098",
+    "field": "Religion",
+    "subfield": "Christianity",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What is the Eucharist?",
+    "choices": [
+      "The anointing of the sick with oil by a priest or elder",
+      "The rite in which a bishop confirms a believer's faith",
+      "The Christian rite of washing with water to mark entry into the Church",
+      "The Christian rite of sharing bread and wine in memory of Jesus"
+    ],
+    "answer": "The Christian rite of sharing bread and wine in memory of Jesus",
+    "explanation": "Also called Holy Communion or the Lord's Supper. The others are baptism, anointing and confirmation.",
+    "source": "Oxford Dictionary of the Christian Church",
+    "url": "https://en.wikipedia.org/wiki/Eucharist"
+  },
+  {
+    "id": "rel-0099",
+    "field": "Religion",
+    "subfield": "Judaism",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What is a synagogue?",
+    "choices": [
+      "The ancient Temple in Jerusalem",
+      "A Jewish house of prayer and study",
+      "A Jewish school for young children",
+      "A Jewish court that rules on religious law"
+    ],
+    "answer": "A Jewish house of prayer and study",
+    "explanation": "After the Romans destroyed the Second Temple in 70 CE, synagogues became the centre of Jewish worship.",
+    "source": "Encyclopaedia Judaica",
+    "url": "https://en.wikipedia.org/wiki/Synagogue"
+  },
+  {
+    "id": "rel-0100",
+    "field": "Religion",
+    "subfield": "Judaism",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What is Yom Kippur?",
+    "choices": [
+      "The Jewish New Year, marked by blowing the shofar",
+      "A spring festival marking the giving of the Torah",
+      "A festival recalling the dedication of the Temple",
+      "The Day of Atonement, a day of fasting and repentance"
+    ],
+    "answer": "The Day of Atonement, a day of fasting and repentance",
+    "explanation": "The others are Rosh Hashanah, Hanukkah and Shavuot.",
+    "source": "Encyclopaedia Judaica",
+    "url": "https://en.wikipedia.org/wiki/Yom_Kippur"
+  },
+  {
+    "id": "rel-0101",
+    "field": "Religion",
+    "subfield": "Judaism",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What is a bar mitzvah?",
+    "choices": [
+      "A boy's coming of age in Jewish religious law, at 13",
+      "A prayer recited for the dead by mourners",
+      "A Jewish wedding ceremony held under a canopy",
+      "The circumcision of a Jewish boy at eight days old"
+    ],
+    "answer": "A boy's coming of age in Jewish religious law, at 13",
+    "explanation": "A girl's bat mitzvah is at 12 or 13. The circumcision ceremony is the brit milah.",
+    "source": "Encyclopaedia Judaica",
+    "url": "https://en.wikipedia.org/wiki/Bar_and_bat_mitzvah"
+  },
+  {
+    "id": "rel-0102",
+    "field": "Religion",
+    "subfield": "Judaism",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Which patriarch is regarded as the father of the Jewish people and is also honoured in Christianity and Islam?",
+    "choices": [
+      "Noah",
+      "Moses",
+      "Abraham",
+      "Isaac"
+    ],
+    "answer": "Abraham",
+    "explanation": "Judaism, Christianity and Islam are often called Abrahamic religions.",
+    "source": "Collins, Introduction to the Hebrew Bible",
+    "url": "https://en.wikipedia.org/wiki/Abraham"
+  },
+  {
+    "id": "rel-0103",
+    "field": "Religion",
+    "subfield": "Islam",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "In which city was the Prophet Muhammad born?",
+    "choices": [
+      "Mecca",
+      "Medina",
+      "Damascus",
+      "Jerusalem"
+    ],
+    "answer": "Mecca",
+    "explanation": "He was born around 570 and migrated to Medina in 622.",
+    "source": "Encyclopaedia of Islam, 3rd ed.",
+    "url": "https://en.wikipedia.org/wiki/Mecca"
+  },
+  {
+    "id": "rel-0104",
+    "field": "Religion",
+    "subfield": "Islam",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What is Ramadan?",
+    "choices": [
+      "The Islamic New Year",
+      "The festival of sacrifice",
+      "The month of fasting from dawn to sunset",
+      "The season of pilgrimage to Mecca each year"
+    ],
+    "answer": "The month of fasting from dawn to sunset",
+    "explanation": "It is the ninth month of the Islamic calendar and ends with Eid al-Fitr. The festival of sacrifice is Eid al-Adha.",
+    "source": "Encyclopaedia of Islam, 3rd ed.",
+    "url": "https://en.wikipedia.org/wiki/Ramadan"
+  },
+  {
+    "id": "rel-0105",
+    "field": "Religion",
+    "subfield": "Islam",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What is a mosque's minaret used for traditionally?",
+    "choices": [
+      "Housing the imam's living quarters",
+      "Calling the faithful to prayer",
+      "Storing copies of the Qur'an",
+      "Marking the direction of Mecca"
+    ],
+    "answer": "Calling the faithful to prayer",
+    "explanation": "The muezzin gives the adhan from it. A niche in the wall, the mihrab, marks the qibla.",
+    "source": "Encyclopaedia of Islam, 3rd ed.",
+    "url": "https://en.wikipedia.org/wiki/Minaret"
+  },
+  {
+    "id": "rel-0106",
+    "field": "Religion",
+    "subfield": "Islam",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What is the Kaaba?",
+    "choices": [
+      "The dome built over the rock in Jerusalem in the late 7th century",
+      "The tomb of the Prophet Muhammad in the mosque at Medina",
+      "The mountain where Muhammad received his first revelation",
+      "The cube-shaped shrine at the centre of the Great Mosque in Mecca"
+    ],
+    "answer": "The cube-shaped shrine at the centre of the Great Mosque in Mecca",
+    "explanation": "Muslims face it in prayer. The others are the Dome of the Rock, the Prophet's Mosque and Mount Hira.",
+    "source": "Encyclopaedia of Islam, 3rd ed.",
+    "url": "https://en.wikipedia.org/wiki/Kaaba"
+  },
+  {
+    "id": "rel-0107",
+    "field": "Religion",
+    "subfield": "Hinduism",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Which three gods make up the Hindu Trimurti?",
+    "choices": [
+      "Brahma, Vishnu and Shiva",
+      "Ganesha, Shiva and Parvati",
+      "Indra, Agni and Varuna",
+      "Rama, Krishna and Vishnu"
+    ],
+    "answer": "Brahma, Vishnu and Shiva",
+    "explanation": "They are associated with creation, preservation and destruction.",
+    "source": "Flood, An Introduction to Hinduism",
+    "url": "https://en.wikipedia.org/wiki/Trimurti"
+  },
+  {
+    "id": "rel-0108",
+    "field": "Religion",
+    "subfield": "Hinduism",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Which elephant-headed Hindu god is the remover of obstacles?",
+    "choices": [
+      "Hanuman",
+      "Indra",
+      "Kartikeya",
+      "Ganesha"
+    ],
+    "answer": "Ganesha",
+    "explanation": "He is the son of Shiva and Parvati, invoked at the start of rituals and undertakings.",
+    "source": "Flood, An Introduction to Hinduism",
+    "url": "https://en.wikipedia.org/wiki/Ganesha"
+  },
+  {
+    "id": "rel-0109",
+    "field": "Religion",
+    "subfield": "Hinduism",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What does 'dharma' broadly mean in Hinduism?",
+    "choices": [
+      "The world as illusion",
+      "Liberation from the cycle of rebirth",
+      "Duty, right conduct and cosmic order",
+      "Devotion to a personal god"
+    ],
+    "answer": "Duty, right conduct and cosmic order",
+    "explanation": "Moksha is liberation; bhakti is devotion; maya is often translated illusion.",
+    "source": "Flood, An Introduction to Hinduism",
+    "url": "https://en.wikipedia.org/wiki/Dharma"
+  },
+  {
+    "id": "rel-0110",
+    "field": "Religion",
+    "subfield": "Hinduism",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Which river is most sacred in Hinduism?",
+    "choices": [
+      "Brahmaputra",
+      "Yamuna",
+      "Ganges",
+      "Indus"
+    ],
+    "answer": "Ganges",
+    "explanation": "Varanasi on the Ganges is a major pilgrimage and cremation site.",
+    "source": "Flood, An Introduction to Hinduism",
+    "url": "https://en.wikipedia.org/wiki/Ganges_in_Hinduism"
+  },
+  {
+    "id": "rel-0111",
+    "field": "Religion",
+    "subfield": "Buddhism",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Under what kind of tree did the Buddha attain enlightenment?",
+    "choices": [
+      "A banyan tree in a royal park",
+      "A mango tree near a river",
+      "A sal tree in a forest grove",
+      "A fig tree, the Bodhi tree"
+    ],
+    "answer": "A fig tree, the Bodhi tree",
+    "explanation": "At Bodh Gaya, in modern Bihar. He was born and died under sal trees, according to tradition.",
+    "source": "Harvey, An Introduction to Buddhism",
+    "url": "https://en.wikipedia.org/wiki/Bodhi_Tree"
+  },
+  {
+    "id": "rel-0112",
+    "field": "Religion",
+    "subfield": "Buddhism",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What is the Buddhist 'Middle Way'?",
+    "choices": [
+      "A path between monastic life and ordinary family life",
+      "A path between sensual indulgence and harsh self-denial",
+      "A path between belief in many gods and belief in one god",
+      "A path between Theravāda and Mahāyāna teachings"
+    ],
+    "answer": "A path between sensual indulgence and harsh self-denial",
+    "explanation": "The Buddha taught it in his first sermon after abandoning extreme asceticism.",
+    "source": "Harvey, An Introduction to Buddhism",
+    "url": "https://en.wikipedia.org/wiki/Middle_Way"
+  },
+  {
+    "id": "rel-0113",
+    "field": "Religion",
+    "subfield": "Buddhism",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Which country's spiritual leader is the Dalai Lama?",
+    "choices": [
+      "Nepal",
+      "Mongolia",
+      "Tibet",
+      "Bhutan"
+    ],
+    "answer": "Tibet",
+    "explanation": "The 14th Dalai Lama has lived in exile in Dharamsala, India, since 1959.",
+    "source": "Harvey, An Introduction to Buddhism",
+    "url": "https://en.wikipedia.org/wiki/Dalai_Lama"
+  },
+  {
+    "id": "rel-0114",
+    "field": "Religion",
+    "subfield": "East Asian religions",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Which Japanese religion venerates kami and has shrines with torii gates?",
+    "choices": [
+      "Confucianism",
+      "Shinto",
+      "Tenrikyo",
+      "Zen Buddhism"
+    ],
+    "answer": "Shinto",
+    "explanation": "Kami can be gods, spirits of places or ancestors.",
+    "source": "Encyclopedia of Religion, 2nd ed. (Jones)",
+    "url": "https://en.wikipedia.org/wiki/Shinto"
+  },
+  {
+    "id": "rel-0115",
+    "field": "Religion",
+    "subfield": "East Asian religions",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Which concept in Chinese thought names complementary opposites such as dark and light?",
+    "choices": [
+      "Ren and yi",
+      "Wu wei",
+      "Qi and li",
+      "Yin and yang"
+    ],
+    "answer": "Yin and yang",
+    "explanation": "Qi is vital energy and li principle; ren and yi are Confucian virtues; wu wei is Daoist non-action.",
+    "source": "Encyclopedia of Religion, 2nd ed. (Jones)",
+    "url": "https://en.wikipedia.org/wiki/Yin_and_yang"
+  },
+  {
+    "id": "rel-0116",
+    "field": "Religion",
+    "subfield": "Other traditions",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Which religion was founded by Zoroaster (Zarathustra) in ancient Iran?",
+    "choices": [
+      "Yazidism",
+      "Manichaeism",
+      "Zoroastrianism",
+      "Mithraism"
+    ],
+    "answer": "Zoroastrianism",
+    "explanation": "Its scriptures are the Avesta. Parsis in India are its largest community today.",
+    "source": "Encyclopedia of Religion, 2nd ed. (Jones)",
+    "url": "https://en.wikipedia.org/wiki/Zoroastrianism"
+  },
+  {
+    "id": "rel-0117",
+    "field": "Religion",
+    "subfield": "Other traditions",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Which faith, founded in 19th-century Persia by Bahá'u'lláh, teaches the unity of religions?",
+    "choices": [
+      "Sikhism",
+      "Ahmadiyya",
+      "Bahá'í Faith",
+      "Druze faith"
+    ],
+    "answer": "Bahá'í Faith",
+    "explanation": "Its world centre is in Haifa, Israel.",
+    "source": "Encyclopedia of Religion, 2nd ed. (Jones)",
+    "url": "https://en.wikipedia.org/wiki/Baháʼí_Faith"
+  },
+  {
+    "id": "rel-0118",
+    "field": "Religion",
+    "subfield": "Study of religion",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What does the word 'atheism' mean?",
+    "choices": [
+      "Belief that everything is part of God",
+      "Belief that God's existence cannot be known",
+      "Lack of belief in any gods",
+      "Belief in one god who does not intervene"
+    ],
+    "answer": "Lack of belief in any gods",
+    "explanation": "The others are agnosticism, deism and pantheism.",
+    "source": "Encyclopedia of Religion, 2nd ed. (Jones)",
+    "url": "https://en.wikipedia.org/wiki/Atheism"
+  },
+  {
+    "id": "rel-0119",
+    "field": "Religion",
+    "subfield": "Study of religion",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What is a pilgrimage?",
+    "choices": [
+      "A vow of silence",
+      "A ritual washing",
+      "A long period of fasting",
+      "A journey to a sacred place"
+    ],
+    "answer": "A journey to a sacred place",
+    "explanation": "Examples include the Hajj, the Kumbh Mela and the Camino de Santiago.",
+    "source": "Encyclopedia of Religion, 2nd ed. (Jones)",
+    "url": "https://en.wikipedia.org/wiki/Pilgrimage"
+  },
+  {
+    "id": "rel-0120",
+    "field": "Religion",
+    "subfield": "Study of religion",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Which thinker called religion 'the opium of the people'?",
+    "choices": [
+      "Sigmund Freud",
+      "Friedrich Nietzsche",
+      "Karl Marx",
+      "Ludwig Feuerbach"
+    ],
+    "answer": "Karl Marx",
+    "explanation": "From the introduction to A Contribution to the Critique of Hegel's Philosophy of Right (1844).",
+    "source": "Pals, Nine Theories of Religion",
+    "url": "https://en.wikipedia.org/wiki/Opium_of_the_people"
+  },
+  {
+    "id": "rel-0121",
+    "field": "Religion",
+    "subfield": "Christianity",
+    "tier": 1,
+    "format": "numeric",
+    "prompt": "How many apostles did Jesus choose, according to the Gospels?",
+    "answer": "12",
+    "toleranceAbs": 0,
+    "explanation": "Matthias replaced Judas Iscariot in Acts 1.",
+    "source": "Ehrman, The New Testament: A Historical Introduction",
+    "url": "https://en.wikipedia.org/wiki/Twelve_Apostles"
+  },
+  {
+    "id": "rel-0122",
+    "field": "Religion",
+    "subfield": "Judaism",
+    "tier": 1,
+    "format": "numeric",
+    "prompt": "How many days does Hanukkah last?",
+    "answer": "8",
+    "toleranceAbs": 0,
+    "explanation": "It recalls the rededication of the Temple in 164 BCE and the oil that burned for eight days.",
+    "source": "Encyclopaedia Judaica",
+    "url": "https://en.wikipedia.org/wiki/Hanukkah"
+  },
+  {
+    "id": "rel-0123",
+    "field": "Religion",
+    "subfield": "Buddhism",
+    "tier": 1,
+    "format": "free_text",
+    "prompt": "What was the Buddha's personal name, before his enlightenment?",
+    "answer": "Siddhartha Gautama",
+    "accepted": [
+      "Siddhartha",
+      "Siddhartha Gautama",
+      "Gautama",
+      "Siddhattha Gotama",
+      "Gotama"
+    ],
+    "explanation": "He was born in Lumbini, in modern Nepal, probably in the 5th century BCE.",
+    "source": "Harvey, An Introduction to Buddhism",
+    "url": "https://en.wikipedia.org/wiki/The_Buddha"
+  },
+  {
+    "id": "rel-0124",
+    "field": "Religion",
+    "subfield": "Islam",
+    "tier": 1,
+    "format": "free_text",
+    "prompt": "What is the Arabic word for the Islamic call to prayer?",
+    "answer": "adhan",
+    "accepted": [
+      "adhan",
+      "azan",
+      "athan",
+      "adhaan"
+    ],
+    "explanation": "It is given five times daily. Bilal ibn Rabah was the first muezzin.",
+    "source": "Encyclopaedia of Islam, 3rd ed.",
+    "url": "https://en.wikipedia.org/wiki/Adhan"
+  },
+  {
+    "id": "rel-0125",
+    "field": "Religion",
+    "subfield": "Christianity",
+    "tier": 1,
+    "format": "ordering",
+    "prompt": "Put these events in Christian history in order, earliest first.",
+    "answer": "Council of Nicaea → Great Schism between East and West → Luther's Ninety-five Theses → Second Vatican Council",
+    "items": [
+      "Council of Nicaea",
+      "Great Schism between East and West",
+      "Luther's Ninety-five Theses",
+      "Second Vatican Council"
+    ],
+    "explanation": "325, 1054, 1517 and 1962–65.",
+    "source": "Oxford Dictionary of the Christian Church",
+    "url": "https://en.wikipedia.org/wiki/History_of_Christianity"
+  },
+  {
+    "id": "rel-0126",
+    "field": "Religion",
+    "subfield": "Judaism",
+    "tier": 1,
+    "format": "ordering",
+    "prompt": "Put these figures of the Hebrew Bible in their narrative order, earliest first.",
+    "answer": "Noah → Abraham → Moses → David → Solomon",
+    "items": [
+      "Noah",
+      "Abraham",
+      "Moses",
+      "David",
+      "Solomon"
+    ],
+    "explanation": "From the flood narrative to the united monarchy under Solomon.",
+    "source": "Collins, Introduction to the Hebrew Bible",
+    "url": "https://en.wikipedia.org/wiki/Hebrew_Bible"
+  },
+  {
+    "id": "rel-0127",
+    "field": "Religion",
+    "subfield": "Study of religion",
+    "tier": 1,
+    "format": "ordering",
+    "prompt": "Put these world religions in order of their traditional founding, earliest first.",
+    "answer": "Judaism (Moses) → Buddhism → Christianity → Islam → Sikhism",
+    "items": [
+      "Judaism (Moses)",
+      "Buddhism",
+      "Christianity",
+      "Islam",
+      "Sikhism"
+    ],
+    "explanation": "Traditionally c. 13th century BCE, 5th century BCE, 1st century CE, 7th century CE and c. 1500.",
+    "source": "Encyclopedia of Religion, 2nd ed. (Jones)",
+    "url": "https://en.wikipedia.org/wiki/Timeline_of_religion"
+  },
+  {
+    "id": "rel-0128",
+    "field": "Religion",
+    "subfield": "Christianity",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What is transubstantiation?",
+    "choices": [
+      "The doctrine that the soul passes into a new body after death",
+      "The doctrine that Christ is truly present alongside bread and wine that remain unchanged",
+      "The doctrine that the Eucharist is only a memorial and symbol of Christ",
+      "The doctrine that the bread and wine become Christ's body and blood in substance"
+    ],
+    "answer": "The doctrine that the bread and wine become Christ's body and blood in substance",
+    "explanation": "Lateran IV (1215) used the term; Trent defined it. The second resembles Lutheran sacramental union, the third Zwingli's memorialism.",
+    "source": "Oxford Dictionary of the Christian Church",
+    "url": "https://en.wikipedia.org/wiki/Transubstantiation"
+  },
+  {
+    "id": "rel-0129",
+    "field": "Religion",
+    "subfield": "Christianity",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What did the Pelagian controversy concern?",
+    "choices": [
+      "Whether Christ had one divine nature or both divine and human",
+      "Whether images of saints may be venerated in churches",
+      "Whether the Holy Spirit proceeds from the Father and the Son",
+      "Whether humans can achieve righteousness without divine grace"
+    ],
+    "answer": "Whether humans can achieve righteousness without divine grace",
+    "explanation": "Augustine attacked Pelagius; the Council of Carthage (418) condemned him. The others are Monophysitism, iconoclasm and the filioque.",
+    "source": "Oxford Dictionary of the Christian Church",
+    "url": "https://en.wikipedia.org/wiki/Pelagianism"
+  },
+  {
+    "id": "rel-0130",
+    "field": "Religion",
+    "subfield": "Christianity",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What is the filioque controversy about?",
+    "choices": [
+      "Whether the Pope has authority over all other bishops",
+      "Whether priests in the Western church may marry",
+      "Whether leavened or unleavened bread is used in the Eucharist",
+      "Whether the Holy Spirit proceeds from the Father 'and the Son'"
+    ],
+    "answer": "Whether the Holy Spirit proceeds from the Father 'and the Son'",
+    "explanation": "The West added filioque to the Nicene Creed; it became a major issue in the East–West schism.",
+    "source": "Oxford Dictionary of the Christian Church",
+    "url": "https://en.wikipedia.org/wiki/Filioque"
+  },
+  {
+    "id": "rel-0131",
+    "field": "Religion",
+    "subfield": "Christianity",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What was iconoclasm in the Byzantine Empire?",
+    "choices": [
+      "A rule that only emperors could appoint the Patriarch of Constantinople",
+      "A movement to translate the liturgy into Slavonic for new converts",
+      "A dispute over whether monks could own land and other property",
+      "A campaign against religious images, in two periods from 726 to 843"
+    ],
+    "answer": "A campaign against religious images, in two periods from 726 to 843",
+    "explanation": "The Second Council of Nicaea (787) restored icons; the 'Triumph of Orthodoxy' in 843 ended it for good.",
+    "source": "Oxford Dictionary of the Christian Church",
+    "url": "https://en.wikipedia.org/wiki/Byzantine_Iconoclasm"
+  },
+  {
+    "id": "rel-0132",
+    "field": "Religion",
+    "subfield": "Christianity",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "Which Anabaptist group, founded by Menno Simons, practises pacifism and adult baptism?",
+    "choices": [
+      "Methodists",
+      "Moravians",
+      "Quakers",
+      "Mennonites"
+    ],
+    "answer": "Mennonites",
+    "explanation": "The Amish split from them in 1693. Quakers are also pacifist but do not practise water baptism.",
+    "source": "Oxford Dictionary of the Christian Church",
+    "url": "https://en.wikipedia.org/wiki/Mennonites"
+  },
+  {
+    "id": "rel-0133",
+    "field": "Religion",
+    "subfield": "Christianity",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "Who founded Methodism within the Church of England in the 18th century?",
+    "choices": [
+      "John and Charles Wesley",
+      "George Fox and James Nayler",
+      "Jonathan Edwards",
+      "John Knox"
+    ],
+    "answer": "John and Charles Wesley",
+    "explanation": "Charles wrote thousands of hymns. Fox founded the Quakers and Knox led the Scottish Reformation.",
+    "source": "Oxford Dictionary of the Christian Church",
+    "url": "https://en.wikipedia.org/wiki/Methodism"
+  },
+  {
+    "id": "rel-0134",
+    "field": "Religion",
+    "subfield": "Judaism",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What is Kabbalah?",
+    "choices": [
+      "The oral law handed down to Moses at Sinai alongside the Torah",
+      "A Jewish mystical tradition, centred on texts such as the Zohar",
+      "A collection of Jewish legal rulings compiled in the 16th century",
+      "A Jewish movement to return to the land of Israel in the 1800s"
+    ],
+    "answer": "A Jewish mystical tradition, centred on texts such as the Zohar",
+    "explanation": "The Zohar appeared in 13th-century Spain. The second option is the Shulchan Aruch; the last, Zionism.",
+    "source": "Encyclopaedia Judaica",
+    "url": "https://en.wikipedia.org/wiki/Kabbalah"
+  },
+  {
+    "id": "rel-0135",
+    "field": "Religion",
+    "subfield": "Judaism",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "Who founded Hasidism in 18th-century Poland-Lithuania?",
+    "choices": [
+      "The Baal Shem Tov",
+      "The Vilna Gaon",
+      "Moses Mendelssohn",
+      "Maimonides"
+    ],
+    "answer": "The Baal Shem Tov",
+    "explanation": "Israel ben Eliezer stressed joy and devotion. The Vilna Gaon led opposition to it.",
+    "source": "Encyclopaedia Judaica",
+    "url": "https://en.wikipedia.org/wiki/Baal_Shem_Tov"
+  },
+  {
+    "id": "rel-0136",
+    "field": "Religion",
+    "subfield": "Judaism",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "Which medieval philosopher wrote The Guide for the Perplexed?",
+    "choices": [
+      "Judah Halevi",
+      "Saadia Gaon",
+      "Nahmanides",
+      "Maimonides"
+    ],
+    "answer": "Maimonides",
+    "explanation": "Written in Judeo-Arabic around 1190, it reconciles Aristotle and the Torah. Halevi wrote the Kuzari.",
+    "source": "Encyclopaedia Judaica",
+    "url": "https://en.wikipedia.org/wiki/The_Guide_for_the_Perplexed"
+  },
+  {
+    "id": "rel-0137",
+    "field": "Religion",
+    "subfield": "Islam",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What is the hadith?",
+    "choices": [
+      "Commentary that explains the meaning of the Qur'an verse by verse",
+      "Reports of the sayings and deeds of the Prophet Muhammad",
+      "The chain of scholars who taught a school of Islamic law",
+      "The rules for reciting the Qur'an aloud with correct sound"
+    ],
+    "answer": "Reports of the sayings and deeds of the Prophet Muhammad",
+    "explanation": "Bukhari and Muslim compiled the most respected Sunni collections. The others are tajwid, a silsila or isnad, and tafsir.",
+    "source": "Encyclopaedia of Islam, 3rd ed.",
+    "url": "https://en.wikipedia.org/wiki/Hadith"
+  },
+  {
+    "id": "rel-0138",
+    "field": "Religion",
+    "subfield": "Islam",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What does 'ijtihad' mean in Islamic law?",
+    "choices": [
+      "Independent reasoning by a qualified scholar",
+      "Reasoning by analogy from an earlier ruling",
+      "Following the rulings of an established school",
+      "The consensus of the Muslim community's scholars"
+    ],
+    "answer": "Independent reasoning by a qualified scholar",
+    "explanation": "The others are taqlid, ijma and qiyas.",
+    "source": "Encyclopaedia of Islam, 3rd ed.",
+    "url": "https://en.wikipedia.org/wiki/Ijtihad"
+  },
+  {
+    "id": "rel-0139",
+    "field": "Religion",
+    "subfield": "Islam",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What is Twelver Shi'ism's belief about the twelfth Imam?",
+    "choices": [
+      "He was killed at Karbala along with his family",
+      "He founded the Fatimid caliphate in North Africa",
+      "He was the last prophet sent before the end of time",
+      "He went into occultation and will return as the Mahdi"
+    ],
+    "answer": "He went into occultation and will return as the Mahdi",
+    "explanation": "The Lesser Occultation began in 874 and the Greater in 941. Husayn, the third Imam, died at Karbala in 680.",
+    "source": "Encyclopaedia of Islam, 3rd ed.",
+    "url": "https://en.wikipedia.org/wiki/Muhammad_al-Mahdi"
+  },
+  {
+    "id": "rel-0140",
+    "field": "Religion",
+    "subfield": "Islam",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "Which Islamic school of theology held that the Qur'an is uncreated and opposed the Mu'tazila?",
+    "choices": [
+      "Khariji",
+      "Maturidi",
+      "Ash'ari",
+      "Zahiri"
+    ],
+    "answer": "Ash'ari",
+    "explanation": "Al-Ash'ari (d. 936) broke with the Mu'tazila. The Maturidis agreed on the Qur'an but differed elsewhere; Zahiri is a legal school.",
+    "source": "Encyclopaedia of Islam, 3rd ed.",
+    "url": "https://en.wikipedia.org/wiki/Ash%27arism"
+  },
+  {
+    "id": "rel-0141",
+    "field": "Religion",
+    "subfield": "Hinduism",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What is bhakti?",
+    "choices": [
+      "Philosophical knowledge of Brahman",
+      "Ascetic withdrawal from society",
+      "Ritual sacrifice by Brahmin priests",
+      "Loving devotion to a personal god"
+    ],
+    "answer": "Loving devotion to a personal god",
+    "explanation": "The Bhagavad Gita presents it as one path to liberation, with karma yoga and jnana yoga.",
+    "source": "Flood, An Introduction to Hinduism",
+    "url": "https://en.wikipedia.org/wiki/Bhakti"
+  },
+  {
+    "id": "rel-0142",
+    "field": "Religion",
+    "subfield": "Hinduism",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "Which two great Sanskrit epics are central to Hindu tradition?",
+    "choices": [
+      "Manusmriti and Arthashastra",
+      "Puranas and Upanishads",
+      "Mahabharata and Ramayana",
+      "Rigveda and Atharvaveda"
+    ],
+    "answer": "Mahabharata and Ramayana",
+    "explanation": "The Bhagavad Gita is part of the Mahabharata.",
+    "source": "Flood, An Introduction to Hinduism",
+    "url": "https://en.wikipedia.org/wiki/Itihasa"
+  },
+  {
+    "id": "rel-0143",
+    "field": "Religion",
+    "subfield": "Hinduism",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What are the four aims of life (puruṣārthas) in Hindu thought?",
+    "choices": [
+      "Sattva, rajas, tamas and prakṛti",
+      "Brahma, Vishnu, Shiva and Shakti",
+      "Dharma, artha, kāma and mokṣa",
+      "Karma, bhakti, jñāna and rāja"
+    ],
+    "answer": "Dharma, artha, kāma and mokṣa",
+    "explanation": "Duty, wealth, pleasure and liberation. The third lists yogas; the last mixes the guṇas with matter.",
+    "source": "Flood, An Introduction to Hinduism",
+    "url": "https://en.wikipedia.org/wiki/Puruṣārtha"
+  },
+  {
+    "id": "rel-0144",
+    "field": "Religion",
+    "subfield": "Buddhism",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What is the Pali Canon also called?",
+    "choices": [
+      "The Tibetan Kangyur",
+      "The Tipiṭaka, 'three baskets'",
+      "The Diamond Sūtra cycle",
+      "The Lotus Sūtra collection"
+    ],
+    "answer": "The Tipiṭaka, 'three baskets'",
+    "explanation": "Its three baskets are Vinaya (discipline), Sutta (discourses) and Abhidhamma (higher teaching). It is Theravāda's scripture.",
+    "source": "Harvey, An Introduction to Buddhism",
+    "url": "https://en.wikipedia.org/wiki/Pāli_Canon"
+  },
+  {
+    "id": "rel-0145",
+    "field": "Religion",
+    "subfield": "Buddhism",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What is a bodhisattva in Mahāyāna Buddhism?",
+    "choices": [
+      "One who has reached nirvana by following only their own path",
+      "One who delays final nirvana to help all beings become free",
+      "A monk who has taken a vow to live alone in the forest",
+      "A teacher who passes the dharma from master to disciple"
+    ],
+    "answer": "One who delays final nirvana to help all beings become free",
+    "explanation": "Avalokiteśvara, embodiment of compassion, is the best known. The second option is closer to a pratyekabuddha.",
+    "source": "Harvey, An Introduction to Buddhism",
+    "url": "https://en.wikipedia.org/wiki/Bodhisattva"
+  },
+  {
+    "id": "rel-0146",
+    "field": "Religion",
+    "subfield": "Buddhism",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "Which school of Buddhism uses koans and sitting meditation (zazen)?",
+    "choices": [
+      "Pure Land",
+      "Zen",
+      "Theravāda",
+      "Vajrayāna"
+    ],
+    "answer": "Zen",
+    "explanation": "Chan in China, Zen in Japan. Pure Land centres on devotion to Amitābha.",
+    "source": "Harvey, An Introduction to Buddhism",
+    "url": "https://en.wikipedia.org/wiki/Zen"
+  },
+  {
+    "id": "rel-0147",
+    "field": "Religion",
+    "subfield": "Buddhism",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "Which Chinese monk travelled to India in the 7th century and brought back hundreds of Buddhist texts?",
+    "choices": [
+      "Faxian",
+      "Xuanzang",
+      "Kumārajīva",
+      "Bodhidharma"
+    ],
+    "answer": "Xuanzang",
+    "explanation": "His journey (629–645) inspired the novel Journey to the West. Faxian made an earlier trip around 400; Kumārajīva was a translator from Kucha.",
+    "source": "Harvey, An Introduction to Buddhism",
+    "url": "https://en.wikipedia.org/wiki/Xuanzang"
+  },
+  {
+    "id": "rel-0148",
+    "field": "Religion",
+    "subfield": "Other traditions",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What is the Jain ideal of ahiṃsā?",
+    "choices": [
+      "Celibacy for monks and nuns",
+      "Truthfulness in speech and thought",
+      "Non-attachment to all possessions",
+      "Non-violence toward all living beings"
+    ],
+    "answer": "Non-violence toward all living beings",
+    "explanation": "Ahiṃsā is the first of the five great vows. The others listed are aparigraha, satya and brahmacarya.",
+    "source": "Encyclopedia of Religion, 2nd ed. (Jones)",
+    "url": "https://en.wikipedia.org/wiki/Ahimsa_in_Jainism"
+  },
+  {
+    "id": "rel-0149",
+    "field": "Religion",
+    "subfield": "Other traditions",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What was Manichaeism?",
+    "choices": [
+      "A dualist religion founded by Mani in 3rd-century Persia",
+      "A Persian cult of the sun god popular among Roman soldiers",
+      "A Christian sect founded by Marcion that rejected the Old Testament",
+      "A Jewish movement that awaited a messiah in the desert near Qumran"
+    ],
+    "answer": "A dualist religion founded by Mani in 3rd-century Persia",
+    "explanation": "Augustine was a Manichaean 'hearer' for nine years. The others are Marcionism, the Qumran community and Mithraism.",
+    "source": "Encyclopedia of Religion, 2nd ed. (Jones)",
+    "url": "https://en.wikipedia.org/wiki/Manichaeism"
+  },
+  {
+    "id": "rel-0150",
+    "field": "Religion",
+    "subfield": "Study of religion",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What did Ludwig Feuerbach argue in The Essence of Christianity (1841)?",
+    "choices": [
+      "Religion is a social force that holds societies together",
+      "Faith is the highest passion, beyond reason and ethics",
+      "Religion arises from the fear of death and the unknown",
+      "God is a projection of idealized human nature"
+    ],
+    "answer": "God is a projection of idealized human nature",
+    "explanation": "Marx and Engels built on his critique.",
+    "source": "Pals, Nine Theories of Religion",
+    "url": "https://en.wikipedia.org/wiki/The_Essence_of_Christianity"
+  },
+  {
+    "id": "rel-0151",
+    "field": "Religion",
+    "subfield": "Study of religion",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What did Freud argue in The Future of an Illusion (1927)?",
+    "choices": [
+      "Religion is the main source of social cohesion in any society",
+      "Religious symbols express archetypes of a shared unconscious",
+      "Religion is wish fulfilment rooted in a childlike longing for a protective father",
+      "Religion grew out of the worship that each clan once gave to the spirits of its own dead ancestors"
+    ],
+    "answer": "Religion is wish fulfilment rooted in a childlike longing for a protective father",
+    "explanation": "In Totem and Taboo (1913) he had traced religion to a primal killing of the father. The third option is Jung.",
+    "source": "Pals, Nine Theories of Religion",
+    "url": "https://en.wikipedia.org/wiki/The_Future_of_an_Illusion"
+  },
+  {
+    "id": "rel-0152",
+    "field": "Religion",
+    "subfield": "Study of religion",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What is E. B. Tylor's minimal definition of religion in Primitive Culture (1871)?",
+    "choices": [
+      "Feeling of absolute dependence",
+      "A system of symbols and moods",
+      "Belief in spiritual beings",
+      "Ultimate concern for the holy"
+    ],
+    "answer": "Belief in spiritual beings",
+    "explanation": "He called it animism. The others are Schleiermacher, Geertz and Tillich.",
+    "source": "Pals, Nine Theories of Religion",
+    "url": "https://en.wikipedia.org/wiki/Edward_Burnett_Tylor"
+  },
+  {
+    "id": "rel-0153",
+    "field": "Religion",
+    "subfield": "Study of religion",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What did William James study in The Varieties of Religious Experience (1902)?",
+    "choices": [
+      "Individual religious experiences, such as conversion and mysticism",
+      "The economic effects of Protestant beliefs on capitalism",
+      "The social functions of religious rituals in small-scale societies around the world",
+      "The historical origins of the world's major scriptures"
+    ],
+    "answer": "Individual religious experiences, such as conversion and mysticism",
+    "explanation": "Delivered as the Gifford Lectures in Edinburgh, 1901–02.",
+    "source": "Pals, Nine Theories of Religion",
+    "url": "https://en.wikipedia.org/wiki/The_Varieties_of_Religious_Experience"
+  },
+  {
+    "id": "rel-0154",
+    "field": "Religion",
+    "subfield": "Biblical studies",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What is the 'Deutero-Pauline' category in New Testament scholarship?",
+    "choices": [
+      "Letters written by Paul's opponents and included by mistake",
+      "Letters Paul wrote from prison in Rome near the end of his life",
+      "Letters attributed to Paul whose authorship many scholars doubt",
+      "Second letters Paul sent when a church ignored his first one"
+    ],
+    "answer": "Letters attributed to Paul whose authorship many scholars doubt",
+    "explanation": "Ephesians, Colossians and 2 Thessalonians are often placed here; the Pastorals are usually treated separately.",
+    "source": "Ehrman, The New Testament: A Historical Introduction",
+    "url": "https://en.wikipedia.org/wiki/Authorship_of_the_Pauline_epistles"
+  },
+  {
+    "id": "rel-0155",
+    "field": "Religion",
+    "subfield": "Biblical studies",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What is the Masoretic Text?",
+    "choices": [
+      "The Greek translation of the Hebrew Bible made in Alexandria for the Jews of Egypt",
+      "The Latin translation of the Bible made by Jerome in about 400",
+      "The Aramaic paraphrases of the Bible read in synagogues",
+      "The authoritative Hebrew text of the Jewish Bible, with vowel points"
+    ],
+    "answer": "The authoritative Hebrew text of the Jewish Bible, with vowel points",
+    "explanation": "The Masoretes worked from the 7th to 10th centuries. The Aleppo and Leningrad Codices are key manuscripts.",
+    "source": "Collins, Introduction to the Hebrew Bible",
+    "url": "https://en.wikipedia.org/wiki/Masoretic_Text"
+  },
+  {
+    "id": "rel-0156",
+    "field": "Religion",
+    "subfield": "Biblical studies",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What is the Vulgate?",
+    "choices": [
+      "Jerome's Latin translation of the Bible",
+      "The first printed English Bible",
+      "The Greek translation for Alexandrian Jews",
+      "The Syriac Bible of the Eastern churches"
+    ],
+    "answer": "Jerome's Latin translation of the Bible",
+    "explanation": "Pope Damasus commissioned it around 382. The Syriac Bible is the Peshitta.",
+    "source": "Oxford Dictionary of the Christian Church",
+    "url": "https://en.wikipedia.org/wiki/Vulgate"
+  },
+  {
+    "id": "rel-0157",
+    "field": "Religion",
+    "subfield": "Islam",
+    "tier": 2,
+    "format": "numeric",
+    "prompt": "How many times a day are Muslims required to pray (salat)?",
+    "answer": "5",
+    "toleranceAbs": 0,
+    "explanation": "Fajr, dhuhr, asr, maghrib and isha.",
+    "source": "Encyclopaedia of Islam, 3rd ed.",
+    "url": "https://en.wikipedia.org/wiki/Salah"
+  },
+  {
+    "id": "rel-0158",
+    "field": "Religion",
+    "subfield": "Biblical studies",
+    "tier": 2,
+    "format": "numeric",
+    "prompt": "In about what year CE did the Romans destroy the Second Temple in Jerusalem?",
+    "answer": "70",
+    "toleranceAbs": 0,
+    "explanation": "Titus captured the city at the end of the First Jewish–Roman War.",
+    "source": "Encyclopaedia Judaica",
+    "url": "https://en.wikipedia.org/wiki/Siege_of_Jerusalem_(70_CE)"
+  },
+  {
+    "id": "rel-0159",
+    "field": "Religion",
+    "subfield": "Christianity",
+    "tier": 2,
+    "format": "free_text",
+    "prompt": "Which North African bishop wrote the Confessions and The City of God?",
+    "answer": "Augustine of Hippo",
+    "accepted": [
+      "Augustine",
+      "Augustine of Hippo",
+      "Saint Augustine",
+      "St Augustine",
+      "St. Augustine"
+    ],
+    "explanation": "He was bishop of Hippo Regius from 395 until his death in 430.",
+    "source": "Oxford Dictionary of the Christian Church",
+    "url": "https://en.wikipedia.org/wiki/Augustine_of_Hippo"
+  },
+  {
+    "id": "rel-0160",
+    "field": "Religion",
+    "subfield": "Islam",
+    "tier": 2,
+    "format": "free_text",
+    "prompt": "What Arabic term names Muhammad's migration from Mecca to Medina in 622?",
+    "answer": "Hijra",
+    "accepted": [
+      "Hijra",
+      "Hijrah",
+      "Hegira",
+      "Hejira"
+    ],
+    "explanation": "It marks year 1 of the Islamic calendar.",
+    "source": "Encyclopaedia of Islam, 3rd ed.",
+    "url": "https://en.wikipedia.org/wiki/Hijrah"
+  },
+  {
+    "id": "rel-0161",
+    "field": "Religion",
+    "subfield": "Hinduism",
+    "tier": 2,
+    "format": "free_text",
+    "prompt": "What Sanskrit term names the cycle of birth, death and rebirth?",
+    "answer": "samsara",
+    "accepted": [
+      "samsara",
+      "saṃsāra",
+      "samsāra"
+    ],
+    "explanation": "Release from it is moksha in Hinduism and nirvana in Buddhism.",
+    "source": "Flood, An Introduction to Hinduism",
+    "url": "https://en.wikipedia.org/wiki/Saṃsāra"
+  },
+  {
+    "id": "rel-0162",
+    "field": "Religion",
+    "subfield": "Buddhism",
+    "tier": 2,
+    "format": "ordering",
+    "prompt": "Put these events in the spread of Buddhism in order, earliest first.",
+    "answer": "Ashoka's missions → Buddhism reaches China → Buddhism reaches Japan → Buddhism reaches Tibet under Songtsen Gampo",
+    "items": [
+      "Ashoka's missions",
+      "Buddhism reaches China",
+      "Buddhism reaches Japan",
+      "Buddhism reaches Tibet under Songtsen Gampo"
+    ],
+    "explanation": "3rd century BCE, 1st century CE, 6th century (538 or 552) and 7th century.",
+    "source": "Harvey, An Introduction to Buddhism",
+    "url": "https://en.wikipedia.org/wiki/Silk_Road_transmission_of_Buddhism"
+  },
+  {
+    "id": "rel-0163",
+    "field": "Religion",
+    "subfield": "Study of religion",
+    "tier": 2,
+    "format": "ordering",
+    "prompt": "Put these theorists of religion in order of birth, earliest first.",
+    "answer": "Friedrich Schleiermacher → Karl Marx → Émile Durkheim → Mircea Eliade → Clifford Geertz",
+    "items": [
+      "Friedrich Schleiermacher",
+      "Karl Marx",
+      "Émile Durkheim",
+      "Mircea Eliade",
+      "Clifford Geertz"
+    ],
+    "explanation": "1768, 1818, 1858, 1907 and 1926.",
+    "source": "Pals, Nine Theories of Religion",
+    "url": "https://en.wikipedia.org/wiki/Religious_studies"
+  },
+  {
+    "id": "rel-0164",
+    "field": "Religion",
+    "subfield": "Christianity",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "What was the Donatist controversy in 4th–5th century North Africa about?",
+    "choices": [
+      "Whether monks should be allowed to live alone rather than in communities",
+      "Whether the date of Easter should follow the Jewish calendar or the Roman one",
+      "Whether Christ's human and divine natures were mixed into a single new nature",
+      "Whether sacraments given by clergy who had lapsed under persecution were valid"
+    ],
+    "answer": "Whether sacraments given by clergy who had lapsed under persecution were valid",
+    "explanation": "Augustine argued sacraments are valid ex opere operato, through Christ rather than the minister.",
+    "source": "Oxford Dictionary of the Christian Church",
+    "url": "https://en.wikipedia.org/wiki/Donatism"
+  },
+  {
+    "id": "rel-0165",
+    "field": "Religion",
+    "subfield": "Christianity",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "What did the Nestorian controversy centre on?",
+    "choices": [
+      "Whether the Holy Spirit is fully divine like the Father",
+      "Whether the Book of Revelation belongs in the canon",
+      "Whether baptism by heretics must be repeated on return",
+      "Whether Mary should be called Theotokos, 'God-bearer'"
+    ],
+    "answer": "Whether Mary should be called Theotokos, 'God-bearer'",
+    "explanation": "The Council of Ephesus (431) condemned Nestorius, who preferred Christotokos.",
+    "source": "Oxford Dictionary of the Christian Church",
+    "url": "https://en.wikipedia.org/wiki/Nestorianism"
+  },
+  {
+    "id": "rel-0166",
+    "field": "Religion",
+    "subfield": "Christianity",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "What is Molinism, after Luis de Molina?",
+    "choices": [
+      "God's knowledge that is limited to the present and the past only",
+      "God's 'middle knowledge' of what free creatures would do in any circumstance",
+      "God's choice to give up foreknowledge to make room for human freedom",
+      "God's predestination of both the elect and the damned before the creation of the world"
+    ],
+    "answer": "God's 'middle knowledge' of what free creatures would do in any circumstance",
+    "explanation": "It tries to reconcile providence with libertarian freedom; Alvin Plantinga and William Lane Craig revived it.",
+    "source": "Oxford Dictionary of the Christian Church",
+    "url": "https://en.wikipedia.org/wiki/Molinism"
+  },
+  {
+    "id": "rel-0167",
+    "field": "Religion",
+    "subfield": "Judaism",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "What did the Council (or 'academy') of Jamnia (Yavneh) traditionally decide, though scholars now doubt it?",
+    "choices": [
+      "The ban on Jews entering Jerusalem after 135 CE",
+      "The adoption of Aramaic for synagogue readings",
+      "The calendar rules for fixing the date of Passover",
+      "The closing of the Hebrew Bible canon around 90 CE"
+    ],
+    "answer": "The closing of the Hebrew Bible canon around 90 CE",
+    "explanation": "Heinrich Graetz proposed the idea in 1871; Jack Lewis and others argued no such council fixed the canon.",
+    "source": "Encyclopaedia Judaica",
+    "url": "https://en.wikipedia.org/wiki/Council_of_Jamnia"
+  },
+  {
+    "id": "rel-0168",
+    "field": "Religion",
+    "subfield": "Judaism",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "Which 17th-century figure declared himself the Messiah and later converted to Islam?",
+    "choices": [
+      "David Reubeni",
+      "Isaac Luria",
+      "Jacob Frank",
+      "Sabbatai Zevi"
+    ],
+    "answer": "Sabbatai Zevi",
+    "explanation": "Ottoman authorities gave him the choice in 1666. Frank led a later movement descended from his followers.",
+    "source": "Encyclopaedia Judaica",
+    "url": "https://en.wikipedia.org/wiki/Sabbatai_Zevi"
+  },
+  {
+    "id": "rel-0169",
+    "field": "Religion",
+    "subfield": "Islam",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "What is the 'Satanic verses' incident in early Islamic sources?",
+    "choices": [
+      "A dispute over whether the Qur'an had been altered when the third caliph, Uthman, compiled it",
+      "A claim that the Qur'an borrowed verses from a Christian monk in Syria",
+      "A forged set of verses inserted into the Qur'an by the Umayyad court",
+      "A report that Muhammad briefly recited verses praising three Meccan goddesses"
+    ],
+    "answer": "A report that Muhammad briefly recited verses praising three Meccan goddesses",
+    "explanation": "It appears in al-Tabari and Ibn Sa'd; many Muslim scholars reject it. Rushdie's novel took its title from it.",
+    "source": "Encyclopaedia of Islam, 3rd ed.",
+    "url": "https://en.wikipedia.org/wiki/Satanic_Verses"
+  },
+  {
+    "id": "rel-0170",
+    "field": "Religion",
+    "subfield": "Islam",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "Which scholar wrote the Muqaddimah (1377), a theory of history and 'asabiyya'?",
+    "choices": [
+      "Ibn Sina",
+      "Ibn Rushd",
+      "Ibn Khaldun",
+      "Ibn Taymiyya"
+    ],
+    "answer": "Ibn Khaldun",
+    "explanation": "Asabiyya, group solidarity, drives the rise and fall of dynasties.",
+    "source": "Encyclopaedia of Islam, 3rd ed.",
+    "url": "https://en.wikipedia.org/wiki/Muqaddimah"
+  },
+  {
+    "id": "rel-0171",
+    "field": "Religion",
+    "subfield": "Hinduism",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "Which philosopher founded the Dvaita (dualist) school of Vedānta?",
+    "choices": [
+      "Vallabha",
+      "Śaṅkara",
+      "Madhva",
+      "Rāmānuja"
+    ],
+    "answer": "Madhva",
+    "explanation": "Madhva (13th century) taught a real, eternal difference between souls and God.",
+    "source": "Flood, An Introduction to Hinduism",
+    "url": "https://en.wikipedia.org/wiki/Dvaita_Vedanta"
+  },
+  {
+    "id": "rel-0172",
+    "field": "Religion",
+    "subfield": "Buddhism",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "Which Tibetan Buddhist school does the Dalai Lama belong to?",
+    "choices": [
+      "Gelug",
+      "Kagyu",
+      "Nyingma",
+      "Sakya"
+    ],
+    "answer": "Gelug",
+    "explanation": "Tsongkhapa founded the Gelug in the early 15th century. Nyingma is the oldest school.",
+    "source": "Harvey, An Introduction to Buddhism",
+    "url": "https://en.wikipedia.org/wiki/Gelug"
+  },
+  {
+    "id": "rel-0173",
+    "field": "Religion",
+    "subfield": "Buddhism",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "What does the Heart Sūtra famously say?",
+    "choices": [
+      "All beings possess Buddha-nature",
+      "Only the mind is real",
+      "Form is emptiness, emptiness is form",
+      "Call on Amitābha's name"
+    ],
+    "answer": "Form is emptiness, emptiness is form",
+    "explanation": "It condenses the Perfection of Wisdom literature. The others summarize Tathāgatagarbha, Yogācāra and Pure Land teachings.",
+    "source": "Harvey, An Introduction to Buddhism",
+    "url": "https://en.wikipedia.org/wiki/Heart_Sutra"
+  },
+  {
+    "id": "rel-0174",
+    "field": "Religion",
+    "subfield": "Study of religion",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "What did Jonathan Z. Smith mean by 'Religion is solely the creation of the scholar's study'?",
+    "choices": [
+      "'Religion' is a second-order category scholars make for comparison",
+      "Scholars have invented most of the world's sacred texts",
+      "Only highly educated people are able to have genuine religious experiences",
+      "Religion has no real effect outside of academic writing"
+    ],
+    "answer": "'Religion' is a second-order category scholars make for comparison",
+    "explanation": "From Imagining Religion (1982). Talal Asad and others extended the critique of the category.",
+    "source": "Smith, Imagining Religion (1982)",
+    "url": "https://en.wikipedia.org/wiki/Jonathan_Z._Smith"
+  },
+  {
+    "id": "rel-0175",
+    "field": "Religion",
+    "subfield": "Study of religion",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "What did Talal Asad argue in Genealogies of Religion (1993)?",
+    "choices": [
+      "Ritual is the oldest element of every religion, older than either belief or myth",
+      "A universal definition of religion reflects modern Christian and liberal history",
+      "Religion always declines as societies become richer and more educated",
+      "The world's religions share a mystical core beneath their doctrines"
+    ],
+    "answer": "A universal definition of religion reflects modern Christian and liberal history",
+    "explanation": "He criticized Geertz's definition as privileging belief and meaning over discipline and practice.",
+    "source": "Asad, Genealogies of Religion (1993)",
+    "url": "https://en.wikipedia.org/wiki/Talal_Asad"
+  },
+  {
+    "id": "rel-0176",
+    "field": "Religion",
+    "subfield": "Biblical studies",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "What does the Farrer hypothesis (Farrer–Goulder–Goodacre) propose about the Synoptic Gospels?",
+    "choices": [
+      "Mark came first, Matthew used Mark, and Luke used both, so no Q is needed",
+      "Matthew came first, and Mark abridged both Matthew and Luke afterwards",
+      "Luke came first, and Matthew and Mark both copied from his account",
+      "All three Gospels drew independently on a lost Aramaic proto-Gospel"
+    ],
+    "answer": "Mark came first, Matthew used Mark, and Luke used both, so no Q is needed",
+    "explanation": "Austin Farrer set it out in 1955. The second option is the Griesbach (two-Gospel) hypothesis.",
+    "source": "Ehrman, The New Testament: A Historical Introduction",
+    "url": "https://en.wikipedia.org/wiki/Farrer_hypothesis"
+  },
+  {
+    "id": "rel-0177",
+    "field": "Religion",
+    "subfield": "Christianity",
+    "tier": 3,
+    "format": "numeric",
+    "prompt": "In what year was the Council of Chalcedon held?",
+    "answer": "451",
+    "toleranceAbs": 0,
+    "explanation": "It defined Christ as one person in two natures. Oriental Orthodox churches rejected it.",
+    "source": "Oxford Dictionary of the Christian Church",
+    "url": "https://en.wikipedia.org/wiki/Council_of_Chalcedon"
+  },
+  {
+    "id": "rel-0178",
+    "field": "Religion",
+    "subfield": "Biblical studies",
+    "tier": 3,
+    "format": "numeric",
+    "prompt": "In what year were the first Dead Sea Scrolls discovered?",
+    "answer": "1947",
+    "toleranceAbs": 0,
+    "explanation": "Bedouin shepherds found them in Cave 1 near Qumran; eleven caves yielded about 900 manuscripts.",
+    "source": "Collins, Introduction to the Hebrew Bible",
+    "url": "https://en.wikipedia.org/wiki/Dead_Sea_Scrolls"
+  },
+  {
+    "id": "rel-0179",
+    "field": "Religion",
+    "subfield": "Study of religion",
+    "tier": 3,
+    "format": "free_text",
+    "prompt": "Which German sociologist distinguished 'church' and 'sect' types and wrote The Social Teaching of the Christian Churches (1912)?",
+    "answer": "Ernst Troeltsch",
+    "accepted": [
+      "Troeltsch",
+      "Ernst Troeltsch"
+    ],
+    "explanation": "He added a third type, mysticism. He was a friend and colleague of Max Weber in Heidelberg.",
+    "source": "Pals, Nine Theories of Religion",
+    "url": "https://en.wikipedia.org/wiki/Ernst_Troeltsch"
+  },
+  {
+    "id": "rel-0180",
+    "field": "Religion",
+    "subfield": "Biblical studies",
+    "tier": 3,
+    "format": "ordering",
+    "prompt": "Put these New Testament writings in order of probable composition, earliest first, by mainstream scholarship.",
+    "answer": "1 Thessalonians → Gospel of Mark → Gospel of John → 2 Peter",
+    "items": [
+      "1 Thessalonians",
+      "Gospel of Mark",
+      "Gospel of John",
+      "2 Peter"
+    ],
+    "explanation": "c. 50, c. 70, c. 90–110 and c. 110–150.",
+    "source": "Ehrman, The New Testament: A Historical Introduction",
+    "url": "https://en.wikipedia.org/wiki/Dating_the_Bible"
+  },
+  {
+    "id": "rel-0181",
+    "field": "Religion",
+    "subfield": "Islam",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What is Eid al-Fitr?",
+    "choices": [
+      "The festival marking the end of Ramadan",
+      "The night of the first Qur'anic revelation",
+      "The anniversary of the Prophet's birth",
+      "The festival marking the end of the Hajj"
+    ],
+    "answer": "The festival marking the end of Ramadan",
+    "explanation": "Eid al-Adha falls during the Hajj season; the Night of Power (Laylat al-Qadr) marks the first revelation.",
+    "source": "Encyclopaedia of Islam, 3rd ed.",
+    "url": "https://en.wikipedia.org/wiki/Eid_al-Fitr"
+  },
+  {
+    "id": "rel-0182",
+    "field": "Religion",
+    "subfield": "Judaism",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What is the Shulchan Aruch (1565)?",
+    "choices": [
+      "The order of prayers for the Sabbath and festivals",
+      "Maimonides' fourteen-volume code of all Jewish law",
+      "A collection of rabbinic legends on the Book of Genesis",
+      "Joseph Karo's code of Jewish law, still authoritative"
+    ],
+    "answer": "Joseph Karo's code of Jewish law, still authoritative",
+    "explanation": "Moses Isserles added Ashkenazi glosses, the Mappah. Maimonides' code is the Mishneh Torah.",
+    "source": "Encyclopaedia Judaica",
+    "url": "https://en.wikipedia.org/wiki/Shulchan_Aruch"
   }
 ]

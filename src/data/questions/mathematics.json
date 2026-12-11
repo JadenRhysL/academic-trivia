@@ -1690,5 +1690,1605 @@
     "explanation": "Felix Klein described it in 1882. Its Euler characteristic is 0, like the torus.",
     "source": "Munkres, Topology",
     "url": "https://en.wikipedia.org/wiki/Klein_bottle"
+  },
+  {
+    "id": "math-0092",
+    "field": "Mathematics",
+    "subfield": "Analysis",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What is the derivative of eˣ?",
+    "choices": [
+      "eˣ",
+      "eˣ⁺¹ divided by (x + 1)",
+      "ln x",
+      "x·eˣ⁻¹"
+    ],
+    "answer": "eˣ",
+    "explanation": "eˣ is its own derivative, which characterizes the exponential function up to a constant multiple.",
+    "source": "Stewart, Calculus, §3.1",
+    "url": "https://en.wikipedia.org/wiki/Exponential_function"
+  },
+  {
+    "id": "math-0093",
+    "field": "Mathematics",
+    "subfield": "Analysis",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What is the derivative of x³?",
+    "choices": [
+      "3x²",
+      "x⁴/4",
+      "3x³",
+      "x²"
+    ],
+    "answer": "3x²",
+    "explanation": "By the power rule, d/dx xⁿ = n xⁿ⁻¹. x⁴/4 is an antiderivative.",
+    "source": "Stewart, Calculus, §3.1",
+    "url": "https://en.wikipedia.org/wiki/Power_rule"
+  },
+  {
+    "id": "math-0094",
+    "field": "Mathematics",
+    "subfield": "Analysis",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What is the integral of 2x dx?",
+    "choices": [
+      "2 + C",
+      "x² + C",
+      "x + C",
+      "2x² + C"
+    ],
+    "answer": "x² + C",
+    "explanation": "Differentiating x² gives 2x. The constant C reflects that antiderivatives differ by constants.",
+    "source": "Stewart, Calculus, §4.9",
+    "url": "https://en.wikipedia.org/wiki/Antiderivative"
+  },
+  {
+    "id": "math-0095",
+    "field": "Mathematics",
+    "subfield": "Analysis",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What is the limit of sin(x)/x as x approaches 0?",
+    "choices": [
+      "∞",
+      "It does not exist",
+      "1",
+      "0"
+    ],
+    "answer": "1",
+    "explanation": "It follows from the squeeze theorem with cos x ≤ sin x / x ≤ 1, and gives the derivative of sine.",
+    "source": "Stewart, Calculus, §3.3",
+    "url": "https://en.wikipedia.org/wiki/Sinc_function"
+  },
+  {
+    "id": "math-0096",
+    "field": "Mathematics",
+    "subfield": "Algebra",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What is the slope of the line y = 4x − 7?",
+    "choices": [
+      "−7",
+      "4",
+      "−4",
+      "7/4"
+    ],
+    "answer": "4",
+    "explanation": "In y = mx + b, m is the slope and b the y-intercept.",
+    "source": "Gelfand and Shen, Algebra",
+    "url": "https://en.wikipedia.org/wiki/Slope"
+  },
+  {
+    "id": "math-0097",
+    "field": "Mathematics",
+    "subfield": "Algebra",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What is (a + b)²?",
+    "choices": [
+      "a² + b²",
+      "2a + 2b",
+      "a² + ab + b²",
+      "a² + 2ab + b²"
+    ],
+    "answer": "a² + 2ab + b²",
+    "explanation": "Forgetting the 2ab term is the 'freshman's dream', which holds only in characteristic 2.",
+    "source": "Gelfand and Shen, Algebra",
+    "url": "https://en.wikipedia.org/wiki/Binomial_theorem"
+  },
+  {
+    "id": "math-0098",
+    "field": "Mathematics",
+    "subfield": "Algebra",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What is the value of 2⁰?",
+    "choices": [
+      "2",
+      "0",
+      "Undefined",
+      "1"
+    ],
+    "answer": "1",
+    "explanation": "Any nonzero number to the power 0 is 1, keeping aᵐ/aⁿ = aᵐ⁻ⁿ consistent.",
+    "source": "Gelfand and Shen, Algebra",
+    "url": "https://en.wikipedia.org/wiki/Exponentiation"
+  },
+  {
+    "id": "math-0099",
+    "field": "Mathematics",
+    "subfield": "Algebra",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What is the imaginary unit i defined to satisfy?",
+    "choices": [
+      "i² = −1",
+      "i = −1",
+      "i³ = 1",
+      "i² = 1"
+    ],
+    "answer": "i² = −1",
+    "explanation": "Complex numbers a + bi extend the reals so every polynomial has a root.",
+    "source": "Stewart, Calculus, App. H",
+    "url": "https://en.wikipedia.org/wiki/Imaginary_unit"
+  },
+  {
+    "id": "math-0100",
+    "field": "Mathematics",
+    "subfield": "Number theory",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Which of these numbers is prime?",
+    "choices": [
+      "91",
+      "51",
+      "97",
+      "87"
+    ],
+    "answer": "97",
+    "explanation": "91 = 7 × 13, 87 = 3 × 29 and 51 = 3 × 17. 97 is the largest prime below 100.",
+    "source": "Hardy and Wright, An Introduction to the Theory of Numbers, ch. 1",
+    "url": "https://en.wikipedia.org/wiki/Prime_number"
+  },
+  {
+    "id": "math-0101",
+    "field": "Mathematics",
+    "subfield": "Number theory",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What is the least common multiple of 4 and 6?",
+    "choices": [
+      "2",
+      "12",
+      "24",
+      "10"
+    ],
+    "answer": "12",
+    "explanation": "lcm(a, b) = ab / gcd(a, b) = 24 / 2 = 12.",
+    "source": "Hardy and Wright, An Introduction to the Theory of Numbers, ch. 2",
+    "url": "https://en.wikipedia.org/wiki/Least_common_multiple"
+  },
+  {
+    "id": "math-0102",
+    "field": "Mathematics",
+    "subfield": "Number theory",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Which number is neither prime nor composite?",
+    "choices": [
+      "0.5, as a fraction",
+      "2",
+      "1",
+      "9"
+    ],
+    "answer": "1",
+    "explanation": "1 has only one positive divisor. Excluding it keeps prime factorization unique.",
+    "source": "Hardy and Wright, An Introduction to the Theory of Numbers, ch. 1",
+    "url": "https://en.wikipedia.org/wiki/1"
+  },
+  {
+    "id": "math-0103",
+    "field": "Mathematics",
+    "subfield": "Number theory",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What is the remainder when 100 is divided by 7?",
+    "choices": [
+      "1",
+      "2",
+      "4",
+      "3"
+    ],
+    "answer": "2",
+    "explanation": "100 = 14 × 7 + 2.",
+    "source": "Hardy and Wright, An Introduction to the Theory of Numbers, ch. 5",
+    "url": "https://en.wikipedia.org/wiki/Modular_arithmetic"
+  },
+  {
+    "id": "math-0104",
+    "field": "Mathematics",
+    "subfield": "Geometry and topology",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "How many degrees are in a right angle?",
+    "choices": [
+      "180",
+      "360",
+      "45",
+      "90"
+    ],
+    "answer": "90",
+    "explanation": "A right angle is a quarter turn. Euclid's fourth postulate says all right angles are equal.",
+    "source": "Boyer and Merzbach, A History of Mathematics, ch. 5",
+    "url": "https://en.wikipedia.org/wiki/Right_angle"
+  },
+  {
+    "id": "math-0105",
+    "field": "Mathematics",
+    "subfield": "Geometry and topology",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What is the volume of a sphere of radius r?",
+    "choices": [
+      "4πr²",
+      "πr²h",
+      "(1/3)πr³",
+      "(4/3)πr³"
+    ],
+    "answer": "(4/3)πr³",
+    "explanation": "Archimedes found it, and was so proud that he asked for a sphere and cylinder on his tomb. 4πr² is the surface area.",
+    "source": "Boyer and Merzbach, A History of Mathematics, ch. 7",
+    "url": "https://en.wikipedia.org/wiki/Sphere"
+  },
+  {
+    "id": "math-0106",
+    "field": "Mathematics",
+    "subfield": "Geometry and topology",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "How many vertices does a cube have?",
+    "choices": [
+      "12",
+      "4",
+      "6",
+      "8"
+    ],
+    "answer": "8",
+    "explanation": "A cube has 8 vertices, 12 edges and 6 faces: 8 − 12 + 6 = 2.",
+    "source": "Coxeter, Regular Polytopes",
+    "url": "https://en.wikipedia.org/wiki/Cube"
+  },
+  {
+    "id": "math-0107",
+    "field": "Mathematics",
+    "subfield": "Geometry and topology",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What is the name of a polygon with eight sides?",
+    "choices": [
+      "Decagon",
+      "Heptagon",
+      "Hexagon",
+      "Octagon"
+    ],
+    "answer": "Octagon",
+    "explanation": "A stop sign is a regular octagon. Its interior angles are each 135°.",
+    "source": "Boyer and Merzbach, A History of Mathematics",
+    "url": "https://en.wikipedia.org/wiki/Octagon"
+  },
+  {
+    "id": "math-0108",
+    "field": "Mathematics",
+    "subfield": "Geometry and topology",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What is the circumference of a circle of diameter d?",
+    "choices": [
+      "d/π",
+      "πd",
+      "πd²",
+      "2πd"
+    ],
+    "answer": "πd",
+    "explanation": "Circumference over diameter is π for every circle; this is how π is defined.",
+    "source": "Boyer and Merzbach, A History of Mathematics, ch. 7",
+    "url": "https://en.wikipedia.org/wiki/Circumference"
+  },
+  {
+    "id": "math-0109",
+    "field": "Mathematics",
+    "subfield": "Probability",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What is the probability of rolling a sum of 7 with two fair dice?",
+    "choices": [
+      "1/36",
+      "1/6",
+      "7/36",
+      "1/12"
+    ],
+    "answer": "1/6",
+    "explanation": "Six of the 36 outcomes sum to 7: (1,6), (2,5), (3,4), (4,3), (5,2), (6,1). It is the most likely sum.",
+    "source": "Ross, A First Course in Probability, ch. 2",
+    "url": "https://en.wikipedia.org/wiki/Dice"
+  },
+  {
+    "id": "math-0110",
+    "field": "Mathematics",
+    "subfield": "Probability",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What is the probability that a fair coin lands heads twice in a row?",
+    "choices": [
+      "1/4",
+      "1/3",
+      "1/2",
+      "1/8"
+    ],
+    "answer": "1/4",
+    "explanation": "Independent events multiply: ½ × ½ = ¼.",
+    "source": "Ross, A First Course in Probability, ch. 3",
+    "url": "https://en.wikipedia.org/wiki/Independence_(probability_theory)"
+  },
+  {
+    "id": "math-0111",
+    "field": "Mathematics",
+    "subfield": "Probability",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What does it mean for two events to be mutually exclusive?",
+    "choices": [
+      "One causes the other",
+      "They cannot both happen",
+      "They always happen together",
+      "They have equal probability"
+    ],
+    "answer": "They cannot both happen",
+    "explanation": "For mutually exclusive events, P(A or B) = P(A) + P(B). Mutually exclusive events with nonzero probability are never independent.",
+    "source": "Ross, A First Course in Probability, ch. 2",
+    "url": "https://en.wikipedia.org/wiki/Mutual_exclusivity"
+  },
+  {
+    "id": "math-0112",
+    "field": "Mathematics",
+    "subfield": "Discrete mathematics",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "How many ways can you choose 2 items from 5?",
+    "choices": [
+      "20",
+      "25",
+      "5",
+      "10"
+    ],
+    "answer": "10",
+    "explanation": "C(5, 2) = 5! / (2! 3!) = 10. Ordered choices would give 20.",
+    "source": "Rosen, Discrete Mathematics and Its Applications, ch. 6",
+    "url": "https://en.wikipedia.org/wiki/Combination"
+  },
+  {
+    "id": "math-0113",
+    "field": "Mathematics",
+    "subfield": "Discrete mathematics",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "In logic, what is the truth value of 'P and Q' when P is true and Q is false?",
+    "choices": [
+      "False",
+      "True only if Q implies P",
+      "Undetermined",
+      "True"
+    ],
+    "answer": "False",
+    "explanation": "A conjunction is true only when both parts are true.",
+    "source": "Rosen, Discrete Mathematics and Its Applications, ch. 1",
+    "url": "https://en.wikipedia.org/wiki/Logical_conjunction"
+  },
+  {
+    "id": "math-0114",
+    "field": "Mathematics",
+    "subfield": "Discrete mathematics",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What is the next number in 2, 4, 8, 16, …?",
+    "choices": [
+      "18",
+      "20",
+      "32",
+      "24"
+    ],
+    "answer": "32",
+    "explanation": "Each term doubles: a geometric sequence with ratio 2.",
+    "source": "Rosen, Discrete Mathematics and Its Applications, ch. 2",
+    "url": "https://en.wikipedia.org/wiki/Geometric_progression"
+  },
+  {
+    "id": "math-0115",
+    "field": "Mathematics",
+    "subfield": "Foundations",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What is the empty set?",
+    "choices": [
+      "The set with no elements",
+      "The set of all sets",
+      "The set containing only zero",
+      "A set with one element, itself"
+    ],
+    "answer": "The set with no elements",
+    "explanation": "Written ∅. It is a subset of every set, and there is exactly one such set.",
+    "source": "Enderton, A Mathematical Introduction to Logic, ch. 0",
+    "url": "https://en.wikipedia.org/wiki/Empty_set"
+  },
+  {
+    "id": "math-0116",
+    "field": "Mathematics",
+    "subfield": "Foundations",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What is the cardinality of {a, b, c, d}?",
+    "choices": [
+      "1",
+      "3",
+      "4",
+      "16"
+    ],
+    "answer": "4",
+    "explanation": "Cardinality counts elements. Its power set would have 2⁴ = 16 elements.",
+    "source": "Enderton, A Mathematical Introduction to Logic, ch. 0",
+    "url": "https://en.wikipedia.org/wiki/Cardinality"
+  },
+  {
+    "id": "math-0117",
+    "field": "Mathematics",
+    "subfield": "History of math",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Which ancient civilization used a base-60 number system that survives in our minutes and degrees?",
+    "choices": [
+      "The Babylonians",
+      "The Romans",
+      "The Egyptians",
+      "The Greeks"
+    ],
+    "answer": "The Babylonians",
+    "explanation": "Sexagesimal numbers appear on clay tablets from about 2000 BCE.",
+    "source": "Boyer and Merzbach, A History of Mathematics, ch. 3",
+    "url": "https://en.wikipedia.org/wiki/Sexagesimal"
+  },
+  {
+    "id": "math-0118",
+    "field": "Mathematics",
+    "subfield": "History of math",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Who introduced Hindu–Arabic numerals to Europe in Liber Abaci (1202)?",
+    "choices": [
+      "Gerbert of Aurillac",
+      "Brahmagupta",
+      "Al-Khwarizmi",
+      "Fibonacci"
+    ],
+    "answer": "Fibonacci",
+    "explanation": "Leonardo of Pisa learned them in North Africa. Gerbert (later Pope Sylvester II) had promoted them earlier, without zero.",
+    "source": "Boyer and Merzbach, A History of Mathematics, ch. 13",
+    "url": "https://en.wikipedia.org/wiki/Liber_Abaci"
+  },
+  {
+    "id": "math-0119",
+    "field": "Mathematics",
+    "subfield": "History of math",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Which mathematician is said to have shouted 'Eureka!' in the bath?",
+    "choices": [
+      "Thales",
+      "Pythagoras",
+      "Archimedes",
+      "Euclid"
+    ],
+    "answer": "Archimedes",
+    "explanation": "Vitruvius tells the story of Archimedes realizing how to measure the volume of King Hiero's crown.",
+    "source": "Vitruvius, De Architectura IX",
+    "url": "https://en.wikipedia.org/wiki/Eureka_(word)"
+  },
+  {
+    "id": "math-0120",
+    "field": "Mathematics",
+    "subfield": "Analysis",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What is the sum of the geometric series 1 + 1/3 + 1/9 + …?",
+    "choices": [
+      "4/3",
+      "2",
+      "∞",
+      "3/2"
+    ],
+    "answer": "3/2",
+    "explanation": "a / (1 − r) = 1 / (2/3) = 3/2.",
+    "source": "Stewart, Calculus, §11.2",
+    "url": "https://en.wikipedia.org/wiki/Geometric_series"
+  },
+  {
+    "id": "math-0121",
+    "field": "Mathematics",
+    "subfield": "Algebra",
+    "tier": 1,
+    "format": "numeric",
+    "prompt": "Solve for x: 3x + 5 = 20.",
+    "answer": "5",
+    "toleranceAbs": 0,
+    "explanation": "3x = 15, so x = 5.",
+    "source": "Gelfand and Shen, Algebra",
+    "url": "https://en.wikipedia.org/wiki/Linear_equation"
+  },
+  {
+    "id": "math-0122",
+    "field": "Mathematics",
+    "subfield": "Geometry and topology",
+    "tier": 1,
+    "format": "numeric",
+    "prompt": "What is the hypotenuse of a right triangle with legs 5 and 12?",
+    "answer": "13",
+    "toleranceAbs": 0,
+    "explanation": "5² + 12² = 169 = 13². (5, 12, 13) is a Pythagorean triple.",
+    "source": "Boyer and Merzbach, A History of Mathematics",
+    "url": "https://en.wikipedia.org/wiki/Pythagorean_triple"
+  },
+  {
+    "id": "math-0123",
+    "field": "Mathematics",
+    "subfield": "Number theory",
+    "tier": 1,
+    "format": "numeric",
+    "prompt": "What is 2¹⁰?",
+    "answer": "1024",
+    "toleranceAbs": 0,
+    "explanation": "Each power doubles: 2¹⁰ = 1,024, close to 10³, the origin of the kilobyte confusion.",
+    "source": "Hardy and Wright, An Introduction to the Theory of Numbers",
+    "url": "https://en.wikipedia.org/wiki/Power_of_two"
+  },
+  {
+    "id": "math-0124",
+    "field": "Mathematics",
+    "subfield": "Geometry and topology",
+    "tier": 1,
+    "format": "free_text",
+    "prompt": "What is the name of a triangle with all three sides of different lengths?",
+    "answer": "Scalene",
+    "accepted": [
+      "scalene",
+      "scalene triangle"
+    ],
+    "explanation": "Two equal sides make it isosceles; three, equilateral.",
+    "source": "Boyer and Merzbach, A History of Mathematics",
+    "url": "https://en.wikipedia.org/wiki/Triangle"
+  },
+  {
+    "id": "math-0125",
+    "field": "Mathematics",
+    "subfield": "Analysis",
+    "tier": 1,
+    "format": "free_text",
+    "prompt": "What is the name for a function's output value approached as the input approaches a point?",
+    "answer": "Limit",
+    "accepted": [
+      "limit",
+      "the limit"
+    ],
+    "explanation": "Cauchy and Weierstrass made limits rigorous with ε–δ definitions in the 19th century.",
+    "source": "Stewart, Calculus, §2.2",
+    "url": "https://en.wikipedia.org/wiki/Limit_of_a_function"
+  },
+  {
+    "id": "math-0126",
+    "field": "Mathematics",
+    "subfield": "Number theory",
+    "tier": 1,
+    "format": "free_text",
+    "prompt": "What is the name for a whole number that is divisible by 2?",
+    "answer": "Even",
+    "accepted": [
+      "even",
+      "even number"
+    ],
+    "explanation": "Zero is even. The sum of two odd numbers is even.",
+    "source": "Hardy and Wright, An Introduction to the Theory of Numbers",
+    "url": "https://en.wikipedia.org/wiki/Parity_(mathematics)"
+  },
+  {
+    "id": "math-0127",
+    "field": "Mathematics",
+    "subfield": "Number theory",
+    "tier": 1,
+    "format": "ordering",
+    "prompt": "Put these decimals, fractions and roots in order, smallest first.",
+    "answer": "0.3 → 1/3 → 0.34 → √0.12 → π/9",
+    "items": [
+      "0.3",
+      "1/3",
+      "0.34",
+      "√0.12",
+      "π/9"
+    ],
+    "explanation": "0.3, then 1/3 ≈ 0.3333, 0.34, √0.12 ≈ 0.3464 and π/9 ≈ 0.3491.",
+    "source": "Stewart, Calculus",
+    "url": "https://en.wikipedia.org/wiki/Decimal"
+  },
+  {
+    "id": "math-0128",
+    "field": "Mathematics",
+    "subfield": "Geometry and topology",
+    "tier": 1,
+    "format": "ordering",
+    "prompt": "Put these regular polyhedra in order of number of faces, fewest first.",
+    "answer": "Tetrahedron → Cube → Octahedron → Dodecahedron → Icosahedron",
+    "items": [
+      "Tetrahedron",
+      "Cube",
+      "Octahedron",
+      "Dodecahedron",
+      "Icosahedron"
+    ],
+    "explanation": "4, 6, 8, 12 and 20 faces: the five Platonic solids.",
+    "source": "Coxeter, Regular Polytopes",
+    "url": "https://en.wikipedia.org/wiki/Platonic_solid"
+  },
+  {
+    "id": "math-0129",
+    "field": "Mathematics",
+    "subfield": "Analysis",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What is the Taylor series of eˣ around 0?",
+    "choices": [
+      "Σ n xⁿ",
+      "Σ xⁿ / n!",
+      "Σ xⁿ",
+      "Σ (−1)ⁿ xⁿ / n"
+    ],
+    "answer": "Σ xⁿ / n!",
+    "explanation": "It converges for every x. Σ xⁿ is the geometric series 1/(1 − x).",
+    "source": "Stewart, Calculus, §11.10",
+    "url": "https://en.wikipedia.org/wiki/Taylor_series"
+  },
+  {
+    "id": "math-0130",
+    "field": "Mathematics",
+    "subfield": "Analysis",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What is L'Hôpital's rule used for?",
+    "choices": [
+      "Finding the maxima and minima of functions on closed intervals",
+      "Integrating products of functions",
+      "Solving differential equations",
+      "Evaluating limits of indeterminate forms such as 0/0"
+    ],
+    "answer": "Evaluating limits of indeterminate forms such as 0/0",
+    "explanation": "It appeared in L'Hôpital's 1696 textbook but was due to Johann Bernoulli, whom he paid for results.",
+    "source": "Stewart, Calculus, §4.4",
+    "url": "https://en.wikipedia.org/wiki/L'Hôpital's_rule"
+  },
+  {
+    "id": "math-0131",
+    "field": "Mathematics",
+    "subfield": "Analysis",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What does the fundamental theorem of calculus connect?",
+    "choices": [
+      "Limits and continuity",
+      "Differentiation and integration",
+      "Polynomials and their roots",
+      "Sequences and series"
+    ],
+    "answer": "Differentiation and integration",
+    "explanation": "If F′ = f then ∫ₐᵇ f = F(b) − F(a). Newton and Leibniz both grasped it independently.",
+    "source": "Stewart, Calculus, §5.3",
+    "url": "https://en.wikipedia.org/wiki/Fundamental_theorem_of_calculus"
+  },
+  {
+    "id": "math-0132",
+    "field": "Mathematics",
+    "subfield": "Analysis",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "Which of these is a uniformly continuous function on all of ℝ?",
+    "choices": [
+      "eˣ",
+      "x²",
+      "sin x",
+      "1/x on x > 0"
+    ],
+    "answer": "sin x",
+    "explanation": "sin x is Lipschitz with constant 1. x² and eˣ grow too fast; 1/x blows up near 0.",
+    "source": "Abbott, Understanding Analysis, §4.4",
+    "url": "https://en.wikipedia.org/wiki/Uniform_continuity"
+  },
+  {
+    "id": "math-0133",
+    "field": "Mathematics",
+    "subfield": "Analysis",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What does integration by parts express?",
+    "choices": [
+      "∫ u dv = uv − ∫ v du",
+      "∫ u·v = ∫ u · ∫ v",
+      "∫ (u + v) = ∫ u + ∫ v",
+      "d(uv) = du · dv"
+    ],
+    "answer": "∫ u dv = uv − ∫ v du",
+    "explanation": "It is the product rule read backwards. ∫ u·v = ∫ u · ∫ v is false in general.",
+    "source": "Stewart, Calculus, §7.1",
+    "url": "https://en.wikipedia.org/wiki/Integration_by_parts"
+  },
+  {
+    "id": "math-0134",
+    "field": "Mathematics",
+    "subfield": "Analysis",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What is the Cauchy–Schwarz inequality?",
+    "choices": [
+      "‖u‖ ‖v‖ ≤ ⟨u, u⟩ for all u, v",
+      "‖u + v‖ ≥ ‖u‖ + ‖v‖",
+      "⟨u, v⟩ = ‖u‖ + ‖v‖",
+      "|⟨u, v⟩| ≤ ‖u‖ ‖v‖"
+    ],
+    "answer": "|⟨u, v⟩| ≤ ‖u‖ ‖v‖",
+    "explanation": "Equality holds iff u and v are parallel. It implies the triangle inequality ‖u + v‖ ≤ ‖u‖ + ‖v‖.",
+    "source": "Axler, Linear Algebra Done Right, §6A",
+    "url": "https://en.wikipedia.org/wiki/Cauchy–Schwarz_inequality"
+  },
+  {
+    "id": "math-0135",
+    "field": "Mathematics",
+    "subfield": "Algebra",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What is a vector space's dimension?",
+    "choices": [
+      "The largest number of nonzero vectors it contains",
+      "The number of subspaces it has",
+      "The number of coordinates of its longest vector",
+      "The number of vectors in any basis"
+    ],
+    "answer": "The number of vectors in any basis",
+    "explanation": "All bases of a finite-dimensional space have the same size, which makes dimension well defined.",
+    "source": "Axler, Linear Algebra Done Right, §2C",
+    "url": "https://en.wikipedia.org/wiki/Dimension_(vector_space)"
+  },
+  {
+    "id": "math-0136",
+    "field": "Mathematics",
+    "subfield": "Algebra",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What is the kernel of a group homomorphism?",
+    "choices": [
+      "The set of elements mapped to the identity",
+      "The set of elements that commute with all others",
+      "The largest cyclic subgroup of its domain",
+      "The image of the homomorphism"
+    ],
+    "answer": "The set of elements mapped to the identity",
+    "explanation": "The kernel is always a normal subgroup; the first isomorphism theorem says G/ker φ ≅ im φ.",
+    "source": "Dummit and Foote, Abstract Algebra, §3.1",
+    "url": "https://en.wikipedia.org/wiki/Kernel_(algebra)"
+  },
+  {
+    "id": "math-0137",
+    "field": "Mathematics",
+    "subfield": "Algebra",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What does the fundamental theorem of algebra state?",
+    "choices": [
+      "Every group of prime order is cyclic",
+      "Every non-constant complex polynomial has a complex root",
+      "Every polynomial with real coefficients has at least one real root",
+      "Every integer factors uniquely into primes"
+    ],
+    "answer": "Every non-constant complex polynomial has a complex root",
+    "explanation": "So a degree-n polynomial has exactly n complex roots with multiplicity. Gauss gave an early proof in 1799.",
+    "source": "Dummit and Foote, Abstract Algebra, §13.4",
+    "url": "https://en.wikipedia.org/wiki/Fundamental_theorem_of_algebra"
+  },
+  {
+    "id": "math-0138",
+    "field": "Mathematics",
+    "subfield": "Algebra",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What is an ideal in a ring?",
+    "choices": [
+      "The set of units in the ring",
+      "A subset that contains the identity and is closed under taking multiplicative inverses",
+      "A subset closed under addition and under multiplication by any ring element",
+      "The largest subring that is a field"
+    ],
+    "answer": "A subset closed under addition and under multiplication by any ring element",
+    "explanation": "Ideals are to rings what normal subgroups are to groups: quotients R/I are rings.",
+    "source": "Dummit and Foote, Abstract Algebra, §7.3",
+    "url": "https://en.wikipedia.org/wiki/Ideal_(ring_theory)"
+  },
+  {
+    "id": "math-0139",
+    "field": "Mathematics",
+    "subfield": "Algebra",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What is the trace of a square matrix?",
+    "choices": [
+      "The largest eigenvalue in absolute value",
+      "The number of nonzero rows",
+      "The product of its diagonal entries",
+      "The sum of its diagonal entries"
+    ],
+    "answer": "The sum of its diagonal entries",
+    "explanation": "The trace equals the sum of the eigenvalues; the determinant equals their product.",
+    "source": "Axler, Linear Algebra Done Right, §8D",
+    "url": "https://en.wikipedia.org/wiki/Trace_(linear_algebra)"
+  },
+  {
+    "id": "math-0140",
+    "field": "Mathematics",
+    "subfield": "Algebra",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What is a normal subgroup?",
+    "choices": [
+      "A subgroup of index greater than two",
+      "A subgroup that is abelian",
+      "A subgroup whose elements each commute with every other element of the group",
+      "A subgroup invariant under conjugation by every group element"
+    ],
+    "answer": "A subgroup invariant under conjugation by every group element",
+    "explanation": "Normal subgroups are exactly the kernels of homomorphisms. Every subgroup of index 2 is normal.",
+    "source": "Dummit and Foote, Abstract Algebra, §3.1",
+    "url": "https://en.wikipedia.org/wiki/Normal_subgroup"
+  },
+  {
+    "id": "math-0141",
+    "field": "Mathematics",
+    "subfield": "Number theory",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What is a Mersenne prime?",
+    "choices": [
+      "A prime of the form 2ᵖ − 1",
+      "A prime that remains prime when its digits are reversed",
+      "A prime p for which 2p + 1 is also prime",
+      "A prime of the form 2ⁿ + 1"
+    ],
+    "answer": "A prime of the form 2ᵖ − 1",
+    "explanation": "Most record-largest known primes are Mersenne primes, found by GIMPS. Primes of form 2ⁿ + 1 are Fermat primes.",
+    "source": "Hardy and Wright, An Introduction to the Theory of Numbers, ch. 2",
+    "url": "https://en.wikipedia.org/wiki/Mersenne_prime"
+  },
+  {
+    "id": "math-0142",
+    "field": "Mathematics",
+    "subfield": "Number theory",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What does Wilson's theorem state?",
+    "choices": [
+      "There is a prime between n and 2n for every n",
+      "Every even number is a sum of two primes",
+      "Every prime is one more than a multiple of four",
+      "n > 1 is prime exactly when (n − 1)! ≡ −1 (mod n)"
+    ],
+    "answer": "n > 1 is prime exactly when (n − 1)! ≡ −1 (mod n)",
+    "explanation": "Ibn al-Haytham knew it around 1000; Lagrange proved it in 1771. Bertrand's postulate is the last option.",
+    "source": "Hardy and Wright, An Introduction to the Theory of Numbers, ch. 6",
+    "url": "https://en.wikipedia.org/wiki/Wilson's_theorem"
+  },
+  {
+    "id": "math-0143",
+    "field": "Mathematics",
+    "subfield": "Number theory",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What is a Diophantine equation?",
+    "choices": [
+      "A differential equation with constant coefficients",
+      "An equation whose solutions must all be prime numbers greater than two",
+      "A polynomial equation for which integer solutions are sought",
+      "An equation involving only prime numbers"
+    ],
+    "answer": "A polynomial equation for which integer solutions are sought",
+    "explanation": "Named after Diophantus of Alexandria. Hilbert's tenth problem asked for a general algorithm; Matiyasevich proved none exists (1970).",
+    "source": "Hardy and Wright, An Introduction to the Theory of Numbers, ch. 13",
+    "url": "https://en.wikipedia.org/wiki/Diophantine_equation"
+  },
+  {
+    "id": "math-0144",
+    "field": "Mathematics",
+    "subfield": "Number theory",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What does the Goldbach conjecture state?",
+    "choices": [
+      "Every odd number is a sum of three primes",
+      "Every prime is a sum of two squares",
+      "Every even integer greater than 2 is a sum of two primes",
+      "Every odd integer greater than 5 is the sum of two primes and a square"
+    ],
+    "answer": "Every even integer greater than 2 is a sum of two primes",
+    "explanation": "Still unproved. Helfgott proved the weak (odd) version in 2013.",
+    "source": "Guy, Unsolved Problems in Number Theory",
+    "url": "https://en.wikipedia.org/wiki/Goldbach's_conjecture"
+  },
+  {
+    "id": "math-0145",
+    "field": "Mathematics",
+    "subfield": "Geometry and topology",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What is a homeomorphism?",
+    "choices": [
+      "A map from a space onto a single point",
+      "A map preserving all distances",
+      "A smooth map with invertible derivative everywhere",
+      "A continuous bijection with a continuous inverse"
+    ],
+    "answer": "A continuous bijection with a continuous inverse",
+    "explanation": "Homeomorphic spaces are topologically the same. Distance-preserving maps are isometries; smooth versions are diffeomorphisms.",
+    "source": "Munkres, Topology, §18",
+    "url": "https://en.wikipedia.org/wiki/Homeomorphism"
+  },
+  {
+    "id": "math-0146",
+    "field": "Mathematics",
+    "subfield": "Geometry and topology",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What is the Euler characteristic of a torus?",
+    "choices": [
+      "2",
+      "−2",
+      "0",
+      "1"
+    ],
+    "answer": "0",
+    "explanation": "V − E + F = 0 for any triangulation of the torus. A sphere has 2, a genus-2 surface −2.",
+    "source": "Munkres, Topology, §78",
+    "url": "https://en.wikipedia.org/wiki/Euler_characteristic"
+  },
+  {
+    "id": "math-0147",
+    "field": "Mathematics",
+    "subfield": "Geometry and topology",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What makes a topological space compact?",
+    "choices": [
+      "It is bounded in some metric",
+      "It has finitely many points",
+      "Every open cover has a finite subcover",
+      "Every sequence in it is eventually constant"
+    ],
+    "answer": "Every open cover has a finite subcover",
+    "explanation": "In ℝⁿ, compact means closed and bounded (Heine–Borel). In general metric spaces bounded is not enough.",
+    "source": "Munkres, Topology, §26",
+    "url": "https://en.wikipedia.org/wiki/Compact_space"
+  },
+  {
+    "id": "math-0148",
+    "field": "Mathematics",
+    "subfield": "Geometry and topology",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What is the Gaussian curvature of a sphere of radius r?",
+    "choices": [
+      "1/r²",
+      "0",
+      "r²",
+      "−1/r²"
+    ],
+    "answer": "1/r²",
+    "explanation": "Gauss's Theorema Egregium shows it is intrinsic: you cannot flatten a sphere without distortion, which is why maps distort.",
+    "source": "do Carmo, Differential Geometry of Curves and Surfaces",
+    "url": "https://en.wikipedia.org/wiki/Gaussian_curvature"
+  },
+  {
+    "id": "math-0149",
+    "field": "Mathematics",
+    "subfield": "Probability",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What is the variance of a fair six-sided die roll?",
+    "choices": [
+      "35/12",
+      "7/2",
+      "5/6",
+      "91/6"
+    ],
+    "answer": "35/12",
+    "explanation": "E[X²] = 91/6 and E[X]² = 49/4, so the variance is 35/12 ≈ 2.92.",
+    "source": "Ross, A First Course in Probability, ch. 4",
+    "url": "https://en.wikipedia.org/wiki/Variance"
+  },
+  {
+    "id": "math-0150",
+    "field": "Mathematics",
+    "subfield": "Probability",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What does the law of large numbers say?",
+    "choices": [
+      "The sum of many independent variables tends toward a normal distribution",
+      "Rare events become certain given enough trials",
+      "The sum of many variables becomes normally distributed",
+      "The sample average converges to the expected value as samples grow"
+    ],
+    "answer": "The sample average converges to the expected value as samples grow",
+    "explanation": "The weak law gives convergence in probability; the strong law, almost sure convergence. The normal limit is the CLT.",
+    "source": "Ross, A First Course in Probability, ch. 8",
+    "url": "https://en.wikipedia.org/wiki/Law_of_large_numbers"
+  },
+  {
+    "id": "math-0151",
+    "field": "Mathematics",
+    "subfield": "Probability",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What is the gambler's fallacy?",
+    "choices": [
+      "Betting more after each win",
+      "Believing past independent outcomes change the odds of the next one",
+      "Believing large bets reduce risk",
+      "Believing that the house edge disappears if you play long enough with steady bets"
+    ],
+    "answer": "Believing past independent outcomes change the odds of the next one",
+    "explanation": "After five reds, black is no likelier on a fair roulette wheel. Monte Carlo, 1913: black came up 26 times in a row.",
+    "source": "Ross, A First Course in Probability",
+    "url": "https://en.wikipedia.org/wiki/Gambler's_fallacy"
+  },
+  {
+    "id": "math-0152",
+    "field": "Mathematics",
+    "subfield": "Probability",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What is a Markov chain?",
+    "choices": [
+      "A chain of conditional probabilities equal to one",
+      "A deterministic sequence of states",
+      "A sequence of states where each one depends on the full history of all earlier ones",
+      "A random process where the next state depends only on the current one"
+    ],
+    "answer": "A random process where the next state depends only on the current one",
+    "explanation": "Andrey Markov introduced them in 1906. Google's PageRank models a random surfer as one.",
+    "source": "Ross, A First Course in Probability, ch. 9",
+    "url": "https://en.wikipedia.org/wiki/Markov_chain"
+  },
+  {
+    "id": "math-0153",
+    "field": "Mathematics",
+    "subfield": "Discrete mathematics",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What is a bipartite graph?",
+    "choices": [
+      "One where every vertex has degree two",
+      "One whose vertices split into two sets with edges only between the sets",
+      "One that can be drawn with two crossings",
+      "One whose vertices all have even degree so that an Euler circuit always exists"
+    ],
+    "answer": "One whose vertices split into two sets with edges only between the sets",
+    "explanation": "A graph is bipartite iff it has no odd cycle. Job–applicant matchings are bipartite.",
+    "source": "Rosen, Discrete Mathematics and Its Applications, ch. 10",
+    "url": "https://en.wikipedia.org/wiki/Bipartite_graph"
+  },
+  {
+    "id": "math-0154",
+    "field": "Mathematics",
+    "subfield": "Discrete mathematics",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What does the pigeonhole principle state?",
+    "choices": [
+      "Every set can be well-ordered",
+      "If n + 1 objects go in n boxes, some box holds at least two",
+      "Every finite set of integers has both a largest and a smallest element",
+      "Every finite set has a largest element"
+    ],
+    "answer": "If n + 1 objects go in n boxes, some box holds at least two",
+    "explanation": "Dirichlet used it in 1834 ('Schubfachprinzip'). Example: two Londoners have the same number of hairs.",
+    "source": "Rosen, Discrete Mathematics and Its Applications, ch. 6",
+    "url": "https://en.wikipedia.org/wiki/Pigeonhole_principle"
+  },
+  {
+    "id": "math-0155",
+    "field": "Mathematics",
+    "subfield": "Discrete mathematics",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What is a Hamiltonian cycle?",
+    "choices": [
+      "A cycle visiting every vertex exactly once",
+      "A cycle using every edge exactly once",
+      "A cycle passing through the graph's centre",
+      "A cycle of minimum total length"
+    ],
+    "answer": "A cycle visiting every vertex exactly once",
+    "explanation": "Deciding whether one exists is NP-complete. A cycle using every edge once is Eulerian.",
+    "source": "Rosen, Discrete Mathematics and Its Applications, ch. 10",
+    "url": "https://en.wikipedia.org/wiki/Hamiltonian_path"
+  },
+  {
+    "id": "math-0156",
+    "field": "Mathematics",
+    "subfield": "Foundations",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "Which axiom states that two sets with the same elements are equal?",
+    "choices": [
+      "The axiom of choice",
+      "The axiom of regularity",
+      "The axiom of extensionality",
+      "The axiom of pairing"
+    ],
+    "answer": "The axiom of extensionality",
+    "explanation": "It makes a set nothing over and above its members. Regularity forbids sets that contain themselves.",
+    "source": "Enderton, A Mathematical Introduction to Logic, ch. 0",
+    "url": "https://en.wikipedia.org/wiki/Axiom_of_extensionality"
+  },
+  {
+    "id": "math-0157",
+    "field": "Mathematics",
+    "subfield": "Foundations",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What is the continuum hypothesis?",
+    "choices": [
+      "Every infinite set is the same size",
+      "The continuum is the union of countably many points",
+      "Every infinite set of real numbers can be put in bijection with the integers",
+      "There is no set strictly between the integers and the reals in size"
+    ],
+    "answer": "There is no set strictly between the integers and the reals in size",
+    "explanation": "Cantor proposed it in 1878. Gödel (1940) and Cohen (1963) showed it is independent of ZFC.",
+    "source": "Enderton, A Mathematical Introduction to Logic",
+    "url": "https://en.wikipedia.org/wiki/Continuum_hypothesis"
+  },
+  {
+    "id": "math-0158",
+    "field": "Mathematics",
+    "subfield": "History of math",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "Who wrote the Disquisitiones Arithmeticae (1801)?",
+    "choices": [
+      "Adrien-Marie Legendre",
+      "Carl Friedrich Gauss",
+      "Leonhard Euler",
+      "Joseph-Louis Lagrange"
+    ],
+    "answer": "Carl Friedrich Gauss",
+    "explanation": "Gauss wrote it at 21. It introduced congruence notation and the first proof of quadratic reciprocity.",
+    "source": "Boyer and Merzbach, A History of Mathematics, ch. 21",
+    "url": "https://en.wikipedia.org/wiki/Disquisitiones_Arithmeticae"
+  },
+  {
+    "id": "math-0159",
+    "field": "Mathematics",
+    "subfield": "History of math",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "Which mathematician is famous for a note claiming a 'truly marvellous proof' that the margin was too narrow to contain?",
+    "choices": [
+      "René Descartes",
+      "Blaise Pascal",
+      "Pierre de Fermat",
+      "Marin Mersenne"
+    ],
+    "answer": "Pierre de Fermat",
+    "explanation": "Written around 1637 in his copy of Diophantus. Wiles's proof took over 100 pages.",
+    "source": "Boyer and Merzbach, A History of Mathematics, ch. 16",
+    "url": "https://en.wikipedia.org/wiki/Fermat's_Last_Theorem"
+  },
+  {
+    "id": "math-0160",
+    "field": "Mathematics",
+    "subfield": "Probability",
+    "tier": 2,
+    "format": "numeric",
+    "prompt": "How many distinct 5-card poker hands are there from a 52-card deck?",
+    "answer": "2598960",
+    "toleranceAbs": 0,
+    "explanation": "C(52, 5) = 2,598,960.",
+    "source": "Ross, A First Course in Probability, ch. 1",
+    "url": "https://en.wikipedia.org/wiki/Poker_probability"
+  },
+  {
+    "id": "math-0161",
+    "field": "Mathematics",
+    "subfield": "Analysis",
+    "tier": 2,
+    "format": "numeric",
+    "prompt": "What is ∫₀¹ x² dx?",
+    "answer": "0.3333",
+    "toleranceAbs": 0.001,
+    "explanation": "[x³/3]₀¹ = 1/3.",
+    "source": "Stewart, Calculus, §5.3",
+    "url": "https://en.wikipedia.org/wiki/Integral"
+  },
+  {
+    "id": "math-0162",
+    "field": "Mathematics",
+    "subfield": "Algebra",
+    "tier": 2,
+    "format": "free_text",
+    "prompt": "What is the name for a square matrix equal to its own transpose?",
+    "answer": "Symmetric",
+    "accepted": [
+      "symmetric",
+      "symmetric matrix"
+    ],
+    "explanation": "Real symmetric matrices have real eigenvalues and an orthonormal eigenbasis.",
+    "source": "Axler, Linear Algebra Done Right, §7B",
+    "url": "https://en.wikipedia.org/wiki/Symmetric_matrix"
+  },
+  {
+    "id": "math-0163",
+    "field": "Mathematics",
+    "subfield": "Discrete mathematics",
+    "tier": 2,
+    "format": "free_text",
+    "prompt": "What is the name of the proof technique showing a statement holds for n = 1 and that truth for n implies truth for n + 1?",
+    "answer": "Mathematical induction",
+    "accepted": [
+      "induction",
+      "mathematical induction",
+      "proof by induction"
+    ],
+    "explanation": "Strong induction assumes all earlier cases. It is equivalent to the well-ordering principle.",
+    "source": "Rosen, Discrete Mathematics and Its Applications, ch. 5",
+    "url": "https://en.wikipedia.org/wiki/Mathematical_induction"
+  },
+  {
+    "id": "math-0164",
+    "field": "Mathematics",
+    "subfield": "Foundations",
+    "tier": 2,
+    "format": "ordering",
+    "prompt": "Put these sets in order of cardinality, smallest first.",
+    "answer": "The empty set → {1, 2, 3} → The natural numbers → The real numbers → The power set of the reals",
+    "items": [
+      "The empty set",
+      "{1, 2, 3}",
+      "The natural numbers",
+      "The real numbers",
+      "The power set of the reals"
+    ],
+    "explanation": "0, 3, ℵ₀, 2^ℵ₀ and 2^(2^ℵ₀). Cantor's theorem says a power set is always strictly larger.",
+    "source": "Enderton, A Mathematical Introduction to Logic",
+    "url": "https://en.wikipedia.org/wiki/Cardinal_number"
+  },
+  {
+    "id": "math-0165",
+    "field": "Mathematics",
+    "subfield": "Analysis",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "What does the Stone–Weierstrass theorem guarantee?",
+    "choices": [
+      "Every continuous function on [a, b] is differentiable at all but countably many points",
+      "Polynomials are uniformly dense in the continuous functions on [a, b]",
+      "Every bounded sequence has a convergent subsequence",
+      "Every continuous function on [a, b] is a polynomial"
+    ],
+    "answer": "Polynomials are uniformly dense in the continuous functions on [a, b]",
+    "explanation": "Weierstrass proved the polynomial case in 1885; Stone generalized it to subalgebras separating points.",
+    "source": "Rudin, Principles of Mathematical Analysis, ch. 7",
+    "url": "https://en.wikipedia.org/wiki/Stone–Weierstrass_theorem"
+  },
+  {
+    "id": "math-0166",
+    "field": "Mathematics",
+    "subfield": "Analysis",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "What does the Hahn–Banach theorem allow?",
+    "choices": [
+      "Inverting any bounded linear operator that is injective on a Banach space",
+      "Diagonalizing any self-adjoint operator",
+      "Proving every Banach space is reflexive",
+      "Extending bounded linear functionals from a subspace to the whole space"
+    ],
+    "answer": "Extending bounded linear functionals from a subspace to the whole space",
+    "explanation": "It shows the dual of a normed space is rich enough to separate points.",
+    "source": "Rudin, Functional Analysis, ch. 3",
+    "url": "https://en.wikipedia.org/wiki/Hahn–Banach_theorem"
+  },
+  {
+    "id": "math-0167",
+    "field": "Mathematics",
+    "subfield": "Analysis",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "What is the value of the Gaussian integral ∫ e^(−x²) dx over the whole real line?",
+    "choices": [
+      "√(2π)",
+      "√π",
+      "1",
+      "π"
+    ],
+    "answer": "√π",
+    "explanation": "Squaring it and switching to polar coordinates gives π. √(2π) appears with e^(−x²/2).",
+    "source": "Stewart, Calculus, §15.3",
+    "url": "https://en.wikipedia.org/wiki/Gaussian_integral"
+  },
+  {
+    "id": "math-0168",
+    "field": "Mathematics",
+    "subfield": "Algebra",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "What do the Sylow theorems guarantee for a finite group of order pᵏm with p not dividing m?",
+    "choices": [
+      "The group is abelian",
+      "The group is cyclic",
+      "Subgroups of order pᵏ exist and are all conjugate",
+      "Every element has order p and the group is abelian"
+    ],
+    "answer": "Subgroups of order pᵏ exist and are all conjugate",
+    "explanation": "Their number is ≡ 1 mod p and divides m. They let one show, for instance, that groups of order 15 are cyclic.",
+    "source": "Dummit and Foote, Abstract Algebra, §4.5",
+    "url": "https://en.wikipedia.org/wiki/Sylow_theorems"
+  },
+  {
+    "id": "math-0169",
+    "field": "Mathematics",
+    "subfield": "Algebra",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "What does the Cayley–Hamilton theorem state?",
+    "choices": [
+      "Every square matrix is similar to a diagonal matrix over the complex numbers",
+      "Every square matrix satisfies its own characteristic polynomial",
+      "Every symmetric matrix is invertible",
+      "Every group embeds in a symmetric group"
+    ],
+    "answer": "Every square matrix satisfies its own characteristic polynomial",
+    "explanation": "So Aⁿ is a combination of lower powers. Cayley's theorem is the group embedding.",
+    "source": "Axler, Linear Algebra Done Right, §8B",
+    "url": "https://en.wikipedia.org/wiki/Cayley–Hamilton_theorem"
+  },
+  {
+    "id": "math-0170",
+    "field": "Mathematics",
+    "subfield": "Algebra",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "What is the Galois group of x² − 2 over ℚ?",
+    "choices": [
+      "The symmetric group S₃",
+      "Trivial",
+      "Cyclic of order 2",
+      "Cyclic of order 4"
+    ],
+    "answer": "Cyclic of order 2",
+    "explanation": "Its splitting field ℚ(√2) has degree 2; the non-trivial automorphism swaps √2 and −√2.",
+    "source": "Dummit and Foote, Abstract Algebra, §14.2",
+    "url": "https://en.wikipedia.org/wiki/Galois_group"
+  },
+  {
+    "id": "math-0171",
+    "field": "Mathematics",
+    "subfield": "Number theory",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "What does the abc conjecture concern?",
+    "choices": [
+      "Whether a² + b² = c² has infinitely many solutions in coprime integers",
+      "For coprime a + b = c, c is rarely much larger than rad(abc)",
+      "Every triple of primes is part of a progression",
+      "There are infinitely many solutions to a² + b² = c²"
+    ],
+    "answer": "For coprime a + b = c, c is rarely much larger than rad(abc)",
+    "explanation": "Masser and Oesterlé formulated it in 1985. Mochizuki's claimed proof (2012) is not accepted by most experts.",
+    "source": "Waldschmidt, in Arithmetic Geometry (2015)",
+    "url": "https://en.wikipedia.org/wiki/Abc_conjecture"
+  },
+  {
+    "id": "math-0172",
+    "field": "Mathematics",
+    "subfield": "Number theory",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "What is the Riemann hypothesis about?",
+    "choices": [
+      "The irrationality of ζ(3)",
+      "The non-trivial zeros of the zeta function all having real part ½",
+      "Whether there are infinitely many twin primes below every power of ten",
+      "The existence of odd perfect numbers"
+    ],
+    "answer": "The non-trivial zeros of the zeta function all having real part ½",
+    "explanation": "It controls the error in the prime number theorem. ζ(3)'s irrationality was proved by Apéry in 1979.",
+    "source": "Edwards, Riemann's Zeta Function",
+    "url": "https://en.wikipedia.org/wiki/Riemann_hypothesis"
+  },
+  {
+    "id": "math-0173",
+    "field": "Mathematics",
+    "subfield": "Geometry and topology",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "What does the classification of closed surfaces say?",
+    "choices": [
+      "Every one is a sphere, a connected sum of tori, or of projective planes",
+      "There are exactly five closed surfaces",
+      "There are exactly five closed surfaces, one for each Platonic solid in space",
+      "Every closed surface embeds in ℝ³"
+    ],
+    "answer": "Every one is a sphere, a connected sum of tori, or of projective planes",
+    "explanation": "Orientable ones are classified by genus; non-orientable ones by the number of cross-caps. Klein bottles do not embed in ℝ³.",
+    "source": "Munkres, Topology, §77",
+    "url": "https://en.wikipedia.org/wiki/Surface_(topology)"
+  },
+  {
+    "id": "math-0174",
+    "field": "Mathematics",
+    "subfield": "Geometry and topology",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "What does the Gauss–Bonnet theorem relate for a closed surface?",
+    "choices": [
+      "Volume to surface area",
+      "Its total surface area to the summed lengths of all its closed geodesics",
+      "Curvature to the number of holes squared",
+      "Total Gaussian curvature to 2π times the Euler characteristic"
+    ],
+    "answer": "Total Gaussian curvature to 2π times the Euler characteristic",
+    "explanation": "∫K dA = 2πχ. So any metric on a torus has total curvature zero.",
+    "source": "do Carmo, Differential Geometry of Curves and Surfaces",
+    "url": "https://en.wikipedia.org/wiki/Gauss–Bonnet_theorem"
+  },
+  {
+    "id": "math-0175",
+    "field": "Mathematics",
+    "subfield": "Probability",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "What is a martingale?",
+    "choices": [
+      "A sequence of independent identically distributed variables",
+      "A process whose expected next value, given the past, equals its current value",
+      "A sequence of independent identically distributed variables with a common positive mean",
+      "A random walk with drift"
+    ],
+    "answer": "A process whose expected next value, given the past, equals its current value",
+    "explanation": "The term comes from a betting strategy. Doob's optional stopping theorem limits strategies on fair games.",
+    "source": "Durrett, Probability: Theory and Examples, ch. 4",
+    "url": "https://en.wikipedia.org/wiki/Martingale_(probability_theory)"
+  },
+  {
+    "id": "math-0176",
+    "field": "Mathematics",
+    "subfield": "Probability",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "What is Benford's law?",
+    "choices": [
+      "In many datasets, leading digit d occurs with probability log₁₀(1 + 1/d)",
+      "In large datasets every digit 1–9 is equally likely to appear as the leading digit",
+      "Probabilities of rare events follow a Poisson law",
+      "Large numbers are rarer than small ones in every dataset"
+    ],
+    "answer": "In many datasets, leading digit d occurs with probability log₁₀(1 + 1/d)",
+    "explanation": "About 30% of leading digits are 1. It is used to detect fraud in accounting data.",
+    "source": "Benford, Proceedings of the American Philosophical Society 78 (1938)",
+    "url": "https://en.wikipedia.org/wiki/Benford's_law"
+  },
+  {
+    "id": "math-0177",
+    "field": "Mathematics",
+    "subfield": "Foundations",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "What does Gödel's completeness theorem say?",
+    "choices": [
+      "Every consistent theory is complete",
+      "A first-order sentence true in every model is provable",
+      "Second-order logic is complete",
+      "Every true statement of first-order arithmetic is provable from Peano's axioms"
+    ],
+    "answer": "A first-order sentence true in every model is provable",
+    "explanation": "Proved in 1929. It is compatible with incompleteness, which concerns truth in one particular model, the natural numbers.",
+    "source": "Enderton, A Mathematical Introduction to Logic, ch. 2",
+    "url": "https://en.wikipedia.org/wiki/Gödel's_completeness_theorem"
+  },
+  {
+    "id": "math-0178",
+    "field": "Mathematics",
+    "subfield": "Discrete mathematics",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "What does Szemerédi's theorem state?",
+    "choices": [
+      "Every set of integers of positive upper density has arbitrarily long arithmetic progressions",
+      "The prime numbers contain arbitrarily long arithmetic progressions, though they have density zero in the integers",
+      "The primes contain arbitrarily long progressions",
+      "Every sequence has a monotone subsequence"
+    ],
+    "answer": "Every set of integers of positive upper density has arbitrarily long arithmetic progressions",
+    "explanation": "Proved in 1975. Green–Tao extended it to the primes, which have density zero.",
+    "source": "Szemerédi, Acta Arithmetica 27 (1975)",
+    "url": "https://en.wikipedia.org/wiki/Szemerédi's_theorem"
+  },
+  {
+    "id": "math-0179",
+    "field": "Mathematics",
+    "subfield": "Number theory",
+    "tier": 3,
+    "format": "numeric",
+    "prompt": "How many Mersenne primes are known as of 2024?",
+    "answer": "52",
+    "toleranceAbs": 0,
+    "explanation": "The 52nd, 2^136,279,841 − 1, was found by Luke Durant in October 2024 using cloud GPUs.",
+    "source": "GIMPS, press release (2024)",
+    "url": "https://en.wikipedia.org/wiki/Mersenne_prime"
+  },
+  {
+    "id": "math-0180",
+    "field": "Mathematics",
+    "subfield": "Geometry and topology",
+    "tier": 3,
+    "format": "free_text",
+    "prompt": "What name is given to the invariant of a knot, discovered in 1984, that is a Laurent polynomial and won a Fields Medal?",
+    "answer": "Jones polynomial",
+    "accepted": [
+      "Jones polynomial",
+      "the Jones polynomial"
+    ],
+    "explanation": "Vaughan Jones found it from operator algebras; Witten connected it to quantum field theory.",
+    "source": "Jones, Bulletin of the AMS 12 (1985)",
+    "url": "https://en.wikipedia.org/wiki/Jones_polynomial"
+  },
+  {
+    "id": "math-0181",
+    "field": "Mathematics",
+    "subfield": "Algebra",
+    "tier": 3,
+    "format": "free_text",
+    "prompt": "Which sporadic simple group, the largest, is nicknamed the Friendly Giant?",
+    "answer": "Monster group",
+    "accepted": [
+      "Monster group",
+      "the Monster",
+      "Monster",
+      "Fischer–Griess Monster"
+    ],
+    "explanation": "Its smallest faithful complex representation has dimension 196,883; 196,884 is the coefficient in the j-function, the start of 'moonshine'.",
+    "source": "Conway and Norton, Bulletin of the LMS 11 (1979)",
+    "url": "https://en.wikipedia.org/wiki/Monster_group"
+  },
+  {
+    "id": "math-0182",
+    "field": "Mathematics",
+    "subfield": "Analysis",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What does Rolle's theorem guarantee for f continuous on [a, b], differentiable on (a, b), with f(a) = f(b)?",
+    "choices": [
+      "Some point c in (a, b) has f′(c) = 0",
+      "f′ is continuous at every point of (a, b)",
+      "f has a maximum value only at a or at b",
+      "f is constant on the whole interval [a, b]"
+    ],
+    "answer": "Some point c in (a, b) has f′(c) = 0",
+    "explanation": "It is the special case of the mean value theorem where the secant is horizontal.",
+    "source": "Abbott, Understanding Analysis, §5.3",
+    "url": "https://en.wikipedia.org/wiki/Rolle%27s_theorem"
   }
 ]

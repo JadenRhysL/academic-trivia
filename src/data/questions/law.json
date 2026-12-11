@@ -1692,5 +1692,1608 @@
     "explanation": "Applied across Latin America and Africa; the ICJ endorsed it in Burkina Faso/Mali (1986), and it guided the breakup of Yugoslavia.",
     "source": "Frontier Dispute (Burkina Faso/Republic of Mali), ICJ Reports 1986",
     "url": "https://en.wikipedia.org/wiki/Uti_possidetis_juris"
+  },
+  {
+    "id": "law-0092",
+    "field": "Law",
+    "subfield": "Constitutional law",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Which amendment to the US Constitution protects against self-incrimination?",
+    "choices": [
+      "Fifth",
+      "Fourth",
+      "Eighth",
+      "Sixth"
+    ],
+    "answer": "Fifth",
+    "explanation": "'Pleading the Fifth' refers to it. It also contains the double jeopardy and due process clauses.",
+    "source": "Chemerinsky, Constitutional Law: Principles and Policies",
+    "url": "https://en.wikipedia.org/wiki/Fifth_Amendment_to_the_United_States_Constitution"
+  },
+  {
+    "id": "law-0093",
+    "field": "Law",
+    "subfield": "Constitutional law",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Which amendment gave women the right to vote in the United States?",
+    "choices": [
+      "Fourteenth",
+      "Nineteenth",
+      "Fifteenth",
+      "Twenty-sixth"
+    ],
+    "answer": "Nineteenth",
+    "explanation": "Ratified in 1920. The Fifteenth (1870) barred race discrimination in voting; the Twenty-sixth (1971) lowered the age to 18.",
+    "source": "Chemerinsky, Constitutional Law: Principles and Policies",
+    "url": "https://en.wikipedia.org/wiki/Nineteenth_Amendment_to_the_United_States_Constitution"
+  },
+  {
+    "id": "law-0094",
+    "field": "Law",
+    "subfield": "Constitutional law",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What are the first ten amendments to the US Constitution called?",
+    "choices": [
+      "The Bill of Rights",
+      "The Reconstruction Amendments",
+      "The Articles of Confederation",
+      "The Federalist Papers"
+    ],
+    "answer": "The Bill of Rights",
+    "explanation": "They were ratified in 1791. James Madison drafted them.",
+    "source": "Chemerinsky, Constitutional Law: Principles and Policies",
+    "url": "https://en.wikipedia.org/wiki/United_States_Bill_of_Rights"
+  },
+  {
+    "id": "law-0095",
+    "field": "Law",
+    "subfield": "Constitutional law",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What is 'separation of powers'?",
+    "choices": [
+      "Dividing power between national and state governments",
+      "Dividing government into branches that check each other",
+      "Keeping religious bodies out of the government's affairs",
+      "Letting citizens vote directly on proposed new laws"
+    ],
+    "answer": "Dividing government into branches that check each other",
+    "explanation": "Montesquieu set it out in The Spirit of the Laws (1748). The second option is federalism.",
+    "source": "Chemerinsky, Constitutional Law: Principles and Policies",
+    "url": "https://en.wikipedia.org/wiki/Separation_of_powers"
+  },
+  {
+    "id": "law-0096",
+    "field": "Law",
+    "subfield": "Constitutional law",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Who can veto a bill passed by the US Congress?",
+    "choices": [
+      "The Senate Majority Leader",
+      "The President",
+      "The Chief Justice",
+      "The Speaker of the House"
+    ],
+    "answer": "The President",
+    "explanation": "Congress can override a veto by a two-thirds vote in each house.",
+    "source": "Chemerinsky, Constitutional Law: Principles and Policies",
+    "url": "https://en.wikipedia.org/wiki/Veto"
+  },
+  {
+    "id": "law-0097",
+    "field": "Law",
+    "subfield": "Constitutional law",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "How long is a US senator's term?",
+    "choices": [
+      "Two years",
+      "Six years",
+      "Eight years",
+      "Four years"
+    ],
+    "answer": "Six years",
+    "explanation": "About one third of the Senate is elected every two years. Representatives serve two-year terms.",
+    "source": "Chemerinsky, Constitutional Law: Principles and Policies",
+    "url": "https://en.wikipedia.org/wiki/United_States_Senate"
+  },
+  {
+    "id": "law-0098",
+    "field": "Law",
+    "subfield": "Constitutional law",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What does 'impeachment' mean in the US system?",
+    "choices": [
+      "The House bringing formal charges against an official",
+      "The voters recalling an official before the term ends",
+      "The Supreme Court declaring an official's acts unlawful",
+      "The Senate removing an official from office after a trial"
+    ],
+    "answer": "The House bringing formal charges against an official",
+    "explanation": "Removal requires conviction by two thirds of the Senate. Three presidents have been impeached; none removed.",
+    "source": "Chemerinsky, Constitutional Law: Principles and Policies",
+    "url": "https://en.wikipedia.org/wiki/Impeachment_in_the_United_States"
+  },
+  {
+    "id": "law-0099",
+    "field": "Law",
+    "subfield": "Constitutional law",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Does the United Kingdom have a single codified constitution?",
+    "choices": [
+      "Yes, the Bill of Rights adopted in 1689",
+      "Yes, adopted in 1215",
+      "No, its constitution is uncodified",
+      "Yes, adopted in 1911"
+    ],
+    "answer": "No, its constitution is uncodified",
+    "explanation": "It rests on statutes, conventions, case law and works of authority. The Bill of Rights 1689 is one statute among many.",
+    "source": "Oxford Companion to Law",
+    "url": "https://en.wikipedia.org/wiki/Constitution_of_the_United_Kingdom"
+  },
+  {
+    "id": "law-0100",
+    "field": "Law",
+    "subfield": "Criminal law",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What is a felony in US law?",
+    "choices": [
+      "A minor offence, usually punishable only by a fine or short jail",
+      "A violation of a city ordinance such as a parking rule",
+      "A serious crime, usually punishable by more than a year in prison",
+      "A civil wrong for which the victim can sue for money damages"
+    ],
+    "answer": "A serious crime, usually punishable by more than a year in prison",
+    "explanation": "Less serious crimes are misdemeanours.",
+    "source": "LaFave, Criminal Law",
+    "url": "https://en.wikipedia.org/wiki/Felony"
+  },
+  {
+    "id": "law-0101",
+    "field": "Law",
+    "subfield": "Criminal law",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What is the standard of proof in a criminal trial?",
+    "choices": [
+      "Clear and convincing evidence",
+      "Beyond a reasonable doubt",
+      "On the balance of probabilities",
+      "Probable cause"
+    ],
+    "answer": "Beyond a reasonable doubt",
+    "explanation": "In re Winship (1970) held it constitutionally required. Probable cause is the standard for arrests and warrants.",
+    "source": "LaFave, Criminal Law",
+    "url": "https://en.wikipedia.org/wiki/Reasonable_doubt"
+  },
+  {
+    "id": "law-0102",
+    "field": "Law",
+    "subfield": "Criminal law",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What is an alibi?",
+    "choices": [
+      "A claim that the accused acted to protect themselves from harm",
+      "A plea that the accused was insane when the crime was committed",
+      "Evidence that the accused was elsewhere when the crime happened",
+      "A deal in which the accused admits guilt in exchange for a lesser charge"
+    ],
+    "answer": "Evidence that the accused was elsewhere when the crime happened",
+    "explanation": "The others are the insanity defence, a plea bargain and self-defence.",
+    "source": "Black's Law Dictionary, 11th ed.",
+    "url": "https://en.wikipedia.org/wiki/Alibi"
+  },
+  {
+    "id": "law-0103",
+    "field": "Law",
+    "subfield": "Criminal law",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What is perjury?",
+    "choices": [
+      "Hiding evidence",
+      "Lying under oath",
+      "Bribing a juror",
+      "Threatening a witness"
+    ],
+    "answer": "Lying under oath",
+    "explanation": "It is a crime in most legal systems because it corrupts the courts' fact-finding.",
+    "source": "Black's Law Dictionary, 11th ed.",
+    "url": "https://en.wikipedia.org/wiki/Perjury"
+  },
+  {
+    "id": "law-0104",
+    "field": "Law",
+    "subfield": "Criminal law",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What is the difference between murder and manslaughter, broadly?",
+    "choices": [
+      "Murder is planned in advance; manslaughter is always accidental",
+      "Murder requires malice aforethought; manslaughter does not",
+      "Murder involves a weapon; manslaughter involves no weapon",
+      "Murder is a state crime; manslaughter is a federal crime"
+    ],
+    "answer": "Murder requires malice aforethought; manslaughter does not",
+    "explanation": "Voluntary manslaughter covers killings in the heat of passion on adequate provocation.",
+    "source": "LaFave, Criminal Law",
+    "url": "https://en.wikipedia.org/wiki/Manslaughter"
+  },
+  {
+    "id": "law-0105",
+    "field": "Law",
+    "subfield": "Civil law and procedure",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "In a lawsuit, who is the plaintiff?",
+    "choices": [
+      "The lawyer for the defence",
+      "The judge who decides the case",
+      "The party who brings the case",
+      "The party who is being sued"
+    ],
+    "answer": "The party who brings the case",
+    "explanation": "In criminal cases the state prosecutes; the party sued or charged is the defendant.",
+    "source": "Black's Law Dictionary, 11th ed.",
+    "url": "https://en.wikipedia.org/wiki/Plaintiff"
+  },
+  {
+    "id": "law-0106",
+    "field": "Law",
+    "subfield": "Civil law and procedure",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What is a tort?",
+    "choices": [
+      "A civil wrong, other than breach of contract, that causes harm",
+      "A crime that is prosecuted by the state and punished with imprisonment",
+      "A court order requiring a person to stop doing something",
+      "An agreement between parties that a court will enforce"
+    ],
+    "answer": "A civil wrong, other than breach of contract, that causes harm",
+    "explanation": "From Old French for 'wrong'. Negligence, defamation and trespass are torts. The last option is an injunction.",
+    "source": "Prosser and Keeton on Torts",
+    "url": "https://en.wikipedia.org/wiki/Tort"
+  },
+  {
+    "id": "law-0107",
+    "field": "Law",
+    "subfield": "Civil law and procedure",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What is a subpoena?",
+    "choices": [
+      "An order to appear in court or produce evidence",
+      "A document that starts a lawsuit against someone",
+      "A written statement made under oath outside court",
+      "A formal request to a higher court to review a case"
+    ],
+    "answer": "An order to appear in court or produce evidence",
+    "explanation": "Latin sub poena, 'under penalty'. The others are an affidavit, an appeal and a complaint.",
+    "source": "Black's Law Dictionary, 11th ed.",
+    "url": "https://en.wikipedia.org/wiki/Subpoena"
+  },
+  {
+    "id": "law-0108",
+    "field": "Law",
+    "subfield": "Civil law and procedure",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What is libel?",
+    "choices": [
+      "Defamation spoken aloud to another person",
+      "Spreading true but private facts about a person",
+      "Using someone's name or image for advertising",
+      "Defamation in a fixed form, such as writing"
+    ],
+    "answer": "Defamation in a fixed form, such as writing",
+    "explanation": "Spoken defamation is slander. The others are privacy torts.",
+    "source": "Prosser and Keeton on Torts",
+    "url": "https://en.wikipedia.org/wiki/Defamation"
+  },
+  {
+    "id": "law-0109",
+    "field": "Law",
+    "subfield": "Contracts and property",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What is a will?",
+    "choices": [
+      "A court order dividing a married couple's property after a divorce",
+      "A document stating how a person's property is to be distributed after death",
+      "A document giving another person power to act for you while you live",
+      "A contract between two people to share their property while they are both still alive"
+    ],
+    "answer": "A document stating how a person's property is to be distributed after death",
+    "explanation": "Someone who dies without a will dies 'intestate'. The last option is a power of attorney.",
+    "source": "Oxford Companion to Law",
+    "url": "https://en.wikipedia.org/wiki/Will_and_testament"
+  },
+  {
+    "id": "law-0110",
+    "field": "Law",
+    "subfield": "Contracts and property",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What is a mortgage?",
+    "choices": [
+      "A lease of land for longer than ninety-nine years",
+      "A loan secured by a claim on real property",
+      "An insurance policy that protects a home",
+      "A tax charged when property changes hands"
+    ],
+    "answer": "A loan secured by a claim on real property",
+    "explanation": "If the borrower defaults, the lender may foreclose.",
+    "source": "Black's Law Dictionary, 11th ed.",
+    "url": "https://en.wikipedia.org/wiki/Mortgage_law"
+  },
+  {
+    "id": "law-0111",
+    "field": "Law",
+    "subfield": "Contracts and property",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What do patents protect?",
+    "choices": [
+      "Brand names and logos",
+      "Confidential business information",
+      "Inventions",
+      "Original works of authorship"
+    ],
+    "answer": "Inventions",
+    "explanation": "The others are trademarks, copyright and trade secrets. A US utility patent lasts 20 years from filing.",
+    "source": "Black's Law Dictionary, 11th ed.",
+    "url": "https://en.wikipedia.org/wiki/Patent"
+  },
+  {
+    "id": "law-0112",
+    "field": "Law",
+    "subfield": "International law",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Which 1948 document, adopted by the UN General Assembly, sets out basic rights for everyone?",
+    "choices": [
+      "Geneva Conventions",
+      "European Convention on Human Rights",
+      "UN Charter",
+      "Universal Declaration of Human Rights"
+    ],
+    "answer": "Universal Declaration of Human Rights",
+    "explanation": "Eleanor Roosevelt chaired the drafting committee. It is not itself a binding treaty.",
+    "source": "Shaw, International Law",
+    "url": "https://en.wikipedia.org/wiki/Universal_Declaration_of_Human_Rights"
+  },
+  {
+    "id": "law-0113",
+    "field": "Law",
+    "subfield": "International law",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Which treaties protect wounded soldiers, prisoners of war and civilians in war?",
+    "choices": [
+      "The Hague Conventions",
+      "The Kellogg–Briand Pact",
+      "The Geneva Conventions",
+      "The Treaty of Versailles"
+    ],
+    "answer": "The Geneva Conventions",
+    "explanation": "The four current conventions date from 1949; Additional Protocols followed in 1977 and 2005.",
+    "source": "Shaw, International Law",
+    "url": "https://en.wikipedia.org/wiki/Geneva_Conventions"
+  },
+  {
+    "id": "law-0114",
+    "field": "Law",
+    "subfield": "International law",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Which body of the UN has five permanent members with a veto?",
+    "choices": [
+      "The Security Council",
+      "The International Court of Justice",
+      "The General Assembly",
+      "The Economic and Social Council"
+    ],
+    "answer": "The Security Council",
+    "explanation": "The five are China, France, Russia, the UK and the US.",
+    "source": "Shaw, International Law",
+    "url": "https://en.wikipedia.org/wiki/United_Nations_Security_Council"
+  },
+  {
+    "id": "law-0115",
+    "field": "Law",
+    "subfield": "International law",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What is diplomatic immunity?",
+    "choices": [
+      "Protection of refugees from being sent home to danger",
+      "Protection of soldiers from prosecution for acts in war",
+      "Protection of diplomats from prosecution in the host country",
+      "Protection of heads of state from foreign lawsuits after leaving office"
+    ],
+    "answer": "Protection of diplomats from prosecution in the host country",
+    "explanation": "It is codified in the Vienna Convention on Diplomatic Relations (1961). The host can expel a diplomat as persona non grata.",
+    "source": "Shaw, International Law",
+    "url": "https://en.wikipedia.org/wiki/Diplomatic_immunity"
+  },
+  {
+    "id": "law-0116",
+    "field": "Law",
+    "subfield": "Legal history",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Which ancient Roman laws, inscribed around 450 BCE, were the foundation of Roman law?",
+    "choices": [
+      "The Digest",
+      "The Theodosian Code",
+      "The Institutes of Gaius",
+      "The Twelve Tables"
+    ],
+    "answer": "The Twelve Tables",
+    "explanation": "Roman schoolboys memorized them. The Digest and Institutes of Gaius came centuries later.",
+    "source": "Stein, Roman Law in European History",
+    "url": "https://en.wikipedia.org/wiki/Twelve_Tables"
+  },
+  {
+    "id": "law-0117",
+    "field": "Law",
+    "subfield": "Legal history",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Which trials after the Second World War prosecuted leading Nazis?",
+    "choices": [
+      "The Leipzig trials",
+      "The Nuremberg trials",
+      "The Tokyo trials",
+      "The Eichmann trial"
+    ],
+    "answer": "The Nuremberg trials",
+    "explanation": "The International Military Tribunal sat in 1945–46. The Leipzig trials followed the First World War; Eichmann was tried in Jerusalem in 1961.",
+    "source": "Shaw, International Law",
+    "url": "https://en.wikipedia.org/wiki/Nuremberg_trials"
+  },
+  {
+    "id": "law-0118",
+    "field": "Law",
+    "subfield": "Legal systems",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What is a jury's main role in a common-law trial?",
+    "choices": [
+      "To sentence the defendant",
+      "To decide questions of law",
+      "To choose the judge",
+      "To decide questions of fact"
+    ],
+    "answer": "To decide questions of fact",
+    "explanation": "Judges decide questions of law. In most US jurisdictions juries do not sentence, except in capital cases.",
+    "source": "Oxford Companion to Law",
+    "url": "https://en.wikipedia.org/wiki/Jury"
+  },
+  {
+    "id": "law-0119",
+    "field": "Law",
+    "subfield": "Legal systems",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What is sharia?",
+    "choices": [
+      "The legal code of the Ottoman Empire after 1876",
+      "Islamic law derived from the Quran and Sunnah",
+      "A council of judges in the courts of Saudi Arabia",
+      "Customary tribal law of the Arabian peninsula"
+    ],
+    "answer": "Islamic law derived from the Quran and Sunnah",
+    "explanation": "Fiqh is the human jurisprudence that interprets it. Major Sunni schools include the Hanafi, Maliki, Shafi'i and Hanbali.",
+    "source": "Oxford Companion to Law",
+    "url": "https://en.wikipedia.org/wiki/Sharia"
+  },
+  {
+    "id": "law-0120",
+    "field": "Law",
+    "subfield": "Legal systems",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What is a 'precedent' in common law?",
+    "choices": [
+      "A past court decision that guides later similar cases",
+      "An agreement between parties made before a trial",
+      "A statute that was passed before a country's written constitution",
+      "A law that applies to events before it was passed"
+    ],
+    "answer": "A past court decision that guides later similar cases",
+    "explanation": "Binding precedent comes from higher courts in the same hierarchy.",
+    "source": "Oxford Companion to Law",
+    "url": "https://en.wikipedia.org/wiki/Precedent"
+  },
+  {
+    "id": "law-0121",
+    "field": "Law",
+    "subfield": "Constitutional law",
+    "tier": 1,
+    "format": "numeric",
+    "prompt": "How many years is a US president's term of office?",
+    "answer": "4",
+    "toleranceAbs": 0,
+    "explanation": "The Twenty-second Amendment (1951) limits a president to two elected terms.",
+    "source": "Chemerinsky, Constitutional Law: Principles and Policies",
+    "url": "https://en.wikipedia.org/wiki/President_of_the_United_States"
+  },
+  {
+    "id": "law-0122",
+    "field": "Law",
+    "subfield": "Constitutional law",
+    "tier": 1,
+    "format": "numeric",
+    "prompt": "How many voting members does the US House of Representatives have?",
+    "answer": "435",
+    "toleranceAbs": 0,
+    "explanation": "Fixed by the Reapportionment Act of 1929. Seats are divided among states by population after each census.",
+    "source": "Chemerinsky, Constitutional Law: Principles and Policies",
+    "url": "https://en.wikipedia.org/wiki/United_States_House_of_Representatives"
+  },
+  {
+    "id": "law-0123",
+    "field": "Law",
+    "subfield": "Criminal law",
+    "tier": 1,
+    "format": "free_text",
+    "prompt": "What is the term for an agreement in which a defendant pleads guilty in exchange for a concession, such as a lesser charge?",
+    "answer": "plea bargain",
+    "accepted": [
+      "plea bargain",
+      "plea deal",
+      "plea agreement",
+      "plea bargaining"
+    ],
+    "explanation": "About 90–95% of US criminal convictions come from guilty pleas.",
+    "source": "LaFave, Criminal Law",
+    "url": "https://en.wikipedia.org/wiki/Plea_bargain"
+  },
+  {
+    "id": "law-0124",
+    "field": "Law",
+    "subfield": "Contracts and property",
+    "tier": 1,
+    "format": "free_text",
+    "prompt": "What area of law protects original creative works such as books and music?",
+    "answer": "copyright",
+    "accepted": [
+      "copyright",
+      "copyright law"
+    ],
+    "explanation": "In the US and EU it usually lasts for the author's life plus 70 years.",
+    "source": "Black's Law Dictionary, 11th ed.",
+    "url": "https://en.wikipedia.org/wiki/Copyright"
+  },
+  {
+    "id": "law-0125",
+    "field": "Law",
+    "subfield": "Constitutional law",
+    "tier": 1,
+    "format": "ordering",
+    "prompt": "Put these US constitutional amendments in order of ratification, earliest first.",
+    "answer": "Free speech (First) → Abolition of slavery (Thirteenth) → Women's suffrage (Nineteenth) → Voting age of 18 (Twenty-sixth)",
+    "items": [
+      "Free speech (First)",
+      "Abolition of slavery (Thirteenth)",
+      "Women's suffrage (Nineteenth)",
+      "Voting age of 18 (Twenty-sixth)"
+    ],
+    "explanation": "1791, 1865, 1920 and 1971.",
+    "source": "Chemerinsky, Constitutional Law: Principles and Policies",
+    "url": "https://en.wikipedia.org/wiki/List_of_amendments_to_the_United_States_Constitution"
+  },
+  {
+    "id": "law-0126",
+    "field": "Law",
+    "subfield": "Legal history",
+    "tier": 1,
+    "format": "ordering",
+    "prompt": "Put these legal codes in order, earliest first.",
+    "answer": "Code of Hammurabi → Twelve Tables → Corpus Juris Civilis → Napoleonic Code",
+    "items": [
+      "Code of Hammurabi",
+      "Twelve Tables",
+      "Corpus Juris Civilis",
+      "Napoleonic Code"
+    ],
+    "explanation": "c. 1754 BCE, c. 450 BCE, 529–534 CE and 1804.",
+    "source": "Stein, Roman Law in European History",
+    "url": "https://en.wikipedia.org/wiki/Code_of_law"
+  },
+  {
+    "id": "law-0127",
+    "field": "Law",
+    "subfield": "International law",
+    "tier": 1,
+    "format": "ordering",
+    "prompt": "Put these international bodies in order of founding, earliest first.",
+    "answer": "League of Nations → United Nations → European Court of Human Rights → International Criminal Court",
+    "items": [
+      "League of Nations",
+      "United Nations",
+      "European Court of Human Rights",
+      "International Criminal Court"
+    ],
+    "explanation": "1920, 1945, 1959 and 2002.",
+    "source": "Shaw, International Law",
+    "url": "https://en.wikipedia.org/wiki/International_organization"
+  },
+  {
+    "id": "law-0128",
+    "field": "Law",
+    "subfield": "Constitutional law",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What did Brandenburg v. Ohio (1969) set as the test for punishing advocacy of violence?",
+    "choices": [
+      "Advocacy directed to inciting imminent lawless action and likely to produce it",
+      "Speech with a 'bad tendency' to cause harm at some time in the future",
+      "Any speech that creates a clear and present danger of a serious substantive evil to the state",
+      "Fighting words likely to provoke the listener to an immediate breach"
+    ],
+    "answer": "Advocacy directed to inciting imminent lawless action and likely to produce it",
+    "explanation": "It replaced the 'clear and present danger' test of Schenck (1919). Chaplinsky (1942) defined fighting words.",
+    "source": "Chemerinsky, Constitutional Law: Principles and Policies",
+    "url": "https://en.wikipedia.org/wiki/Brandenburg_v._Ohio"
+  },
+  {
+    "id": "law-0129",
+    "field": "Law",
+    "subfield": "Constitutional law",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What did Griswold v. Connecticut (1965) recognize?",
+    "choices": [
+      "A right to have an abortion at any point before viability",
+      "A right of doctors to refuse to prescribe drugs",
+      "A right of marital privacy covering contraception",
+      "A right of states to ban contraceptive sales"
+    ],
+    "answer": "A right of marital privacy covering contraception",
+    "explanation": "Justice Douglas found it in the 'penumbras' of the Bill of Rights. Roe v. Wade built on it.",
+    "source": "Chemerinsky, Constitutional Law: Principles and Policies",
+    "url": "https://en.wikipedia.org/wiki/Griswold_v._Connecticut"
+  },
+  {
+    "id": "law-0130",
+    "field": "Law",
+    "subfield": "Constitutional law",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What did Citizens United v. FEC (2010) hold?",
+    "choices": [
+      "States may require full disclosure of all donors to political campaigns",
+      "Campaign donations by individuals may not be limited in any way at all",
+      "Government may not limit independent political spending by corporations and unions",
+      "Political parties may not accept donations from corporations in federal elections"
+    ],
+    "answer": "Government may not limit independent political spending by corporations and unions",
+    "explanation": "It led to the rise of super PACs. Direct contribution limits to candidates remain.",
+    "source": "Chemerinsky, Constitutional Law: Principles and Policies",
+    "url": "https://en.wikipedia.org/wiki/Citizens_United_v._FEC"
+  },
+  {
+    "id": "law-0131",
+    "field": "Law",
+    "subfield": "Constitutional law",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What does the Supremacy Clause (Article VI) provide?",
+    "choices": [
+      "The President commands the armed forces in war",
+      "Congress may make all laws necessary and proper",
+      "Federal law prevails over conflicting state law",
+      "The Supreme Court is the highest court in the land"
+    ],
+    "answer": "Federal law prevails over conflicting state law",
+    "explanation": "It underlies the doctrine of federal preemption.",
+    "source": "Chemerinsky, Constitutional Law: Principles and Policies",
+    "url": "https://en.wikipedia.org/wiki/Supremacy_Clause"
+  },
+  {
+    "id": "law-0132",
+    "field": "Law",
+    "subfield": "Constitutional law",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What is 'rational basis review'?",
+    "choices": [
+      "A test asking whether a law was passed with the intent to discriminate",
+      "The most deferential test, upholding laws reasonably related to a legitimate interest",
+      "An intermediate test used mainly for laws that classify people by sex",
+      "The strictest test, requiring a compelling interest and the narrowest possible means"
+    ],
+    "answer": "The most deferential test, upholding laws reasonably related to a legitimate interest",
+    "explanation": "Most economic regulation receives it. Sex classifications get intermediate scrutiny after Craig v. Boren (1976).",
+    "source": "Chemerinsky, Constitutional Law: Principles and Policies",
+    "url": "https://en.wikipedia.org/wiki/Rational_basis_review"
+  },
+  {
+    "id": "law-0133",
+    "field": "Law",
+    "subfield": "Constitutional law",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What did Shelby County v. Holder (2013) strike down?",
+    "choices": [
+      "The ban on literacy tests as a condition of voting in elections",
+      "Limits on partisan gerrymandering of congressional districts",
+      "Laws requiring voters to show photo identification at the polls",
+      "The coverage formula for preclearance under the Voting Rights Act"
+    ],
+    "answer": "The coverage formula for preclearance under the Voting Rights Act",
+    "explanation": "Without a formula, Section 5 preclearance became inoperative.",
+    "source": "Chemerinsky, Constitutional Law: Principles and Policies",
+    "url": "https://en.wikipedia.org/wiki/Shelby_County_v._Holder"
+  },
+  {
+    "id": "law-0134",
+    "field": "Law",
+    "subfield": "Constitutional law",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What did the UK Supreme Court decide in R (Miller) v Prime Minister (2019)?",
+    "choices": [
+      "Parliament could not be dissolved without a two-thirds vote",
+      "The government could trigger Brexit without asking Parliament",
+      "The devolved parliaments had a veto over leaving the EU",
+      "The prorogation of Parliament was unlawful and of no effect"
+    ],
+    "answer": "The prorogation of Parliament was unlawful and of no effect",
+    "explanation": "The court ruled unanimously, so Parliament had never been prorogued. The earlier Miller case (2017) required an Act of Parliament to trigger Article 50.",
+    "source": "Oxford Companion to Law",
+    "url": "https://en.wikipedia.org/wiki/R_(Miller)_v_The_Prime_Minister_and_Cherry_v_Advocate_General_for_Scotland"
+  },
+  {
+    "id": "law-0135",
+    "field": "Law",
+    "subfield": "Criminal law",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What is the 'felony murder' rule?",
+    "choices": [
+      "A murder committed by a felon on parole carries a mandatory death penalty",
+      "Attempted murder is always charged as a felony, never a misdemeanour",
+      "A killing during certain felonies can be murder even without intent to kill",
+      "Any felon who later kills someone is automatically guilty of murder"
+    ],
+    "answer": "A killing during certain felonies can be murder even without intent to kill",
+    "explanation": "England abolished it in 1957; most US states keep some version.",
+    "source": "LaFave, Criminal Law",
+    "url": "https://en.wikipedia.org/wiki/Felony_murder_rule"
+  },
+  {
+    "id": "law-0136",
+    "field": "Law",
+    "subfield": "Criminal law",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What is 'entrapment'?",
+    "choices": [
+      "Detaining a suspect in custody for days without charging them with any crime at all",
+      "Questioning a suspect without telling them of their right to silence",
+      "Searching a person's home without first obtaining a lawful warrant",
+      "Inducing a person to commit a crime they were not otherwise disposed to commit"
+    ],
+    "answer": "Inducing a person to commit a crime they were not otherwise disposed to commit",
+    "explanation": "US federal courts use the 'subjective' test focusing on predisposition (Sorrells, 1932; Jacobson, 1992).",
+    "source": "LaFave, Criminal Law",
+    "url": "https://en.wikipedia.org/wiki/Entrapment"
+  },
+  {
+    "id": "law-0137",
+    "field": "Law",
+    "subfield": "Criminal law",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What is the doctrine of 'transferred intent'?",
+    "choices": [
+      "Intent to harm one person carries over when another is harmed instead",
+      "An accomplice's intent is treated as exactly the same as the main offender's intent",
+      "Intent formed while drunk transfers to the time of the later act",
+      "A company's intent is taken from the intent of its senior officers"
+    ],
+    "answer": "Intent to harm one person carries over when another is harmed instead",
+    "explanation": "If A shoots at B but hits C, A is liable for harming C. Corporate attribution is the 'identification doctrine'.",
+    "source": "LaFave, Criminal Law",
+    "url": "https://en.wikipedia.org/wiki/Transferred_intent"
+  },
+  {
+    "id": "law-0138",
+    "field": "Law",
+    "subfield": "Criminal law",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What did Terry v. Ohio (1968) allow police to do?",
+    "choices": [
+      "Briefly stop and frisk a person on reasonable suspicion",
+      "Enter a home without a warrant to prevent escape",
+      "Question a suspect without giving Miranda warnings",
+      "Search a car without a warrant whenever it is stopped"
+    ],
+    "answer": "Briefly stop and frisk a person on reasonable suspicion",
+    "explanation": "Reasonable suspicion is a lower standard than probable cause.",
+    "source": "LaFave, Criminal Law",
+    "url": "https://en.wikipedia.org/wiki/Terry_v._Ohio"
+  },
+  {
+    "id": "law-0139",
+    "field": "Law",
+    "subfield": "Torts",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What is 'strict liability' in tort law?",
+    "choices": [
+      "Liability without proof of fault, as for abnormally dangerous activities",
+      "Liability only when the defendant actually intended the harm that resulted from the act",
+      "Liability shared equally among everyone who contributed to a harm",
+      "Liability limited to harms that were reasonably foreseeable to all"
+    ],
+    "answer": "Liability without proof of fault, as for abnormally dangerous activities",
+    "explanation": "Rylands v Fletcher is an English source; US law also applies it to defective products.",
+    "source": "Prosser and Keeton on Torts",
+    "url": "https://en.wikipedia.org/wiki/Strict_liability"
+  },
+  {
+    "id": "law-0140",
+    "field": "Law",
+    "subfield": "Torts",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What is 'res ipsa loquitur'?",
+    "choices": [
+      "A doctrine making employers liable for torts of their employees",
+      "A defence that the plaintiff voluntarily accepted the risk of harm",
+      "A rule that a party cannot sue again over a matter already decided between the same parties",
+      "An inference of negligence when the accident ordinarily would not happen without it"
+    ],
+    "answer": "An inference of negligence when the accident ordinarily would not happen without it",
+    "explanation": "'The thing speaks for itself'. Byrne v Boadle (1863): a barrel falling from a warehouse. The others are res judicata, volenti and respondeat superior.",
+    "source": "Prosser and Keeton on Torts",
+    "url": "https://en.wikipedia.org/wiki/Res_ipsa_loquitur"
+  },
+  {
+    "id": "law-0141",
+    "field": "Law",
+    "subfield": "Torts",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What is 'vicarious liability'?",
+    "choices": [
+      "Liability of one person for another's tort, such as an employer for an employee",
+      "Liability for damage to property caused by fire spreading from one's land",
+      "Liability for harm caused by wild or dangerous animals that the defendant keeps on their land",
+      "Liability that arises only after a court has issued a final judgment"
+    ],
+    "answer": "Liability of one person for another's tort, such as an employer for an employee",
+    "explanation": "In US law the doctrine is called respondeat superior, 'let the master answer'.",
+    "source": "Prosser and Keeton on Torts",
+    "url": "https://en.wikipedia.org/wiki/Vicarious_liability"
+  },
+  {
+    "id": "law-0142",
+    "field": "Law",
+    "subfield": "Torts",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "Under comparative negligence, what happens when the plaintiff was partly at fault?",
+    "choices": [
+      "The defendant pays full damages and the plaintiff pays a fine",
+      "Damages are reduced in proportion to the plaintiff's share of fault",
+      "The plaintiff recovers nothing, however small their share of fault",
+      "The court divides the loss equally between the two parties"
+    ],
+    "answer": "Damages are reduced in proportion to the plaintiff's share of fault",
+    "explanation": "The second option is traditional contributory negligence, now kept by only a few US jurisdictions.",
+    "source": "Prosser and Keeton on Torts",
+    "url": "https://en.wikipedia.org/wiki/Comparative_negligence"
+  },
+  {
+    "id": "law-0143",
+    "field": "Law",
+    "subfield": "Contracts",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What is the 'mirror image rule' in contract law?",
+    "choices": [
+      "An acceptance must match the offer's terms exactly, or it is a counter-offer",
+      "A contract must be signed by both parties in identical copies to be valid",
+      "A contract is interpreted the same way in every jurisdiction where it applies",
+      "Each party's promise must be of equal value for consideration to exist"
+    ],
+    "answer": "An acceptance must match the offer's terms exactly, or it is a counter-offer",
+    "explanation": "UCC §2-207 relaxes the rule for sales of goods.",
+    "source": "Farnsworth on Contracts",
+    "url": "https://en.wikipedia.org/wiki/Mirror_image_rule"
+  },
+  {
+    "id": "law-0144",
+    "field": "Law",
+    "subfield": "Contracts",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What is 'specific performance'?",
+    "choices": [
+      "Money damages that put a party where performance would have",
+      "A clause fixing in advance the damages payable for breach",
+      "A court order requiring a party to carry out the contract",
+      "Performance of only those parts of a contract that are clear"
+    ],
+    "answer": "A court order requiring a party to carry out the contract",
+    "explanation": "It is an equitable remedy, used when damages are inadequate, as for unique land or goods.",
+    "source": "Farnsworth on Contracts",
+    "url": "https://en.wikipedia.org/wiki/Specific_performance"
+  },
+  {
+    "id": "law-0145",
+    "field": "Law",
+    "subfield": "Contracts",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What does the 'parol evidence rule' do?",
+    "choices": [
+      "Bars testimony by a party to a contract about the oral promises the other party made",
+      "Limits the use of prior or outside agreements to contradict a final written contract",
+      "Allows a contract to be voided if one party relied on a false statement of fact",
+      "Requires certain contracts, such as land sales, to be in writing and signed to be enforced"
+    ],
+    "answer": "Limits the use of prior or outside agreements to contradict a final written contract",
+    "explanation": "The third option is the Statute of Frauds; the last, misrepresentation.",
+    "source": "Farnsworth on Contracts",
+    "url": "https://en.wikipedia.org/wiki/Parol_evidence_rule"
+  },
+  {
+    "id": "law-0146",
+    "field": "Law",
+    "subfield": "Contracts",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What is the Statute of Frauds?",
+    "choices": [
+      "A rule voiding contracts made by parties under the age of eighteen",
+      "A rule that certain contracts must be in writing to be enforceable",
+      "A rule requiring every contract to be registered with the court",
+      "A criminal law punishing people who make fraudulent contracts"
+    ],
+    "answer": "A rule that certain contracts must be in writing to be enforceable",
+    "explanation": "The original English Act dates from 1677. Land sales and contracts not performable within a year are classic examples.",
+    "source": "Farnsworth on Contracts",
+    "url": "https://en.wikipedia.org/wiki/Statute_of_frauds"
+  },
+  {
+    "id": "law-0147",
+    "field": "Law",
+    "subfield": "Property",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What is 'adverse possession'?",
+    "choices": [
+      "Taking private land for public use in exchange for paying just compensation",
+      "Gaining title to land by openly occupying it for a statutory period",
+      "A tenant staying on after a lease has ended without consent",
+      "A claim on property used as security for an unpaid debt"
+    ],
+    "answer": "Gaining title to land by openly occupying it for a statutory period",
+    "explanation": "The possession must usually be open, hostile, continuous and exclusive. The second option is eminent domain.",
+    "source": "Black's Law Dictionary, 11th ed.",
+    "url": "https://en.wikipedia.org/wiki/Adverse_possession"
+  },
+  {
+    "id": "law-0148",
+    "field": "Law",
+    "subfield": "Property",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What is 'eminent domain'?",
+    "choices": [
+      "The rule that the eldest child inherits all of a family's land",
+      "A landowner's right to everything above and below their land",
+      "The right of the first person to occupy land to keep it forever",
+      "The government's power to take private property for public use"
+    ],
+    "answer": "The government's power to take private property for public use",
+    "explanation": "The Fifth Amendment requires just compensation. Kelo v. City of New London (2005) allowed takings for economic development.",
+    "source": "Chemerinsky, Constitutional Law: Principles and Policies",
+    "url": "https://en.wikipedia.org/wiki/Eminent_domain"
+  },
+  {
+    "id": "law-0149",
+    "field": "Law",
+    "subfield": "International law",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What is the 'responsibility to protect' (R2P), endorsed at the 2005 World Summit?",
+    "choices": [
+      "Every refugee has a right to protection in the first safe country they reach",
+      "States may use force against any other state that harbours or finances terrorist groups abroad",
+      "Occupying powers must protect the cultural property of the occupied state",
+      "States must protect their people from atrocities, and others may act if they fail"
+    ],
+    "answer": "States must protect their people from atrocities, and others may act if they fail",
+    "explanation": "It covers genocide, war crimes, ethnic cleansing and crimes against humanity.",
+    "source": "Shaw, International Law",
+    "url": "https://en.wikipedia.org/wiki/Responsibility_to_protect"
+  },
+  {
+    "id": "law-0150",
+    "field": "Law",
+    "subfield": "International law",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "Which 1969 treaty codifies the law of treaties?",
+    "choices": [
+      "The Montevideo Convention on Rights of States",
+      "The Vienna Convention on the Law of Treaties",
+      "The Geneva Convention on the Law of Treaties",
+      "The Hague Convention on Treaty Interpretation"
+    ],
+    "answer": "The Vienna Convention on the Law of Treaties",
+    "explanation": "It includes pacta sunt servanda (Article 26) and jus cogens (Article 53). Montevideo (1933) sets criteria for statehood.",
+    "source": "Shaw, International Law",
+    "url": "https://en.wikipedia.org/wiki/Vienna_Convention_on_the_Law_of_Treaties"
+  },
+  {
+    "id": "law-0151",
+    "field": "Law",
+    "subfield": "International law",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What does Article 51 of the UN Charter recognize?",
+    "choices": [
+      "The right of peoples to self-determination and independence",
+      "The inherent right of self-defence if an armed attack occurs",
+      "The jurisdiction of the International Court of Justice",
+      "The power of the Security Council to impose sanctions"
+    ],
+    "answer": "The inherent right of self-defence if an armed attack occurs",
+    "explanation": "States must report measures taken in self-defence to the Security Council.",
+    "source": "Shaw, International Law",
+    "url": "https://en.wikipedia.org/wiki/Chapter_VII_of_the_United_Nations_Charter"
+  },
+  {
+    "id": "law-0152",
+    "field": "Law",
+    "subfield": "Legal theory",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What is the 'rule of law', as A. V. Dicey described it?",
+    "choices": [
+      "The courts may strike down any statute that conflicts with the fundamental rights of citizens",
+      "No one is punished except for a breach of law proved in the ordinary courts, and all are equal under it",
+      "Laws must be made by elected representatives and approved by a majority of the voters",
+      "Parliament may make or unmake any law and no body may override what it has enacted"
+    ],
+    "answer": "No one is punished except for a breach of law proved in the ordinary courts, and all are equal under it",
+    "explanation": "The second option is his parliamentary sovereignty, the other pillar of his Law of the Constitution (1885).",
+    "source": "Dicey, Introduction to the Study of the Law of the Constitution (1885)",
+    "url": "https://en.wikipedia.org/wiki/Rule_of_law"
+  },
+  {
+    "id": "law-0153",
+    "field": "Law",
+    "subfield": "Legal theory",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What did Lon Fuller's The Morality of Law (1964) list?",
+    "choices": [
+      "Eight ways to fail to make law, such as secret or retroactive rules",
+      "Eight natural rights that no legitimate government may infringe",
+      "Eight duties that judges owe to the parties who appear before them",
+      "Eight canons for interpreting statutes when their words are unclear"
+    ],
+    "answer": "Eight ways to fail to make law, such as secret or retroactive rules",
+    "explanation": "Fuller called the resulting principles law's 'inner morality'. King Rex's failures illustrate them.",
+    "source": "Fuller, The Morality of Law (1964)",
+    "url": "https://en.wikipedia.org/wiki/Lon_L._Fuller"
+  },
+  {
+    "id": "law-0154",
+    "field": "Law",
+    "subfield": "Legal history",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What was the Star Chamber?",
+    "choices": [
+      "A secret council of royal judges that drafted and enforced the laws of medieval France",
+      "A court of the Holy Roman Empire that tried disputes between princes",
+      "An English court of the Tudors and Stuarts, abolished in 1641 for its abuses",
+      "The room in Westminster where the English House of Lords first met"
+    ],
+    "answer": "An English court of the Tudors and Stuarts, abolished in 1641 for its abuses",
+    "explanation": "It sat without juries and was used against political opponents. 'Star chamber' now means an arbitrary tribunal.",
+    "source": "Baker, An Introduction to English Legal History",
+    "url": "https://en.wikipedia.org/wiki/Star_Chamber"
+  },
+  {
+    "id": "law-0155",
+    "field": "Law",
+    "subfield": "Legal history",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "Who wrote the Commentaries on the Laws of England (1765–69)?",
+    "choices": [
+      "Jeremy Bentham",
+      "Sir Edward Coke",
+      "William Blackstone",
+      "Matthew Hale"
+    ],
+    "answer": "William Blackstone",
+    "explanation": "Bentham attacked it in A Fragment on Government (1776). It shaped early American law.",
+    "source": "Baker, An Introduction to English Legal History",
+    "url": "https://en.wikipedia.org/wiki/Commentaries_on_the_Laws_of_England"
+  },
+  {
+    "id": "law-0156",
+    "field": "Law",
+    "subfield": "Legal systems",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What is the main feature of an inquisitorial system of trial?",
+    "choices": [
+      "The accused must prove their own innocence",
+      "The judge actively investigates the facts",
+      "Two sides present evidence to a passive judge",
+      "A jury decides both the facts and the law"
+    ],
+    "answer": "The judge actively investigates the facts",
+    "explanation": "It is typical of civil-law countries such as France. The second option is the adversarial system.",
+    "source": "Oxford Companion to Law",
+    "url": "https://en.wikipedia.org/wiki/Inquisitorial_system"
+  },
+  {
+    "id": "law-0157",
+    "field": "Law",
+    "subfield": "Constitutional law",
+    "tier": 2,
+    "format": "numeric",
+    "prompt": "How many states must ratify a proposed amendment to the US Constitution?",
+    "answer": "38",
+    "toleranceAbs": 0,
+    "explanation": "Three quarters of the 50 states, under Article V.",
+    "source": "Chemerinsky, Constitutional Law: Principles and Policies",
+    "url": "https://en.wikipedia.org/wiki/Article_Five_of_the_United_States_Constitution"
+  },
+  {
+    "id": "law-0158",
+    "field": "Law",
+    "subfield": "International law",
+    "tier": 2,
+    "format": "numeric",
+    "prompt": "How many nautical miles wide may a state's territorial sea be under UNCLOS?",
+    "answer": "12",
+    "toleranceAbs": 0,
+    "explanation": "The contiguous zone runs to 24 nautical miles and the exclusive economic zone to 200.",
+    "source": "Shaw, International Law",
+    "url": "https://en.wikipedia.org/wiki/Territorial_waters"
+  },
+  {
+    "id": "law-0159",
+    "field": "Law",
+    "subfield": "Civil law and procedure",
+    "tier": 2,
+    "format": "free_text",
+    "prompt": "What Latin phrase, meaning 'friend of the court', names a non-party who files a brief in a case?",
+    "answer": "amicus curiae",
+    "accepted": [
+      "amicus curiae",
+      "amicus",
+      "amici curiae"
+    ],
+    "explanation": "Amicus briefs are common in US Supreme Court cases; the court must give permission or the parties consent.",
+    "source": "Black's Law Dictionary, 11th ed.",
+    "url": "https://en.wikipedia.org/wiki/Amicus_curiae"
+  },
+  {
+    "id": "law-0160",
+    "field": "Law",
+    "subfield": "Torts",
+    "tier": 2,
+    "format": "free_text",
+    "prompt": "What Latin maxim names the defence that a person who consents to a risk cannot sue for harm from it?",
+    "answer": "volenti non fit injuria",
+    "accepted": [
+      "volenti non fit injuria",
+      "volenti",
+      "volenti non fit iniuria"
+    ],
+    "explanation": "'To a willing person, no injury is done.' Sports injuries within the rules are classic examples.",
+    "source": "Prosser and Keeton on Torts",
+    "url": "https://en.wikipedia.org/wiki/Volenti_non_fit_injuria"
+  },
+  {
+    "id": "law-0161",
+    "field": "Law",
+    "subfield": "Legal theory",
+    "tier": 2,
+    "format": "free_text",
+    "prompt": "Which jurist wrote The Path of the Law (1897), defining law as 'prophecies of what the courts will do'?",
+    "answer": "Oliver Wendell Holmes",
+    "accepted": [
+      "Holmes",
+      "Oliver Wendell Holmes",
+      "Oliver Wendell Holmes Jr.",
+      "Oliver Wendell Holmes Jr",
+      "O. W. Holmes"
+    ],
+    "explanation": "He introduced the 'bad man' perspective on law.",
+    "source": "Holmes, Harvard Law Review 10 (1897)",
+    "url": "https://en.wikipedia.org/wiki/The_Path_of_the_Law"
+  },
+  {
+    "id": "law-0162",
+    "field": "Law",
+    "subfield": "Constitutional law",
+    "tier": 2,
+    "format": "ordering",
+    "prompt": "Put these US civil rights rulings in order, earliest first.",
+    "answer": "Plessy v. Ferguson → Brown v. Board of Education → Loving v. Virginia → Obergefell v. Hodges",
+    "items": [
+      "Plessy v. Ferguson",
+      "Brown v. Board of Education",
+      "Loving v. Virginia",
+      "Obergefell v. Hodges"
+    ],
+    "explanation": "1896, 1954, 1967 and 2015.",
+    "source": "Chemerinsky, Constitutional Law: Principles and Policies",
+    "url": "https://en.wikipedia.org/wiki/Civil_rights_movement"
+  },
+  {
+    "id": "law-0163",
+    "field": "Law",
+    "subfield": "Legal history",
+    "tier": 2,
+    "format": "ordering",
+    "prompt": "Put these English legal milestones in order, earliest first.",
+    "answer": "Magna Carta → Petition of Right → Bill of Rights → Human Rights Act",
+    "items": [
+      "Magna Carta",
+      "Petition of Right",
+      "Bill of Rights",
+      "Human Rights Act"
+    ],
+    "explanation": "1215, 1628, 1689 and 1998.",
+    "source": "Baker, An Introduction to English Legal History",
+    "url": "https://en.wikipedia.org/wiki/English_law"
+  },
+  {
+    "id": "law-0164",
+    "field": "Law",
+    "subfield": "Constitutional law",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "What did Bush v. Gore (2000) decide?",
+    "choices": [
+      "Florida's legislature could not appoint electors after election day under any law",
+      "The Electoral College was unconstitutional because it ignored the national vote",
+      "States must use paper ballots that voters can verify in federal elections",
+      "Florida's recount, with varying standards by county, violated equal protection"
+    ],
+    "answer": "Florida's recount, with varying standards by county, violated equal protection",
+    "explanation": "The 5–4 per curiam opinion said its reasoning was 'limited to the present circumstances'.",
+    "source": "Chemerinsky, Constitutional Law: Principles and Policies",
+    "url": "https://en.wikipedia.org/wiki/Bush_v._Gore"
+  },
+  {
+    "id": "law-0165",
+    "field": "Law",
+    "subfield": "Constitutional law",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "What did Dobbs v. Jackson Women's Health Organization (2022) hold?",
+    "choices": [
+      "Federal law preempts all state regulation of abortion clinics",
+      "States may ban abortion only after the point of foetal viability, as Casey had held",
+      "Abortion is protected under the Equal Protection Clause",
+      "The Constitution confers no right to abortion, overruling Roe and Casey"
+    ],
+    "answer": "The Constitution confers no right to abortion, overruling Roe and Casey",
+    "explanation": "Justice Alito applied the 'history and tradition' test from Washington v. Glucksberg.",
+    "source": "Chemerinsky, Constitutional Law: Principles and Policies",
+    "url": "https://en.wikipedia.org/wiki/Dobbs_v._Jackson_Women%27s_Health_Organization"
+  },
+  {
+    "id": "law-0166",
+    "field": "Law",
+    "subfield": "Constitutional law",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "What is the 'non-delegation doctrine'?",
+    "choices": [
+      "The President may not delegate the power to pardon to any cabinet official",
+      "Congress may not hand its legislative power to other bodies without an intelligible principle",
+      "States may not delegate their police powers to private companies or groups",
+      "Federal courts may not delegate their judicial work to magistrates, special masters or private arbitrators"
+    ],
+    "answer": "Congress may not hand its legislative power to other bodies without an intelligible principle",
+    "explanation": "The 'intelligible principle' test comes from J. W. Hampton v. United States (1928). Only two statutes were struck under it, both in 1935.",
+    "source": "Chemerinsky, Constitutional Law: Principles and Policies",
+    "url": "https://en.wikipedia.org/wiki/Nondelegation_doctrine"
+  },
+  {
+    "id": "law-0167",
+    "field": "Law",
+    "subfield": "Constitutional law",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "What did Bruen (2022) require of gun regulations?",
+    "choices": [
+      "A compelling state interest, achieved by the narrowest means",
+      "Consistency with the nation's historical tradition of firearm regulation",
+      "A rational basis linking the law to public safety",
+      "A showing that the regulation survives intermediate scrutiny as applied to each individual"
+    ],
+    "answer": "Consistency with the nation's historical tradition of firearm regulation",
+    "explanation": "New York State Rifle & Pistol Association v. Bruen. United States v. Rahimi (2024) refined the test.",
+    "source": "Chemerinsky, Constitutional Law: Principles and Policies",
+    "url": "https://en.wikipedia.org/wiki/New_York_State_Rifle_%26_Pistol_Association,_Inc._v._Bruen"
+  },
+  {
+    "id": "law-0168",
+    "field": "Law",
+    "subfield": "Criminal law",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "What did R v Dudley and Stephens (1884) decide?",
+    "choices": [
+      "An honest but unreasonable belief can excuse a killing at sea",
+      "Killing in self-defence is excused only if retreat was impossible",
+      "Necessity is no defence to murder, even to survive starvation at sea",
+      "Duress may be a defence to murder when the threat is to a family member"
+    ],
+    "answer": "Necessity is no defence to murder, even to survive starvation at sea",
+    "explanation": "Shipwrecked sailors killed and ate the cabin boy, Richard Parker. Their death sentences were commuted to six months.",
+    "source": "LaFave, Criminal Law",
+    "url": "https://en.wikipedia.org/wiki/R_v_Dudley_and_Stephens"
+  },
+  {
+    "id": "law-0169",
+    "field": "Law",
+    "subfield": "Criminal law",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "What did Apprendi v. New Jersey (2000) hold?",
+    "choices": [
+      "Any fact other than a prior conviction that raises the maximum sentence must go to a jury",
+      "Mandatory minimum sentences are unconstitutional unless they are set by a federal statute passed by Congress",
+      "States must give defendants a lawyer at every stage of sentencing proceedings",
+      "A judge may not consider uncharged conduct at sentencing under any circumstances"
+    ],
+    "answer": "Any fact other than a prior conviction that raises the maximum sentence must go to a jury",
+    "explanation": "Blakely (2004) and Booker (2005) followed, making the federal sentencing guidelines advisory.",
+    "source": "LaFave, Criminal Law",
+    "url": "https://en.wikipedia.org/wiki/Apprendi_v._New_Jersey"
+  },
+  {
+    "id": "law-0170",
+    "field": "Law",
+    "subfield": "Contracts",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "What did Hadley v Baxendale (1854) limit?",
+    "choices": [
+      "Penalty clauses to sums no larger than the actual loss",
+      "Recovery for mental distress to cases involving physical injury",
+      "Enforceable contracts to those supported by consideration from both of the parties",
+      "Damages to losses arising naturally or within the parties' contemplation"
+    ],
+    "answer": "Damages to losses arising naturally or within the parties' contemplation",
+    "explanation": "A delayed crankshaft caused a mill to stop; lost profits were too remote to recover.",
+    "source": "Farnsworth on Contracts",
+    "url": "https://en.wikipedia.org/wiki/Hadley_v_Baxendale"
+  },
+  {
+    "id": "law-0171",
+    "field": "Law",
+    "subfield": "Contracts",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "What did Hong Kong Fir Shipping v Kawasaki (1962) introduce?",
+    "choices": [
+      "The doctrine that a frustrated contract ends automatically for both parties",
+      "The 'innominate term', whose breach allows termination only if serious",
+      "The rule that a contract cannot be varied without fresh consideration",
+      "The rule that exclusion clauses must be clearly brought to notice"
+    ],
+    "answer": "The 'innominate term', whose breach allows termination only if serious",
+    "explanation": "Lord Diplock focused on whether the breach deprived the party of substantially the whole benefit.",
+    "source": "Farnsworth on Contracts",
+    "url": "https://en.wikipedia.org/wiki/Hongkong_Fir_Shipping_Co_Ltd_v_Kawasaki_Kisen_Kaisha_Ltd"
+  },
+  {
+    "id": "law-0172",
+    "field": "Law",
+    "subfield": "International law",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "What did the ICJ hold in its advisory opinion on Kosovo's declaration of independence (2010)?",
+    "choices": [
+      "Kosovo was entitled to statehood and UN membership",
+      "International law did not prohibit the declaration",
+      "The declaration violated Security Council Resolution 1244",
+      "Serbia's sovereignty over Kosovo was extinguished"
+    ],
+    "answer": "International law did not prohibit the declaration",
+    "explanation": "The Court answered the narrow question asked and did not rule on statehood or secession generally.",
+    "source": "Shaw, International Law",
+    "url": "https://en.wikipedia.org/wiki/International_Court_of_Justice_advisory_opinion_on_Kosovo%27s_declaration_of_independence"
+  },
+  {
+    "id": "law-0173",
+    "field": "Law",
+    "subfield": "International law",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "What is the 'Tadić test' of 'overall control', from the ICTY Appeals Chamber (1999)?",
+    "choices": [
+      "A test for attributing armed groups' acts to a state to classify a conflict",
+      "A test for when a military commander is criminally liable for the crimes of subordinates",
+      "A test for when a war crime becomes a crime against humanity",
+      "A test for when a state may use force against non-state actors"
+    ],
+    "answer": "A test for attributing armed groups' acts to a state to classify a conflict",
+    "explanation": "It is looser than the ICJ's 'effective control' test from Nicaragua; the ICJ rejected it for state responsibility in Bosnian Genocide (2007).",
+    "source": "Shaw, International Law",
+    "url": "https://en.wikipedia.org/wiki/Prosecutor_v._Duško_Tadić"
+  },
+  {
+    "id": "law-0174",
+    "field": "Law",
+    "subfield": "Legal theory",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "What is Kelsen's 'Grundnorm'?",
+    "choices": [
+      "The custom that judges follow when no statute applies to a case",
+      "The presupposed basic norm from which a legal system's validity derives",
+      "The moral law that every human law must obey to be valid at all",
+      "The written constitution that a country adopts at its founding by a constituent assembly"
+    ],
+    "answer": "The presupposed basic norm from which a legal system's validity derives",
+    "explanation": "In the Pure Theory of Law it is not posited but presupposed. Hart's rule of recognition is a social fact instead.",
+    "source": "Kelsen, Pure Theory of Law (1934/1960)",
+    "url": "https://en.wikipedia.org/wiki/Basic_norm"
+  },
+  {
+    "id": "law-0175",
+    "field": "Law",
+    "subfield": "Legal theory",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "What does the theory of 'efficient breach' claim?",
+    "choices": [
+      "A contract becomes void once performance would cost more than the parties first expected",
+      "Every breach of contract should be punished with damages larger than the actual loss caused",
+      "A party should be free to breach and pay damages when that leaves both sides no worse off",
+      "A court should always order specific performance when damages are hard to calculate"
+    ],
+    "answer": "A party should be free to breach and pay damages when that leaves both sides no worse off",
+    "explanation": "Associated with Posner and law and economics, it rests on expectation damages. Critics say it ignores the moral force of a promise. The last option resembles the doctrine of impracticability.",
+    "source": "Posner, Economic Analysis of Law",
+    "url": "https://en.wikipedia.org/wiki/Efficient_breach"
+  },
+  {
+    "id": "law-0176",
+    "field": "Law",
+    "subfield": "Legal history",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "What was the 'Statute of Uses' (1536) aimed at?",
+    "choices": [
+      "Restricting the use of Latin in English law courts",
+      "Regulating the use of common land by villagers",
+      "Ending the use of trusts (uses) to avoid feudal dues on land",
+      "Banning the use of torture to extract confessions in court"
+    ],
+    "answer": "Ending the use of trusts (uses) to avoid feudal dues on land",
+    "explanation": "It converted many equitable uses into legal estates; lawyers soon evaded it with the 'use upon a use', the root of the modern trust.",
+    "source": "Baker, An Introduction to English Legal History",
+    "url": "https://en.wikipedia.org/wiki/Statute_of_Uses"
+  },
+  {
+    "id": "law-0177",
+    "field": "Law",
+    "subfield": "Constitutional law",
+    "tier": 3,
+    "format": "numeric",
+    "prompt": "In what year was the Twenty-seventh Amendment, on congressional pay, finally ratified?",
+    "answer": "1992",
+    "toleranceAbs": 0,
+    "explanation": "It was proposed in 1789 with the Bill of Rights. A Texas student's campaign revived it in the 1980s.",
+    "source": "Chemerinsky, Constitutional Law: Principles and Policies",
+    "url": "https://en.wikipedia.org/wiki/Twenty-seventh_Amendment_to_the_United_States_Constitution"
+  },
+  {
+    "id": "law-0178",
+    "field": "Law",
+    "subfield": "International law",
+    "tier": 3,
+    "format": "numeric",
+    "prompt": "In what year did the Rome Statute of the International Criminal Court enter into force?",
+    "answer": "2002",
+    "toleranceAbs": 0,
+    "explanation": "It was adopted in 1998 and entered into force on 1 July 2002 after 60 ratifications.",
+    "source": "Shaw, International Law",
+    "url": "https://en.wikipedia.org/wiki/Rome_Statute_of_the_International_Criminal_Court"
+  },
+  {
+    "id": "law-0179",
+    "field": "Law",
+    "subfield": "Legal theory",
+    "tier": 3,
+    "format": "free_text",
+    "prompt": "Which legal philosopher wrote Taking Rights Seriously (1977), arguing that law includes principles as well as rules?",
+    "answer": "Ronald Dworkin",
+    "accepted": [
+      "Dworkin",
+      "Ronald Dworkin"
+    ],
+    "explanation": "He used Riggs v. Palmer, where a murderer could not inherit from his victim, to illustrate principles at work.",
+    "source": "Dworkin, Taking Rights Seriously (1977)",
+    "url": "https://en.wikipedia.org/wiki/Taking_Rights_Seriously"
+  },
+  {
+    "id": "law-0180",
+    "field": "Law",
+    "subfield": "Legal theory",
+    "tier": 3,
+    "format": "ordering",
+    "prompt": "Put these works of legal philosophy in order of publication, earliest first.",
+    "answer": "Austin's The Province of Jurisprudence Determined → Holmes's The Path of the Law → Hart's The Concept of Law → Dworkin's Law's Empire",
+    "items": [
+      "Austin's The Province of Jurisprudence Determined",
+      "Holmes's The Path of the Law",
+      "Hart's The Concept of Law",
+      "Dworkin's Law's Empire"
+    ],
+    "explanation": "1832, 1897, 1961 and 1986.",
+    "source": "Oxford Companion to Law",
+    "url": "https://en.wikipedia.org/wiki/Philosophy_of_law"
+  },
+  {
+    "id": "law-0181",
+    "field": "Law",
+    "subfield": "Constitutional law",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What does 'due process' broadly require?",
+    "choices": [
+      "Fair procedures before the government takes life, liberty or property",
+      "Approval by both houses of Congress for any new tax",
+      "A trial by jury in every case, civil and criminal alike",
+      "Equal treatment of all citizens by every level of government"
+    ],
+    "answer": "Fair procedures before the government takes life, liberty or property",
+    "explanation": "The Fifth Amendment binds the federal government and the Fourteenth the states. The second option is equal protection.",
+    "source": "Chemerinsky, Constitutional Law: Principles and Policies",
+    "url": "https://en.wikipedia.org/wiki/Due_process"
+  },
+  {
+    "id": "law-0182",
+    "field": "Law",
+    "subfield": "Civil law and procedure",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What is 'res judicata'?",
+    "choices": [
+      "A court may decide only actual disputes, not hypothetical questions",
+      "A matter finally decided by a court cannot be litigated again by the same parties",
+      "A judge must withdraw from a case in which they have a personal interest",
+      "A higher court must follow the factual findings of a trial court"
+    ],
+    "answer": "A matter finally decided by a court cannot be litigated again by the same parties",
+    "explanation": "Also called claim preclusion. Issue preclusion (collateral estoppel) bars relitigating particular issues.",
+    "source": "Black's Law Dictionary, 11th ed.",
+    "url": "https://en.wikipedia.org/wiki/Res_judicata"
   }
 ]

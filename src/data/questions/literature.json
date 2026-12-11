@@ -1705,5 +1705,1613 @@
     "explanation": "The first edition had 12 untitled poems; the 'deathbed edition' of 1891–92 had nearly 400. Emerson greeted the first with a famous letter of praise.",
     "source": "Reynolds, Walt Whitman's America",
     "url": "https://en.wikipedia.org/wiki/Leaves_of_Grass"
+  },
+  {
+    "id": "lit-0092",
+    "field": "Literature",
+    "subfield": "English literature",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Who wrote Jane Eyre (1847)?",
+    "choices": [
+      "Charlotte Brontë",
+      "Emily Brontë",
+      "George Eliot",
+      "Elizabeth Gaskell"
+    ],
+    "answer": "Charlotte Brontë",
+    "explanation": "It appeared under the pseudonym Currer Bell. Emily wrote Wuthering Heights as Ellis Bell.",
+    "source": "Oxford Companion to English Literature",
+    "url": "https://en.wikipedia.org/wiki/Jane_Eyre"
+  },
+  {
+    "id": "lit-0093",
+    "field": "Literature",
+    "subfield": "English literature",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Which Shakespeare play features the line 'Out, damned spot!'?",
+    "choices": [
+      "King Lear",
+      "Macbeth",
+      "Othello",
+      "Titus Andronicus"
+    ],
+    "answer": "Macbeth",
+    "explanation": "Lady Macbeth says it while sleepwalking in Act 5, scene 1.",
+    "source": "Shakespeare, Macbeth V.i",
+    "url": "https://en.wikipedia.org/wiki/Macbeth"
+  },
+  {
+    "id": "lit-0094",
+    "field": "Literature",
+    "subfield": "English literature",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Who wrote The Canterbury Tales?",
+    "choices": [
+      "William Langland",
+      "John Gower",
+      "Geoffrey Chaucer",
+      "Thomas Malory"
+    ],
+    "answer": "Geoffrey Chaucer",
+    "explanation": "Chaucer left it unfinished at his death in 1400. Langland wrote Piers Plowman.",
+    "source": "Oxford Companion to English Literature",
+    "url": "https://en.wikipedia.org/wiki/The_Canterbury_Tales"
+  },
+  {
+    "id": "lit-0095",
+    "field": "Literature",
+    "subfield": "English literature",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Who wrote Paradise Lost (1667)?",
+    "choices": [
+      "John Milton",
+      "John Donne",
+      "Andrew Marvell",
+      "Edmund Spenser"
+    ],
+    "answer": "John Milton",
+    "explanation": "Milton, by then blind, dictated it. It retells the fall of Adam and Eve in blank verse.",
+    "source": "Oxford Companion to English Literature",
+    "url": "https://en.wikipedia.org/wiki/Paradise_Lost"
+  },
+  {
+    "id": "lit-0096",
+    "field": "Literature",
+    "subfield": "English literature",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Which novel by George Orwell features farm animals who overthrow their owner?",
+    "choices": [
+      "Animal Farm",
+      "Burmese Days",
+      "Coming Up for Air",
+      "Nineteen Eighty-Four"
+    ],
+    "answer": "Animal Farm",
+    "explanation": "Published in 1945, it allegorizes the Russian Revolution and Stalinism.",
+    "source": "Oxford Companion to English Literature",
+    "url": "https://en.wikipedia.org/wiki/Animal_Farm"
+  },
+  {
+    "id": "lit-0097",
+    "field": "Literature",
+    "subfield": "English literature",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Who wrote Mrs Dalloway and To the Lighthouse?",
+    "choices": [
+      "Dorothy Richardson",
+      "Virginia Woolf",
+      "E. M. Forster",
+      "Katherine Mansfield"
+    ],
+    "answer": "Virginia Woolf",
+    "explanation": "Woolf was central to the Bloomsbury Group.",
+    "source": "Oxford Companion to English Literature",
+    "url": "https://en.wikipedia.org/wiki/Virginia_Woolf"
+  },
+  {
+    "id": "lit-0098",
+    "field": "Literature",
+    "subfield": "English literature",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Who wrote Gulliver's Travels (1726)?",
+    "choices": [
+      "Daniel Defoe",
+      "Alexander Pope",
+      "Jonathan Swift",
+      "Henry Fielding"
+    ],
+    "answer": "Jonathan Swift",
+    "explanation": "Swift satirized politics, science and human nature through Lilliput, Brobdingnag, Laputa and the Houyhnhnms.",
+    "source": "Oxford Companion to English Literature",
+    "url": "https://en.wikipedia.org/wiki/Gulliver%27s_Travels"
+  },
+  {
+    "id": "lit-0099",
+    "field": "Literature",
+    "subfield": "English literature",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Which Shakespeare play is about two 'star-crossed lovers' from feuding families in Verona?",
+    "choices": [
+      "Romeo and Juliet",
+      "Antony and Cleopatra",
+      "The Two Gentlemen of Verona",
+      "Troilus and Cressida"
+    ],
+    "answer": "Romeo and Juliet",
+    "explanation": "The phrase 'star-crossed lovers' comes from its prologue.",
+    "source": "Shakespeare, Romeo and Juliet, Prologue",
+    "url": "https://en.wikipedia.org/wiki/Romeo_and_Juliet"
+  },
+  {
+    "id": "lit-0100",
+    "field": "Literature",
+    "subfield": "English literature",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Who wrote the novel Great Expectations?",
+    "choices": [
+      "Wilkie Collins",
+      "Charles Dickens",
+      "Anthony Trollope",
+      "William Thackeray"
+    ],
+    "answer": "Charles Dickens",
+    "explanation": "Serialized in 1860–61, it follows the orphan Pip.",
+    "source": "Oxford Companion to English Literature",
+    "url": "https://en.wikipedia.org/wiki/Great_Expectations"
+  },
+  {
+    "id": "lit-0101",
+    "field": "Literature",
+    "subfield": "American literature",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Who wrote The Adventures of Huckleberry Finn?",
+    "choices": [
+      "Bret Harte",
+      "Mark Twain",
+      "Nathaniel Hawthorne",
+      "Washington Irving"
+    ],
+    "answer": "Mark Twain",
+    "explanation": "Hemingway said all modern American literature comes from it. Twain was Samuel Clemens.",
+    "source": "Oxford Companion to American Literature",
+    "url": "https://en.wikipedia.org/wiki/Adventures_of_Huckleberry_Finn"
+  },
+  {
+    "id": "lit-0102",
+    "field": "Literature",
+    "subfield": "American literature",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Who wrote To Kill a Mockingbird (1960)?",
+    "choices": [
+      "Harper Lee",
+      "Eudora Welty",
+      "Flannery O'Connor",
+      "Carson McCullers"
+    ],
+    "answer": "Harper Lee",
+    "explanation": "It won the 1961 Pulitzer Prize. Atticus Finch defends Tom Robinson in Alabama.",
+    "source": "Oxford Companion to American Literature",
+    "url": "https://en.wikipedia.org/wiki/To_Kill_a_Mockingbird"
+  },
+  {
+    "id": "lit-0103",
+    "field": "Literature",
+    "subfield": "American literature",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Which poet wrote 'Because I could not stop for Death'?",
+    "choices": [
+      "Elizabeth Bishop",
+      "Sylvia Plath",
+      "Anne Bradstreet",
+      "Emily Dickinson"
+    ],
+    "answer": "Emily Dickinson",
+    "explanation": "Fewer than a dozen of Dickinson's nearly 1,800 poems were published in her lifetime.",
+    "source": "Oxford Companion to American Literature",
+    "url": "https://en.wikipedia.org/wiki/Emily_Dickinson"
+  },
+  {
+    "id": "lit-0104",
+    "field": "Literature",
+    "subfield": "American literature",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Who wrote The Old Man and the Sea (1952)?",
+    "choices": [
+      "John Steinbeck",
+      "Jack London",
+      "William Faulkner",
+      "Ernest Hemingway"
+    ],
+    "answer": "Ernest Hemingway",
+    "explanation": "It helped win him the 1954 Nobel Prize.",
+    "source": "Oxford Companion to American Literature",
+    "url": "https://en.wikipedia.org/wiki/The_Old_Man_and_the_Sea"
+  },
+  {
+    "id": "lit-0105",
+    "field": "Literature",
+    "subfield": "American literature",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Which novel by John Steinbeck follows the Joad family fleeing the Dust Bowl?",
+    "choices": [
+      "East of Eden",
+      "Tortilla Flat",
+      "The Grapes of Wrath",
+      "In Dubious Battle"
+    ],
+    "answer": "The Grapes of Wrath",
+    "explanation": "Published in 1939, it won the Pulitzer Prize.",
+    "source": "Oxford Companion to American Literature",
+    "url": "https://en.wikipedia.org/wiki/The_Grapes_of_Wrath"
+  },
+  {
+    "id": "lit-0106",
+    "field": "Literature",
+    "subfield": "World literature",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Who wrote the novel Les Misérables (1862)?",
+    "choices": [
+      "Honoré de Balzac",
+      "Émile Zola",
+      "Victor Hugo",
+      "Alexandre Dumas"
+    ],
+    "answer": "Victor Hugo",
+    "explanation": "Jean Valjean is pursued by Inspector Javert across decades of French history.",
+    "source": "Norton Anthology of World Literature",
+    "url": "https://en.wikipedia.org/wiki/Les_Misérables"
+  },
+  {
+    "id": "lit-0107",
+    "field": "Literature",
+    "subfield": "World literature",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Who wrote Faust, a two-part German drama?",
+    "choices": [
+      "Johann Wolfgang von Goethe",
+      "Friedrich Schiller",
+      "Gotthold Ephraim Lessing",
+      "Heinrich Heine"
+    ],
+    "answer": "Johann Wolfgang von Goethe",
+    "explanation": "Part One appeared in 1808 and Part Two in 1832, after Goethe's death.",
+    "source": "Norton Anthology of World Literature",
+    "url": "https://en.wikipedia.org/wiki/Goethe%27s_Faust"
+  },
+  {
+    "id": "lit-0108",
+    "field": "Literature",
+    "subfield": "World literature",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Who wrote the novel The Stranger (L'Étranger, 1942)?",
+    "choices": [
+      "André Gide",
+      "Albert Camus",
+      "André Malraux",
+      "Jean-Paul Sartre"
+    ],
+    "answer": "Albert Camus",
+    "explanation": "Meursault kills an Arab on a beach in Algiers and refuses to feign remorse.",
+    "source": "Norton Anthology of World Literature",
+    "url": "https://en.wikipedia.org/wiki/The_Stranger_(Camus_novel)"
+  },
+  {
+    "id": "lit-0109",
+    "field": "Literature",
+    "subfield": "World literature",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Which Russian author wrote Anna Karenina?",
+    "choices": [
+      "Leo Tolstoy",
+      "Anton Chekhov",
+      "Fyodor Dostoevsky",
+      "Ivan Turgenev"
+    ],
+    "answer": "Leo Tolstoy",
+    "explanation": "It was serialized from 1875 to 1877.",
+    "source": "Norton Anthology of World Literature",
+    "url": "https://en.wikipedia.org/wiki/Anna_Karenina"
+  },
+  {
+    "id": "lit-0110",
+    "field": "Literature",
+    "subfield": "World literature",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Who wrote The Divine Comedy?",
+    "choices": [
+      "Giovanni Boccaccio",
+      "Francesco Petrarca",
+      "Ludovico Ariosto",
+      "Dante Alighieri"
+    ],
+    "answer": "Dante Alighieri",
+    "explanation": "Written in Tuscan Italian in the early 1300s, it helped make that dialect the basis of standard Italian.",
+    "source": "Norton Anthology of World Literature",
+    "url": "https://en.wikipedia.org/wiki/Divine_Comedy"
+  },
+  {
+    "id": "lit-0111",
+    "field": "Literature",
+    "subfield": "World literature",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Which Indian epic tells of the war between the Pandavas and Kauravas?",
+    "choices": [
+      "Panchatantra",
+      "Rigveda",
+      "Ramayana",
+      "Mahabharata"
+    ],
+    "answer": "Mahabharata",
+    "explanation": "It includes the Bhagavad Gita and is about 100,000 couplets long.",
+    "source": "Norton Anthology of World Literature",
+    "url": "https://en.wikipedia.org/wiki/Mahabharata"
+  },
+  {
+    "id": "lit-0112",
+    "field": "Literature",
+    "subfield": "World literature",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What is the collection also called The Arabian Nights?",
+    "choices": [
+      "The Conference of the Birds",
+      "The Book of Kings",
+      "The Rubáiyát",
+      "One Thousand and One Nights"
+    ],
+    "answer": "One Thousand and One Nights",
+    "explanation": "Scheherazade tells stories each night to delay her execution.",
+    "source": "Norton Anthology of World Literature",
+    "url": "https://en.wikipedia.org/wiki/One_Thousand_and_One_Nights"
+  },
+  {
+    "id": "lit-0113",
+    "field": "Literature",
+    "subfield": "Children's and popular literature",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Who wrote Alice's Adventures in Wonderland (1865)?",
+    "choices": [
+      "Kenneth Grahame",
+      "Edward Lear",
+      "Lewis Carroll",
+      "J. M. Barrie"
+    ],
+    "answer": "Lewis Carroll",
+    "explanation": "Carroll was the Oxford mathematician Charles Dodgson.",
+    "source": "Oxford Companion to English Literature",
+    "url": "https://en.wikipedia.org/wiki/Alice%27s_Adventures_in_Wonderland"
+  },
+  {
+    "id": "lit-0114",
+    "field": "Literature",
+    "subfield": "Children's and popular literature",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Who wrote The Lord of the Rings?",
+    "choices": [
+      "J. R. R. Tolkien",
+      "T. H. White",
+      "Ursula K. Le Guin",
+      "Mervyn Peake"
+    ],
+    "answer": "J. R. R. Tolkien",
+    "explanation": "Published in 1954–55 in three volumes. Tolkien was an Oxford professor of Anglo-Saxon.",
+    "source": "Oxford Companion to English Literature",
+    "url": "https://en.wikipedia.org/wiki/The_Lord_of_the_Rings"
+  },
+  {
+    "id": "lit-0115",
+    "field": "Literature",
+    "subfield": "Forms and terms",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What is a limerick?",
+    "choices": [
+      "A fourteen-line love poem in iambic verse",
+      "A humorous five-line poem rhyming AABBA",
+      "A three-line poem with 5, 7 and 5 syllables",
+      "A long narrative poem about heroic deeds"
+    ],
+    "answer": "A humorous five-line poem rhyming AABBA",
+    "explanation": "Edward Lear popularized the form in A Book of Nonsense (1846).",
+    "source": "Princeton Encyclopedia of Poetry and Poetics",
+    "url": "https://en.wikipedia.org/wiki/Limerick_(poetry)"
+  },
+  {
+    "id": "lit-0116",
+    "field": "Literature",
+    "subfield": "Forms and terms",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What is an alliteration?",
+    "choices": [
+      "A word that imitates the sound it describes",
+      "A comparison using the words 'like' or 'as'",
+      "Repetition of the same initial consonant sounds",
+      "Repetition of vowel sounds within nearby words"
+    ],
+    "answer": "Repetition of the same initial consonant sounds",
+    "explanation": "For example, 'Peter Piper picked a peck'. The other options are assonance, simile and onomatopoeia.",
+    "source": "Cuddon, Dictionary of Literary Terms and Literary Theory",
+    "url": "https://en.wikipedia.org/wiki/Alliteration"
+  },
+  {
+    "id": "lit-0117",
+    "field": "Literature",
+    "subfield": "Forms and terms",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What is a protagonist?",
+    "choices": [
+      "The narrator who tells the story",
+      "A minor character who supports the hero",
+      "The main character of a story",
+      "The villain who opposes the hero"
+    ],
+    "answer": "The main character of a story",
+    "explanation": "From Greek protagonistes, 'first actor'. The opponent is the antagonist.",
+    "source": "Cuddon, Dictionary of Literary Terms and Literary Theory",
+    "url": "https://en.wikipedia.org/wiki/Protagonist"
+  },
+  {
+    "id": "lit-0118",
+    "field": "Literature",
+    "subfield": "Forms and terms",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What is dramatic irony?",
+    "choices": [
+      "When events turn out the opposite of what was expected",
+      "When a character speaks their thoughts aloud alone",
+      "When the audience knows something a character does not",
+      "When a character says the opposite of what they mean"
+    ],
+    "answer": "When the audience knows something a character does not",
+    "explanation": "Oedipus Rex is the classic example. The other options are verbal irony, situational irony and soliloquy.",
+    "source": "Cuddon, Dictionary of Literary Terms and Literary Theory",
+    "url": "https://en.wikipedia.org/wiki/Irony#Dramatic_irony"
+  },
+  {
+    "id": "lit-0119",
+    "field": "Literature",
+    "subfield": "Forms and terms",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What is free verse?",
+    "choices": [
+      "Poetry made of lines taken from other poems",
+      "Poetry without a regular metre or rhyme scheme",
+      "Poetry written for performance to live music",
+      "Poetry that may be printed and shared without fees"
+    ],
+    "answer": "Poetry without a regular metre or rhyme scheme",
+    "explanation": "Whitman pioneered it in English. The French vers libre movement followed in the 1880s.",
+    "source": "Princeton Encyclopedia of Poetry and Poetics",
+    "url": "https://en.wikipedia.org/wiki/Free_verse"
+  },
+  {
+    "id": "lit-0120",
+    "field": "Literature",
+    "subfield": "Forms and terms",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What is a soliloquy?",
+    "choices": [
+      "A short scene that introduces the play's main themes",
+      "A speech by the chorus that comments on the action",
+      "A speech in which a character alone speaks their thoughts aloud",
+      "A dialogue between two characters with no one else present on the stage"
+    ],
+    "answer": "A speech in which a character alone speaks their thoughts aloud",
+    "explanation": "Hamlet's 'To be, or not to be' is the most famous example.",
+    "source": "Cuddon, Dictionary of Literary Terms and Literary Theory",
+    "url": "https://en.wikipedia.org/wiki/Soliloquy"
+  },
+  {
+    "id": "lit-0121",
+    "field": "Literature",
+    "subfield": "English literature",
+    "tier": 1,
+    "format": "numeric",
+    "prompt": "In what year did Shakespeare die?",
+    "answer": "1616",
+    "toleranceAbs": 0,
+    "explanation": "He died on 23 April 1616, traditionally also his birthday, aged 52.",
+    "source": "Oxford Companion to English Literature",
+    "url": "https://en.wikipedia.org/wiki/William_Shakespeare"
+  },
+  {
+    "id": "lit-0122",
+    "field": "Literature",
+    "subfield": "World literature",
+    "tier": 1,
+    "format": "numeric",
+    "prompt": "How many tales are told in Boccaccio's Decameron?",
+    "answer": "100",
+    "toleranceAbs": 0,
+    "explanation": "Ten young people each tell one story a day for ten days while sheltering from the plague of 1348.",
+    "source": "Norton Anthology of World Literature",
+    "url": "https://en.wikipedia.org/wiki/The_Decameron"
+  },
+  {
+    "id": "lit-0123",
+    "field": "Literature",
+    "subfield": "English literature",
+    "tier": 1,
+    "format": "free_text",
+    "prompt": "Which author created the detective Hercule Poirot?",
+    "answer": "Agatha Christie",
+    "accepted": [
+      "Agatha Christie",
+      "Christie"
+    ],
+    "explanation": "Poirot first appeared in The Mysterious Affair at Styles (1920).",
+    "source": "Oxford Companion to English Literature",
+    "url": "https://en.wikipedia.org/wiki/Hercule_Poirot"
+  },
+  {
+    "id": "lit-0124",
+    "field": "Literature",
+    "subfield": "World literature",
+    "tier": 1,
+    "format": "free_text",
+    "prompt": "What is the name of the knight who fights windmills, believing them giants?",
+    "answer": "Don Quixote",
+    "accepted": [
+      "Don Quixote",
+      "Quixote",
+      "Don Quijote",
+      "Alonso Quixano",
+      "Alonso Quijano"
+    ],
+    "explanation": "Cervantes' hero renames himself after reading too many chivalric romances.",
+    "source": "Norton Anthology of World Literature",
+    "url": "https://en.wikipedia.org/wiki/Don_Quixote"
+  },
+  {
+    "id": "lit-0125",
+    "field": "Literature",
+    "subfield": "English literature",
+    "tier": 1,
+    "format": "ordering",
+    "prompt": "Put these English authors in order of birth, earliest first.",
+    "answer": "Geoffrey Chaucer → William Shakespeare → Jane Austen → Charles Dickens → Virginia Woolf",
+    "items": [
+      "Geoffrey Chaucer",
+      "William Shakespeare",
+      "Jane Austen",
+      "Charles Dickens",
+      "Virginia Woolf"
+    ],
+    "explanation": "c. 1343, 1564, 1775, 1812 and 1882.",
+    "source": "Oxford Companion to English Literature",
+    "url": "https://en.wikipedia.org/wiki/English_literature"
+  },
+  {
+    "id": "lit-0126",
+    "field": "Literature",
+    "subfield": "American literature",
+    "tier": 1,
+    "format": "ordering",
+    "prompt": "Put these American novels in order of publication, earliest first.",
+    "answer": "The Scarlet Letter → The Great Gatsby → The Catcher in the Rye → Beloved",
+    "items": [
+      "The Scarlet Letter",
+      "The Great Gatsby",
+      "The Catcher in the Rye",
+      "Beloved"
+    ],
+    "explanation": "1850, 1925, 1951 and 1987.",
+    "source": "Oxford Companion to American Literature",
+    "url": "https://en.wikipedia.org/wiki/American_literature"
+  },
+  {
+    "id": "lit-0127",
+    "field": "Literature",
+    "subfield": "World literature",
+    "tier": 1,
+    "format": "ordering",
+    "prompt": "Put these epics in order of composition, earliest first.",
+    "answer": "Epic of Gilgamesh → Iliad → Aeneid → Beowulf",
+    "items": [
+      "Epic of Gilgamesh",
+      "Iliad",
+      "Aeneid",
+      "Beowulf"
+    ],
+    "explanation": "Gilgamesh c. 2100–1200 BCE, the Iliad c. 750 BCE, the Aeneid 29–19 BCE and Beowulf c. 700–1000 CE.",
+    "source": "Norton Anthology of World Literature",
+    "url": "https://en.wikipedia.org/wiki/Epic_poetry"
+  },
+  {
+    "id": "lit-0128",
+    "field": "Literature",
+    "subfield": "English literature",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "Which Victorian novelist wrote Middlemarch under a male pen name?",
+    "choices": [
+      "Currer Bell",
+      "George Eliot",
+      "George Sand",
+      "Acton Bell"
+    ],
+    "answer": "George Eliot",
+    "explanation": "Mary Ann Evans used the name. George Sand was French; Currer and Acton Bell were Charlotte and Anne Brontë.",
+    "source": "Oxford Companion to English Literature",
+    "url": "https://en.wikipedia.org/wiki/Middlemarch"
+  },
+  {
+    "id": "lit-0129",
+    "field": "Literature",
+    "subfield": "English literature",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "Which Metaphysical poet wrote 'The Flea' and 'A Valediction: Forbidding Mourning'?",
+    "choices": [
+      "Andrew Marvell",
+      "John Donne",
+      "Richard Crashaw",
+      "George Herbert"
+    ],
+    "answer": "John Donne",
+    "explanation": "The 'Valediction' compares two lovers to the legs of a compass.",
+    "source": "Oxford Companion to English Literature",
+    "url": "https://en.wikipedia.org/wiki/John_Donne"
+  },
+  {
+    "id": "lit-0130",
+    "field": "Literature",
+    "subfield": "English literature",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "Which Shakespeare play contains the character Caliban?",
+    "choices": [
+      "The Tempest",
+      "A Midsummer Night's Dream",
+      "Cymbeline",
+      "The Winter's Tale"
+    ],
+    "answer": "The Tempest",
+    "explanation": "Caliban, son of the witch Sycorax, is enslaved by Prospero.",
+    "source": "Shakespeare, The Tempest",
+    "url": "https://en.wikipedia.org/wiki/Caliban"
+  },
+  {
+    "id": "lit-0131",
+    "field": "Literature",
+    "subfield": "English literature",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "Which Thomas Hardy novel ends with its heroine hanged at Wintoncester?",
+    "choices": [
+      "Jude the Obscure",
+      "Tess of the d'Urbervilles",
+      "The Return of the Native",
+      "Far from the Madding Crowd"
+    ],
+    "answer": "Tess of the d'Urbervilles",
+    "explanation": "'\"Justice\" was done, and the President of the Immortals… had ended his sport with Tess.'",
+    "source": "Hardy, Tess of the d'Urbervilles, ch. 59",
+    "url": "https://en.wikipedia.org/wiki/Tess_of_the_d%27Urbervilles"
+  },
+  {
+    "id": "lit-0132",
+    "field": "Literature",
+    "subfield": "English literature",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "Which Joseph Conrad novella follows Marlow up the Congo in search of Kurtz?",
+    "choices": [
+      "Nostromo",
+      "The Secret Agent",
+      "Heart of Darkness",
+      "Lord Jim"
+    ],
+    "answer": "Heart of Darkness",
+    "explanation": "Kurtz's last words are 'The horror! The horror!'. Achebe criticized it as racist in 1975.",
+    "source": "Oxford Companion to English Literature",
+    "url": "https://en.wikipedia.org/wiki/Heart_of_Darkness"
+  },
+  {
+    "id": "lit-0133",
+    "field": "Literature",
+    "subfield": "English literature",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What is the name of the monster Beowulf fights first?",
+    "choices": [
+      "Grendel's mother",
+      "Grendel",
+      "The dragon",
+      "Unferth"
+    ],
+    "answer": "Grendel",
+    "explanation": "Beowulf tears off Grendel's arm in Heorot. Unferth is a Danish warrior who taunts him.",
+    "source": "Beowulf, trans. Heaney",
+    "url": "https://en.wikipedia.org/wiki/Grendel"
+  },
+  {
+    "id": "lit-0134",
+    "field": "Literature",
+    "subfield": "English literature",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "Which Samuel Beckett play features two tramps who wait for someone who never comes?",
+    "choices": [
+      "Krapp's Last Tape",
+      "Happy Days",
+      "Waiting for Godot",
+      "Endgame"
+    ],
+    "answer": "Waiting for Godot",
+    "explanation": "Vivian Mercier called it a play in which 'nothing happens, twice'.",
+    "source": "Oxford Companion to English Literature",
+    "url": "https://en.wikipedia.org/wiki/Waiting_for_Godot"
+  },
+  {
+    "id": "lit-0135",
+    "field": "Literature",
+    "subfield": "American literature",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "Which Toni Morrison novel centres on Sethe, haunted by the daughter she killed?",
+    "choices": [
+      "Song of Solomon",
+      "Beloved",
+      "Sula",
+      "The Bluest Eye"
+    ],
+    "answer": "Beloved",
+    "explanation": "It won the 1988 Pulitzer Prize and drew on the story of Margaret Garner.",
+    "source": "Oxford Companion to American Literature",
+    "url": "https://en.wikipedia.org/wiki/Beloved_(novel)"
+  },
+  {
+    "id": "lit-0136",
+    "field": "Literature",
+    "subfield": "American literature",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "Which Herman Melville character is the captain obsessed with the white whale?",
+    "choices": [
+      "Ishmael",
+      "Queequeg",
+      "Ahab",
+      "Starbuck"
+    ],
+    "answer": "Ahab",
+    "explanation": "Ishmael narrates; Starbuck is first mate and Queequeg a harpooner.",
+    "source": "Melville, Moby-Dick",
+    "url": "https://en.wikipedia.org/wiki/Captain_Ahab"
+  },
+  {
+    "id": "lit-0137",
+    "field": "Literature",
+    "subfield": "American literature",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "Which American author wrote The Scarlet Letter (1850)?",
+    "choices": [
+      "Henry James",
+      "Edgar Allan Poe",
+      "James Fenimore Cooper",
+      "Nathaniel Hawthorne"
+    ],
+    "answer": "Nathaniel Hawthorne",
+    "explanation": "Hester Prynne must wear a scarlet 'A' in Puritan Boston.",
+    "source": "Oxford Companion to American Literature",
+    "url": "https://en.wikipedia.org/wiki/The_Scarlet_Letter"
+  },
+  {
+    "id": "lit-0138",
+    "field": "Literature",
+    "subfield": "American literature",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "Which Ralph Ellison novel's narrator says 'I am an invisible man'?",
+    "choices": [
+      "Native Son",
+      "Invisible Man",
+      "Go Tell It on the Mountain",
+      "The Invisible Man"
+    ],
+    "answer": "Invisible Man",
+    "explanation": "Ellison's novel (1952) won the National Book Award. H. G. Wells's The Invisible Man (1897) is a different book.",
+    "source": "Oxford Companion to American Literature",
+    "url": "https://en.wikipedia.org/wiki/Invisible_Man"
+  },
+  {
+    "id": "lit-0139",
+    "field": "Literature",
+    "subfield": "World literature",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "Which French novelist wrote the multi-volume In Search of Lost Time?",
+    "choices": [
+      "Gustave Flaubert",
+      "André Gide",
+      "Stendhal",
+      "Marcel Proust"
+    ],
+    "answer": "Marcel Proust",
+    "explanation": "A madeleine dipped in tea sets off the narrator's involuntary memory.",
+    "source": "Norton Anthology of World Literature",
+    "url": "https://en.wikipedia.org/wiki/In_Search_of_Lost_Time"
+  },
+  {
+    "id": "lit-0140",
+    "field": "Literature",
+    "subfield": "World literature",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "Which Dostoevsky novel contains 'The Grand Inquisitor' chapter?",
+    "choices": [
+      "Notes from Underground",
+      "The Brothers Karamazov",
+      "The Idiot",
+      "Demons"
+    ],
+    "answer": "The Brothers Karamazov",
+    "explanation": "Ivan tells it to Alyosha: Christ returns to Seville and is arrested by the Inquisition.",
+    "source": "Norton Anthology of World Literature",
+    "url": "https://en.wikipedia.org/wiki/The_Grand_Inquisitor"
+  },
+  {
+    "id": "lit-0141",
+    "field": "Literature",
+    "subfield": "World literature",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "Which Italian author wrote If on a winter's night a traveller (1979)?",
+    "choices": [
+      "Umberto Eco",
+      "Primo Levi",
+      "Alberto Moravia",
+      "Italo Calvino"
+    ],
+    "answer": "Italo Calvino",
+    "explanation": "It alternates second-person chapters with the openings of ten different novels.",
+    "source": "Norton Anthology of World Literature",
+    "url": "https://en.wikipedia.org/wiki/If_on_a_winter%27s_night_a_traveler"
+  },
+  {
+    "id": "lit-0142",
+    "field": "Literature",
+    "subfield": "World literature",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "Which Russian poet wrote the verse novel Eugene Onegin?",
+    "choices": [
+      "Fyodor Tyutchev",
+      "Mikhail Lermontov",
+      "Alexander Blok",
+      "Alexander Pushkin"
+    ],
+    "answer": "Alexander Pushkin",
+    "explanation": "Written 1823–31 in a special 14-line stanza now called the Onegin stanza.",
+    "source": "Norton Anthology of World Literature",
+    "url": "https://en.wikipedia.org/wiki/Eugene_Onegin"
+  },
+  {
+    "id": "lit-0143",
+    "field": "Literature",
+    "subfield": "World literature",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "Which Chilean poet wrote Twenty Love Poems and a Song of Despair?",
+    "choices": [
+      "Pablo Neruda",
+      "Vicente Huidobro",
+      "Gabriela Mistral",
+      "Nicanor Parra"
+    ],
+    "answer": "Pablo Neruda",
+    "explanation": "Published in 1924 when he was 19. He won the 1971 Nobel Prize.",
+    "source": "Norton Anthology of World Literature",
+    "url": "https://en.wikipedia.org/wiki/Twenty_Love_Poems_and_a_Song_of_Despair"
+  },
+  {
+    "id": "lit-0144",
+    "field": "Literature",
+    "subfield": "World literature",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "Which Ibsen play ends with Nora leaving her husband and slamming the door?",
+    "choices": [
+      "A Doll's House",
+      "Ghosts",
+      "The Wild Duck",
+      "Hedda Gabler"
+    ],
+    "answer": "A Doll's House",
+    "explanation": "The 1879 ending provoked such outcry that Ibsen wrote an alternative ending for Germany.",
+    "source": "Norton Anthology of World Literature",
+    "url": "https://en.wikipedia.org/wiki/A_Doll%27s_House"
+  },
+  {
+    "id": "lit-0145",
+    "field": "Literature",
+    "subfield": "World literature",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "Which Chekhov play ends with the sound of an axe on trees?",
+    "choices": [
+      "Three Sisters",
+      "Uncle Vanya",
+      "The Wood Demon",
+      "The Cherry Orchard"
+    ],
+    "answer": "The Cherry Orchard",
+    "explanation": "Lopakhin, son of a serf, buys the estate. It premiered in 1904, months before Chekhov's death.",
+    "source": "Norton Anthology of World Literature",
+    "url": "https://en.wikipedia.org/wiki/The_Cherry_Orchard"
+  },
+  {
+    "id": "lit-0146",
+    "field": "Literature",
+    "subfield": "World literature",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "Which Japanese poet is best known for haiku such as the 'old pond' frog poem?",
+    "choices": [
+      "Kobayashi Issa",
+      "Masaoka Shiki",
+      "Matsuo Bashō",
+      "Yosa Buson"
+    ],
+    "answer": "Matsuo Bashō",
+    "explanation": "Bashō also wrote the travel journal The Narrow Road to the Deep North (1694).",
+    "source": "Norton Anthology of World Literature",
+    "url": "https://en.wikipedia.org/wiki/Matsuo_Bashō"
+  },
+  {
+    "id": "lit-0147",
+    "field": "Literature",
+    "subfield": "World literature",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "Which Egyptian novelist won the 1988 Nobel Prize and wrote the Cairo Trilogy?",
+    "choices": [
+      "Taha Hussein",
+      "Yusuf Idris",
+      "Tawfiq al-Hakim",
+      "Naguib Mahfouz"
+    ],
+    "answer": "Naguib Mahfouz",
+    "explanation": "The trilogy follows the family of al-Sayyid Ahmad Abd al-Jawad from 1917 to 1944.",
+    "source": "Norton Anthology of World Literature",
+    "url": "https://en.wikipedia.org/wiki/Naguib_Mahfouz"
+  },
+  {
+    "id": "lit-0148",
+    "field": "Literature",
+    "subfield": "Forms and terms",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What is a 'volta' in a sonnet?",
+    "choices": [
+      "The opening four-line stanza",
+      "The turn in thought or argument",
+      "The poem's central image",
+      "The closing rhymed couplet of lines"
+    ],
+    "answer": "The turn in thought or argument",
+    "explanation": "In a Petrarchan sonnet it usually comes at line 9; in Shakespeare's often at the couplet.",
+    "source": "Princeton Encyclopedia of Poetry and Poetics",
+    "url": "https://en.wikipedia.org/wiki/Volta_(literature)"
+  },
+  {
+    "id": "lit-0149",
+    "field": "Literature",
+    "subfield": "Forms and terms",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What is a 'chiasmus'?",
+    "choices": [
+      "A sudden pause or break in the middle of a line of verse",
+      "A figure in which part stands for the whole",
+      "An exaggeration used for emphasis or comic effect",
+      "A reversal of grammatical structure in parallel phrases"
+    ],
+    "answer": "A reversal of grammatical structure in parallel phrases",
+    "explanation": "'Ask not what your country can do for you, ask what you can do for your country.' The others are caesura, hyperbole and synecdoche.",
+    "source": "Cuddon, Dictionary of Literary Terms and Literary Theory",
+    "url": "https://en.wikipedia.org/wiki/Chiasmus"
+  },
+  {
+    "id": "lit-0150",
+    "field": "Literature",
+    "subfield": "Forms and terms",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What is 'ekphrasis'?",
+    "choices": [
+      "A poem lamenting the death of a friend or public figure",
+      "A speech addressed to an absent person or an abstraction",
+      "An ending in which a god resolves the plot from above",
+      "A vivid description of a work of visual art in literature"
+    ],
+    "answer": "A vivid description of a work of visual art in literature",
+    "explanation": "Keats's 'Ode on a Grecian Urn' and Achilles' shield in the Iliad are examples. The others are elegy, apostrophe and deus ex machina.",
+    "source": "Cuddon, Dictionary of Literary Terms and Literary Theory",
+    "url": "https://en.wikipedia.org/wiki/Ekphrasis"
+  },
+  {
+    "id": "lit-0151",
+    "field": "Literature",
+    "subfield": "Forms and terms",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What is an 'unreliable narrator'?",
+    "choices": [
+      "A narrator who addresses the reader directly as 'you'",
+      "A narrator who knows the thoughts of every character",
+      "A narrator whose account the reader has reason to doubt",
+      "A narrator who tells the story out of chronological order"
+    ],
+    "answer": "A narrator whose account the reader has reason to doubt",
+    "explanation": "Wayne Booth coined the term in The Rhetoric of Fiction (1961). Examples include Stevens in The Remains of the Day.",
+    "source": "Booth, The Rhetoric of Fiction (1961)",
+    "url": "https://en.wikipedia.org/wiki/Unreliable_narrator"
+  },
+  {
+    "id": "lit-0152",
+    "field": "Literature",
+    "subfield": "Forms and terms",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What is 'terza rima'?",
+    "choices": [
+      "Stanzas of eight lines rhyming ABABABCC",
+      "Three-line stanzas that each rhyme AAA",
+      "Interlocking tercets rhyming ABA BCB CDC",
+      "Unrhymed lines of iambic pentameter"
+    ],
+    "answer": "Interlocking tercets rhyming ABA BCB CDC",
+    "explanation": "Dante invented it for the Divine Comedy. The other options are triplets, ottava rima and blank verse.",
+    "source": "Princeton Encyclopedia of Poetry and Poetics",
+    "url": "https://en.wikipedia.org/wiki/Terza_rima"
+  },
+  {
+    "id": "lit-0153",
+    "field": "Literature",
+    "subfield": "Forms and terms",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What is 'hamartia' in Aristotle's Poetics?",
+    "choices": [
+      "The reversal of the hero's fortune from good to bad",
+      "The moment the hero recognizes the truth of things",
+      "The audience's release of pity and fear when the play ends",
+      "The tragic hero's error or flaw that leads to downfall"
+    ],
+    "answer": "The tragic hero's error or flaw that leads to downfall",
+    "explanation": "The other options are catharsis, anagnorisis and peripeteia.",
+    "source": "Aristotle, Poetics, ch. 13",
+    "url": "https://en.wikipedia.org/wiki/Hamartia"
+  },
+  {
+    "id": "lit-0154",
+    "field": "Literature",
+    "subfield": "Literary movements",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "Which movement did André Breton's 1924 manifesto launch?",
+    "choices": [
+      "Symbolism",
+      "Futurism",
+      "Dadaism",
+      "Surrealism"
+    ],
+    "answer": "Surrealism",
+    "explanation": "It drew on Freud and automatic writing. Dada came first, in Zürich in 1916.",
+    "source": "Norton Anthology of World Literature",
+    "url": "https://en.wikipedia.org/wiki/Surrealism"
+  },
+  {
+    "id": "lit-0155",
+    "field": "Literature",
+    "subfield": "Literary movements",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "Which 19th-century French poet wrote Les Fleurs du mal (1857)?",
+    "choices": [
+      "Paul Verlaine",
+      "Charles Baudelaire",
+      "Stéphane Mallarmé",
+      "Arthur Rimbaud"
+    ],
+    "answer": "Charles Baudelaire",
+    "explanation": "Six of its poems were banned for obscenity until 1949.",
+    "source": "Norton Anthology of World Literature",
+    "url": "https://en.wikipedia.org/wiki/Les_Fleurs_du_mal"
+  },
+  {
+    "id": "lit-0156",
+    "field": "Literature",
+    "subfield": "Literary movements",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "Which novelist led French naturalism with the Rougon-Macquart cycle?",
+    "choices": [
+      "Émile Zola",
+      "Guy de Maupassant",
+      "Alphonse Daudet",
+      "Gustave Flaubert"
+    ],
+    "answer": "Émile Zola",
+    "explanation": "Twenty novels trace heredity and environment through one family under the Second Empire.",
+    "source": "Norton Anthology of World Literature",
+    "url": "https://en.wikipedia.org/wiki/Les_Rougon-Macquart"
+  },
+  {
+    "id": "lit-0157",
+    "field": "Literature",
+    "subfield": "Literary movements",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "Which Latin American 'Boom' novelist wrote Hopscotch (Rayuela, 1963)?",
+    "choices": [
+      "Julio Cortázar",
+      "Carlos Fuentes",
+      "José Donoso",
+      "Mario Vargas Llosa"
+    ],
+    "answer": "Julio Cortázar",
+    "explanation": "Its chapters can be read in sequence or in an order the author gives.",
+    "source": "Norton Anthology of World Literature",
+    "url": "https://en.wikipedia.org/wiki/Hopscotch_(Cortázar_novel)"
+  },
+  {
+    "id": "lit-0158",
+    "field": "Literature",
+    "subfield": "English literature",
+    "tier": 2,
+    "format": "numeric",
+    "prompt": "How many lines are in a Spenserian stanza?",
+    "answer": "9",
+    "toleranceAbs": 0,
+    "explanation": "Eight lines of iambic pentameter and a final alexandrine, rhyming ABABBCBCC.",
+    "source": "Princeton Encyclopedia of Poetry and Poetics",
+    "url": "https://en.wikipedia.org/wiki/Spenserian_stanza"
+  },
+  {
+    "id": "lit-0159",
+    "field": "Literature",
+    "subfield": "World literature",
+    "tier": 2,
+    "format": "numeric",
+    "prompt": "How many syllables are in a traditional French alexandrine?",
+    "answer": "12",
+    "toleranceAbs": 0,
+    "explanation": "It is the classic line of French drama, used by Racine and Corneille.",
+    "source": "Princeton Encyclopedia of Poetry and Poetics",
+    "url": "https://en.wikipedia.org/wiki/Alexandrine"
+  },
+  {
+    "id": "lit-0160",
+    "field": "Literature",
+    "subfield": "English literature",
+    "tier": 2,
+    "format": "free_text",
+    "prompt": "Which poet laureate wrote In Memoriam A.H.H. and 'The Charge of the Light Brigade'?",
+    "answer": "Alfred Tennyson",
+    "accepted": [
+      "Tennyson",
+      "Alfred Tennyson",
+      "Alfred, Lord Tennyson",
+      "Lord Tennyson"
+    ],
+    "explanation": "In Memoriam mourns Arthur Hallam and contains 'Nature, red in tooth and claw'.",
+    "source": "Oxford Companion to English Literature",
+    "url": "https://en.wikipedia.org/wiki/Alfred,_Lord_Tennyson"
+  },
+  {
+    "id": "lit-0161",
+    "field": "Literature",
+    "subfield": "World literature",
+    "tier": 2,
+    "format": "free_text",
+    "prompt": "Which Irish playwright wrote The Importance of Being Earnest (1895)?",
+    "answer": "Oscar Wilde",
+    "accepted": [
+      "Oscar Wilde",
+      "Wilde"
+    ],
+    "explanation": "It opened weeks before the trials that led to his imprisonment.",
+    "source": "Oxford Companion to English Literature",
+    "url": "https://en.wikipedia.org/wiki/The_Importance_of_Being_Earnest"
+  },
+  {
+    "id": "lit-0162",
+    "field": "Literature",
+    "subfield": "Forms and terms",
+    "tier": 2,
+    "format": "free_text",
+    "prompt": "What is the term for a play or story within a play, like 'The Mousetrap' in Hamlet?",
+    "answer": "mise en abyme",
+    "accepted": [
+      "mise en abyme",
+      "mise-en-abyme",
+      "mise en abîme",
+      "play within a play",
+      "play-within-a-play"
+    ],
+    "explanation": "Hamlet stages it to 'catch the conscience of the king'.",
+    "source": "Cuddon, Dictionary of Literary Terms and Literary Theory",
+    "url": "https://en.wikipedia.org/wiki/Mise_en_abyme"
+  },
+  {
+    "id": "lit-0163",
+    "field": "Literature",
+    "subfield": "World literature",
+    "tier": 2,
+    "format": "ordering",
+    "prompt": "Put these Russian writers in order of birth, earliest first.",
+    "answer": "Pushkin → Gogol → Dostoevsky → Chekhov → Nabokov",
+    "items": [
+      "Pushkin",
+      "Gogol",
+      "Dostoevsky",
+      "Chekhov",
+      "Nabokov"
+    ],
+    "explanation": "1799, 1809, 1821, 1860 and 1899.",
+    "source": "Norton Anthology of World Literature",
+    "url": "https://en.wikipedia.org/wiki/Russian_literature"
+  },
+  {
+    "id": "lit-0164",
+    "field": "Literature",
+    "subfield": "English literature",
+    "tier": 2,
+    "format": "ordering",
+    "prompt": "Put these Romantic poets in order of birth, earliest first.",
+    "answer": "William Blake → William Wordsworth → Lord Byron → Percy Bysshe Shelley → John Keats",
+    "items": [
+      "William Blake",
+      "William Wordsworth",
+      "Lord Byron",
+      "Percy Bysshe Shelley",
+      "John Keats"
+    ],
+    "explanation": "1757, 1770, 1788, 1792 and 1795.",
+    "source": "Oxford Companion to English Literature",
+    "url": "https://en.wikipedia.org/wiki/Romantic_poetry"
+  },
+  {
+    "id": "lit-0165",
+    "field": "Literature",
+    "subfield": "World literature",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "Which 12th-century Persian poet wrote The Conference of the Birds?",
+    "choices": [
+      "Attar of Nishapur",
+      "Omar Khayyam",
+      "Sanai of Ghazni",
+      "Nizami Ganjavi"
+    ],
+    "answer": "Attar of Nishapur",
+    "explanation": "Thirty birds seek the Simorgh and find that they themselves (si morgh, 'thirty birds') are it.",
+    "source": "Norton Anthology of World Literature",
+    "url": "https://en.wikipedia.org/wiki/The_Conference_of_the_Birds"
+  },
+  {
+    "id": "lit-0166",
+    "field": "Literature",
+    "subfield": "World literature",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "Which Spanish Golden Age dramatist wrote Life Is a Dream (La vida es sueño)?",
+    "choices": [
+      "Pedro Calderón de la Barca",
+      "Juan Ruiz de Alarcón",
+      "Tirso de Molina",
+      "Lope Félix de Vega Carpio"
+    ],
+    "answer": "Pedro Calderón de la Barca",
+    "explanation": "Prince Segismundo, imprisoned from birth, wonders whether life itself is a dream. Tirso wrote the first Don Juan play.",
+    "source": "Norton Anthology of World Literature",
+    "url": "https://en.wikipedia.org/wiki/Life_Is_a_Dream"
+  },
+  {
+    "id": "lit-0167",
+    "field": "Literature",
+    "subfield": "World literature",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "In the Sundiata epic, which empire does Sundiata Keita found?",
+    "choices": [
+      "Kanem",
+      "Songhai",
+      "Mali",
+      "Ghana"
+    ],
+    "answer": "Mali",
+    "explanation": "Griots have passed it down orally since the 13th century. D. T. Niane published a prose version in 1960.",
+    "source": "Niane, Sundiata: An Epic of Old Mali",
+    "url": "https://en.wikipedia.org/wiki/Epic_of_Sundiata"
+  },
+  {
+    "id": "lit-0168",
+    "field": "Literature",
+    "subfield": "World literature",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "Which Portuguese poet wrote under heteronyms such as Alberto Caeiro and Ricardo Reis?",
+    "choices": [
+      "Luís de Camões",
+      "Fernando Pessoa",
+      "José Saramago",
+      "Eugénio de Andrade"
+    ],
+    "answer": "Fernando Pessoa",
+    "explanation": "He invented dozens of heteronyms with distinct biographies and styles, including Álvaro de Campos.",
+    "source": "Norton Anthology of World Literature",
+    "url": "https://en.wikipedia.org/wiki/Fernando_Pessoa"
+  },
+  {
+    "id": "lit-0169",
+    "field": "Literature",
+    "subfield": "World literature",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "Which 1922 novel by Hermann Hesse follows a young Brahmin's spiritual search in the Buddha's time?",
+    "choices": [
+      "Narcissus and Goldmund",
+      "Siddhartha",
+      "Demian",
+      "Steppenwolf"
+    ],
+    "answer": "Siddhartha",
+    "explanation": "Siddhartha meets Gotama but chooses his own path, ending as a ferryman.",
+    "source": "Norton Anthology of World Literature",
+    "url": "https://en.wikipedia.org/wiki/Siddhartha_(novel)"
+  },
+  {
+    "id": "lit-0170",
+    "field": "Literature",
+    "subfield": "English literature",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "Which 1590s epic by Edmund Spenser allegorizes Elizabeth I as Gloriana?",
+    "choices": [
+      "Astrophel and Stella",
+      "The Faerie Queene",
+      "Arcadia",
+      "The Shepheardes Calender"
+    ],
+    "answer": "The Faerie Queene",
+    "explanation": "Its six completed books each follow a knight embodying a virtue. Sidney wrote the last two options.",
+    "source": "Oxford Companion to English Literature",
+    "url": "https://en.wikipedia.org/wiki/The_Faerie_Queene"
+  },
+  {
+    "id": "lit-0171",
+    "field": "Literature",
+    "subfield": "English literature",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "Which 18th-century novel by Samuel Richardson tells of a servant girl resisting her master?",
+    "choices": [
+      "Clarissa",
+      "Shamela",
+      "Pamela",
+      "Evelina"
+    ],
+    "answer": "Pamela",
+    "explanation": "Fielding parodied it as Shamela (1741). Clarissa is Richardson's later tragedy; Evelina is Burney's.",
+    "source": "Oxford Companion to English Literature",
+    "url": "https://en.wikipedia.org/wiki/Pamela;_or,_Virtue_Rewarded"
+  },
+  {
+    "id": "lit-0172",
+    "field": "Literature",
+    "subfield": "English literature",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "Who wrote the Restoration comedy The Way of the World (1700)?",
+    "choices": [
+      "George Etherege",
+      "William Wycherley",
+      "William Congreve",
+      "Aphra Behn"
+    ],
+    "answer": "William Congreve",
+    "explanation": "Its 'proviso scene' between Millamant and Mirabell is a famous bargaining over marriage.",
+    "source": "Oxford Companion to English Literature",
+    "url": "https://en.wikipedia.org/wiki/The_Way_of_the_World"
+  },
+  {
+    "id": "lit-0173",
+    "field": "Literature",
+    "subfield": "Literary theory",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "What did Northrop Frye's Anatomy of Criticism (1957) propose?",
+    "choices": [
+      "A theory that meaning lies in the reader's response",
+      "A system of literary modes, symbols, myths and genres",
+      "A method of reading only the text, without context",
+      "A reading of literature through class and ideology"
+    ],
+    "answer": "A system of literary modes, symbols, myths and genres",
+    "explanation": "Frye linked comedy, romance, tragedy and satire to the seasons. The others describe New Criticism, reader-response and Marxist criticism.",
+    "source": "Frye, Anatomy of Criticism (1957)",
+    "url": "https://en.wikipedia.org/wiki/Anatomy_of_Criticism"
+  },
+  {
+    "id": "lit-0174",
+    "field": "Literature",
+    "subfield": "Literary theory",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "What is the 'intentional fallacy', as named by Wimsatt and Beardsley?",
+    "choices": [
+      "Judging a work by the emotions it produces in readers",
+      "Assuming an author agrees with every one of their characters",
+      "Reading a work as a direct record of the author's life",
+      "Judging a work by what its author meant it to do"
+    ],
+    "answer": "Judging a work by what its author meant it to do",
+    "explanation": "The second option is their 'affective fallacy'. Both essays belong to the New Criticism.",
+    "source": "Wimsatt and Beardsley, Sewanee Review 54 (1946)",
+    "url": "https://en.wikipedia.org/wiki/Intentional_fallacy"
+  },
+  {
+    "id": "lit-0175",
+    "field": "Literature",
+    "subfield": "Literary theory",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "What did Erich Auerbach's Mimesis (1946) compare in its first chapter?",
+    "choices": [
+      "The shield of Achilles in Homer with the shield of Aeneas in Virgil",
+      "The scar of Odysseus in Homer with the sacrifice of Isaac in Genesis",
+      "The underworld journey of Odysseus with Dante's journey through Hell",
+      "The death of Socrates in Plato with the death of Jesus in the Gospels"
+    ],
+    "answer": "The scar of Odysseus in Homer with the sacrifice of Isaac in Genesis",
+    "explanation": "Homer's style is all 'foreground'; the biblical style is 'fraught with background'.",
+    "source": "Auerbach, Mimesis, ch. 1",
+    "url": "https://en.wikipedia.org/wiki/Mimesis:_The_Representation_of_Reality_in_Western_Literature"
+  },
+  {
+    "id": "lit-0176",
+    "field": "Literature",
+    "subfield": "Literary theory",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "What does Edward Said's Orientalism (1978) argue?",
+    "choices": [
+      "Arabic and Persian poetry follow the same forms as medieval European verse",
+      "Western scholarship and art built a picture of 'the East' that served imperial power",
+      "Eastern literatures influenced the West far more than Western ones ever influenced the East",
+      "The oldest written literature in the world came from the Near East, not Greece"
+    ],
+    "answer": "Western scholarship and art built a picture of 'the East' that served imperial power",
+    "explanation": "It founded much of postcolonial theory and drew on Foucault's ideas of discourse and power.",
+    "source": "Said, Orientalism (1978)",
+    "url": "https://en.wikipedia.org/wiki/Orientalism_(book)"
+  },
+  {
+    "id": "lit-0177",
+    "field": "Literature",
+    "subfield": "Forms and terms",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "What is a 'pantoum'?",
+    "choices": [
+      "A Japanese linked-verse form with alternating three- and two-line parts",
+      "A Welsh form with strict rules of internal rhyme and consonant echo",
+      "A poem of nine-syllable lines in which every line starts with the same consonant sound",
+      "A poem of quatrains in which lines 2 and 4 become lines 1 and 3 of the next"
+    ],
+    "answer": "A poem of quatrains in which lines 2 and 4 become lines 1 and 3 of the next",
+    "explanation": "It comes from the Malay pantun. The third option is renga; the last, cynghanedd.",
+    "source": "Princeton Encyclopedia of Poetry and Poetics",
+    "url": "https://en.wikipedia.org/wiki/Pantoum"
+  },
+  {
+    "id": "lit-0178",
+    "field": "Literature",
+    "subfield": "World literature",
+    "tier": 3,
+    "format": "numeric",
+    "prompt": "In what year did Rabindranath Tagore win the Nobel Prize in Literature?",
+    "answer": "1913",
+    "toleranceAbs": 0,
+    "explanation": "He was the first non-European laureate, largely for Gitanjali.",
+    "source": "Nobel Prize official site",
+    "url": "https://en.wikipedia.org/wiki/Rabindranath_Tagore"
+  },
+  {
+    "id": "lit-0179",
+    "field": "Literature",
+    "subfield": "English literature",
+    "tier": 3,
+    "format": "numeric",
+    "prompt": "In what year was the First Folio of Shakespeare's plays published?",
+    "answer": "1623",
+    "toleranceAbs": 0,
+    "explanation": "Heminges and Condell collected 36 plays, 18 of them printed for the first time.",
+    "source": "Oxford Companion to English Literature",
+    "url": "https://en.wikipedia.org/wiki/First_Folio"
+  },
+  {
+    "id": "lit-0180",
+    "field": "Literature",
+    "subfield": "World literature",
+    "tier": 3,
+    "format": "free_text",
+    "prompt": "Which Florentine poet's Il Canzoniere (Rerum vulgarium fragmenta) of 366 poems celebrates Laura?",
+    "answer": "Petrarch",
+    "accepted": [
+      "Petrarch",
+      "Petrarca",
+      "Francesco Petrarca"
+    ],
+    "explanation": "He first saw Laura on Good Friday 1327 in Avignon.",
+    "source": "Norton Anthology of World Literature",
+    "url": "https://en.wikipedia.org/wiki/Il_Canzoniere"
+  },
+  {
+    "id": "lit-0181",
+    "field": "Literature",
+    "subfield": "Literary theory",
+    "tier": 3,
+    "format": "ordering",
+    "prompt": "Put these works of literary theory in order of publication, earliest first.",
+    "answer": "Aristotle's Poetics → Sidney's Defence of Poesy → Wordsworth's Preface to Lyrical Ballads → Barthes' 'The Death of the Author'",
+    "items": [
+      "Aristotle's Poetics",
+      "Sidney's Defence of Poesy",
+      "Wordsworth's Preface to Lyrical Ballads",
+      "Barthes' 'The Death of the Author'"
+    ],
+    "explanation": "c. 335 BCE, c. 1580 (pub. 1595), 1800 and 1967.",
+    "source": "Cuddon, Dictionary of Literary Terms and Literary Theory",
+    "url": "https://en.wikipedia.org/wiki/Literary_theory"
+  },
+  {
+    "id": "lit-0182",
+    "field": "Literature",
+    "subfield": "World literature",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Who wrote the novel Madame Bovary (1857)?",
+    "choices": [
+      "Gustave Flaubert",
+      "Honoré de Balzac",
+      "Stendhal",
+      "Guy de Maupassant"
+    ],
+    "answer": "Gustave Flaubert",
+    "explanation": "Flaubert was tried for offending public morals and acquitted.",
+    "source": "Norton Anthology of World Literature",
+    "url": "https://en.wikipedia.org/wiki/Madame_Bovary"
   }
 ]

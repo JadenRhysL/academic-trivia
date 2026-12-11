@@ -1705,5 +1705,1606 @@
     "explanation": "Cornell and Wieman made one at JILA with rubidium-87, and Ketterle with sodium at MIT; they shared the 2001 Nobel Prize.",
     "source": "Anderson et al., Science 269 (1995)",
     "url": "https://en.wikipedia.org/wiki/Bose–Einstein_condensate"
+  },
+  {
+    "id": "phys-0092",
+    "field": "Physics",
+    "subfield": "Classical mechanics",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What is the SI unit of power?",
+    "choices": [
+      "Newton-metre per kilogram",
+      "Joule",
+      "Watt",
+      "Volt-ampere-hour"
+    ],
+    "answer": "Watt",
+    "explanation": "One watt is one joule per second. The volt-ampere is used for apparent power in AC circuits.",
+    "source": "BIPM, The International System of Units (2019)",
+    "url": "https://en.wikipedia.org/wiki/Watt"
+  },
+  {
+    "id": "phys-0093",
+    "field": "Physics",
+    "subfield": "Classical mechanics",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "An object moves in a circle at constant speed. What is true of its acceleration?",
+    "choices": [
+      "It points along the direction of motion",
+      "It points toward the centre of the circle",
+      "It points away from the centre of the circle",
+      "It is zero, because the speed is constant"
+    ],
+    "answer": "It points toward the centre of the circle",
+    "explanation": "Velocity changes direction, so there is centripetal acceleration v²/r toward the centre. The 'outward' force is a fictitious effect in the rotating frame.",
+    "source": "Halliday, Resnick and Walker, Fundamentals of Physics, ch. 4",
+    "url": "https://en.wikipedia.org/wiki/Centripetal_force"
+  },
+  {
+    "id": "phys-0094",
+    "field": "Physics",
+    "subfield": "Classical mechanics",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What quantity is mass times velocity?",
+    "choices": [
+      "Momentum",
+      "Angular momentum",
+      "Impulse per unit time",
+      "Kinetic energy"
+    ],
+    "answer": "Momentum",
+    "explanation": "Momentum p = mv. Impulse, force times time, equals the change in momentum.",
+    "source": "Halliday, Resnick and Walker, Fundamentals of Physics, ch. 9",
+    "url": "https://en.wikipedia.org/wiki/Momentum"
+  },
+  {
+    "id": "phys-0095",
+    "field": "Physics",
+    "subfield": "Electromagnetism",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What does a transformer change in an AC circuit?",
+    "choices": [
+      "The total power delivered",
+      "The direction of current flow",
+      "Frequency",
+      "Voltage"
+    ],
+    "answer": "Voltage",
+    "explanation": "The voltage ratio equals the turns ratio. An ideal transformer conserves power, so current changes inversely with voltage.",
+    "source": "Halliday, Resnick and Walker, Fundamentals of Physics, ch. 31",
+    "url": "https://en.wikipedia.org/wiki/Transformer"
+  },
+  {
+    "id": "phys-0096",
+    "field": "Physics",
+    "subfield": "Electromagnetism",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Which scientist discovered electromagnetic induction in 1831?",
+    "choices": [
+      "André-Marie Ampère",
+      "Michael Faraday",
+      "Hans Christian Ørsted",
+      "James Clerk Maxwell"
+    ],
+    "answer": "Michael Faraday",
+    "explanation": "Faraday found that a changing magnetic field induces a current. Ørsted had shown in 1820 that a current deflects a compass.",
+    "source": "Faraday, Experimental Researches in Electricity",
+    "url": "https://en.wikipedia.org/wiki/Electromagnetic_induction"
+  },
+  {
+    "id": "phys-0097",
+    "field": "Physics",
+    "subfield": "Thermodynamics",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What is absolute zero on the Fahrenheit scale, to the nearest degree?",
+    "choices": [
+      "−100 °F",
+      "−460 °F",
+      "−273 °F",
+      "−32 °F"
+    ],
+    "answer": "−460 °F",
+    "explanation": "0 K is −459.67 °F. −273 is the Celsius value.",
+    "source": "NIST, temperature scales",
+    "url": "https://en.wikipedia.org/wiki/Absolute_zero"
+  },
+  {
+    "id": "phys-0098",
+    "field": "Physics",
+    "subfield": "Thermodynamics",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Why does a metal spoon feel colder than a wooden one at the same temperature?",
+    "choices": [
+      "Metal is actually at a lower temperature",
+      "Metal reflects the warmth of your hand back",
+      "Wood generates a little heat of its own",
+      "Metal conducts heat away from your hand faster"
+    ],
+    "answer": "Metal conducts heat away from your hand faster",
+    "explanation": "Both are at room temperature, but metal's high thermal conductivity draws heat from your skin quickly.",
+    "source": "Schroeder, An Introduction to Thermal Physics, ch. 1",
+    "url": "https://en.wikipedia.org/wiki/Thermal_conductivity"
+  },
+  {
+    "id": "phys-0099",
+    "field": "Physics",
+    "subfield": "Optics",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What kind of image does a plane mirror form?",
+    "choices": [
+      "Virtual, inverted and smaller",
+      "Real, upright and magnified",
+      "Real, inverted and the same size",
+      "Virtual, upright and the same size"
+    ],
+    "answer": "Virtual, upright and the same size",
+    "explanation": "Rays appear to come from behind the mirror, so the image is virtual. It is left–right reversed in appearance (actually front–back).",
+    "source": "Hecht, Optics, ch. 5",
+    "url": "https://en.wikipedia.org/wiki/Plane_mirror"
+  },
+  {
+    "id": "phys-0100",
+    "field": "Physics",
+    "subfield": "Optics",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What does a prism do to white light?",
+    "choices": [
+      "Polarizes it completely in one plane",
+      "Speeds it up while it is inside the glass",
+      "Separates it into colours by dispersion",
+      "Turns it into light of a single colour"
+    ],
+    "answer": "Separates it into colours by dispersion",
+    "explanation": "Glass's refractive index varies with wavelength, so violet bends more than red. Newton's prism experiments date from 1666.",
+    "source": "Hecht, Optics, ch. 4",
+    "url": "https://en.wikipedia.org/wiki/Dispersion_(optics)"
+  },
+  {
+    "id": "phys-0101",
+    "field": "Physics",
+    "subfield": "Quantum",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What is a photon?",
+    "choices": [
+      "A unit of measurement for brightness",
+      "A positively charged particle in the nucleus",
+      "A quantum of electromagnetic radiation",
+      "An electron that has left its atom"
+    ],
+    "answer": "A quantum of electromagnetic radiation",
+    "explanation": "Photons carry energy E = hf and have zero rest mass.",
+    "source": "Griffiths, Introduction to Quantum Mechanics, ch. 1",
+    "url": "https://en.wikipedia.org/wiki/Photon"
+  },
+  {
+    "id": "phys-0102",
+    "field": "Physics",
+    "subfield": "Astrophysics",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What type of star is the Sun?",
+    "choices": [
+      "A red giant near the end of its life",
+      "A white dwarf cooling slowly",
+      "A G-type main-sequence star (yellow dwarf)",
+      "A blue supergiant on the main sequence"
+    ],
+    "answer": "A G-type main-sequence star (yellow dwarf)",
+    "explanation": "The Sun is spectral class G2V, about 4.6 billion years old and roughly halfway through its main-sequence life.",
+    "source": "Carroll and Ostlie, An Introduction to Modern Astrophysics, ch. 11",
+    "url": "https://en.wikipedia.org/wiki/Sun"
+  },
+  {
+    "id": "phys-0103",
+    "field": "Physics",
+    "subfield": "Astrophysics",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What is a black hole?",
+    "choices": [
+      "A star that has used up its fuel and stopped shining altogether",
+      "A gap in space that contains no matter and no radiation at all",
+      "A region whose gravity is so strong that even light cannot escape",
+      "A dense cloud of cold dark gas that blocks the light of stars"
+    ],
+    "answer": "A region whose gravity is so strong that even light cannot escape",
+    "explanation": "Its boundary is the event horizon. Stellar black holes form when massive stars collapse.",
+    "source": "Carroll and Ostlie, An Introduction to Modern Astrophysics, ch. 18",
+    "url": "https://en.wikipedia.org/wiki/Black_hole"
+  },
+  {
+    "id": "phys-0104",
+    "field": "Physics",
+    "subfield": "Nuclear physics",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What is nuclear fission?",
+    "choices": [
+      "Joining light nuclei into a heavier one",
+      "A nucleus emitting a gamma ray only",
+      "Splitting a heavy nucleus into lighter ones",
+      "An electron jumping between energy levels"
+    ],
+    "answer": "Splitting a heavy nucleus into lighter ones",
+    "explanation": "Uranium-235 absorbing a neutron can split, releasing about 200 MeV and more neutrons. Joining nuclei is fusion.",
+    "source": "Krane, Introductory Nuclear Physics, ch. 13",
+    "url": "https://en.wikipedia.org/wiki/Nuclear_fission"
+  },
+  {
+    "id": "phys-0105",
+    "field": "Physics",
+    "subfield": "Fluid dynamics",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Why do your ears pop when an aircraft climbs?",
+    "choices": [
+      "The colder air at altitude makes the eardrum contract suddenly",
+      "Outside pressure drops faster than pressure in the middle ear",
+      "Vibration from the engines shakes the eardrum loose",
+      "Thinner air carries less oxygen to the inner ear's nerves"
+    ],
+    "answer": "Outside pressure drops faster than pressure in the middle ear",
+    "explanation": "Pressure falls with altitude; air escapes through the Eustachian tube to equalize, producing the pop.",
+    "source": "Halliday, Resnick and Walker, Fundamentals of Physics, ch. 14",
+    "url": "https://en.wikipedia.org/wiki/Ear_clearing"
+  },
+  {
+    "id": "phys-0106",
+    "field": "Physics",
+    "subfield": "Relativity",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What did the Michelson–Morley experiment of 1887 fail to detect?",
+    "choices": [
+      "Any change in the speed of light in moving water",
+      "The bending of starlight by the Sun's gravity",
+      "Gravitational waves passing through the laboratory",
+      "Earth's motion through a luminiferous aether"
+    ],
+    "answer": "Earth's motion through a luminiferous aether",
+    "explanation": "Its null result helped lead to special relativity, which does without the aether.",
+    "source": "Michelson and Morley, American Journal of Science 34 (1887)",
+    "url": "https://en.wikipedia.org/wiki/Michelson–Morley_experiment"
+  },
+  {
+    "id": "phys-0107",
+    "field": "Physics",
+    "subfield": "Electromagnetism",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "In a parallel circuit, what is the same across every branch?",
+    "choices": [
+      "The resistance",
+      "The power dissipated",
+      "The voltage",
+      "The current"
+    ],
+    "answer": "The voltage",
+    "explanation": "Branches connect across the same two points. Currents add up to the total.",
+    "source": "Halliday, Resnick and Walker, Fundamentals of Physics, ch. 27",
+    "url": "https://en.wikipedia.org/wiki/Series_and_parallel_circuits"
+  },
+  {
+    "id": "phys-0108",
+    "field": "Physics",
+    "subfield": "Classical mechanics",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What is the unit of frequency?",
+    "choices": [
+      "Radian",
+      "Hertz",
+      "Joule-second",
+      "Decibel"
+    ],
+    "answer": "Hertz",
+    "explanation": "One hertz is one cycle per second, named after Heinrich Hertz, who produced radio waves in 1887.",
+    "source": "BIPM, The International System of Units (2019)",
+    "url": "https://en.wikipedia.org/wiki/Hertz"
+  },
+  {
+    "id": "phys-0109",
+    "field": "Physics",
+    "subfield": "Particle physics",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Which particle has no electric charge and almost no mass, and passes through Earth almost without interacting?",
+    "choices": [
+      "Neutrino",
+      "Neutron",
+      "Photon",
+      "Positron"
+    ],
+    "answer": "Neutrino",
+    "explanation": "Trillions of solar neutrinos pass through your body every second. The neutron is neutral but heavy and is stopped readily by matter.",
+    "source": "Griffiths, Introduction to Elementary Particles, ch. 1",
+    "url": "https://en.wikipedia.org/wiki/Neutrino"
+  },
+  {
+    "id": "phys-0110",
+    "field": "Physics",
+    "subfield": "Classical mechanics",
+    "tier": 1,
+    "format": "numeric",
+    "prompt": "A 2 kg object accelerates at 3 m/s². What net force acts on it, in newtons?",
+    "answer": "6",
+    "toleranceAbs": 0,
+    "unit": "N",
+    "explanation": "F = ma = 2 × 3 = 6 N.",
+    "source": "Halliday, Resnick and Walker, Fundamentals of Physics, ch. 5",
+    "url": "https://en.wikipedia.org/wiki/Newton's_laws_of_motion"
+  },
+  {
+    "id": "phys-0111",
+    "field": "Physics",
+    "subfield": "Optics",
+    "tier": 1,
+    "format": "free_text",
+    "prompt": "What is the name of the phenomenon where a wave spreads out after passing through a narrow gap?",
+    "answer": "Diffraction",
+    "accepted": [
+      "diffraction"
+    ],
+    "explanation": "Diffraction is strongest when the gap is comparable to the wavelength, which is why sound bends round doors but light barely does.",
+    "source": "Hecht, Optics, ch. 10",
+    "url": "https://en.wikipedia.org/wiki/Diffraction"
+  },
+  {
+    "id": "phys-0112",
+    "field": "Physics",
+    "subfield": "Astrophysics",
+    "tier": 1,
+    "format": "ordering",
+    "prompt": "Put these in order of size, smallest first.",
+    "answer": "Earth → Jupiter → The Sun → Betelgeuse",
+    "items": [
+      "Earth",
+      "Jupiter",
+      "The Sun",
+      "Betelgeuse"
+    ],
+    "explanation": "Earth's radius is about 6,400 km, Jupiter's 70,000 km, the Sun's 700,000 km and the red supergiant Betelgeuse's roughly 600–900 times the Sun's.",
+    "source": "NASA Planetary Fact Sheet",
+    "url": "https://en.wikipedia.org/wiki/Betelgeuse"
+  },
+  {
+    "id": "phys-0113",
+    "field": "Physics",
+    "subfield": "Classical mechanics",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "In an elastic collision, which quantity is conserved that is not conserved in an inelastic one?",
+    "choices": [
+      "Total momentum",
+      "Total angular momentum",
+      "Total kinetic energy",
+      "Total mass"
+    ],
+    "answer": "Total kinetic energy",
+    "explanation": "Momentum is conserved in all collisions without external forces. In inelastic collisions some kinetic energy becomes heat or deformation.",
+    "source": "Taylor, Classical Mechanics, ch. 3",
+    "url": "https://en.wikipedia.org/wiki/Elastic_collision"
+  },
+  {
+    "id": "phys-0114",
+    "field": "Physics",
+    "subfield": "Classical mechanics",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What does Kepler's third law relate?",
+    "choices": [
+      "The tilt of a planet's orbit to the speed of its rotation",
+      "The shape of a planet's orbit to the planet's own mass",
+      "A planet's speed to its distance from the Sun at each moment",
+      "A planet's orbital period squared to its orbit's size cubed"
+    ],
+    "answer": "A planet's orbital period squared to its orbit's size cubed",
+    "explanation": "T² ∝ a³, published in Harmonices Mundi (1619). Newton derived it from inverse-square gravity.",
+    "source": "Taylor, Classical Mechanics, ch. 8",
+    "url": "https://en.wikipedia.org/wiki/Kepler's_laws_of_planetary_motion"
+  },
+  {
+    "id": "phys-0115",
+    "field": "Physics",
+    "subfield": "Classical mechanics",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What is the escape velocity from Earth's surface, approximately?",
+    "choices": [
+      "11.2 km/s",
+      "42.1 km/s",
+      "3.0 km/s",
+      "7.9 km/s"
+    ],
+    "answer": "11.2 km/s",
+    "explanation": "v = √(2GM/R). 7.9 km/s is the speed for a low circular orbit; 42.1 km/s is escape from the Solar System at Earth's distance.",
+    "source": "Halliday, Resnick and Walker, Fundamentals of Physics, ch. 13",
+    "url": "https://en.wikipedia.org/wiki/Escape_velocity"
+  },
+  {
+    "id": "phys-0116",
+    "field": "Physics",
+    "subfield": "Classical mechanics",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What is the Coriolis force?",
+    "choices": [
+      "A real force that pushes the atmosphere toward the poles",
+      "The friction between moving layers of air and the ground",
+      "The pull of the Moon's gravity on Earth's moving oceans",
+      "A fictitious force on objects moving in a rotating frame"
+    ],
+    "answer": "A fictitious force on objects moving in a rotating frame",
+    "explanation": "In Earth's frame it deflects moving objects right in the Northern Hemisphere. It is proportional to the object's velocity.",
+    "source": "Taylor, Classical Mechanics, ch. 9",
+    "url": "https://en.wikipedia.org/wiki/Coriolis_force"
+  },
+  {
+    "id": "phys-0117",
+    "field": "Physics",
+    "subfield": "Electromagnetism",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "Which equation states that a changing magnetic field produces a circulating electric field?",
+    "choices": [
+      "Ampère's circuital law",
+      "Coulomb's law",
+      "Faraday's law of induction",
+      "Gauss's law"
+    ],
+    "answer": "Faraday's law of induction",
+    "explanation": "∇ × E = −∂B/∂t. Ampère's law with Maxwell's correction is the reverse: a changing electric field produces a magnetic one.",
+    "source": "Griffiths, Introduction to Electrodynamics, ch. 7",
+    "url": "https://en.wikipedia.org/wiki/Faraday's_law_of_induction"
+  },
+  {
+    "id": "phys-0118",
+    "field": "Physics",
+    "subfield": "Electromagnetism",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What is the skin effect in conductors?",
+    "choices": [
+      "High-frequency AC crowding toward a conductor's surface",
+      "Static charge collecting on sharp points of a conductor",
+      "Current flowing in the insulation instead of the metal",
+      "Electrons being driven from the core of a wire by heat"
+    ],
+    "answer": "High-frequency AC crowding toward a conductor's surface",
+    "explanation": "Eddy currents oppose current deep inside, so the effective resistance rises with frequency. Hollow conductors are used for this reason.",
+    "source": "Griffiths, Introduction to Electrodynamics, ch. 9",
+    "url": "https://en.wikipedia.org/wiki/Skin_effect"
+  },
+  {
+    "id": "phys-0119",
+    "field": "Physics",
+    "subfield": "Electromagnetism",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What is the Hall effect?",
+    "choices": [
+      "A current induced in a loop by a changing magnetic flux through it",
+      "The drop of a metal's resistance to zero below a critical temperature",
+      "Light emitted by electrons spiralling in a strong magnetic field",
+      "A sideways voltage in a current-carrying conductor in a magnetic field"
+    ],
+    "answer": "A sideways voltage in a current-carrying conductor in a magnetic field",
+    "explanation": "Edwin Hall found it in 1879. The sign of the Hall voltage reveals whether carriers are positive or negative.",
+    "source": "Kittel, Introduction to Solid State Physics, ch. 6",
+    "url": "https://en.wikipedia.org/wiki/Hall_effect"
+  },
+  {
+    "id": "phys-0120",
+    "field": "Physics",
+    "subfield": "Quantum",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What does the photoelectric effect show that the wave theory of light cannot explain?",
+    "choices": [
+      "Light spreads out and bends around sharp obstacles",
+      "Light travels at the same speed in every direction",
+      "Light can be polarized by passing it through a filter",
+      "Emission needs a minimum frequency, whatever the intensity"
+    ],
+    "answer": "Emission needs a minimum frequency, whatever the intensity",
+    "explanation": "Einstein's 1905 explanation, E = hf − φ, earned him the 1921 Nobel Prize.",
+    "source": "Einstein, Annalen der Physik 17 (1905)",
+    "url": "https://en.wikipedia.org/wiki/Photoelectric_effect"
+  },
+  {
+    "id": "phys-0121",
+    "field": "Physics",
+    "subfield": "Quantum",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What is the ground-state energy of the hydrogen atom?",
+    "choices": [
+      "−1.0 eV",
+      "−13.6 eV",
+      "−3.4 eV",
+      "−511 keV"
+    ],
+    "answer": "−13.6 eV",
+    "explanation": "The Bohr formula gives Eₙ = −13.6 eV / n². −3.4 eV is the n = 2 level.",
+    "source": "Griffiths, Introduction to Quantum Mechanics, §4.2",
+    "url": "https://en.wikipedia.org/wiki/Hydrogen_atom"
+  },
+  {
+    "id": "phys-0122",
+    "field": "Physics",
+    "subfield": "Quantum",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What is quantum entanglement?",
+    "choices": [
+      "Particles held together physically by an invisible binding field",
+      "A correlation of particles' states that cannot be described separately",
+      "A force of attraction that pulls quantum particles toward each other",
+      "The gradual spreading of a free particle's position over time"
+    ],
+    "answer": "A correlation of particles' states that cannot be described separately",
+    "explanation": "Measurement outcomes on entangled particles are correlated beyond any classical model, though no signal can be sent this way.",
+    "source": "Griffiths, Introduction to Quantum Mechanics, ch. 12",
+    "url": "https://en.wikipedia.org/wiki/Quantum_entanglement"
+  },
+  {
+    "id": "phys-0123",
+    "field": "Physics",
+    "subfield": "Thermodynamics",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What is the Carnot cycle composed of?",
+    "choices": [
+      "Two isobaric and two isochoric processes",
+      "Two isothermal and two adiabatic reversible processes",
+      "One adiabatic expansion and one isobaric compression",
+      "Four isothermal processes at different temperatures"
+    ],
+    "answer": "Two isothermal and two adiabatic reversible processes",
+    "explanation": "It is the most efficient cycle between two temperatures. The Otto cycle uses adiabatic and isochoric steps.",
+    "source": "Schroeder, An Introduction to Thermal Physics, ch. 4",
+    "url": "https://en.wikipedia.org/wiki/Carnot_cycle"
+  },
+  {
+    "id": "phys-0124",
+    "field": "Physics",
+    "subfield": "Thermodynamics",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What does the equipartition theorem state?",
+    "choices": [
+      "Heat flows equally to every object in thermal contact",
+      "Each quadratic degree of freedom has average energy ½kT",
+      "Pressure is the same throughout a fluid at rest",
+      "Entropy is shared equally between all subsystems"
+    ],
+    "answer": "Each quadratic degree of freedom has average energy ½kT",
+    "explanation": "A monatomic gas has 3 translational degrees, giving (3/2)kT per molecule. It fails when quantum effects freeze out degrees.",
+    "source": "Schroeder, An Introduction to Thermal Physics, ch. 1",
+    "url": "https://en.wikipedia.org/wiki/Equipartition_theorem"
+  },
+  {
+    "id": "phys-0125",
+    "field": "Physics",
+    "subfield": "Optics",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What is Brewster's angle?",
+    "choices": [
+      "The angle at which a prism produces minimum deviation",
+      "The angle beyond which total internal reflection occurs",
+      "The angle at which a thin lens shows no aberration",
+      "The angle at which reflected light is completely polarized"
+    ],
+    "answer": "The angle at which reflected light is completely polarized",
+    "explanation": "tan θ_B = n₂/n₁. Polarized sunglasses exploit the polarization of glare.",
+    "source": "Hecht, Optics, ch. 8",
+    "url": "https://en.wikipedia.org/wiki/Brewster's_angle"
+  },
+  {
+    "id": "phys-0126",
+    "field": "Physics",
+    "subfield": "Optics",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "How does a hologram differ from an ordinary photograph?",
+    "choices": [
+      "It records the phase of the light as well as its intensity",
+      "It records only one colour of light, from a single laser",
+      "It can be viewed in complete darkness without a light",
+      "It records the scene at a much higher spatial resolution"
+    ],
+    "answer": "It records the phase of the light as well as its intensity",
+    "explanation": "Dennis Gabor invented holography in 1947 and received the 1971 Nobel Prize. Interference with a reference beam encodes phase.",
+    "source": "Hecht, Optics, ch. 13",
+    "url": "https://en.wikipedia.org/wiki/Holography"
+  },
+  {
+    "id": "phys-0127",
+    "field": "Physics",
+    "subfield": "Astrophysics",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What is a Cepheid variable useful for?",
+    "choices": [
+      "Measuring the temperature of the interstellar gas around it",
+      "Measuring distances, since its period reveals its luminosity",
+      "Detecting planets around other stars by their transits",
+      "Measuring the age of the universe directly from its colour"
+    ],
+    "answer": "Measuring distances, since its period reveals its luminosity",
+    "explanation": "Henrietta Leavitt found the period–luminosity relation in 1912; Hubble used Cepheids to show Andromeda is a separate galaxy.",
+    "source": "Carroll and Ostlie, An Introduction to Modern Astrophysics, ch. 14",
+    "url": "https://en.wikipedia.org/wiki/Cepheid_variable"
+  },
+  {
+    "id": "phys-0128",
+    "field": "Physics",
+    "subfield": "Astrophysics",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What is the main evidence for dark matter in spiral galaxies?",
+    "choices": [
+      "The redshift of distant galaxies increasing with their distance",
+      "Supermassive black holes found at the centres of most galaxies",
+      "Dark lanes of dust that block starlight in the galactic disk",
+      "Flat rotation curves: outer stars orbit too fast for visible mass"
+    ],
+    "answer": "Flat rotation curves: outer stars orbit too fast for visible mass",
+    "explanation": "Vera Rubin and Kent Ford's measurements in the 1970s made the case. Gravitational lensing and the CMB add evidence.",
+    "source": "Carroll and Ostlie, An Introduction to Modern Astrophysics, ch. 24",
+    "url": "https://en.wikipedia.org/wiki/Galaxy_rotation_curve"
+  },
+  {
+    "id": "phys-0129",
+    "field": "Physics",
+    "subfield": "Nuclear physics",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "Why does nuclear fusion in the Sun need such high temperatures?",
+    "choices": [
+      "Hydrogen only becomes a gas at such temperatures",
+      "Nuclei must overcome their mutual electric repulsion",
+      "Neutrons for fusion are only produced in hot plasma",
+      "The strong force only switches on in hot plasma"
+    ],
+    "answer": "Nuclei must overcome their mutual electric repulsion",
+    "explanation": "Even at 15 million K quantum tunnelling is needed for protons to get through the Coulomb barrier.",
+    "source": "Krane, Introductory Nuclear Physics, ch. 14",
+    "url": "https://en.wikipedia.org/wiki/Nuclear_fusion"
+  },
+  {
+    "id": "phys-0130",
+    "field": "Physics",
+    "subfield": "Particle physics",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What is an antiparticle?",
+    "choices": [
+      "A particle with negative mass that is repelled by gravity",
+      "A particle made of dark matter that does not interact with light",
+      "A particle that always travels faster than the speed of light",
+      "A particle with the same mass but opposite charge and quantum numbers"
+    ],
+    "answer": "A particle with the same mass but opposite charge and quantum numbers",
+    "explanation": "Dirac predicted the positron in 1928; Anderson found it in 1932. Particle and antiparticle can annihilate into energy.",
+    "source": "Griffiths, Introduction to Elementary Particles, ch. 1",
+    "url": "https://en.wikipedia.org/wiki/Antiparticle"
+  },
+  {
+    "id": "phys-0131",
+    "field": "Physics",
+    "subfield": "Quantum",
+    "tier": 2,
+    "format": "numeric",
+    "prompt": "What is the rest energy of an electron, in keV, to the nearest whole number?",
+    "answer": "511",
+    "toleranceAbs": 1,
+    "unit": "keV",
+    "explanation": "mₑc² = 0.511 MeV. Electron–positron annihilation produces two 511 keV photons, used in PET scanners.",
+    "source": "Griffiths, Introduction to Elementary Particles, ch. 1",
+    "url": "https://en.wikipedia.org/wiki/Electron_rest_mass"
+  },
+  {
+    "id": "phys-0132",
+    "field": "Physics",
+    "subfield": "Nuclear physics",
+    "tier": 2,
+    "format": "numeric",
+    "prompt": "Carbon-14 has a half-life of about 5,730 years. Roughly what fraction remains after 17,190 years? Give a decimal.",
+    "answer": "0.125",
+    "toleranceAbs": 0.005,
+    "explanation": "17,190 years is three half-lives, so (1/2)³ = 1/8 remains.",
+    "source": "Krane, Introductory Nuclear Physics, ch. 6",
+    "url": "https://en.wikipedia.org/wiki/Radiocarbon_dating"
+  },
+  {
+    "id": "phys-0133",
+    "field": "Physics",
+    "subfield": "Thermodynamics",
+    "tier": 2,
+    "format": "free_text",
+    "prompt": "What is the name of the temperature at which a gas's Joule–Thomson coefficient changes sign, above which throttling warms it?",
+    "answer": "Inversion temperature",
+    "accepted": [
+      "inversion temperature",
+      "Joule-Thomson inversion temperature"
+    ],
+    "explanation": "For nitrogen it is about 620 K, so throttling cools it at room temperature; for helium it is about 45 K.",
+    "source": "Schroeder, An Introduction to Thermal Physics, ch. 4",
+    "url": "https://en.wikipedia.org/wiki/Joule–Thomson_effect"
+  },
+  {
+    "id": "phys-0134",
+    "field": "Physics",
+    "subfield": "Particle physics",
+    "tier": 2,
+    "format": "ordering",
+    "prompt": "Put these particle discoveries in order, earliest first.",
+    "answer": "Electron → Proton (named) → Neutron → Positron → Muon",
+    "items": [
+      "Electron",
+      "Proton (named)",
+      "Neutron",
+      "Positron",
+      "Muon"
+    ],
+    "explanation": "The electron in 1897 (Thomson), the proton named by Rutherford in 1920, the neutron in February 1932 (Chadwick), the positron in August 1932 (Anderson) and the muon in 1936 (Anderson and Neddermeyer).",
+    "source": "Griffiths, Introduction to Elementary Particles, ch. 1",
+    "url": "https://en.wikipedia.org/wiki/Timeline_of_particle_discoveries"
+  },
+  {
+    "id": "phys-0135",
+    "field": "Physics",
+    "subfield": "Classical mechanics",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "What does Liouville's theorem in Hamiltonian mechanics state?",
+    "choices": [
+      "Small oscillations about equilibrium are harmonic",
+      "Phase-space density along trajectories is constant",
+      "Energy is shared equally among all normal modes",
+      "Every bounded orbit in phase space is periodic"
+    ],
+    "answer": "Phase-space density along trajectories is constant",
+    "explanation": "Phase-space flow is incompressible. It underlies statistical mechanics.",
+    "source": "Taylor, Classical Mechanics, ch. 13",
+    "url": "https://en.wikipedia.org/wiki/Liouville's_theorem_(Hamiltonian)"
+  },
+  {
+    "id": "phys-0136",
+    "field": "Physics",
+    "subfield": "Classical mechanics",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "What does the KAM theorem say about slightly perturbed integrable systems?",
+    "choices": [
+      "All orbits become chaotic as soon as any perturbation is added",
+      "Energy stops being conserved once the system is perturbed",
+      "Most invariant tori survive, so most motion stays quasi-periodic",
+      "All orbits become exactly periodic with commensurate frequencies"
+    ],
+    "answer": "Most invariant tori survive, so most motion stays quasi-periodic",
+    "explanation": "Kolmogorov, Arnold and Moser showed tori with sufficiently irrational frequency ratios persist under small perturbations.",
+    "source": "Arnold, Mathematical Methods of Classical Mechanics",
+    "url": "https://en.wikipedia.org/wiki/Kolmogorov–Arnold–Moser_theorem"
+  },
+  {
+    "id": "phys-0137",
+    "field": "Physics",
+    "subfield": "Electromagnetism",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "Why does the Poynting vector matter in electromagnetism?",
+    "choices": [
+      "It gives the energy flux density of the field",
+      "It measures the field's angular momentum only",
+      "It gives the force on a moving charge",
+      "It sets the direction of the magnetic vector potential"
+    ],
+    "answer": "It gives the energy flux density of the field",
+    "explanation": "S = (1/μ₀) E × B. Poynting's theorem is energy conservation for fields.",
+    "source": "Griffiths, Introduction to Electrodynamics, ch. 8",
+    "url": "https://en.wikipedia.org/wiki/Poynting_vector"
+  },
+  {
+    "id": "phys-0138",
+    "field": "Physics",
+    "subfield": "Quantum",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "What is the Berry phase?",
+    "choices": [
+      "The phase difference between two entangled particles at a distance",
+      "A geometric phase gained when parameters are taken slowly round a loop",
+      "The phase shift a wave picks up on reflection from a denser medium",
+      "A dynamical phase that measures how far a wave has travelled"
+    ],
+    "answer": "A geometric phase gained when parameters are taken slowly round a loop",
+    "explanation": "Michael Berry (1984) showed it depends only on the path's geometry. The Aharonov–Bohm phase is a special case.",
+    "source": "Griffiths, Introduction to Quantum Mechanics, §10.2",
+    "url": "https://en.wikipedia.org/wiki/Geometric_phase"
+  },
+  {
+    "id": "phys-0139",
+    "field": "Physics",
+    "subfield": "Quantum",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "What does the adiabatic theorem state?",
+    "choices": [
+      "A slowly changed system stays in its instantaneous eigenstate",
+      "Heat flow stops completely once a system is thermally isolated",
+      "Sudden changes leave the wavefunction exactly as it was",
+      "Energy eigenvalues of a changing system never cross each other"
+    ],
+    "answer": "A slowly changed system stays in its instantaneous eigenstate",
+    "explanation": "Born and Fock (1928). The changes must be slow compared with the inverse energy gap.",
+    "source": "Griffiths, Introduction to Quantum Mechanics, §10.1",
+    "url": "https://en.wikipedia.org/wiki/Adiabatic_theorem"
+  },
+  {
+    "id": "phys-0140",
+    "field": "Physics",
+    "subfield": "Condensed matter",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "What is a topological insulator?",
+    "choices": [
+      "An insulator that becomes superconducting at low temperature",
+      "A conductor whose resistance depends only on its shape",
+      "A material whose atoms are arranged in a knotted lattice",
+      "An insulator in bulk with protected conducting surface states"
+    ],
+    "answer": "An insulator in bulk with protected conducting surface states",
+    "explanation": "Bi₂Se₃ is an example. Surface states are protected by time-reversal symmetry.",
+    "source": "Hasan and Kane, Reviews of Modern Physics 82 (2010)",
+    "url": "https://en.wikipedia.org/wiki/Topological_insulator"
+  },
+  {
+    "id": "phys-0141",
+    "field": "Physics",
+    "subfield": "Condensed matter",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "What is the Kondo effect?",
+    "choices": [
+      "The splitting of electron bands by strong spin–orbit coupling",
+      "The sudden onset of superconductivity below a critical temperature",
+      "A rise in resistance at low temperature from magnetic impurities",
+      "The quantization of conductance in very narrow metal channels"
+    ],
+    "answer": "A rise in resistance at low temperature from magnetic impurities",
+    "explanation": "Jun Kondo (1964) explained it as spin-flip scattering of conduction electrons from local moments.",
+    "source": "Kondo, Progress of Theoretical Physics 32 (1964)",
+    "url": "https://en.wikipedia.org/wiki/Kondo_effect"
+  },
+  {
+    "id": "phys-0142",
+    "field": "Physics",
+    "subfield": "Particle physics",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "What does the GIM mechanism explain?",
+    "choices": [
+      "Why flavour-changing neutral currents are suppressed",
+      "Why the proton appears to be completely stable",
+      "Why neutrinos have small but non-zero masses",
+      "Why quarks are permanently confined in hadrons"
+    ],
+    "answer": "Why flavour-changing neutral currents are suppressed",
+    "explanation": "Glashow, Iliopoulos and Maiani (1970) predicted the charm quark from it. It was found in 1974.",
+    "source": "Glashow, Iliopoulos and Maiani, Physical Review D 2 (1970)",
+    "url": "https://en.wikipedia.org/wiki/GIM_mechanism"
+  },
+  {
+    "id": "phys-0143",
+    "field": "Physics",
+    "subfield": "Astrophysics",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "What is the 'cosmological constant problem'?",
+    "choices": [
+      "Predicted vacuum energy exceeds the observed value by up to 120 orders of magnitude",
+      "The cosmic microwave background is too uniform to have been causally connected",
+      "The universe's expansion appears to be slowing down rather than speeding up",
+      "Galaxies rotate faster at their edges than their visible mass allows"
+    ],
+    "answer": "Predicted vacuum energy exceeds the observed value by up to 120 orders of magnitude",
+    "explanation": "Weinberg's 1989 review set out the problem; it remains unsolved.",
+    "source": "Weinberg, Reviews of Modern Physics 61 (1989)",
+    "url": "https://en.wikipedia.org/wiki/Cosmological_constant_problem"
+  },
+  {
+    "id": "phys-0144",
+    "field": "Physics",
+    "subfield": "Astrophysics",
+    "tier": 3,
+    "format": "numeric",
+    "prompt": "What is the Hubble constant measured by the Planck satellite (2018), in km/s/Mpc, to the nearest whole number?",
+    "answer": "67",
+    "toleranceAbs": 1,
+    "unit": "km/s/Mpc",
+    "explanation": "About 67.4 km/s/Mpc. Distance-ladder measurements give about 73, the 'Hubble tension'.",
+    "source": "Planck Collaboration, Astronomy & Astrophysics 641 (2020)",
+    "url": "https://en.wikipedia.org/wiki/Hubble's_law"
+  },
+  {
+    "id": "phys-0145",
+    "field": "Physics",
+    "subfield": "Quantum",
+    "tier": 3,
+    "format": "free_text",
+    "prompt": "What is the name for the loss of quantum coherence when a system interacts with its environment?",
+    "answer": "Decoherence",
+    "accepted": [
+      "decoherence",
+      "quantum decoherence"
+    ],
+    "explanation": "H. Dieter Zeh introduced it in 1970; Zurek developed it. It explains why superpositions are not seen at large scales.",
+    "source": "Zurek, Reviews of Modern Physics 75 (2003)",
+    "url": "https://en.wikipedia.org/wiki/Quantum_decoherence"
+  },
+  {
+    "id": "phys-0146",
+    "field": "Physics",
+    "subfield": "Classical mechanics",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What is inertia?",
+    "choices": [
+      "The energy an object has because of its height",
+      "The force that slows moving objects down over time",
+      "An object's resistance to changes in its motion",
+      "The tendency of objects to fall toward the Earth"
+    ],
+    "answer": "An object's resistance to changes in its motion",
+    "explanation": "Mass measures inertia. Newton's first law is often called the law of inertia.",
+    "source": "Halliday, Resnick and Walker, Fundamentals of Physics, ch. 5",
+    "url": "https://en.wikipedia.org/wiki/Inertia"
+  },
+  {
+    "id": "phys-0147",
+    "field": "Physics",
+    "subfield": "Classical mechanics",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Which simple machine is a ramp?",
+    "choices": [
+      "A wheel and axle",
+      "An inclined plane",
+      "A pulley system",
+      "A lever"
+    ],
+    "answer": "An inclined plane",
+    "explanation": "An inclined plane trades a longer distance for a smaller force. The wedge and screw are variations of it.",
+    "source": "Halliday, Resnick and Walker, Fundamentals of Physics, ch. 6",
+    "url": "https://en.wikipedia.org/wiki/Inclined_plane"
+  },
+  {
+    "id": "phys-0148",
+    "field": "Physics",
+    "subfield": "Electromagnetism",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What is the unit of electric charge?",
+    "choices": [
+      "Coulomb",
+      "Farad",
+      "Volt",
+      "Ampere"
+    ],
+    "answer": "Coulomb",
+    "explanation": "One coulomb is the charge carried by one ampere in one second. The farad measures capacitance.",
+    "source": "BIPM, The International System of Units (2019)",
+    "url": "https://en.wikipedia.org/wiki/Coulomb"
+  },
+  {
+    "id": "phys-0149",
+    "field": "Physics",
+    "subfield": "Electromagnetism",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What does a capacitor store?",
+    "choices": [
+      "Heat produced by resistance",
+      "Electric current for later use",
+      "Energy in a magnetic field",
+      "Energy in an electric field"
+    ],
+    "answer": "Energy in an electric field",
+    "explanation": "Energy ½CV² is stored between its plates. An inductor stores energy in a magnetic field.",
+    "source": "Halliday, Resnick and Walker, Fundamentals of Physics, ch. 25",
+    "url": "https://en.wikipedia.org/wiki/Capacitor"
+  },
+  {
+    "id": "phys-0150",
+    "field": "Physics",
+    "subfield": "Thermodynamics",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "In which state of matter are particles closest together and fixed in place?",
+    "choices": [
+      "Gas",
+      "Solid",
+      "Plasma",
+      "Liquid"
+    ],
+    "answer": "Solid",
+    "explanation": "Solid particles vibrate about fixed positions. Ice is an exception in being less dense than liquid water.",
+    "source": "Schroeder, An Introduction to Thermal Physics, ch. 5",
+    "url": "https://en.wikipedia.org/wiki/Solid"
+  },
+  {
+    "id": "phys-0151",
+    "field": "Physics",
+    "subfield": "Thermodynamics",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What is latent heat?",
+    "choices": [
+      "Heat lost from a warm body by radiation on a clear night",
+      "Heat absorbed or released during a change of state",
+      "Heat that raises an object's temperature when absorbed",
+      "Chemical energy stored in a battery or a fuel for later use"
+    ],
+    "answer": "Heat absorbed or released during a change of state",
+    "explanation": "Melting ice absorbs about 334 J/g without warming, which is why ice keeps drinks near 0 °C.",
+    "source": "Schroeder, An Introduction to Thermal Physics, ch. 5",
+    "url": "https://en.wikipedia.org/wiki/Latent_heat"
+  },
+  {
+    "id": "phys-0152",
+    "field": "Physics",
+    "subfield": "Optics",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What kind of lens is used to correct short-sightedness (myopia)?",
+    "choices": [
+      "A converging (convex) lens",
+      "A bifocal prism lens",
+      "A cylindrical lens only",
+      "A diverging (concave) lens"
+    ],
+    "answer": "A diverging (concave) lens",
+    "explanation": "In myopia the eye focuses distant light in front of the retina; a diverging lens moves the focus back.",
+    "source": "Hecht, Optics, ch. 5",
+    "url": "https://en.wikipedia.org/wiki/Near-sightedness"
+  },
+  {
+    "id": "phys-0153",
+    "field": "Physics",
+    "subfield": "Optics",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Which colours are the additive primary colours of light?",
+    "choices": [
+      "Cyan, magenta and yellow",
+      "Orange, green and violet",
+      "Red, yellow and blue",
+      "Red, green and blue"
+    ],
+    "answer": "Red, green and blue",
+    "explanation": "Screens mix red, green and blue light. Cyan, magenta and yellow are subtractive primaries used in printing.",
+    "source": "Hecht, Optics, ch. 4",
+    "url": "https://en.wikipedia.org/wiki/Additive_color"
+  },
+  {
+    "id": "phys-0154",
+    "field": "Physics",
+    "subfield": "Astrophysics",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Which planet has the shortest year?",
+    "choices": [
+      "Mars",
+      "Neptune",
+      "Mercury",
+      "Venus"
+    ],
+    "answer": "Mercury",
+    "explanation": "Mercury orbits the Sun every 88 days. Neptune takes about 165 years.",
+    "source": "NASA Planetary Fact Sheet",
+    "url": "https://en.wikipedia.org/wiki/Mercury_(planet)"
+  },
+  {
+    "id": "phys-0155",
+    "field": "Physics",
+    "subfield": "Astrophysics",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What causes a solar eclipse?",
+    "choices": [
+      "The Sun's light being absorbed by the atmosphere",
+      "The Earth passing between the Sun and the Moon",
+      "The Moon passing between the Sun and the Earth",
+      "Clouds of dust passing in front of the Sun"
+    ],
+    "answer": "The Moon passing between the Sun and the Earth",
+    "explanation": "A lunar eclipse happens when Earth's shadow falls on the Moon.",
+    "source": "Carroll and Ostlie, An Introduction to Modern Astrophysics, ch. 2",
+    "url": "https://en.wikipedia.org/wiki/Solar_eclipse"
+  },
+  {
+    "id": "phys-0156",
+    "field": "Physics",
+    "subfield": "Nuclear physics",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Which kind of radiation is stopped by a sheet of paper?",
+    "choices": [
+      "Gamma rays",
+      "Beta particles",
+      "Alpha particles",
+      "Neutrons"
+    ],
+    "answer": "Alpha particles",
+    "explanation": "Alpha particles are helium nuclei and very ionizing. Beta needs a few millimetres of aluminium; gamma needs thick lead or concrete.",
+    "source": "Krane, Introductory Nuclear Physics, ch. 8",
+    "url": "https://en.wikipedia.org/wiki/Alpha_particle"
+  },
+  {
+    "id": "phys-0157",
+    "field": "Physics",
+    "subfield": "Quantum",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Who proposed a model of the atom with electrons in fixed circular orbits in 1913?",
+    "choices": [
+      "Ernest Rutherford",
+      "J. J. Thomson",
+      "Niels Bohr",
+      "Werner Heisenberg"
+    ],
+    "answer": "Niels Bohr",
+    "explanation": "Bohr's model explained hydrogen's spectral lines. Thomson's 'plum pudding' and Rutherford's nuclear models came earlier.",
+    "source": "Bohr, Philosophical Magazine 26 (1913)",
+    "url": "https://en.wikipedia.org/wiki/Bohr_model"
+  },
+  {
+    "id": "phys-0158",
+    "field": "Physics",
+    "subfield": "Fluid dynamics",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What is viscosity?",
+    "choices": [
+      "A fluid's density relative to water",
+      "The speed at which a fluid boils",
+      "A fluid's resistance to flow",
+      "The pressure a fluid exerts on a wall"
+    ],
+    "answer": "A fluid's resistance to flow",
+    "explanation": "Honey is more viscous than water. Viscosity of liquids usually falls with temperature.",
+    "source": "Halliday, Resnick and Walker, Fundamentals of Physics, ch. 14",
+    "url": "https://en.wikipedia.org/wiki/Viscosity"
+  },
+  {
+    "id": "phys-0159",
+    "field": "Physics",
+    "subfield": "Electromagnetism",
+    "tier": 1,
+    "format": "numeric",
+    "prompt": "A 9 V battery drives current through a 3 Ω resistor. What is the current, in amperes?",
+    "answer": "3",
+    "toleranceAbs": 0,
+    "unit": "A",
+    "explanation": "I = V/R = 9 / 3 = 3 A.",
+    "source": "Halliday, Resnick and Walker, Fundamentals of Physics, ch. 26",
+    "url": "https://en.wikipedia.org/wiki/Ohm's_law"
+  },
+  {
+    "id": "phys-0160",
+    "field": "Physics",
+    "subfield": "Astrophysics",
+    "tier": 1,
+    "format": "free_text",
+    "prompt": "What is the name of the largest planet in the Solar System?",
+    "answer": "Jupiter",
+    "accepted": [
+      "Jupiter"
+    ],
+    "explanation": "Jupiter has more than twice the mass of all the other planets combined.",
+    "source": "NASA Planetary Fact Sheet",
+    "url": "https://en.wikipedia.org/wiki/Jupiter"
+  },
+  {
+    "id": "phys-0161",
+    "field": "Physics",
+    "subfield": "Electromagnetism",
+    "tier": 1,
+    "format": "ordering",
+    "prompt": "Put these in order of increasing frequency.",
+    "answer": "Radio waves → Microwaves → Visible light → X-rays",
+    "items": [
+      "Radio waves",
+      "Microwaves",
+      "Visible light",
+      "X-rays"
+    ],
+    "explanation": "Frequency rises (and wavelength falls) from radio through microwaves, infrared, visible, ultraviolet and X-rays to gamma rays.",
+    "source": "Halliday, Resnick and Walker, Fundamentals of Physics, ch. 33",
+    "url": "https://en.wikipedia.org/wiki/Electromagnetic_spectrum"
+  },
+  {
+    "id": "phys-0162",
+    "field": "Physics",
+    "subfield": "Classical mechanics",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What is the period of a mass on a spring with spring constant k?",
+    "choices": [
+      "2π√(k/m)",
+      "2π√(m/k)",
+      "2πmk",
+      "√(2πm/k²)"
+    ],
+    "answer": "2π√(m/k)",
+    "explanation": "The angular frequency is √(k/m). Unlike a pendulum, the period depends on mass, not on gravity.",
+    "source": "Taylor, Classical Mechanics, ch. 5",
+    "url": "https://en.wikipedia.org/wiki/Simple_harmonic_motion"
+  },
+  {
+    "id": "phys-0163",
+    "field": "Physics",
+    "subfield": "Classical mechanics",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What is a Lagrange point?",
+    "choices": [
+      "The point where an inclined orbit crosses the plane of the equator",
+      "The point of closest approach to the central body in an elliptical orbit",
+      "The centre of mass around which a planet and its moon both orbit",
+      "A point where a small body can stay fixed relative to two orbiting bodies"
+    ],
+    "answer": "A point where a small body can stay fixed relative to two orbiting bodies",
+    "explanation": "There are five; the James Webb Space Telescope orbits near Sun–Earth L2.",
+    "source": "Taylor, Classical Mechanics, ch. 8",
+    "url": "https://en.wikipedia.org/wiki/Lagrange_point"
+  },
+  {
+    "id": "phys-0164",
+    "field": "Physics",
+    "subfield": "Electromagnetism",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What is an LC circuit's resonant frequency?",
+    "choices": [
+      "√(L/C)",
+      "1/(LC)",
+      "1/(2π√(LC))",
+      "2π√(LC)"
+    ],
+    "answer": "1/(2π√(LC))",
+    "explanation": "Energy sloshes between the inductor's magnetic field and the capacitor's electric field. Radio tuners use it.",
+    "source": "Halliday, Resnick and Walker, Fundamentals of Physics, ch. 31",
+    "url": "https://en.wikipedia.org/wiki/LC_circuit"
+  },
+  {
+    "id": "phys-0165",
+    "field": "Physics",
+    "subfield": "Electromagnetism",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What is the main reason high-voltage lines are used for long-distance power transmission?",
+    "choices": [
+      "Transformers at substations only work at high voltage",
+      "Lower current means less power lost as heat in the wires",
+      "High voltage is safer for the public if a wire breaks",
+      "High-voltage electricity travels faster along the wires"
+    ],
+    "answer": "Lower current means less power lost as heat in the wires",
+    "explanation": "Losses are I²R; raising the voltage lowers the current for the same power.",
+    "source": "Halliday, Resnick and Walker, Fundamentals of Physics, ch. 31",
+    "url": "https://en.wikipedia.org/wiki/Electric_power_transmission"
+  },
+  {
+    "id": "phys-0166",
+    "field": "Physics",
+    "subfield": "Quantum",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What is the de Broglie wavelength of a particle?",
+    "choices": [
+      "Planck's constant divided by its momentum",
+      "Planck's constant times its frequency",
+      "Its speed divided by its frequency",
+      "Its mass times the speed of light"
+    ],
+    "answer": "Planck's constant divided by its momentum",
+    "explanation": "λ = h/p, proposed in 1924 and confirmed by Davisson and Germer's electron diffraction in 1927.",
+    "source": "Griffiths, Introduction to Quantum Mechanics, ch. 1",
+    "url": "https://en.wikipedia.org/wiki/Matter_wave"
+  },
+  {
+    "id": "phys-0167",
+    "field": "Physics",
+    "subfield": "Quantum",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What is zero-point energy?",
+    "choices": [
+      "The thermal energy that a system has at room temperature and pressure",
+      "The energy carried by a photon whose frequency has fallen to zero",
+      "The lowest energy a quantum system can have, above the classical minimum",
+      "The energy needed to remove the outermost electron from a neutral atom"
+    ],
+    "answer": "The lowest energy a quantum system can have, above the classical minimum",
+    "explanation": "A quantum harmonic oscillator's ground state has energy ½ħω. It keeps helium liquid at absolute zero under normal pressure.",
+    "source": "Griffiths, Introduction to Quantum Mechanics, §2.3",
+    "url": "https://en.wikipedia.org/wiki/Zero-point_energy"
+  },
+  {
+    "id": "phys-0168",
+    "field": "Physics",
+    "subfield": "Thermodynamics",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What is the triple point of a substance?",
+    "choices": [
+      "Where three of its isotopes have equal abundance",
+      "Where its heat capacity rises to three times normal",
+      "Where it boils under a pressure of three atmospheres",
+      "Where solid, liquid and gas coexist in equilibrium"
+    ],
+    "answer": "Where solid, liquid and gas coexist in equilibrium",
+    "explanation": "Water's triple point (273.16 K, 611.657 Pa) used to define the kelvin until 2019.",
+    "source": "Schroeder, An Introduction to Thermal Physics, ch. 5",
+    "url": "https://en.wikipedia.org/wiki/Triple_point"
+  },
+  {
+    "id": "phys-0169",
+    "field": "Physics",
+    "subfield": "Optics",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What does a quarter-wave plate do to linearly polarized light at 45° to its axes?",
+    "choices": [
+      "Makes it circularly polarized",
+      "Splits it into two beams of different colour",
+      "Blocks it completely, like a crossed polarizer",
+      "Rotates its polarization by 90°"
+    ],
+    "answer": "Makes it circularly polarized",
+    "explanation": "It delays one component by a quarter wavelength. A half-wave plate rotates linear polarization instead.",
+    "source": "Hecht, Optics, ch. 8",
+    "url": "https://en.wikipedia.org/wiki/Waveplate"
+  },
+  {
+    "id": "phys-0170",
+    "field": "Physics",
+    "subfield": "Astrophysics",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What is a pulsar?",
+    "choices": [
+      "A star that swells and shrinks in size every few days",
+      "A black hole that flashes each time it swallows matter",
+      "A young star surrounded by a pulsing disk of gas and dust",
+      "A rapidly rotating neutron star sweeping beams of radiation"
+    ],
+    "answer": "A rapidly rotating neutron star sweeping beams of radiation",
+    "explanation": "Jocelyn Bell Burnell discovered the first in 1967. Periods range from milliseconds to seconds.",
+    "source": "Carroll and Ostlie, An Introduction to Modern Astrophysics, ch. 16",
+    "url": "https://en.wikipedia.org/wiki/Pulsar"
+  },
+  {
+    "id": "phys-0171",
+    "field": "Physics",
+    "subfield": "Astrophysics",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What is the main sequence on a Hertzsprung–Russell diagram?",
+    "choices": [
+      "The region at lower left occupied by faint, hot white dwarf stars",
+      "The line on which stars first ignite helium in their cores",
+      "The band where stars spend most of their lives fusing core hydrogen",
+      "The track that dying stars follow as they cool into white dwarfs"
+    ],
+    "answer": "The band where stars spend most of their lives fusing core hydrogen",
+    "explanation": "About 90% of stars, including the Sun, lie on it. Massive stars are hot and luminous at its upper left.",
+    "source": "Carroll and Ostlie, An Introduction to Modern Astrophysics, ch. 8",
+    "url": "https://en.wikipedia.org/wiki/Main_sequence"
+  },
+  {
+    "id": "phys-0172",
+    "field": "Physics",
+    "subfield": "Particle physics",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "Which force carrier mediates the strong interaction between quarks?",
+    "choices": [
+      "The gluon",
+      "The photon",
+      "The W boson",
+      "The Higgs boson"
+    ],
+    "answer": "The gluon",
+    "explanation": "Gluons carry colour charge themselves, unlike photons, which are neutral.",
+    "source": "Griffiths, Introduction to Elementary Particles, ch. 2",
+    "url": "https://en.wikipedia.org/wiki/Gluon"
+  },
+  {
+    "id": "phys-0173",
+    "field": "Physics",
+    "subfield": "Condensed matter",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What is a phonon?",
+    "choices": [
+      "A particle of sound in air",
+      "An electron bound to a hole",
+      "A quantum of magnetization",
+      "A quantum of lattice vibration"
+    ],
+    "answer": "A quantum of lattice vibration",
+    "explanation": "Phonons carry heat in insulators and mediate electron pairing in conventional superconductors. A bound electron–hole pair is an exciton.",
+    "source": "Kittel, Introduction to Solid State Physics, ch. 4",
+    "url": "https://en.wikipedia.org/wiki/Phonon"
+  },
+  {
+    "id": "phys-0174",
+    "field": "Physics",
+    "subfield": "Classical mechanics",
+    "tier": 2,
+    "format": "numeric",
+    "prompt": "A ball is dropped from rest. Ignoring air resistance, how far does it fall in 2 seconds, in metres? Use g = 9.8 m/s².",
+    "answer": "19.6",
+    "toleranceAbs": 0.1,
+    "unit": "m",
+    "explanation": "d = ½gt² = ½ × 9.8 × 4 = 19.6 m.",
+    "source": "Halliday, Resnick and Walker, Fundamentals of Physics, ch. 2",
+    "url": "https://en.wikipedia.org/wiki/Free_fall"
+  },
+  {
+    "id": "phys-0175",
+    "field": "Physics",
+    "subfield": "Electromagnetism",
+    "tier": 2,
+    "format": "free_text",
+    "prompt": "What is the name of the rule for finding the direction of the force on a current-carrying wire in a motor, using thumb, first and second fingers?",
+    "answer": "Fleming's left-hand rule",
+    "accepted": [
+      "Fleming's left-hand rule",
+      "left-hand rule",
+      "Fleming's left hand rule"
+    ],
+    "explanation": "Thumb for motion, first finger for field, second finger for current. The right-hand rule is for generators.",
+    "source": "Halliday, Resnick and Walker, Fundamentals of Physics, ch. 28",
+    "url": "https://en.wikipedia.org/wiki/Fleming's_left-hand_rule_for_motors"
+  },
+  {
+    "id": "phys-0176",
+    "field": "Physics",
+    "subfield": "Thermodynamics",
+    "tier": 2,
+    "format": "ordering",
+    "prompt": "Put these in order of specific heat capacity, lowest first.",
+    "answer": "Lead → Copper → Aluminium → Water",
+    "items": [
+      "Lead",
+      "Copper",
+      "Aluminium",
+      "Water"
+    ],
+    "explanation": "About 0.13, 0.39, 0.90 and 4.18 J/(g·K).",
+    "source": "CRC Handbook of Chemistry and Physics",
+    "url": "https://en.wikipedia.org/wiki/Table_of_specific_heat_capacities"
+  },
+  {
+    "id": "phys-0177",
+    "field": "Physics",
+    "subfield": "Quantum",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "What does the no-cloning theorem state?",
+    "choices": [
+      "Quantum information can never be teleported elsewhere",
+      "A quantum measurement can never be undone afterwards",
+      "No two identical fermions can share the same state",
+      "An unknown quantum state cannot be copied exactly"
+    ],
+    "answer": "An unknown quantum state cannot be copied exactly",
+    "explanation": "Wootters, Zurek and Dieks (1982). It underpins quantum key distribution's security.",
+    "source": "Wootters and Zurek, Nature 299 (1982)",
+    "url": "https://en.wikipedia.org/wiki/No-cloning_theorem"
+  },
+  {
+    "id": "phys-0178",
+    "field": "Physics",
+    "subfield": "Quantum",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "What is the Casimir effect?",
+    "choices": [
+      "Repulsion between like charges that grows sharply at short distances",
+      "Attraction between close uncharged plates due to vacuum fluctuations",
+      "The pairing of electrons by lattice vibrations in a superconductor",
+      "The bending of light as it passes close to a massive object"
+    ],
+    "answer": "Attraction between close uncharged plates due to vacuum fluctuations",
+    "explanation": "Predicted in 1948; measured precisely by Lamoreaux in 1997.",
+    "source": "Casimir, Proc. KNAW 51 (1948)",
+    "url": "https://en.wikipedia.org/wiki/Casimir_effect"
+  },
+  {
+    "id": "phys-0179",
+    "field": "Physics",
+    "subfield": "Particle physics",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "What is asymptotic freedom?",
+    "choices": [
+      "The weak force grows stronger at very high energies",
+      "The strong force weakens at very short distances",
+      "Quarks move freely at low energies and long range",
+      "Gravity becomes negligible at very large distances"
+    ],
+    "answer": "The strong force weakens at very short distances",
+    "explanation": "Gross, Wilczek and Politzer (1973) shared the 2004 Nobel Prize. It permits perturbative QCD calculations at high energy.",
+    "source": "Gross and Wilczek, Physical Review Letters 30 (1973)",
+    "url": "https://en.wikipedia.org/wiki/Asymptotic_freedom"
+  },
+  {
+    "id": "phys-0180",
+    "field": "Physics",
+    "subfield": "Relativity",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "What is frame dragging?",
+    "choices": [
+      "Light being redshifted as it climbs out of a gravity well",
+      "A rotating mass twisting spacetime around it",
+      "Moving objects appearing shorter",
+      "Clocks slowing down at high speed"
+    ],
+    "answer": "A rotating mass twisting spacetime around it",
+    "explanation": "Gravity Probe B measured the Lense–Thirring effect around Earth in 2011.",
+    "source": "Everitt et al., Physical Review Letters 106 (2011)",
+    "url": "https://en.wikipedia.org/wiki/Frame-dragging"
+  },
+  {
+    "id": "phys-0181",
+    "field": "Physics",
+    "subfield": "Astrophysics",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "What is the 'Hawking temperature' of a black hole inversely proportional to?",
+    "choices": [
+      "Its spin",
+      "Its mass",
+      "Its charge",
+      "Its age"
+    ],
+    "answer": "Its mass",
+    "explanation": "T = ħc³/(8πGMk). A solar-mass black hole is about 60 nK, colder than the CMB, so it grows rather than evaporates.",
+    "source": "Hawking, Communications in Mathematical Physics 43 (1975)",
+    "url": "https://en.wikipedia.org/wiki/Hawking_radiation"
+  },
+  {
+    "id": "phys-0182",
+    "field": "Physics",
+    "subfield": "Condensed matter",
+    "tier": 3,
+    "format": "free_text",
+    "prompt": "What name is given to quasiparticles in two-dimensional systems whose exchange gives a phase other than +1 or −1?",
+    "answer": "Anyons",
+    "accepted": [
+      "anyon",
+      "anyons"
+    ],
+    "explanation": "Wilczek coined the name in 1982. Experiments in 2020 saw anyonic braiding in fractional quantum Hall systems.",
+    "source": "Wilczek, Physical Review Letters 49 (1982)",
+    "url": "https://en.wikipedia.org/wiki/Anyon"
   }
 ]

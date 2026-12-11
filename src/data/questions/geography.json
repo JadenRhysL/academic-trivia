@@ -1709,5 +1709,1619 @@
     "explanation": "W. Arthur Lewis (1954) argued that a modern sector can expand without raising wages while it draws on surplus agricultural labour, until the 'Lewis turning point'.",
     "source": "Lewis, The Manchester School 22 (1954)",
     "url": "https://en.wikipedia.org/wiki/Dual-sector_model"
+  },
+  {
+    "id": "geog-0092",
+    "field": "Geography",
+    "subfield": "Countries and capitals",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What is the capital of Brazil?",
+    "choices": [
+      "Salvador da Bahia",
+      "São Paulo",
+      "Brasília",
+      "Rio de Janeiro"
+    ],
+    "answer": "Brasília",
+    "explanation": "Brasília, designed by Lúcio Costa and Oscar Niemeyer, replaced Rio de Janeiro in 1960.",
+    "source": "CIA World Factbook",
+    "url": "https://en.wikipedia.org/wiki/Brasília"
+  },
+  {
+    "id": "geog-0093",
+    "field": "Geography",
+    "subfield": "Countries and capitals",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What is the capital of New Zealand?",
+    "choices": [
+      "Auckland",
+      "Wellington",
+      "Christchurch",
+      "Dunedin"
+    ],
+    "answer": "Wellington",
+    "explanation": "Wellington became the capital in 1865 because of its central location. Auckland is the largest city.",
+    "source": "CIA World Factbook",
+    "url": "https://en.wikipedia.org/wiki/Wellington"
+  },
+  {
+    "id": "geog-0094",
+    "field": "Geography",
+    "subfield": "Countries and capitals",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What is the capital of Kenya?",
+    "choices": [
+      "Nairobi",
+      "Kampala",
+      "Mombasa",
+      "Dar es Salaam"
+    ],
+    "answer": "Nairobi",
+    "explanation": "Nairobi began as a railway depot on the Uganda Railway in 1899. Kampala is Uganda's capital.",
+    "source": "CIA World Factbook",
+    "url": "https://en.wikipedia.org/wiki/Nairobi"
+  },
+  {
+    "id": "geog-0095",
+    "field": "Geography",
+    "subfield": "Countries and capitals",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What is the capital of South Korea?",
+    "choices": [
+      "Seoul",
+      "Busan",
+      "Pyongyang",
+      "Incheon"
+    ],
+    "answer": "Seoul",
+    "explanation": "About half of South Korea's people live in the Seoul Capital Area.",
+    "source": "CIA World Factbook",
+    "url": "https://en.wikipedia.org/wiki/Seoul"
+  },
+  {
+    "id": "geog-0096",
+    "field": "Geography",
+    "subfield": "Countries and capitals",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What is the capital of Switzerland?",
+    "choices": [
+      "Basel",
+      "Zurich",
+      "Bern",
+      "Geneva"
+    ],
+    "answer": "Bern",
+    "explanation": "Bern is officially the 'federal city'; Zurich is the largest city.",
+    "source": "CIA World Factbook",
+    "url": "https://en.wikipedia.org/wiki/Bern"
+  },
+  {
+    "id": "geog-0097",
+    "field": "Geography",
+    "subfield": "Countries and capitals",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Which country's capital is Hanoi?",
+    "choices": [
+      "Cambodia",
+      "Vietnam",
+      "Laos",
+      "Thailand"
+    ],
+    "answer": "Vietnam",
+    "explanation": "Ho Chi Minh City, formerly Saigon, is larger.",
+    "source": "CIA World Factbook",
+    "url": "https://en.wikipedia.org/wiki/Hanoi"
+  },
+  {
+    "id": "geog-0098",
+    "field": "Geography",
+    "subfield": "Countries and capitals",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Which country is shaped like a boot?",
+    "choices": [
+      "Portugal",
+      "Greece",
+      "Chile",
+      "Italy"
+    ],
+    "answer": "Italy",
+    "explanation": "The 'heel' is Apulia and the 'toe' Calabria.",
+    "source": "National Geographic Atlas of the World",
+    "url": "https://en.wikipedia.org/wiki/Italian_Peninsula"
+  },
+  {
+    "id": "geog-0099",
+    "field": "Geography",
+    "subfield": "Countries and capitals",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Which country is home to the city of Timbuktu?",
+    "choices": [
+      "Mali",
+      "Mauritania",
+      "Niger",
+      "Chad"
+    ],
+    "answer": "Mali",
+    "explanation": "Timbuktu was a centre of Islamic scholarship and the trans-Saharan trade from the 14th century.",
+    "source": "Encyclopaedia Britannica, 'Timbuktu'",
+    "url": "https://en.wikipedia.org/wiki/Timbuktu"
+  },
+  {
+    "id": "geog-0100",
+    "field": "Geography",
+    "subfield": "Physical geography",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What is the longest river in South America?",
+    "choices": [
+      "Paraná",
+      "São Francisco",
+      "Amazon",
+      "Orinoco"
+    ],
+    "answer": "Amazon",
+    "explanation": "The Amazon carries about a fifth of the world's river discharge into the sea.",
+    "source": "Strahler and Strahler, Physical Geography",
+    "url": "https://en.wikipedia.org/wiki/Amazon_River"
+  },
+  {
+    "id": "geog-0101",
+    "field": "Geography",
+    "subfield": "Physical geography",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Which is the largest of North America's Great Lakes by area?",
+    "choices": [
+      "Lake Huron",
+      "Lake Ontario",
+      "Lake Michigan",
+      "Lake Superior"
+    ],
+    "answer": "Lake Superior",
+    "explanation": "Superior is the largest freshwater lake by area in the world. Michigan and Huron are hydrologically one lake.",
+    "source": "National Geographic Atlas of the World",
+    "url": "https://en.wikipedia.org/wiki/Lake_Superior"
+  },
+  {
+    "id": "geog-0102",
+    "field": "Geography",
+    "subfield": "Physical geography",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What is a peninsula?",
+    "choices": [
+      "Land surrounded by water on three sides",
+      "A low area of land between hills or mountains",
+      "Land completely surrounded by water",
+      "A narrow strip of land joining two larger areas"
+    ],
+    "answer": "Land surrounded by water on three sides",
+    "explanation": "A narrow strip joining two landmasses is an isthmus.",
+    "source": "Strahler and Strahler, Physical Geography",
+    "url": "https://en.wikipedia.org/wiki/Peninsula"
+  },
+  {
+    "id": "geog-0103",
+    "field": "Geography",
+    "subfield": "Physical geography",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What is a delta?",
+    "choices": [
+      "Landform built of sediment where a river enters a sea or lake",
+      "A bend in a river that has been cut off from the channel",
+      "A steep-sided valley carved by a fast river through hard, resistant rock",
+      "The point at which a river first rises from a spring"
+    ],
+    "answer": "Landform built of sediment where a river enters a sea or lake",
+    "explanation": "The word comes from the Greek letter Δ, which Herodotus used for the Nile's mouth.",
+    "source": "Strahler and Strahler, Physical Geography",
+    "url": "https://en.wikipedia.org/wiki/River_delta"
+  },
+  {
+    "id": "geog-0104",
+    "field": "Geography",
+    "subfield": "Physical geography",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What is an archipelago?",
+    "choices": [
+      "A cone-shaped mountain formed by lava",
+      "A deep trench on the ocean floor",
+      "A coral reef surrounding a lagoon",
+      "A group or chain of islands"
+    ],
+    "answer": "A group or chain of islands",
+    "explanation": "Indonesia, with over 17,000 islands, is the largest archipelagic state. A ring-shaped reef is an atoll.",
+    "source": "Strahler and Strahler, Physical Geography",
+    "url": "https://en.wikipedia.org/wiki/Archipelago"
+  },
+  {
+    "id": "geog-0105",
+    "field": "Geography",
+    "subfield": "Physical geography",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Which layer of the atmosphere contains most weather?",
+    "choices": [
+      "Thermosphere",
+      "Mesosphere",
+      "Troposphere",
+      "Stratosphere"
+    ],
+    "answer": "Troposphere",
+    "explanation": "The troposphere holds about 75% of the atmosphere's mass and nearly all its water vapour.",
+    "source": "Strahler and Strahler, Physical Geography, ch. 1",
+    "url": "https://en.wikipedia.org/wiki/Troposphere"
+  },
+  {
+    "id": "geog-0106",
+    "field": "Geography",
+    "subfield": "Physical geography",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What is the name of the supercontinent that broke apart beginning about 200 million years ago?",
+    "choices": [
+      "Rodinia",
+      "Laurasia",
+      "Pangaea",
+      "Gondwana"
+    ],
+    "answer": "Pangaea",
+    "explanation": "Pangaea split into Laurasia in the north and Gondwana in the south. Rodinia was an earlier supercontinent.",
+    "source": "Strahler and Strahler, Physical Geography",
+    "url": "https://en.wikipedia.org/wiki/Pangaea"
+  },
+  {
+    "id": "geog-0107",
+    "field": "Geography",
+    "subfield": "Physical geography",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Which waterfall lies on the border between Zambia and Zimbabwe?",
+    "choices": [
+      "Victoria Falls",
+      "Kaieteur Falls",
+      "Niagara Falls",
+      "Iguazu Falls"
+    ],
+    "answer": "Victoria Falls",
+    "explanation": "Local people call it Mosi-oa-Tunya, 'the smoke that thunders'. It is on the Zambezi.",
+    "source": "National Geographic Atlas of the World",
+    "url": "https://en.wikipedia.org/wiki/Victoria_Falls"
+  },
+  {
+    "id": "geog-0108",
+    "field": "Geography",
+    "subfield": "Physical geography",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Which sea is so salty that people float in it easily, on the border of Israel and Jordan?",
+    "choices": [
+      "Red Sea",
+      "Dead Sea",
+      "Caspian Sea",
+      "Sea of Galilee"
+    ],
+    "answer": "Dead Sea",
+    "explanation": "Its salinity is about 34%, nearly ten times that of the ocean.",
+    "source": "National Geographic Atlas of the World",
+    "url": "https://en.wikipedia.org/wiki/Dead_Sea"
+  },
+  {
+    "id": "geog-0109",
+    "field": "Geography",
+    "subfield": "Physical geography",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Which country has the most volcanoes active in historical times?",
+    "choices": [
+      "Indonesia",
+      "Chile",
+      "Italy",
+      "Japan, with Fuji"
+    ],
+    "answer": "Indonesia",
+    "explanation": "Indonesia has about 76 historically active volcanoes, including Tambora (1815) and Krakatoa (1883).",
+    "source": "Global Volcanism Program, Smithsonian",
+    "url": "https://en.wikipedia.org/wiki/Volcanoes_of_Indonesia"
+  },
+  {
+    "id": "geog-0110",
+    "field": "Geography",
+    "subfield": "Physical geography",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What kind of plate boundary forms the San Andreas Fault?",
+    "choices": [
+      "Convergent",
+      "Subduction",
+      "Transform",
+      "Divergent"
+    ],
+    "answer": "Transform",
+    "explanation": "The Pacific Plate slides north-west past the North American Plate.",
+    "source": "Strahler and Strahler, Physical Geography, ch. 13",
+    "url": "https://en.wikipedia.org/wiki/San_Andreas_Fault"
+  },
+  {
+    "id": "geog-0111",
+    "field": "Geography",
+    "subfield": "Physical geography",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What is the Sahel?",
+    "choices": [
+      "A tropical rainforest region of central Africa",
+      "A semi-arid belt along the southern edge of the Sahara",
+      "A sea of sand dunes in the middle of the Sahara",
+      "A mountain range in North Africa running close to the Atlantic"
+    ],
+    "answer": "A semi-arid belt along the southern edge of the Sahara",
+    "explanation": "It stretches from Senegal to Sudan and is prone to drought and desertification.",
+    "source": "Strahler and Strahler, Physical Geography",
+    "url": "https://en.wikipedia.org/wiki/Sahel"
+  },
+  {
+    "id": "geog-0112",
+    "field": "Geography",
+    "subfield": "Human geography",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Which country has the most native speakers of Spanish?",
+    "choices": [
+      "Spain",
+      "Argentina",
+      "Mexico",
+      "Colombia"
+    ],
+    "answer": "Mexico",
+    "explanation": "Mexico has about 130 million people. The United States, with over 40 million native speakers, is also among the largest.",
+    "source": "Instituto Cervantes, El español en el mundo (2024)",
+    "url": "https://en.wikipedia.org/wiki/Hispanophone"
+  },
+  {
+    "id": "geog-0113",
+    "field": "Geography",
+    "subfield": "Countries and capitals",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Which country has the longest coastline in the world?",
+    "choices": [
+      "Norway",
+      "Russia",
+      "Canada",
+      "Indonesia"
+    ],
+    "answer": "Canada",
+    "explanation": "Canada's coastline is about 202,000 km, thanks to its Arctic islands. Measured lengths depend on scale, the coastline paradox.",
+    "source": "CIA World Factbook",
+    "url": "https://en.wikipedia.org/wiki/List_of_countries_by_length_of_coastline"
+  },
+  {
+    "id": "geog-0114",
+    "field": "Geography",
+    "subfield": "Human geography",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What is urbanization?",
+    "choices": [
+      "The process of making a city's centre more expensive",
+      "The movement of people out of cities into the suburbs",
+      "The building of new roads, railways and power lines in rural areas",
+      "The growth in the share of people living in towns and cities"
+    ],
+    "answer": "The growth in the share of people living in towns and cities",
+    "explanation": "More than half the world's people have lived in urban areas since about 2007. The last option describes gentrification.",
+    "source": "Knox and Marston, Human Geography",
+    "url": "https://en.wikipedia.org/wiki/Urbanization"
+  },
+  {
+    "id": "geog-0115",
+    "field": "Geography",
+    "subfield": "Human geography",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Which religion has the most followers in India?",
+    "choices": [
+      "Buddhism",
+      "Hinduism",
+      "Sikhism",
+      "Islam"
+    ],
+    "answer": "Hinduism",
+    "explanation": "About 80% of Indians are Hindu and about 14% Muslim.",
+    "source": "Census of India 2011",
+    "url": "https://en.wikipedia.org/wiki/Religion_in_India"
+  },
+  {
+    "id": "geog-0116",
+    "field": "Geography",
+    "subfield": "Human geography",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What is the official language of Brazil?",
+    "choices": [
+      "Portuguese",
+      "French",
+      "Spanish",
+      "Brazilian Creole"
+    ],
+    "answer": "Portuguese",
+    "explanation": "Portugal colonized Brazil from 1500; Brazil is the largest Portuguese-speaking country.",
+    "source": "CIA World Factbook",
+    "url": "https://en.wikipedia.org/wiki/Portuguese_language"
+  },
+  {
+    "id": "geog-0117",
+    "field": "Geography",
+    "subfield": "Maps and navigation",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What do contour lines on a map show?",
+    "choices": [
+      "Points of equal elevation",
+      "Routes of travel",
+      "Political and administrative boundaries",
+      "Average rainfall"
+    ],
+    "answer": "Points of equal elevation",
+    "explanation": "Closely spaced contours mean a steep slope.",
+    "source": "Campbell, Map Use and Analysis",
+    "url": "https://en.wikipedia.org/wiki/Contour_line"
+  },
+  {
+    "id": "geog-0118",
+    "field": "Geography",
+    "subfield": "Maps and navigation",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Which map projection, from 1569, keeps compass bearings straight but greatly enlarges polar areas?",
+    "choices": [
+      "Peters (Gall–Peters)",
+      "Robinson",
+      "Winkel tripel",
+      "Mercator"
+    ],
+    "answer": "Mercator",
+    "explanation": "Greenland looks as big as Africa, though Africa is about 14 times larger.",
+    "source": "Snyder, Flattening the Earth",
+    "url": "https://en.wikipedia.org/wiki/Mercator_projection"
+  },
+  {
+    "id": "geog-0119",
+    "field": "Geography",
+    "subfield": "Maps and navigation",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What does latitude measure?",
+    "choices": [
+      "Time difference from Greenwich",
+      "Distance east or west of the prime meridian",
+      "Distance north or south of the equator",
+      "Height above sea level"
+    ],
+    "answer": "Distance north or south of the equator",
+    "explanation": "Latitude runs from 0° at the equator to 90° at the poles.",
+    "source": "Strahler and Strahler, Physical Geography, ch. 1",
+    "url": "https://en.wikipedia.org/wiki/Latitude"
+  },
+  {
+    "id": "geog-0120",
+    "field": "Geography",
+    "subfield": "Regions",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Which three countries make up Scandinavia in the strict sense?",
+    "choices": [
+      "Denmark, Iceland and Norway",
+      "Denmark, Norway and Sweden",
+      "Norway, Sweden and Finland",
+      "Sweden, Finland and Iceland"
+    ],
+    "answer": "Denmark, Norway and Sweden",
+    "explanation": "Including Finland and Iceland gives the wider 'Nordic countries'.",
+    "source": "Encyclopaedia Britannica, 'Scandinavia'",
+    "url": "https://en.wikipedia.org/wiki/Scandinavia"
+  },
+  {
+    "id": "geog-0121",
+    "field": "Geography",
+    "subfield": "Regions",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Which body of water separates Great Britain from mainland Europe at its narrowest point?",
+    "choices": [
+      "Bristol Channel",
+      "North Channel",
+      "Irish Sea",
+      "Strait of Dover"
+    ],
+    "answer": "Strait of Dover",
+    "explanation": "The strait is about 33 km wide. The Channel Tunnel runs beneath it.",
+    "source": "National Geographic Atlas of the World",
+    "url": "https://en.wikipedia.org/wiki/Strait_of_Dover"
+  },
+  {
+    "id": "geog-0122",
+    "field": "Geography",
+    "subfield": "Physical geography",
+    "tier": 1,
+    "format": "numeric",
+    "prompt": "How tall is Mount Everest, in metres, by the 2020 China–Nepal survey?",
+    "answer": "8849",
+    "toleranceAbs": 1,
+    "unit": "m",
+    "explanation": "8,848.86 m, announced jointly in December 2020.",
+    "source": "Survey Department of Nepal (2020)",
+    "url": "https://en.wikipedia.org/wiki/Mount_Everest"
+  },
+  {
+    "id": "geog-0123",
+    "field": "Geography",
+    "subfield": "Countries and capitals",
+    "tier": 1,
+    "format": "numeric",
+    "prompt": "How many states does the United States have?",
+    "answer": "50",
+    "toleranceAbs": 0,
+    "explanation": "Hawaii and Alaska became the 49th and 50th in 1959.",
+    "source": "CIA World Factbook",
+    "url": "https://en.wikipedia.org/wiki/U.S._state"
+  },
+  {
+    "id": "geog-0124",
+    "field": "Geography",
+    "subfield": "Countries and capitals",
+    "tier": 1,
+    "format": "free_text",
+    "prompt": "What is the capital of Spain?",
+    "answer": "Madrid",
+    "accepted": [
+      "Madrid"
+    ],
+    "explanation": "Philip II made Madrid the seat of court in 1561 because of its central position.",
+    "source": "CIA World Factbook",
+    "url": "https://en.wikipedia.org/wiki/Madrid"
+  },
+  {
+    "id": "geog-0125",
+    "field": "Geography",
+    "subfield": "Physical geography",
+    "tier": 1,
+    "format": "free_text",
+    "prompt": "Which river, the longest in Asia, flows through Shanghai into the East China Sea?",
+    "answer": "Yangtze",
+    "accepted": [
+      "Yangtze",
+      "Yangtze River",
+      "Chang Jiang",
+      "Changjiang",
+      "Yangzi"
+    ],
+    "explanation": "About 6,300 km long, it is the third-longest river in the world. The Three Gorges Dam spans it.",
+    "source": "National Geographic Atlas of the World",
+    "url": "https://en.wikipedia.org/wiki/Yangtze"
+  },
+  {
+    "id": "geog-0126",
+    "field": "Geography",
+    "subfield": "Physical geography",
+    "tier": 1,
+    "format": "ordering",
+    "prompt": "Put these oceans in order of area, largest first.",
+    "answer": "Pacific → Atlantic → Indian → Southern → Arctic",
+    "items": [
+      "Pacific",
+      "Atlantic",
+      "Indian",
+      "Southern",
+      "Arctic"
+    ],
+    "explanation": "The Pacific covers about 165 million km²; the Arctic about 15 million km².",
+    "source": "National Geographic Atlas of the World",
+    "url": "https://en.wikipedia.org/wiki/Ocean"
+  },
+  {
+    "id": "geog-0127",
+    "field": "Geography",
+    "subfield": "Countries and capitals",
+    "tier": 1,
+    "format": "ordering",
+    "prompt": "Put these countries in order of population, largest first (2024 estimates).",
+    "answer": "India → United States → Brazil → Japan",
+    "items": [
+      "India",
+      "United States",
+      "Brazil",
+      "Japan"
+    ],
+    "explanation": "About 1.45 billion, 345 million, 212 million and 124 million.",
+    "source": "UN DESA, World Population Prospects 2024",
+    "url": "https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_population"
+  },
+  {
+    "id": "geog-0128",
+    "field": "Geography",
+    "subfield": "Countries and capitals",
+    "tier": 1,
+    "format": "ordering",
+    "prompt": "Put these capitals in order from north to south.",
+    "answer": "Oslo → Berlin → Rome → Cairo → Nairobi",
+    "items": [
+      "Oslo",
+      "Berlin",
+      "Rome",
+      "Cairo",
+      "Nairobi"
+    ],
+    "explanation": "Oslo 59.9°N, Berlin 52.5°N, Rome 41.9°N, Cairo 30.0°N and Nairobi 1.3°S.",
+    "source": "National Geographic Atlas of the World",
+    "url": "https://en.wikipedia.org/wiki/List_of_national_capitals"
+  },
+  {
+    "id": "geog-0129",
+    "field": "Geography",
+    "subfield": "Physical geography",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What is a cirque?",
+    "choices": [
+      "A circular lake that fills the crater of an extinct volcano",
+      "A ring of sand dunes surrounding an oasis in a desert",
+      "A round sinkhole formed where limestone has dissolved",
+      "A bowl-shaped hollow carved by a glacier at a valley head"
+    ],
+    "answer": "A bowl-shaped hollow carved by a glacier at a valley head",
+    "explanation": "Cirques often hold small lakes called tarns. Two cirques back to back leave a sharp ridge, an arête.",
+    "source": "Strahler and Strahler, Physical Geography, ch. 19",
+    "url": "https://en.wikipedia.org/wiki/Cirque"
+  },
+  {
+    "id": "geog-0130",
+    "field": "Geography",
+    "subfield": "Physical geography",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What is a drumlin?",
+    "choices": [
+      "A flat-topped hill left standing after erosion of plateaus",
+      "A sand ridge built across a bay by longshore drift",
+      "A steep-sided hill formed from the plug of a volcano",
+      "An elongated hill of glacial till shaped by moving ice"
+    ],
+    "answer": "An elongated hill of glacial till shaped by moving ice",
+    "explanation": "Drumlins point in the direction of ice flow, with the blunt end facing upstream.",
+    "source": "Strahler and Strahler, Physical Geography, ch. 19",
+    "url": "https://en.wikipedia.org/wiki/Drumlin"
+  },
+  {
+    "id": "geog-0131",
+    "field": "Geography",
+    "subfield": "Physical geography",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What is an El Niño event?",
+    "choices": [
+      "A cold current that brings fog and dryness to the coast of northern Chile and southern Peru",
+      "An unusual warming of the eastern tropical Pacific that shifts weather worldwide",
+      "A seasonal shift in winds that brings heavy summer rain to South Asia",
+      "A cyclone that forms over warm water in the south-western Pacific"
+    ],
+    "answer": "An unusual warming of the eastern tropical Pacific that shifts weather worldwide",
+    "explanation": "It weakens the trade winds and Peruvian upwelling. La Niña is the cool phase of ENSO.",
+    "source": "Strahler and Strahler, Physical Geography, ch. 7",
+    "url": "https://en.wikipedia.org/wiki/El_Niño"
+  },
+  {
+    "id": "geog-0132",
+    "field": "Geography",
+    "subfield": "Physical geography",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What is the Gulf Stream?",
+    "choices": [
+      "A wind pattern that carries moist air from the Gulf to the Midwest",
+      "A deep current that sinks near Greenland and flows toward Antarctica",
+      "A warm Atlantic current flowing from the Gulf of Mexico toward Europe",
+      "A cold current that flows south along the coast of eastern Canada and New England"
+    ],
+    "answer": "A warm Atlantic current flowing from the Gulf of Mexico toward Europe",
+    "explanation": "Its extension, the North Atlantic Drift, keeps western Europe mild. The second option is the Labrador Current.",
+    "source": "Strahler and Strahler, Physical Geography, ch. 7",
+    "url": "https://en.wikipedia.org/wiki/Gulf_Stream"
+  },
+  {
+    "id": "geog-0133",
+    "field": "Geography",
+    "subfield": "Physical geography",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What is a barchan?",
+    "choices": [
+      "A star-shaped dune formed by winds from many sides",
+      "A low sand sheet with no clear dune form at all",
+      "A crescent-shaped dune with horns pointing downwind",
+      "A long, straight dune ridge parallel to the prevailing wind"
+    ],
+    "answer": "A crescent-shaped dune with horns pointing downwind",
+    "explanation": "Barchans form where sand is scarce and the wind comes from one direction. The second option is a seif.",
+    "source": "Strahler and Strahler, Physical Geography, ch. 20",
+    "url": "https://en.wikipedia.org/wiki/Barchan"
+  },
+  {
+    "id": "geog-0134",
+    "field": "Geography",
+    "subfield": "Physical geography",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What is an atoll?",
+    "choices": [
+      "A ring-shaped coral reef around a lagoon, often on a sunken volcano",
+      "A sandbar that links an island to the mainland at low tide",
+      "A steep-sided island formed by uplift along an active fault line in the sea",
+      "A flat-topped seamount that was eroded at sea level and then sank"
+    ],
+    "answer": "A ring-shaped coral reef around a lagoon, often on a sunken volcano",
+    "explanation": "Darwin explained atolls by subsidence. The last option is a guyot; the third, a tombolo.",
+    "source": "Strahler and Strahler, Physical Geography, ch. 18",
+    "url": "https://en.wikipedia.org/wiki/Atoll"
+  },
+  {
+    "id": "geog-0135",
+    "field": "Geography",
+    "subfield": "Physical geography",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What is the chief cause of the Mediterranean climate's dry summers?",
+    "choices": [
+      "Cold ocean currents that chill the air and stop it from rising",
+      "The subtropical high-pressure belt shifting poleward in summer",
+      "Mountains along the coast blocking moist air from the ocean",
+      "Monsoon winds blowing from the land toward the sea in summer"
+    ],
+    "answer": "The subtropical high-pressure belt shifting poleward in summer",
+    "explanation": "Winter rain comes as the westerlies and their storms move equatorward. The climate occurs on west coasts around 30–40°.",
+    "source": "Strahler and Strahler, Physical Geography, ch. 9",
+    "url": "https://en.wikipedia.org/wiki/Mediterranean_climate"
+  },
+  {
+    "id": "geog-0136",
+    "field": "Geography",
+    "subfield": "Physical geography",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What is a cuesta?",
+    "choices": [
+      "A narrow, winding ridge of sand and gravel deposited by a stream under a glacier",
+      "A pointed peak left where three or more glacial cirques have met",
+      "A flat-topped hill capped by resistant rock with steep sides all round",
+      "A ridge with a gentle dip slope on one side and a steep scarp on the other"
+    ],
+    "answer": "A ridge with a gentle dip slope on one side and a steep scarp on the other",
+    "explanation": "Cuestas form on gently tilted strata. The others are an esker, a mesa (or butte) and a horn.",
+    "source": "Strahler and Strahler, Physical Geography, ch. 15",
+    "url": "https://en.wikipedia.org/wiki/Cuesta"
+  },
+  {
+    "id": "geog-0137",
+    "field": "Geography",
+    "subfield": "Physical geography",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "Which river is the longest in Europe?",
+    "choices": [
+      "Volga",
+      "Rhine",
+      "Dnieper",
+      "Danube"
+    ],
+    "answer": "Volga",
+    "explanation": "The Volga runs about 3,530 km to the Caspian Sea. The Danube is second.",
+    "source": "National Geographic Atlas of the World",
+    "url": "https://en.wikipedia.org/wiki/Volga"
+  },
+  {
+    "id": "geog-0138",
+    "field": "Geography",
+    "subfield": "Physical geography",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What is the highest mountain in North America?",
+    "choices": [
+      "Mount Whitney",
+      "Pico de Orizaba",
+      "Denali",
+      "Mount Logan"
+    ],
+    "answer": "Denali",
+    "explanation": "Denali is 6,190 m. Officially renamed from Mount McKinley in 2015, it was renamed back federally in 2025 though Alaska still uses Denali.",
+    "source": "National Geographic Atlas of the World",
+    "url": "https://en.wikipedia.org/wiki/Denali"
+  },
+  {
+    "id": "geog-0139",
+    "field": "Geography",
+    "subfield": "Physical geography",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "Which desert, along Namibia's coast, is often called the world's oldest?",
+    "choices": [
+      "Atacama",
+      "Namib",
+      "Kalahari",
+      "Karoo"
+    ],
+    "answer": "Namib",
+    "explanation": "It has been arid or semi-arid for at least 55 million years. The Kalahari is inland and less dry.",
+    "source": "National Geographic Atlas of the World",
+    "url": "https://en.wikipedia.org/wiki/Namib"
+  },
+  {
+    "id": "geog-0140",
+    "field": "Geography",
+    "subfield": "Physical geography",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "Which strait separates Asia from North America?",
+    "choices": [
+      "Davis Strait",
+      "Strait of Magellan",
+      "Bering Strait",
+      "Tsugaru Strait"
+    ],
+    "answer": "Bering Strait",
+    "explanation": "It is about 82 km wide. Lower sea levels in the ice ages exposed a land bridge, Beringia.",
+    "source": "National Geographic Atlas of the World",
+    "url": "https://en.wikipedia.org/wiki/Bering_Strait"
+  },
+  {
+    "id": "geog-0141",
+    "field": "Geography",
+    "subfield": "Human geography",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What is a megalopolis?",
+    "choices": [
+      "A city whose economy rests entirely on a single industry",
+      "A city built from scratch as a national capital by a government",
+      "A single city with more than ten million people living inside its official limits",
+      "A chain of adjoining metropolitan areas, like Boston to Washington"
+    ],
+    "answer": "A chain of adjoining metropolitan areas, like Boston to Washington",
+    "explanation": "Jean Gottmann popularized the term in 1961 for the US north-east corridor.",
+    "source": "Gottmann, Megalopolis (1961)",
+    "url": "https://en.wikipedia.org/wiki/Megalopolis"
+  },
+  {
+    "id": "geog-0142",
+    "field": "Geography",
+    "subfield": "Human geography",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What does the total fertility rate measure?",
+    "choices": [
+      "The average number of children a woman would have over her lifetime",
+      "The number of births per thousand people in a population each year",
+      "The share of women of childbearing age who have at least one child",
+      "The number of children who survive past their fifth birthday per family"
+    ],
+    "answer": "The average number of children a woman would have over her lifetime",
+    "explanation": "About 2.1 is replacement level in low-mortality populations. The second option is the crude birth rate.",
+    "source": "UN DESA, World Population Prospects 2024",
+    "url": "https://en.wikipedia.org/wiki/Total_fertility_rate"
+  },
+  {
+    "id": "geog-0143",
+    "field": "Geography",
+    "subfield": "Human geography",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What is gentrification?",
+    "choices": [
+      "Wealthier newcomers moving into a poorer neighbourhood and changing it",
+      "The spread of suburbs into farmland at the edge of a growing city",
+      "A government program that clears slums in order to build blocks of public housing",
+      "A decline of city centres as businesses move to out-of-town malls"
+    ],
+    "answer": "Wealthier newcomers moving into a poorer neighbourhood and changing it",
+    "explanation": "Ruth Glass coined the term in 1964 about London.",
+    "source": "Knox and Marston, Human Geography",
+    "url": "https://en.wikipedia.org/wiki/Gentrification"
+  },
+  {
+    "id": "geog-0144",
+    "field": "Geography",
+    "subfield": "Human geography",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What is a 'brain drain'?",
+    "choices": [
+      "The emigration of highly skilled people from a country",
+      "The flight of investment capital during a financial crisis",
+      "The loss of farmland as cities expand into the countryside",
+      "A decline in school standards caused by funding cuts"
+    ],
+    "answer": "The emigration of highly skilled people from a country",
+    "explanation": "Many skilled workers leave poorer countries for higher wages abroad; remittances partly offset the loss.",
+    "source": "Knox and Marston, Human Geography",
+    "url": "https://en.wikipedia.org/wiki/Human_capital_flight"
+  },
+  {
+    "id": "geog-0145",
+    "field": "Geography",
+    "subfield": "Human geography",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What is the Sun Belt in the United States?",
+    "choices": [
+      "The southern and south-western states that grew fast after 1950",
+      "The coastal states of the Gulf of Mexico that face hurricanes",
+      "The farm states of the Great Plains with long growing seasons",
+      "The states that produce most of the country's solar power today"
+    ],
+    "answer": "The southern and south-western states that grew fast after 1950",
+    "explanation": "Air conditioning, cheaper land and retirement migration drove its growth. Kevin Phillips coined the term in 1969.",
+    "source": "Knox and Marston, Human Geography",
+    "url": "https://en.wikipedia.org/wiki/Sun_Belt"
+  },
+  {
+    "id": "geog-0146",
+    "field": "Geography",
+    "subfield": "Human geography",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "Which language family includes Finnish, Estonian and Hungarian?",
+    "choices": [
+      "Uralic",
+      "Altaic",
+      "Turkic",
+      "Indo-European"
+    ],
+    "answer": "Uralic",
+    "explanation": "Hungarian and Finnish split thousands of years ago and are not mutually intelligible.",
+    "source": "Ethnologue (2024)",
+    "url": "https://en.wikipedia.org/wiki/Uralic_languages"
+  },
+  {
+    "id": "geog-0147",
+    "field": "Geography",
+    "subfield": "Political geography",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What is an enclave?",
+    "choices": [
+      "A region with its own language inside a larger country",
+      "A strip of land joining two parts of the same country",
+      "A territory entirely surrounded by another state",
+      "A part of a country separated from its main territory"
+    ],
+    "answer": "A territory entirely surrounded by another state",
+    "explanation": "Lesotho, San Marino and Vatican City are enclaved states. A territory cut off from its own country is an exclave, like Kaliningrad.",
+    "source": "Encyclopaedia Britannica",
+    "url": "https://en.wikipedia.org/wiki/Enclave_and_exclave"
+  },
+  {
+    "id": "geog-0148",
+    "field": "Geography",
+    "subfield": "Political geography",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "Which country's territory includes the Canary Islands?",
+    "choices": [
+      "Morocco",
+      "Portugal",
+      "France",
+      "Spain"
+    ],
+    "answer": "Spain",
+    "explanation": "They lie about 100 km off Morocco. Madeira and the Azores belong to Portugal.",
+    "source": "CIA World Factbook",
+    "url": "https://en.wikipedia.org/wiki/Canary_Islands"
+  },
+  {
+    "id": "geog-0149",
+    "field": "Geography",
+    "subfield": "Political geography",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "Which two countries share the island of Hispaniola?",
+    "choices": [
+      "Haiti and the Dominican Republic",
+      "Haiti and Cuba",
+      "Puerto Rico and the Dominican Republic",
+      "Cuba and Jamaica"
+    ],
+    "answer": "Haiti and the Dominican Republic",
+    "explanation": "Haiti covers the western third. Columbus landed there in 1492.",
+    "source": "CIA World Factbook",
+    "url": "https://en.wikipedia.org/wiki/Hispaniola"
+  },
+  {
+    "id": "geog-0150",
+    "field": "Geography",
+    "subfield": "Political geography",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "Which country is divided by a demilitarized zone at the 38th parallel, roughly?",
+    "choices": [
+      "Cyprus",
+      "Korea",
+      "Vietnam",
+      "Germany"
+    ],
+    "answer": "Korea",
+    "explanation": "The 1953 armistice line runs near but not exactly along the 38th parallel.",
+    "source": "Encyclopaedia Britannica",
+    "url": "https://en.wikipedia.org/wiki/Korean_Demilitarized_Zone"
+  },
+  {
+    "id": "geog-0151",
+    "field": "Geography",
+    "subfield": "Political geography",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "Which island is split between Indonesia, Malaysia and Brunei?",
+    "choices": [
+      "Sumatra",
+      "Borneo",
+      "Timor",
+      "New Guinea"
+    ],
+    "answer": "Borneo",
+    "explanation": "Borneo is the world's third-largest island. New Guinea is split between Indonesia and Papua New Guinea; Timor between Indonesia and Timor-Leste.",
+    "source": "CIA World Factbook",
+    "url": "https://en.wikipedia.org/wiki/Borneo"
+  },
+  {
+    "id": "geog-0152",
+    "field": "Geography",
+    "subfield": "Political geography",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "Which country does Greenland belong to as an autonomous territory?",
+    "choices": [
+      "Denmark",
+      "Iceland",
+      "Canada",
+      "Norway"
+    ],
+    "answer": "Denmark",
+    "explanation": "Greenland gained home rule in 1979 and self-government in 2009.",
+    "source": "CIA World Factbook",
+    "url": "https://en.wikipedia.org/wiki/Greenland"
+  },
+  {
+    "id": "geog-0153",
+    "field": "Geography",
+    "subfield": "Political geography",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "Which canal, opened in 1869, links the Mediterranean and the Red Sea?",
+    "choices": [
+      "Kiel Canal",
+      "Corinth Canal",
+      "Suez Canal",
+      "Panama Canal"
+    ],
+    "answer": "Suez Canal",
+    "explanation": "Built by Ferdinand de Lesseps, it was nationalized by Egypt in 1956, leading to the Suez Crisis.",
+    "source": "Encyclopaedia Britannica",
+    "url": "https://en.wikipedia.org/wiki/Suez_Canal"
+  },
+  {
+    "id": "geog-0154",
+    "field": "Geography",
+    "subfield": "Regions",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "Which mountain range forms most of the border between France and Spain?",
+    "choices": [
+      "Massif Central",
+      "Pyrenees",
+      "Alps",
+      "Cantabrian Mountains"
+    ],
+    "answer": "Pyrenees",
+    "explanation": "Andorra sits high in the eastern Pyrenees.",
+    "source": "National Geographic Atlas of the World",
+    "url": "https://en.wikipedia.org/wiki/Pyrenees"
+  },
+  {
+    "id": "geog-0155",
+    "field": "Geography",
+    "subfield": "Regions",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "Which region of Canada is mainly French-speaking?",
+    "choices": [
+      "Quebec",
+      "Ontario",
+      "Manitoba",
+      "Nova Scotia"
+    ],
+    "answer": "Quebec",
+    "explanation": "About 80% of Quebec's people speak French at home. New Brunswick is officially bilingual.",
+    "source": "CIA World Factbook",
+    "url": "https://en.wikipedia.org/wiki/Quebec"
+  },
+  {
+    "id": "geog-0156",
+    "field": "Geography",
+    "subfield": "Regions",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What is Patagonia?",
+    "choices": [
+      "The southern end of South America, shared by Argentina and Chile",
+      "A mountain region of central Mexico known for its volcanoes",
+      "A high plateau in Bolivia and Peru around Lake Titicaca",
+      "A tropical lowland of southern Brazil on the border with Paraguay"
+    ],
+    "answer": "The southern end of South America, shared by Argentina and Chile",
+    "explanation": "The second option is the Altiplano.",
+    "source": "National Geographic Atlas of the World",
+    "url": "https://en.wikipedia.org/wiki/Patagonia"
+  },
+  {
+    "id": "geog-0157",
+    "field": "Geography",
+    "subfield": "Maps and navigation",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What is a great circle?",
+    "choices": [
+      "Any circle of latitude north or south of the equator, including the tropics",
+      "A circle on a map marking a fixed distance from a city",
+      "The line on the globe where day turns into night",
+      "The intersection of a sphere with a plane through its centre"
+    ],
+    "answer": "The intersection of a sphere with a plane through its centre",
+    "explanation": "The shortest route between two points on a sphere follows a great circle, which is why flights curve toward the poles on flat maps.",
+    "source": "Snyder, Flattening the Earth",
+    "url": "https://en.wikipedia.org/wiki/Great_circle"
+  },
+  {
+    "id": "geog-0158",
+    "field": "Geography",
+    "subfield": "Maps and navigation",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What does a 'scale of 1:50,000' mean on a map?",
+    "choices": [
+      "The map shows an area of 50,000 square kilometres in total, edge to edge",
+      "One unit on the map equals 50,000 of the same units on the ground",
+      "The map is accurate to within 50,000 millimetres anywhere",
+      "Each square on the grid covers 50,000 square metres of land"
+    ],
+    "answer": "One unit on the map equals 50,000 of the same units on the ground",
+    "explanation": "So 2 cm on the map is 1 km on the ground. Larger denominators mean smaller-scale maps.",
+    "source": "Campbell, Map Use and Analysis",
+    "url": "https://en.wikipedia.org/wiki/Scale_(map)"
+  },
+  {
+    "id": "geog-0159",
+    "field": "Geography",
+    "subfield": "Physical geography",
+    "tier": 2,
+    "format": "numeric",
+    "prompt": "About how many degrees is Earth's axis tilted from the perpendicular to its orbit?",
+    "answer": "23.4",
+    "toleranceAbs": 0.3,
+    "unit": "°",
+    "explanation": "About 23.44°, varying between 22.1° and 24.5° over a 41,000-year cycle.",
+    "source": "Strahler and Strahler, Physical Geography, ch. 1",
+    "url": "https://en.wikipedia.org/wiki/Axial_tilt"
+  },
+  {
+    "id": "geog-0160",
+    "field": "Geography",
+    "subfield": "Countries and capitals",
+    "tier": 2,
+    "format": "numeric",
+    "prompt": "How many countries border China by land?",
+    "answer": "14",
+    "toleranceAbs": 0,
+    "explanation": "More than any other country except Russia, which also has 14.",
+    "source": "CIA World Factbook",
+    "url": "https://en.wikipedia.org/wiki/Borders_of_China"
+  },
+  {
+    "id": "geog-0161",
+    "field": "Geography",
+    "subfield": "Physical geography",
+    "tier": 2,
+    "format": "free_text",
+    "prompt": "What is the name of the dry, warm wind that blows down the lee side of the Alps?",
+    "answer": "foehn",
+    "accepted": [
+      "foehn",
+      "föhn",
+      "fohn",
+      "foehn wind",
+      "föhn wind"
+    ],
+    "explanation": "Air warms by compression as it descends. The North American equivalent is the chinook.",
+    "source": "Strahler and Strahler, Physical Geography, ch. 6",
+    "url": "https://en.wikipedia.org/wiki/Foehn_wind"
+  },
+  {
+    "id": "geog-0162",
+    "field": "Geography",
+    "subfield": "Regions",
+    "tier": 2,
+    "format": "free_text",
+    "prompt": "What is the name of the narrow isthmus joining North and South America, crossed by a canal?",
+    "answer": "Panama",
+    "accepted": [
+      "Panama",
+      "Isthmus of Panama",
+      "Panamá"
+    ],
+    "explanation": "It formed around 3 million years ago, joining the continents and changing ocean currents.",
+    "source": "National Geographic Atlas of the World",
+    "url": "https://en.wikipedia.org/wiki/Isthmus_of_Panama"
+  },
+  {
+    "id": "geog-0163",
+    "field": "Geography",
+    "subfield": "Physical geography",
+    "tier": 2,
+    "format": "free_text",
+    "prompt": "What name is given to the vast grasslands of Argentina and Uruguay?",
+    "answer": "Pampas",
+    "accepted": [
+      "Pampas",
+      "the Pampas",
+      "Pampa"
+    ],
+    "explanation": "The word comes from Quechua for 'plain'. They are among the world's most fertile farmlands.",
+    "source": "National Geographic Atlas of the World",
+    "url": "https://en.wikipedia.org/wiki/Pampas"
+  },
+  {
+    "id": "geog-0164",
+    "field": "Geography",
+    "subfield": "Physical geography",
+    "tier": 2,
+    "format": "ordering",
+    "prompt": "Put these lakes in order of surface area, largest first.",
+    "answer": "Caspian Sea → Lake Superior → Lake Victoria → Lake Baikal",
+    "items": [
+      "Caspian Sea",
+      "Lake Superior",
+      "Lake Victoria",
+      "Lake Baikal"
+    ],
+    "explanation": "About 371,000, 82,100, 68,900 and 31,700 km².",
+    "source": "National Geographic Atlas of the World",
+    "url": "https://en.wikipedia.org/wiki/List_of_lakes_by_area"
+  },
+  {
+    "id": "geog-0165",
+    "field": "Geography",
+    "subfield": "Countries and capitals",
+    "tier": 2,
+    "format": "ordering",
+    "prompt": "Put these capitals in order of elevation, highest first.",
+    "answer": "La Paz → Quito → Bogotá → Addis Ababa → Mexico City",
+    "items": [
+      "La Paz",
+      "Quito",
+      "Bogotá",
+      "Addis Ababa",
+      "Mexico City"
+    ],
+    "explanation": "About 3,640, 2,850, 2,640, 2,355 and 2,240 m.",
+    "source": "National Geographic Atlas of the World",
+    "url": "https://en.wikipedia.org/wiki/List_of_capital_cities_by_elevation"
+  },
+  {
+    "id": "geog-0166",
+    "field": "Geography",
+    "subfield": "Physical geography",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "What is a 'nunatak'?",
+    "choices": [
+      "A meltwater channel cut beneath a continental ice sheet",
+      "A ridge of boulders pushed ahead of an advancing glacier",
+      "A rocky peak sticking up through a glacier or ice sheet",
+      "A mound of peat lifted by ground ice in permafrost areas"
+    ],
+    "answer": "A rocky peak sticking up through a glacier or ice sheet",
+    "explanation": "The word is Inuit. The third option resembles a pingo or palsa; the last, a push moraine.",
+    "source": "Strahler and Strahler, Physical Geography, ch. 19",
+    "url": "https://en.wikipedia.org/wiki/Nunatak"
+  },
+  {
+    "id": "geog-0167",
+    "field": "Geography",
+    "subfield": "Physical geography",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "What is a 'pingo'?",
+    "choices": [
+      "A sinkhole lake in a tropical limestone forest",
+      "A rounded boulder carried far from home by ice",
+      "A pinnacle of rock left by wind erosion in deserts",
+      "An ice-cored hill pushed up in permafrost areas"
+    ],
+    "answer": "An ice-cored hill pushed up in permafrost areas",
+    "explanation": "Pingos can be up to 70 m high. The Tuktoyaktuk peninsula in Canada has over 1,300.",
+    "source": "Strahler and Strahler, Physical Geography, ch. 19",
+    "url": "https://en.wikipedia.org/wiki/Pingo"
+  },
+  {
+    "id": "geog-0168",
+    "field": "Geography",
+    "subfield": "Physical geography",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "What is a 'blocking high' in meteorology?",
+    "choices": [
+      "A belt of calm winds near the equator where trade winds converge",
+      "A stationary high-pressure system that diverts the jet stream and stalls weather",
+      "A ridge of mountains that stops moist air and forces it to rise, cool and fall as rain",
+      "A front where warm air is lifted entirely off the ground by colder air"
+    ],
+    "answer": "A stationary high-pressure system that diverts the jet stream and stalls weather",
+    "explanation": "Blocks cause long heatwaves or cold spells, such as the 2010 Russian heatwave. The others are orographic lift, an occluded front and the doldrums.",
+    "source": "Strahler and Strahler, Physical Geography, ch. 8",
+    "url": "https://en.wikipedia.org/wiki/Block_(meteorology)"
+  },
+  {
+    "id": "geog-0169",
+    "field": "Geography",
+    "subfield": "Physical geography",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "Which is the largest river by discharge in Africa?",
+    "choices": [
+      "Congo",
+      "Niger",
+      "Nile",
+      "Zambezi"
+    ],
+    "answer": "Congo",
+    "explanation": "The Congo discharges about 41,000 m³/s, second only to the Amazon worldwide. The Nile is longer but carries far less.",
+    "source": "National Geographic Atlas of the World",
+    "url": "https://en.wikipedia.org/wiki/Congo_River"
+  },
+  {
+    "id": "geog-0170",
+    "field": "Geography",
+    "subfield": "Physical geography",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "What is a 'tafoni'?",
+    "choices": [
+      "Honeycomb-like cavities weathered into rock, often by salt",
+      "Columns of basalt formed as lava cools and contracts",
+      "Step-like terraces formed by a lake whose level has dropped in stages",
+      "Small dunes formed behind bushes in a desert"
+    ],
+    "answer": "Honeycomb-like cavities weathered into rock, often by salt",
+    "explanation": "Common on coastal sandstone and granite. Basalt columns like the Giant's Causeway are columnar jointing.",
+    "source": "Strahler and Strahler, Physical Geography",
+    "url": "https://en.wikipedia.org/wiki/Tafoni"
+  },
+  {
+    "id": "geog-0171",
+    "field": "Geography",
+    "subfield": "Human geography",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "What does Zelinsky's 'mobility transition' model describe?",
+    "choices": [
+      "How cities grow outward in rings from a central business district as they develop over time",
+      "How migration patterns change as a society moves through the demographic transition",
+      "How the cost of transport limits how far goods can be traded profitably",
+      "How new ideas spread from large cities down to smaller towns over time"
+    ],
+    "answer": "How migration patterns change as a society moves through the demographic transition",
+    "explanation": "It extends the demographic transition model to migration. The second option is Burgess's concentric zone model; the third, hierarchical diffusion.",
+    "source": "Zelinsky, Geographical Review 61 (1971)",
+    "url": "https://en.wikipedia.org/wiki/Wilbur_Zelinsky"
+  },
+  {
+    "id": "geog-0172",
+    "field": "Geography",
+    "subfield": "Human geography",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "What does von Thünen's model (1826) predict?",
+    "choices": [
+      "The ideal site for a factory minimizing transport of raw materials",
+      "Cities whose population ranks are inversely proportional to size",
+      "A hexagonal pattern of market towns, each serving its own surrounding area",
+      "Rings of land use around a market town, set by transport cost and rent"
+    ],
+    "answer": "Rings of land use around a market town, set by transport cost and rent",
+    "explanation": "The others are Christaller's central places, Weber's least-cost location and Zipf's rank-size rule.",
+    "source": "von Thünen, Der isolirte Staat (1826)",
+    "url": "https://en.wikipedia.org/wiki/Von_Thünen_model"
+  },
+  {
+    "id": "geog-0173",
+    "field": "Geography",
+    "subfield": "Political geography",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "Which disputed region, administered by China and claimed by India, was at the centre of their 1962 war?",
+    "choices": [
+      "Arunachal Pradesh, the eastern state",
+      "Gilgit-Baltistan",
+      "Aksai Chin",
+      "The Siachen Glacier"
+    ],
+    "answer": "Aksai Chin",
+    "explanation": "China built a road across it in the 1950s. Arunachal Pradesh is administered by India and claimed by China.",
+    "source": "Maxwell, India's China War",
+    "url": "https://en.wikipedia.org/wiki/Aksai_Chin"
+  },
+  {
+    "id": "geog-0174",
+    "field": "Geography",
+    "subfield": "Political geography",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "Which country owns the exclave of Cabinda, separated from its main territory by a strip of the DR Congo?",
+    "choices": [
+      "Gabon",
+      "Cameroon",
+      "Republic of the Congo",
+      "Angola"
+    ],
+    "answer": "Angola",
+    "explanation": "Cabinda produces much of Angola's oil. A separatist movement has fought there since the 1960s.",
+    "source": "CIA World Factbook",
+    "url": "https://en.wikipedia.org/wiki/Cabinda_Province"
+  },
+  {
+    "id": "geog-0175",
+    "field": "Geography",
+    "subfield": "Political geography",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "What is the 'Siliguri Corridor'?",
+    "choices": [
+      "A narrow strip of India linking its north-eastern states to the rest",
+      "A strip of Bangladesh that separates India from Myanmar's border",
+      "A trade route from western China through Pakistan to the Arabian Sea",
+      "A mountain pass between Pakistan and Afghanistan through the Hindu Kush"
+    ],
+    "answer": "A narrow strip of India linking its north-eastern states to the rest",
+    "explanation": "It is about 20–22 km wide at its narrowest, between Nepal and Bangladesh. The third option is the CPEC route.",
+    "source": "Encyclopaedia Britannica",
+    "url": "https://en.wikipedia.org/wiki/Siliguri_Corridor"
+  },
+  {
+    "id": "geog-0176",
+    "field": "Geography",
+    "subfield": "Regions",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "What is the Gran Chaco?",
+    "choices": [
+      "A high cold plateau of the central Andes between Peru and Bolivia",
+      "A dry forest region of north-eastern Brazil known for drought",
+      "A hot, semi-arid lowland plain shared by Bolivia, Paraguay and Argentina",
+      "A tropical wetland of central Brazil, the world's largest flooded grassland"
+    ],
+    "answer": "A hot, semi-arid lowland plain shared by Bolivia, Paraguay and Argentina",
+    "explanation": "Bolivia and Paraguay fought the Chaco War over it in 1932–35. The others are the Altiplano, Pantanal and Caatinga.",
+    "source": "National Geographic Atlas of the World",
+    "url": "https://en.wikipedia.org/wiki/Gran_Chaco"
+  },
+  {
+    "id": "geog-0177",
+    "field": "Geography",
+    "subfield": "Regions",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "Which is the only country with coastlines on both the Caspian Sea and the Persian Gulf?",
+    "choices": [
+      "Saudi Arabia",
+      "Iraq",
+      "Iran",
+      "Kazakhstan"
+    ],
+    "answer": "Iran",
+    "explanation": "Iran borders the Caspian to the north and the Persian Gulf and Gulf of Oman to the south.",
+    "source": "CIA World Factbook",
+    "url": "https://en.wikipedia.org/wiki/Iran"
+  },
+  {
+    "id": "geog-0178",
+    "field": "Geography",
+    "subfield": "Physical geography",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "What is the Benguela Current?",
+    "choices": [
+      "A deep current flowing from the Mediterranean into the Atlantic",
+      "A wind-driven current circling Antarctica from west to east",
+      "A cold current flowing north along south-western Africa's coast",
+      "A warm current flowing south along Africa's eastern coast"
+    ],
+    "answer": "A cold current flowing north along south-western Africa's coast",
+    "explanation": "Its upwelling feeds rich fisheries and helps keep the Namib dry. The second is the Agulhas Current.",
+    "source": "Strahler and Strahler, Physical Geography, ch. 7",
+    "url": "https://en.wikipedia.org/wiki/Benguela_Current"
+  },
+  {
+    "id": "geog-0179",
+    "field": "Geography",
+    "subfield": "Physical geography",
+    "tier": 3,
+    "format": "numeric",
+    "prompt": "How deep is Lake Baikal at its deepest, to the nearest 10 metres?",
+    "answer": "1640",
+    "toleranceAbs": 10,
+    "unit": "m",
+    "explanation": "About 1,642 m. It holds roughly 20% of the world's unfrozen surface fresh water.",
+    "source": "National Geographic Atlas of the World",
+    "url": "https://en.wikipedia.org/wiki/Lake_Baikal"
+  },
+  {
+    "id": "geog-0180",
+    "field": "Geography",
+    "subfield": "Countries and capitals",
+    "tier": 3,
+    "format": "numeric",
+    "prompt": "How many countries does Brazil border?",
+    "answer": "10",
+    "toleranceAbs": 0,
+    "explanation": "Every South American country except Chile and Ecuador.",
+    "source": "CIA World Factbook",
+    "url": "https://en.wikipedia.org/wiki/Borders_of_Brazil"
+  },
+  {
+    "id": "geog-0181",
+    "field": "Geography",
+    "subfield": "Physical geography",
+    "tier": 3,
+    "format": "free_text",
+    "prompt": "Which system of rotating ocean currents encloses the Sargasso Sea, a sea with no coastline?",
+    "answer": "North Atlantic Gyre",
+    "accepted": [
+      "North Atlantic Gyre",
+      "North Atlantic gyre",
+      "Atlantic gyre",
+      "subtropical gyre",
+      "gyre",
+      "North Atlantic Subtropical Gyre"
+    ],
+    "explanation": "It is bounded by the Gulf Stream and the North Atlantic, Canary and North Equatorial currents.",
+    "source": "Strahler and Strahler, Physical Geography, ch. 7",
+    "url": "https://en.wikipedia.org/wiki/North_Atlantic_Gyre"
+  },
+  {
+    "id": "geog-0182",
+    "field": "Geography",
+    "subfield": "Physical geography",
+    "tier": 3,
+    "format": "ordering",
+    "prompt": "Put these mountain ranges in order of their highest peak, highest first.",
+    "answer": "Karakoram (K2) → Andes (Aconcagua) → Alaska Range (Denali) → Caucasus (Elbrus) → Alps (Mont Blanc)",
+    "items": [
+      "Karakoram (K2)",
+      "Andes (Aconcagua)",
+      "Alaska Range (Denali)",
+      "Caucasus (Elbrus)",
+      "Alps (Mont Blanc)"
+    ],
+    "explanation": "8,611, 6,961, 6,190, 5,642 and 4,806 m.",
+    "source": "National Geographic Atlas of the World",
+    "url": "https://en.wikipedia.org/wiki/List_of_mountain_ranges"
   }
 ]

@@ -1702,5 +1702,1606 @@
     "explanation": "Led by Toussaint Louverture and then Jean-Jacques Dessalines, it defeated French forces and declared Haiti independent on 1 January 1804.",
     "source": "Dubois, Avengers of the New World",
     "url": "https://en.wikipedia.org/wiki/Haitian_Revolution"
+  },
+  {
+    "id": "hist-0092",
+    "field": "History",
+    "subfield": "Ancient",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Which Egyptian pharaoh's nearly intact tomb did Howard Carter open in 1922?",
+    "choices": [
+      "Ramesses II",
+      "Tutankhamun",
+      "Akhenaten",
+      "Khufu, builder of the Great Pyramid"
+    ],
+    "answer": "Tutankhamun",
+    "explanation": "Tutankhamun reigned c. 1332–1323 BCE. His tomb in the Valley of the Kings, KV62, had been largely missed by robbers.",
+    "source": "Encyclopaedia Britannica, 'Tutankhamun'",
+    "url": "https://en.wikipedia.org/wiki/Tutankhamun"
+  },
+  {
+    "id": "hist-0093",
+    "field": "History",
+    "subfield": "Ancient",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Who was the father of Alexander the Great?",
+    "choices": [
+      "Perdiccas III of Macedon",
+      "Antipater",
+      "Philip II of Macedon",
+      "Cassander"
+    ],
+    "answer": "Philip II of Macedon",
+    "explanation": "Philip reorganized the Macedonian army and won at Chaeronea in 338 BCE. He was assassinated in 336.",
+    "source": "Cambridge Ancient History, vol. VI",
+    "url": "https://en.wikipedia.org/wiki/Philip_II_of_Macedon"
+  },
+  {
+    "id": "hist-0094",
+    "field": "History",
+    "subfield": "Ancient",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "At which battle in 480 BCE did a small Greek force led by Leonidas hold the Persians at a narrow pass?",
+    "choices": [
+      "Thermopylae",
+      "Plataea",
+      "Marathon plain",
+      "Salamis"
+    ],
+    "answer": "Thermopylae",
+    "explanation": "The Persians outflanked them by a mountain path. Salamis, a naval victory, came weeks later.",
+    "source": "Herodotus, Histories VII",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Thermopylae"
+  },
+  {
+    "id": "hist-0095",
+    "field": "History",
+    "subfield": "Ancient",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Who was assassinated on the Ides of March, 44 BCE?",
+    "choices": [
+      "Cicero",
+      "Julius Caesar",
+      "Augustus",
+      "Pompey the Great"
+    ],
+    "answer": "Julius Caesar",
+    "explanation": "Brutus and Cassius led the conspirators. The civil wars that followed ended the Republic.",
+    "source": "Cambridge Ancient History, vol. IX",
+    "url": "https://en.wikipedia.org/wiki/Assassination_of_Julius_Caesar"
+  },
+  {
+    "id": "hist-0096",
+    "field": "History",
+    "subfield": "Ancient",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Which volcano buried Pompeii in 79 CE?",
+    "choices": [
+      "Mount Olympus",
+      "Etna",
+      "Vesuvius",
+      "Stromboli"
+    ],
+    "answer": "Vesuvius",
+    "explanation": "Pliny the Younger described the eruption; his uncle Pliny the Elder died in it.",
+    "source": "Pliny the Younger, Letters 6.16",
+    "url": "https://en.wikipedia.org/wiki/Eruption_of_Mount_Vesuvius_in_79_AD"
+  },
+  {
+    "id": "hist-0097",
+    "field": "History",
+    "subfield": "Ancient",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "In which modern country did the Indus Valley city of Mohenjo-daro stand?",
+    "choices": [
+      "Iran",
+      "Pakistan",
+      "India",
+      "Afghanistan"
+    ],
+    "answer": "Pakistan",
+    "explanation": "It flourished around 2500–1900 BCE. Its script is still undeciphered.",
+    "source": "Encyclopaedia Britannica, 'Mohenjo-daro'",
+    "url": "https://en.wikipedia.org/wiki/Mohenjo-daro"
+  },
+  {
+    "id": "hist-0098",
+    "field": "History",
+    "subfield": "Ancient",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Which Roman emperor ordered a wall built across northern Britain in the 120s CE?",
+    "choices": [
+      "Claudius",
+      "Septimius Severus",
+      "Hadrian",
+      "Antoninus Pius"
+    ],
+    "answer": "Hadrian",
+    "explanation": "Hadrian's Wall ran about 117 km from the Tyne to the Solway. Antoninus Pius built a wall further north in the 140s.",
+    "source": "Breeze, Hadrian's Wall",
+    "url": "https://en.wikipedia.org/wiki/Hadrian%27s_Wall"
+  },
+  {
+    "id": "hist-0099",
+    "field": "History",
+    "subfield": "Medieval",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Which document did English barons force King John to seal in 1215?",
+    "choices": [
+      "Magna Carta",
+      "The Provisions of Oxford",
+      "The Bill of Rights",
+      "The Domesday Book"
+    ],
+    "answer": "Magna Carta",
+    "explanation": "It was annulled by the pope within months but reissued in 1216, 1217 and 1225.",
+    "source": "New Cambridge Medieval History, vol. V",
+    "url": "https://en.wikipedia.org/wiki/Magna_Carta"
+  },
+  {
+    "id": "hist-0100",
+    "field": "History",
+    "subfield": "Medieval",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Which Mongol leader united the steppe tribes and was proclaimed khan in 1206?",
+    "choices": [
+      "Tamerlane",
+      "Attila",
+      "Genghis Khan",
+      "Ögedei Khan the Great"
+    ],
+    "answer": "Genghis Khan",
+    "explanation": "Born Temüjin, he built the largest contiguous land empire in history.",
+    "source": "Morgan, The Mongols",
+    "url": "https://en.wikipedia.org/wiki/Genghis_Khan"
+  },
+  {
+    "id": "hist-0101",
+    "field": "History",
+    "subfield": "Medieval",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Which French peasant girl led troops to lift the siege of Orléans in 1429?",
+    "choices": [
+      "Eleanor of Aquitaine",
+      "Joan of Arc",
+      "Christine de Pizan",
+      "Catherine de' Medici"
+    ],
+    "answer": "Joan of Arc",
+    "explanation": "She was burned at Rouen in 1431 and canonized in 1920.",
+    "source": "New Cambridge Medieval History, vol. VII",
+    "url": "https://en.wikipedia.org/wiki/Joan_of_Arc"
+  },
+  {
+    "id": "hist-0102",
+    "field": "History",
+    "subfield": "Medieval",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Where did the Vikings who raided Lindisfarne in 793 mostly come from?",
+    "choices": [
+      "Ireland",
+      "Northern Germany and the Low Countries",
+      "Scandinavia",
+      "Iceland"
+    ],
+    "answer": "Scandinavia",
+    "explanation": "The Lindisfarne raid is often taken as the start of the Viking Age in Britain.",
+    "source": "New Cambridge Medieval History, vol. II",
+    "url": "https://en.wikipedia.org/wiki/Viking_Age"
+  },
+  {
+    "id": "hist-0103",
+    "field": "History",
+    "subfield": "Medieval",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Which German goldsmith developed movable-type printing in Europe around 1450?",
+    "choices": [
+      "Johann Fust of Mainz",
+      "Albrecht Dürer",
+      "Johannes Gutenberg",
+      "Aldus Manutius"
+    ],
+    "answer": "Johannes Gutenberg",
+    "explanation": "His 42-line Bible was finished around 1455. Caxton brought printing to England in 1476.",
+    "source": "Eisenstein, The Printing Revolution in Early Modern Europe",
+    "url": "https://en.wikipedia.org/wiki/Johannes_Gutenberg"
+  },
+  {
+    "id": "hist-0104",
+    "field": "History",
+    "subfield": "Early modern",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Which Spanish conquistador overthrew the Aztec Empire in 1519–21?",
+    "choices": [
+      "Francisco Pizarro",
+      "Hernán Cortés",
+      "Vasco Núñez de Balboa",
+      "Hernando de Soto"
+    ],
+    "answer": "Hernán Cortés",
+    "explanation": "Pizarro conquered the Inca Empire in the 1530s.",
+    "source": "New Cambridge Modern History, vol. I",
+    "url": "https://en.wikipedia.org/wiki/Hernán_Cortés"
+  },
+  {
+    "id": "hist-0105",
+    "field": "History",
+    "subfield": "Early modern",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Which English queen's reign saw the defeat of the Spanish Armada?",
+    "choices": [
+      "Mary, Queen of Scots",
+      "Victoria",
+      "Anne",
+      "Elizabeth I"
+    ],
+    "answer": "Elizabeth I",
+    "explanation": "The Armada sailed in 1588, thirty years into her reign.",
+    "source": "New Cambridge Modern History, vol. III",
+    "url": "https://en.wikipedia.org/wiki/Elizabeth_I"
+  },
+  {
+    "id": "hist-0106",
+    "field": "History",
+    "subfield": "Early modern",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Which ship carried English Separatists to Plymouth, Massachusetts, in 1620?",
+    "choices": [
+      "Mayflower",
+      "Endeavour",
+      "Golden Hind",
+      "Santa María"
+    ],
+    "answer": "Mayflower",
+    "explanation": "The passengers signed the Mayflower Compact before landing.",
+    "source": "Encyclopaedia Britannica, 'Mayflower'",
+    "url": "https://en.wikipedia.org/wiki/Mayflower"
+  },
+  {
+    "id": "hist-0107",
+    "field": "History",
+    "subfield": "Early modern",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Which French king, called the Sun King, built the palace of Versailles?",
+    "choices": [
+      "Louis XIV",
+      "Henry IV",
+      "Louis XVI",
+      "Francis I"
+    ],
+    "answer": "Louis XIV",
+    "explanation": "He reigned from 1643 to 1715, the longest recorded reign of any European monarch.",
+    "source": "New Cambridge Modern History, vol. V",
+    "url": "https://en.wikipedia.org/wiki/Louis_XIV"
+  },
+  {
+    "id": "hist-0108",
+    "field": "History",
+    "subfield": "Modern",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Who was the first president of the United States?",
+    "choices": [
+      "John Adams",
+      "George Washington",
+      "Thomas Jefferson",
+      "Benjamin Franklin"
+    ],
+    "answer": "George Washington",
+    "explanation": "He served 1789–97 and set the two-term precedent.",
+    "source": "Encyclopaedia Britannica, 'George Washington'",
+    "url": "https://en.wikipedia.org/wiki/George_Washington"
+  },
+  {
+    "id": "hist-0109",
+    "field": "History",
+    "subfield": "Modern",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "At which battle in 1815 was Napoleon finally defeated?",
+    "choices": [
+      "Leipzig",
+      "Austerlitz",
+      "Waterloo",
+      "Trafalgar"
+    ],
+    "answer": "Waterloo",
+    "explanation": "Wellington and Blücher defeated him in Belgium. He was exiled to Saint Helena.",
+    "source": "New Cambridge Modern History, vol. IX",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Waterloo"
+  },
+  {
+    "id": "hist-0110",
+    "field": "History",
+    "subfield": "Modern",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Which US president issued the Emancipation Proclamation in 1863?",
+    "choices": [
+      "James Buchanan",
+      "Ulysses S. Grant",
+      "Abraham Lincoln",
+      "Andrew Johnson"
+    ],
+    "answer": "Abraham Lincoln",
+    "explanation": "It freed enslaved people in Confederate-held areas. The Thirteenth Amendment (1865) ended slavery nationwide.",
+    "source": "McPherson, Battle Cry of Freedom",
+    "url": "https://en.wikipedia.org/wiki/Emancipation_Proclamation"
+  },
+  {
+    "id": "hist-0111",
+    "field": "History",
+    "subfield": "Modern",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Which country did Otto von Bismarck unify in 1871?",
+    "choices": [
+      "Germany",
+      "Poland",
+      "Austria",
+      "Italy"
+    ],
+    "answer": "Germany",
+    "explanation": "The German Empire was proclaimed in the Hall of Mirrors at Versailles after the Franco-Prussian War.",
+    "source": "New Cambridge Modern History, vol. X",
+    "url": "https://en.wikipedia.org/wiki/Unification_of_Germany"
+  },
+  {
+    "id": "hist-0112",
+    "field": "History",
+    "subfield": "Modern",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Which economic collapse began with the Wall Street Crash of October 1929?",
+    "choices": [
+      "The Panic of 1907",
+      "The Great Depression",
+      "The Great Recession",
+      "The Long Depression of the 1870s"
+    ],
+    "answer": "The Great Depression",
+    "explanation": "US unemployment peaked near 25% in 1933.",
+    "source": "Kindleberger, The World in Depression",
+    "url": "https://en.wikipedia.org/wiki/Great_Depression"
+  },
+  {
+    "id": "hist-0113",
+    "field": "History",
+    "subfield": "Modern",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What was D-Day, 6 June 1944?",
+    "choices": [
+      "The surrender of Germany in Berlin",
+      "The German invasion of the Soviet Union",
+      "The Japanese attack on Pearl Harbor",
+      "The Allied landings in Normandy"
+    ],
+    "answer": "The Allied landings in Normandy",
+    "explanation": "Operation Overlord landed about 156,000 troops on five beaches on the first day.",
+    "source": "Beevor, D-Day",
+    "url": "https://en.wikipedia.org/wiki/Normandy_landings"
+  },
+  {
+    "id": "hist-0114",
+    "field": "History",
+    "subfield": "Modern",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "On which two Japanese cities were atomic bombs dropped in August 1945?",
+    "choices": [
+      "Hiroshima and Yokohama",
+      "Hiroshima and Nagasaki",
+      "Kyoto and Kobe",
+      "Tokyo and Osaka"
+    ],
+    "answer": "Hiroshima and Nagasaki",
+    "explanation": "Hiroshima on 6 August and Nagasaki on 9 August. Japan announced its surrender on 15 August.",
+    "source": "Rhodes, The Making of the Atomic Bomb",
+    "url": "https://en.wikipedia.org/wiki/Atomic_bombings_of_Hiroshima_and_Nagasaki"
+  },
+  {
+    "id": "hist-0115",
+    "field": "History",
+    "subfield": "Modern",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Which leader proclaimed the People's Republic of China in 1949?",
+    "choices": [
+      "Deng Xiaoping",
+      "Mao Zedong",
+      "Sun Yat-sen",
+      "Chiang Kai-shek"
+    ],
+    "answer": "Mao Zedong",
+    "explanation": "Chiang's Nationalists retreated to Taiwan.",
+    "source": "Cambridge History of China, vol. 14",
+    "url": "https://en.wikipedia.org/wiki/Mao_Zedong"
+  },
+  {
+    "id": "hist-0116",
+    "field": "History",
+    "subfield": "Modern",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Which 1962 confrontation brought the US and USSR closest to nuclear war?",
+    "choices": [
+      "The Suez Crisis",
+      "The Cuban Missile Crisis",
+      "The Bay of Pigs invasion",
+      "The Berlin Blockade"
+    ],
+    "answer": "The Cuban Missile Crisis",
+    "explanation": "Thirteen days in October ended with Soviet missiles withdrawn and, secretly, US missiles removed from Turkey.",
+    "source": "Gaddis, The Cold War",
+    "url": "https://en.wikipedia.org/wiki/Cuban_Missile_Crisis"
+  },
+  {
+    "id": "hist-0117",
+    "field": "History",
+    "subfield": "Modern",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Who became South Africa's first democratically elected president in 1994?",
+    "choices": [
+      "F. W. de Klerk",
+      "Nelson Mandela",
+      "Desmond Tutu",
+      "Thabo Mbeki"
+    ],
+    "answer": "Nelson Mandela",
+    "explanation": "He had spent 27 years in prison. He and de Klerk shared the 1993 Nobel Peace Prize.",
+    "source": "Encyclopaedia Britannica, 'Nelson Mandela'",
+    "url": "https://en.wikipedia.org/wiki/Nelson_Mandela"
+  },
+  {
+    "id": "hist-0118",
+    "field": "History",
+    "subfield": "Modern",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Which empire did Queen Victoria rule as Empress of India from 1876?",
+    "choices": [
+      "The Maratha Empire",
+      "The Ottoman Empire",
+      "The Mughal Empire",
+      "The British Empire"
+    ],
+    "answer": "The British Empire",
+    "explanation": "Disraeli's Royal Titles Act gave her the title after the Crown took over from the East India Company in 1858.",
+    "source": "Encyclopaedia Britannica, 'Victoria'",
+    "url": "https://en.wikipedia.org/wiki/Queen_Victoria"
+  },
+  {
+    "id": "hist-0119",
+    "field": "History",
+    "subfield": "History of science",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Who developed the first widely used polio vaccine, declared safe and effective in 1955?",
+    "choices": [
+      "Jonas Salk",
+      "Louis Pasteur",
+      "Edward Jenner",
+      "Albert Sabin"
+    ],
+    "answer": "Jonas Salk",
+    "explanation": "Salk's was an injected inactivated vaccine. Sabin's oral live vaccine followed in the early 1960s.",
+    "source": "Oshinsky, Polio: An American Story",
+    "url": "https://en.wikipedia.org/wiki/Jonas_Salk"
+  },
+  {
+    "id": "hist-0120",
+    "field": "History",
+    "subfield": "History of science",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Who first flew a powered, controlled aeroplane, at Kitty Hawk in 1903?",
+    "choices": [
+      "Alberto Santos-Dumont",
+      "Louis Blériot",
+      "The Wright brothers",
+      "Charles Lindbergh"
+    ],
+    "answer": "The Wright brothers",
+    "explanation": "Orville flew 12 seconds and 120 feet on 17 December 1903.",
+    "source": "McCullough, The Wright Brothers",
+    "url": "https://en.wikipedia.org/wiki/Wright_brothers"
+  },
+  {
+    "id": "hist-0121",
+    "field": "History",
+    "subfield": "Modern",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "In which year did humans first land on the Moon?",
+    "choices": [
+      "1969",
+      "1961",
+      "1972",
+      "1965"
+    ],
+    "answer": "1969",
+    "explanation": "Apollo 11's Armstrong and Aldrin landed on 20 July 1969.",
+    "source": "Encyclopaedia Britannica, 'Apollo 11'",
+    "url": "https://en.wikipedia.org/wiki/Apollo_11"
+  },
+  {
+    "id": "hist-0122",
+    "field": "History",
+    "subfield": "Medieval",
+    "tier": 1,
+    "format": "numeric",
+    "prompt": "In what year did the Western Roman Empire end, when Odoacer deposed Romulus Augustulus?",
+    "answer": "476",
+    "toleranceAbs": 0,
+    "explanation": "Historians treat 476 as a symbolic date; the Eastern Empire lasted until 1453.",
+    "source": "Cambridge Ancient History, vol. XIV",
+    "url": "https://en.wikipedia.org/wiki/Fall_of_the_Western_Roman_Empire"
+  },
+  {
+    "id": "hist-0123",
+    "field": "History",
+    "subfield": "Modern",
+    "tier": 1,
+    "format": "numeric",
+    "prompt": "In what year did the First World War begin?",
+    "answer": "1914",
+    "toleranceAbs": 0,
+    "explanation": "Austria-Hungary declared war on Serbia on 28 July 1914.",
+    "source": "Clark, The Sleepwalkers",
+    "url": "https://en.wikipedia.org/wiki/World_War_I"
+  },
+  {
+    "id": "hist-0124",
+    "field": "History",
+    "subfield": "Ancient",
+    "tier": 1,
+    "format": "free_text",
+    "prompt": "What is the name of the stone, found in 1799, whose three scripts helped Champollion decipher hieroglyphs?",
+    "answer": "Rosetta Stone",
+    "accepted": [
+      "Rosetta Stone",
+      "the Rosetta Stone",
+      "Rosetta"
+    ],
+    "explanation": "It bears a decree of 196 BCE in hieroglyphic, Demotic and Greek. It is in the British Museum.",
+    "source": "Encyclopaedia Britannica, 'Rosetta Stone'",
+    "url": "https://en.wikipedia.org/wiki/Rosetta_Stone"
+  },
+  {
+    "id": "hist-0125",
+    "field": "History",
+    "subfield": "Medieval",
+    "tier": 1,
+    "format": "free_text",
+    "prompt": "Which Venetian merchant described his travels to Kublai Khan's court?",
+    "answer": "Marco Polo",
+    "accepted": [
+      "Marco Polo",
+      "Polo"
+    ],
+    "explanation": "His account was written down by Rustichello da Pisa in a Genoese prison around 1298.",
+    "source": "Polo, The Travels",
+    "url": "https://en.wikipedia.org/wiki/Marco_Polo"
+  },
+  {
+    "id": "hist-0126",
+    "field": "History",
+    "subfield": "Ancient",
+    "tier": 1,
+    "format": "ordering",
+    "prompt": "Put these ancient events in order, earliest first.",
+    "answer": "Building of the Great Pyramid of Giza → Founding of Rome (traditional date) → Death of Alexander the Great → Birth of Augustus",
+    "items": [
+      "Building of the Great Pyramid of Giza",
+      "Founding of Rome (traditional date)",
+      "Death of Alexander the Great",
+      "Birth of Augustus"
+    ],
+    "explanation": "c. 2560 BCE, 753 BCE, 323 BCE and 63 BCE.",
+    "source": "Cambridge Ancient History",
+    "url": "https://en.wikipedia.org/wiki/Ancient_history"
+  },
+  {
+    "id": "hist-0127",
+    "field": "History",
+    "subfield": "Modern",
+    "tier": 1,
+    "format": "ordering",
+    "prompt": "Put these revolutions in order, earliest first.",
+    "answer": "American Revolution → French Revolution → Russian Revolution → Iranian Revolution",
+    "items": [
+      "American Revolution",
+      "French Revolution",
+      "Russian Revolution",
+      "Iranian Revolution"
+    ],
+    "explanation": "1775–83, 1789–99, 1917 and 1978–79.",
+    "source": "Oxford History of the World",
+    "url": "https://en.wikipedia.org/wiki/List_of_revolutions_and_rebellions"
+  },
+  {
+    "id": "hist-0128",
+    "field": "History",
+    "subfield": "Modern",
+    "tier": 1,
+    "format": "ordering",
+    "prompt": "Put these Cold War events in order, earliest first.",
+    "answer": "Berlin Blockade → Korean War begins → Cuban Missile Crisis → Fall of the Berlin Wall",
+    "items": [
+      "Berlin Blockade",
+      "Korean War begins",
+      "Cuban Missile Crisis",
+      "Fall of the Berlin Wall"
+    ],
+    "explanation": "1948, 1950, 1962 and 1989.",
+    "source": "Gaddis, The Cold War",
+    "url": "https://en.wikipedia.org/wiki/Cold_War"
+  },
+  {
+    "id": "hist-0129",
+    "field": "History",
+    "subfield": "Ancient",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "Which Athenian statesman led the city during its golden age and the building of the Parthenon?",
+    "choices": [
+      "Alcibiades",
+      "Pericles",
+      "Themistocles",
+      "Solon"
+    ],
+    "answer": "Pericles",
+    "explanation": "He died of the plague in 429 BCE, early in the Peloponnesian War.",
+    "source": "Thucydides, II.65",
+    "url": "https://en.wikipedia.org/wiki/Pericles"
+  },
+  {
+    "id": "hist-0130",
+    "field": "History",
+    "subfield": "Ancient",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "Which battle in 216 BCE saw Hannibal encircle and destroy a much larger Roman army?",
+    "choices": [
+      "Trebia",
+      "Zama",
+      "Cannae",
+      "Lake Trasimene"
+    ],
+    "answer": "Cannae",
+    "explanation": "Cannae became the model double envelopment. Scipio defeated Hannibal at Zama in 202 BCE.",
+    "source": "Polybius, Histories III",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Cannae"
+  },
+  {
+    "id": "hist-0131",
+    "field": "History",
+    "subfield": "Ancient",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What was the Pax Romana?",
+    "choices": [
+      "The Roman law code that granted citizenship to all free men of the empire",
+      "About two centuries of relative peace within the Roman Empire from Augustus",
+      "A tax paid by client kings in exchange for Roman military protection",
+      "A treaty between Rome and Parthia that fixed the Euphrates as their shared border"
+    ],
+    "answer": "About two centuries of relative peace within the Roman Empire from Augustus",
+    "explanation": "Usually dated 27 BCE to 180 CE, the death of Marcus Aurelius. Caracalla's citizenship edict came in 212.",
+    "source": "Cambridge Ancient History, vol. XI",
+    "url": "https://en.wikipedia.org/wiki/Pax_Romana"
+  },
+  {
+    "id": "hist-0132",
+    "field": "History",
+    "subfield": "Ancient",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "Which Han-dynasty official is traditionally credited with inventing paper around 105 CE?",
+    "choices": [
+      "Ban Zhao",
+      "Zhang Heng",
+      "Cai Lun",
+      "Sima Qian"
+    ],
+    "answer": "Cai Lun",
+    "explanation": "Earlier paper fragments exist, but Cai Lun's process was reported to the court. Sima Qian wrote the Records of the Grand Historian.",
+    "source": "Cambridge History of China, vol. 1",
+    "url": "https://en.wikipedia.org/wiki/Cai_Lun"
+  },
+  {
+    "id": "hist-0133",
+    "field": "History",
+    "subfield": "Ancient",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "Which Mauryan founder overthrew the Nanda dynasty around 321 BCE?",
+    "choices": [
+      "Bindusara",
+      "Samudragupta",
+      "Ashoka the Great Maurya",
+      "Chandragupta Maurya"
+    ],
+    "answer": "Chandragupta Maurya",
+    "explanation": "His adviser is traditionally said to be Kautilya, author of the Arthashastra. Samudragupta was a Gupta king.",
+    "source": "Thapar, Early India",
+    "url": "https://en.wikipedia.org/wiki/Chandragupta_Maurya"
+  },
+  {
+    "id": "hist-0134",
+    "field": "History",
+    "subfield": "Medieval",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What did the Battle of Tours (or Poitiers) in 732 mark?",
+    "choices": [
+      "A Frankish victory under Charles Martel halting an Umayyad raid into Gaul",
+      "The Frankish conquest of the Lombard kingdom of northern Italy",
+      "The final defeat of the Visigoths by Umayyad armies in Spain",
+      "The Byzantine defeat that let the Arabs take Syria and Palestine for good"
+    ],
+    "answer": "A Frankish victory under Charles Martel halting an Umayyad raid into Gaul",
+    "explanation": "Its significance has been debated. Charlemagne, Martel's grandson, conquered the Lombards in 774.",
+    "source": "New Cambridge Medieval History, vol. II",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Tours"
+  },
+  {
+    "id": "hist-0135",
+    "field": "History",
+    "subfield": "Medieval",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "Which Kurdish-born sultan retook Jerusalem from the crusaders in 1187?",
+    "choices": [
+      "Nur ad-Din",
+      "Zengi",
+      "Saladin",
+      "Baibars"
+    ],
+    "answer": "Saladin",
+    "explanation": "He won at Hattin that July. The Third Crusade under Richard I failed to retake the city.",
+    "source": "Riley-Smith, The Crusades: A History",
+    "url": "https://en.wikipedia.org/wiki/Saladin"
+  },
+  {
+    "id": "hist-0136",
+    "field": "History",
+    "subfield": "Medieval",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What was the Domesday Book of 1086?",
+    "choices": [
+      "The first statute book of English law compiled in Latin",
+      "A survey of land and resources in England ordered by William I",
+      "A chronicle of the Norman conquest written by monks at Canterbury",
+      "A list of nobles who had sworn loyalty to William after Hastings"
+    ],
+    "answer": "A survey of land and resources in England ordered by William I",
+    "explanation": "Its name came from the finality of its judgments, like those of the Last Day.",
+    "source": "New Cambridge Medieval History, vol. IV",
+    "url": "https://en.wikipedia.org/wiki/Domesday_Book"
+  },
+  {
+    "id": "hist-0137",
+    "field": "History",
+    "subfield": "Medieval",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "Which dynasty ruled China when the Mongols conquered the south in 1279?",
+    "choices": [
+      "Southern Song",
+      "Ming",
+      "Later Tang",
+      "Jin"
+    ],
+    "answer": "Southern Song",
+    "explanation": "The Jin, a Jurchen state in the north, fell to the Mongols in 1234.",
+    "source": "Cambridge History of China, vol. 5",
+    "url": "https://en.wikipedia.org/wiki/Southern_Song"
+  },
+  {
+    "id": "hist-0138",
+    "field": "History",
+    "subfield": "Medieval",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What was the Hundred Years' War?",
+    "choices": [
+      "A series of conflicts between England and France from 1337 to 1453",
+      "A long war between the Holy Roman Empire and the papacy over control of Italy",
+      "A struggle between Castile and Aragon over Spanish unity",
+      "A conflict between the Byzantines and Ottomans ending in 1453"
+    ],
+    "answer": "A series of conflicts between England and France from 1337 to 1453",
+    "explanation": "It began with Edward III's claim to the French throne and ended with England keeping only Calais.",
+    "source": "New Cambridge Medieval History, vol. VI",
+    "url": "https://en.wikipedia.org/wiki/Hundred_Years%27_War"
+  },
+  {
+    "id": "hist-0139",
+    "field": "History",
+    "subfield": "Medieval",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "Which West African empire, centred on Gao, succeeded Mali as the region's dominant power?",
+    "choices": [
+      "Ghana",
+      "Benin",
+      "Songhai",
+      "Kanem-Bornu"
+    ],
+    "answer": "Songhai",
+    "explanation": "Songhai peaked under Askia Muhammad and fell to a Moroccan invasion in 1591.",
+    "source": "Levtzion, Ancient Ghana and Mali",
+    "url": "https://en.wikipedia.org/wiki/Songhai_Empire"
+  },
+  {
+    "id": "hist-0140",
+    "field": "History",
+    "subfield": "Medieval",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What was the Khmer capital whose temple complex includes Angkor Wat?",
+    "choices": [
+      "Pagan",
+      "Ayutthaya",
+      "Angkor",
+      "Hue"
+    ],
+    "answer": "Angkor",
+    "explanation": "Angkor Wat was built under Suryavarman II in the early 12th century, first as a Hindu temple to Vishnu.",
+    "source": "Coe, Angkor and the Khmer Civilization",
+    "url": "https://en.wikipedia.org/wiki/Angkor"
+  },
+  {
+    "id": "hist-0141",
+    "field": "History",
+    "subfield": "Early modern",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "Which dynasty ruled Persia from 1501 and made Twelver Shi'ism the state religion?",
+    "choices": [
+      "Afsharid",
+      "Timurid",
+      "Qajar",
+      "Safavid"
+    ],
+    "answer": "Safavid",
+    "explanation": "Shah Ismail I founded it. Shah Abbas I made Isfahan its capital.",
+    "source": "Newman, Safavid Iran",
+    "url": "https://en.wikipedia.org/wiki/Safavid_dynasty"
+  },
+  {
+    "id": "hist-0142",
+    "field": "History",
+    "subfield": "Early modern",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "Which Portuguese explorer first sailed from Europe to India, reaching Calicut in 1498?",
+    "choices": [
+      "Bartolomeu Dias",
+      "Ferdinand Magellan",
+      "Vasco da Gama",
+      "Pedro Álvares Cabral"
+    ],
+    "answer": "Vasco da Gama",
+    "explanation": "Dias had rounded the Cape of Good Hope in 1488; Cabral reached Brazil in 1500.",
+    "source": "New Cambridge Modern History, vol. I",
+    "url": "https://en.wikipedia.org/wiki/Vasco_da_Gama"
+  },
+  {
+    "id": "hist-0143",
+    "field": "History",
+    "subfield": "Early modern",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What was the Council of Trent (1545–63)?",
+    "choices": [
+      "A peace conference that divided Italy between France and the Habsburgs",
+      "A council that reunited the Eastern and Western churches for a few years",
+      "A meeting of Protestant princes that formed a military alliance against the emperor",
+      "The Catholic Church's response to the Reformation, defining doctrine and reform"
+    ],
+    "answer": "The Catholic Church's response to the Reformation, defining doctrine and reform",
+    "explanation": "It reaffirmed the seven sacraments and the authority of tradition alongside Scripture.",
+    "source": "New Cambridge Modern History, vol. II",
+    "url": "https://en.wikipedia.org/wiki/Council_of_Trent"
+  },
+  {
+    "id": "hist-0144",
+    "field": "History",
+    "subfield": "Early modern",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "Who led Parliament's forces and ruled as Lord Protector from 1653?",
+    "choices": [
+      "John Pym",
+      "Thomas Fairfax",
+      "Oliver Cromwell",
+      "Richard Cromwell"
+    ],
+    "answer": "Oliver Cromwell",
+    "explanation": "His son Richard succeeded him in 1658 but resigned the next year; the monarchy returned in 1660.",
+    "source": "New Cambridge Modern History, vol. IV",
+    "url": "https://en.wikipedia.org/wiki/Oliver_Cromwell"
+  },
+  {
+    "id": "hist-0145",
+    "field": "History",
+    "subfield": "Early modern",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "Which Russian tsar founded St Petersburg in 1703?",
+    "choices": [
+      "Catherine the Great",
+      "Ivan the Terrible",
+      "Peter the Great",
+      "Alexis I"
+    ],
+    "answer": "Peter the Great",
+    "explanation": "He made it the capital in 1712 as a 'window on Europe'.",
+    "source": "Hughes, Russia in the Age of Peter the Great",
+    "url": "https://en.wikipedia.org/wiki/Peter_the_Great"
+  },
+  {
+    "id": "hist-0146",
+    "field": "History",
+    "subfield": "Early modern",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What was the South Sea Bubble of 1720?",
+    "choices": [
+      "A speculative frenzy and crash in a British company's shares",
+      "A failed British colony on the coast of Panama",
+      "A naval blockade of Spanish ports in the Pacific Ocean",
+      "A plague outbreak spread by ships returning from the Pacific"
+    ],
+    "answer": "A speculative frenzy and crash in a British company's shares",
+    "explanation": "Its collapse ruined many investors. Law's Mississippi Company bubble in France burst the same year. The last option is the Darien scheme.",
+    "source": "Dale, The First Crash",
+    "url": "https://en.wikipedia.org/wiki/South_Sea_Company"
+  },
+  {
+    "id": "hist-0147",
+    "field": "History",
+    "subfield": "Modern",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What was the Seven Years' War (1756–63) known as in North America?",
+    "choices": [
+      "Queen Anne's War",
+      "King George's War on the frontier",
+      "The French and Indian War",
+      "Pontiac's War"
+    ],
+    "answer": "The French and Indian War",
+    "explanation": "Britain gained Canada at the Treaty of Paris in 1763.",
+    "source": "New Cambridge Modern History, vol. VII",
+    "url": "https://en.wikipedia.org/wiki/French_and_Indian_War"
+  },
+  {
+    "id": "hist-0148",
+    "field": "History",
+    "subfield": "Modern",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What was the Reign of Terror?",
+    "choices": [
+      "A period of mass executions in revolutionary France in 1793–94",
+      "Napoleon's police state after he became emperor in 1804",
+      "The suppression of the Paris Commune by the French army in 1871",
+      "The royalist reprisals that followed the restoration of 1815"
+    ],
+    "answer": "A period of mass executions in revolutionary France in 1793–94",
+    "explanation": "Robespierre and the Committee of Public Safety led it until Thermidor (July 1794).",
+    "source": "Doyle, The Oxford History of the French Revolution",
+    "url": "https://en.wikipedia.org/wiki/Reign_of_Terror"
+  },
+  {
+    "id": "hist-0149",
+    "field": "History",
+    "subfield": "Modern",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "Who led the 'Expedition of the Thousand' that conquered Sicily and Naples in 1860?",
+    "choices": [
+      "Victor Emmanuel II",
+      "Giuseppe Mazzini",
+      "Giuseppe Garibaldi",
+      "Camillo di Cavour"
+    ],
+    "answer": "Giuseppe Garibaldi",
+    "explanation": "Garibaldi handed his conquests to Victor Emmanuel II, who became king of Italy in 1861.",
+    "source": "Riall, Garibaldi",
+    "url": "https://en.wikipedia.org/wiki/Expedition_of_the_Thousand"
+  },
+  {
+    "id": "hist-0150",
+    "field": "History",
+    "subfield": "Modern",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "Which 1857 uprising led Britain to abolish the East India Company's rule in India?",
+    "choices": [
+      "The Second Anglo-Sikh War",
+      "The Indian Rebellion (Sepoy Mutiny)",
+      "The Quit India Movement",
+      "The Third Anglo-Maratha War of 1857"
+    ],
+    "answer": "The Indian Rebellion (Sepoy Mutiny)",
+    "explanation": "The Government of India Act 1858 transferred rule to the Crown.",
+    "source": "Dalrymple, The Last Mughal",
+    "url": "https://en.wikipedia.org/wiki/Indian_Rebellion_of_1857"
+  },
+  {
+    "id": "hist-0151",
+    "field": "History",
+    "subfield": "Modern",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "Which 1899–1901 uprising in China targeted foreigners and Christians?",
+    "choices": [
+      "The Boxer Rebellion",
+      "The Wuchang Uprising",
+      "The Taiping Rebellion",
+      "The May Fourth Movement"
+    ],
+    "answer": "The Boxer Rebellion",
+    "explanation": "An eight-nation alliance relieved the Beijing legations in August 1900.",
+    "source": "Cambridge History of China, vol. 11",
+    "url": "https://en.wikipedia.org/wiki/Boxer_Rebellion"
+  },
+  {
+    "id": "hist-0152",
+    "field": "History",
+    "subfield": "Modern",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "Which 1905 battle saw Japan destroy the Russian Baltic Fleet?",
+    "choices": [
+      "Mukden",
+      "Port Arthur",
+      "Tsushima",
+      "Yalu River"
+    ],
+    "answer": "Tsushima",
+    "explanation": "Admiral Tōgō's victory ended the Russo-Japanese War's naval contest. The Treaty of Portsmouth followed.",
+    "source": "Connaughton, Rising Sun and Tumbling Bear",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Tsushima"
+  },
+  {
+    "id": "hist-0153",
+    "field": "History",
+    "subfield": "Modern",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What did the Balfour Declaration of 1917 announce?",
+    "choices": [
+      "British support for a national home for the Jewish people in Palestine",
+      "The end of British control of Egypt and the Suez Canal zone",
+      "The division of Ottoman lands between Britain, France and Russia",
+      "British recognition of an independent Arab kingdom under Sharif Hussein"
+    ],
+    "answer": "British support for a national home for the Jewish people in Palestine",
+    "explanation": "The third option is the Sykes–Picot Agreement of 1916.",
+    "source": "Schneer, The Balfour Declaration",
+    "url": "https://en.wikipedia.org/wiki/Balfour_Declaration"
+  },
+  {
+    "id": "hist-0154",
+    "field": "History",
+    "subfield": "Modern",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "Which 1938 agreement allowed Germany to annex the Sudetenland?",
+    "choices": [
+      "The Anschluss Treaty",
+      "The Munich Agreement",
+      "The Molotov–Ribbentrop Pact",
+      "The Locarno Treaties"
+    ],
+    "answer": "The Munich Agreement",
+    "explanation": "Chamberlain claimed 'peace for our time'. The Nazi–Soviet pact came in August 1939.",
+    "source": "Kershaw, Hitler: Nemesis",
+    "url": "https://en.wikipedia.org/wiki/Munich_Agreement"
+  },
+  {
+    "id": "hist-0155",
+    "field": "History",
+    "subfield": "Modern",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "Which battle of 1942–43 is often seen as the turning point on the Eastern Front?",
+    "choices": [
+      "Leningrad",
+      "Stalingrad",
+      "Moscow",
+      "Kharkov"
+    ],
+    "answer": "Stalingrad",
+    "explanation": "Paulus's Sixth Army surrendered on 2 February 1943. Kursk in July 1943 was the last major German offensive.",
+    "source": "Beevor, Stalingrad",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Stalingrad"
+  },
+  {
+    "id": "hist-0156",
+    "field": "History",
+    "subfield": "Modern",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What was the Great Leap Forward (1958–62)?",
+    "choices": [
+      "A purge of Party officials by Red Guards during the late 1960s",
+      "Mao's campaign of rapid industrialization and collectivization that caused mass famine",
+      "Deng Xiaoping's economic reforms opening China to foreign investment and trade",
+      "A Chinese space program that launched the country's first satellite into orbit around Earth"
+    ],
+    "answer": "Mao's campaign of rapid industrialization and collectivization that caused mass famine",
+    "explanation": "Estimates of famine deaths range from about 15 to 45 million. The last option is the Cultural Revolution.",
+    "source": "Dikötter, Mao's Great Famine",
+    "url": "https://en.wikipedia.org/wiki/Great_Leap_Forward"
+  },
+  {
+    "id": "hist-0157",
+    "field": "History",
+    "subfield": "Modern",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "Which Soviet leader introduced glasnost and perestroika?",
+    "choices": [
+      "Yuri Andropov",
+      "Mikhail Gorbachev",
+      "Konstantin Chernenko",
+      "Boris Yeltsin"
+    ],
+    "answer": "Mikhail Gorbachev",
+    "explanation": "He became general secretary in 1985 and won the 1990 Nobel Peace Prize.",
+    "source": "Taubman, Gorbachev",
+    "url": "https://en.wikipedia.org/wiki/Mikhail_Gorbachev"
+  },
+  {
+    "id": "hist-0158",
+    "field": "History",
+    "subfield": "History of science",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "Whose 1543 book On the Revolutions of the Heavenly Spheres proposed heliocentrism?",
+    "choices": [
+      "Tycho Brahe",
+      "Nicolaus Copernicus",
+      "Galileo Galilei",
+      "Regiomontanus of Königsberg"
+    ],
+    "answer": "Nicolaus Copernicus",
+    "explanation": "It appeared as he was dying. Kepler's elliptical orbits followed in 1609.",
+    "source": "Gingerich, The Book Nobody Read",
+    "url": "https://en.wikipedia.org/wiki/De_revolutionibus_orbium_coelestium"
+  },
+  {
+    "id": "hist-0159",
+    "field": "History",
+    "subfield": "Early modern",
+    "tier": 2,
+    "format": "numeric",
+    "prompt": "In what year did the Spanish Armada sail against England?",
+    "answer": "1588",
+    "toleranceAbs": 0,
+    "explanation": "Storms off Scotland and Ireland wrecked many ships on the way home.",
+    "source": "Mattingly, The Armada",
+    "url": "https://en.wikipedia.org/wiki/Spanish_Armada"
+  },
+  {
+    "id": "hist-0160",
+    "field": "History",
+    "subfield": "Modern",
+    "tier": 2,
+    "format": "numeric",
+    "prompt": "In what year did India and Pakistan gain independence from Britain?",
+    "answer": "1947",
+    "toleranceAbs": 0,
+    "explanation": "Partition at midnight on 14–15 August displaced some 15 million people.",
+    "source": "Khan, The Great Partition",
+    "url": "https://en.wikipedia.org/wiki/Partition_of_India"
+  },
+  {
+    "id": "hist-0161",
+    "field": "History",
+    "subfield": "Medieval",
+    "tier": 2,
+    "format": "free_text",
+    "prompt": "Which Byzantine emperor codified Roman law in the Corpus Juris Civilis and built the Hagia Sophia?",
+    "answer": "Justinian",
+    "accepted": [
+      "Justinian",
+      "Justinian I",
+      "Justinian the Great"
+    ],
+    "explanation": "He reigned 527–565. His general Belisarius reconquered North Africa and Italy.",
+    "source": "Maas, The Cambridge Companion to the Age of Justinian",
+    "url": "https://en.wikipedia.org/wiki/Justinian_I"
+  },
+  {
+    "id": "hist-0162",
+    "field": "History",
+    "subfield": "Early modern",
+    "tier": 2,
+    "format": "free_text",
+    "prompt": "Which Florentine family of bankers ruled Florence for most of the 15th century and produced four popes?",
+    "answer": "Medici",
+    "accepted": [
+      "Medici",
+      "the Medici",
+      "Medici family",
+      "de' Medici"
+    ],
+    "explanation": "Cosimo and Lorenzo the Magnificent were patrons of the Renaissance. Leo X and Clement VII were Medici popes.",
+    "source": "Hibbert, The House of Medici",
+    "url": "https://en.wikipedia.org/wiki/House_of_Medici"
+  },
+  {
+    "id": "hist-0163",
+    "field": "History",
+    "subfield": "Modern",
+    "tier": 2,
+    "format": "free_text",
+    "prompt": "Which Venezuelan-born leader, called 'the Liberator', freed much of northern South America from Spain?",
+    "answer": "Simón Bolívar",
+    "accepted": [
+      "Bolívar",
+      "Simon Bolivar",
+      "Simón Bolívar",
+      "Bolivar"
+    ],
+    "explanation": "Bolivia is named after him. Gran Colombia, his creation, broke apart in 1830.",
+    "source": "Lynch, Simón Bolívar",
+    "url": "https://en.wikipedia.org/wiki/Simón_Bolívar"
+  },
+  {
+    "id": "hist-0164",
+    "field": "History",
+    "subfield": "Medieval",
+    "tier": 2,
+    "format": "ordering",
+    "prompt": "Put these medieval events in order, earliest first.",
+    "answer": "Hegira of Muhammad to Medina → Coronation of Charlemagne → Norman Conquest of England → Black Death reaches Europe",
+    "items": [
+      "Hegira of Muhammad to Medina",
+      "Coronation of Charlemagne",
+      "Norman Conquest of England",
+      "Black Death reaches Europe"
+    ],
+    "explanation": "622, 800, 1066 and 1347.",
+    "source": "New Cambridge Medieval History",
+    "url": "https://en.wikipedia.org/wiki/Middle_Ages"
+  },
+  {
+    "id": "hist-0165",
+    "field": "History",
+    "subfield": "Early modern",
+    "tier": 2,
+    "format": "ordering",
+    "prompt": "Put these European wars in order of when they began, earliest first.",
+    "answer": "Thirty Years' War → War of the Spanish Succession → Seven Years' War → Napoleonic Wars",
+    "items": [
+      "Thirty Years' War",
+      "War of the Spanish Succession",
+      "Seven Years' War",
+      "Napoleonic Wars"
+    ],
+    "explanation": "1618, 1701, 1756 and 1803.",
+    "source": "New Cambridge Modern History",
+    "url": "https://en.wikipedia.org/wiki/List_of_wars:_1500–1799"
+  },
+  {
+    "id": "hist-0166",
+    "field": "History",
+    "subfield": "Ancient",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "Which Assyrian king's library at Nineveh preserved the Epic of Gilgamesh?",
+    "choices": [
+      "Esarhaddon",
+      "Sennacherib",
+      "Tiglath-Pileser III",
+      "Ashurbanipal"
+    ],
+    "answer": "Ashurbanipal",
+    "explanation": "Layard and Rassam excavated it in the 1840s–50s; George Smith read the flood tablet in 1872.",
+    "source": "Cambridge Ancient History, vol. III.2",
+    "url": "https://en.wikipedia.org/wiki/Library_of_Ashurbanipal"
+  },
+  {
+    "id": "hist-0167",
+    "field": "History",
+    "subfield": "Ancient",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "What was the Social War (91–88 BCE) in the Roman Republic?",
+    "choices": [
+      "A civil war between Marius and Sulla over command",
+      "A conflict between patricians and plebeians over debts",
+      "A revolt of Rome's Italian allies demanding citizenship",
+      "A slave uprising in Sicily led by a Syrian prophet and wonder-worker"
+    ],
+    "answer": "A revolt of Rome's Italian allies demanding citizenship",
+    "explanation": "Rome won militarily but granted citizenship to most Italians. 'Social' comes from socii, allies.",
+    "source": "Cambridge Ancient History, vol. IX",
+    "url": "https://en.wikipedia.org/wiki/Social_War_(91–87_BC)"
+  },
+  {
+    "id": "hist-0168",
+    "field": "History",
+    "subfield": "Ancient",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "Which Kushan emperor, patron of Buddhism, ruled in the 2nd century CE?",
+    "choices": [
+      "Kadphises I",
+      "Menander I",
+      "Kanishka",
+      "Rudradaman"
+    ],
+    "answer": "Kanishka",
+    "explanation": "He is said to have convened the Fourth Buddhist Council in Kashmir. Menander was an Indo-Greek king.",
+    "source": "Thapar, Early India",
+    "url": "https://en.wikipedia.org/wiki/Kanishka"
+  },
+  {
+    "id": "hist-0169",
+    "field": "History",
+    "subfield": "Medieval",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "Which Byzantine dynasty presided over the 'Macedonian Renaissance' of the 9th–11th centuries?",
+    "choices": [
+      "Palaiologan",
+      "Isaurian",
+      "Macedonian",
+      "Komnenian"
+    ],
+    "answer": "Macedonian",
+    "explanation": "Founded by Basil I in 867; Basil II 'the Bulgar-Slayer' was its high point.",
+    "source": "New Cambridge Medieval History, vol. III",
+    "url": "https://en.wikipedia.org/wiki/Macedonian_Renaissance"
+  },
+  {
+    "id": "hist-0170",
+    "field": "History",
+    "subfield": "Medieval",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "What was the An Lushan Rebellion (755–763)?",
+    "choices": [
+      "A revolt of a Tang frontier general that gravely weakened the dynasty",
+      "A coup by eunuchs that put a child emperor on the Song throne",
+      "A Mongol invasion that destroyed the Jin capital of Zhongdu",
+      "A peasant uprising that ended the Han dynasty under the Yellow Turbans"
+    ],
+    "answer": "A revolt of a Tang frontier general that gravely weakened the dynasty",
+    "explanation": "Census figures fell from about 53 million to 17 million, partly from lost records.",
+    "source": "Cambridge History of China, vol. 3",
+    "url": "https://en.wikipedia.org/wiki/An_Lushan_rebellion"
+  },
+  {
+    "id": "hist-0171",
+    "field": "History",
+    "subfield": "Medieval",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "Which 1066 battle, days before Hastings, saw Harold Godwinson defeat Harald Hardrada?",
+    "choices": [
+      "Stamford Bridge",
+      "Maldon",
+      "Gate Fulford",
+      "Brunanburh"
+    ],
+    "answer": "Stamford Bridge",
+    "explanation": "Harold then marched south to meet William. Fulford, a few days earlier, was a Norwegian victory.",
+    "source": "New Cambridge Medieval History, vol. IV",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Stamford_Bridge"
+  },
+  {
+    "id": "hist-0172",
+    "field": "History",
+    "subfield": "Early modern",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "In Spanish America, what was an encomienda?",
+    "choices": [
+      "A grant of Indigenous labour and tribute to a Spanish colonist",
+      "A tax on silver paid to the crown, usually one fifth",
+      "A mission village where converts lived under friars' rule",
+      "A royal court that heard legal appeals in Spain's American colonies"
+    ],
+    "answer": "A grant of Indigenous labour and tribute to a Spanish colonist",
+    "explanation": "The New Laws of 1542 tried to limit it. The other options are the audiencia, the reducción and the quinto real.",
+    "source": "New Cambridge Modern History, vol. I",
+    "url": "https://en.wikipedia.org/wiki/Encomienda"
+  },
+  {
+    "id": "hist-0173",
+    "field": "History",
+    "subfield": "Early modern",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "Which 1683 event ended the Ottoman siege of Vienna?",
+    "choices": [
+      "A relief army under Jan III Sobieski of Poland",
+      "A plague that killed most of the Ottoman army",
+      "A revolt of the janissaries in Constantinople",
+      "A Habsburg fleet cutting the Danube supply route"
+    ],
+    "answer": "A relief army under Jan III Sobieski of Poland",
+    "explanation": "The Battle of Kahlenberg on 12 September. The Treaty of Karlowitz (1699) followed.",
+    "source": "Stoye, The Siege of Vienna",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Vienna"
+  },
+  {
+    "id": "hist-0174",
+    "field": "History",
+    "subfield": "Early modern",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "What did the 1648 Peace of Münster recognize?",
+    "choices": [
+      "The transfer of Alsace from the empire to France",
+      "The independence of the Dutch Republic from Spain",
+      "The end of the war between Sweden and Denmark",
+      "The right of every German prince to choose Calvinism for his lands"
+    ],
+    "answer": "The independence of the Dutch Republic from Spain",
+    "explanation": "It ended the Eighty Years' War and formed part of the wider Peace of Westphalia.",
+    "source": "New Cambridge Modern History, vol. IV",
+    "url": "https://en.wikipedia.org/wiki/Peace_of_Münster"
+  },
+  {
+    "id": "hist-0175",
+    "field": "History",
+    "subfield": "Modern",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "What did the 1848 Treaty of Guadalupe Hidalgo do?",
+    "choices": [
+      "Sold the region of southern Arizona and New Mexico to the United States",
+      "Settled the Oregon boundary between the United States and British Canada",
+      "Recognized the independence of Texas from Mexico after San Jacinto",
+      "Ended the Mexican–American War and ceded much of the Southwest to the US"
+    ],
+    "answer": "Ended the Mexican–American War and ceded much of the Southwest to the US",
+    "explanation": "Mexico lost about half its territory. The Gadsden Purchase (1853) is the third option.",
+    "source": "Merry, A Country of Vast Designs",
+    "url": "https://en.wikipedia.org/wiki/Treaty_of_Guadalupe_Hidalgo"
+  },
+  {
+    "id": "hist-0176",
+    "field": "History",
+    "subfield": "Modern",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "Which 1876 Ottoman document was the empire's first written constitution?",
+    "choices": [
+      "The Kanûn-ı Esâsî",
+      "The Hatt-ı Hümayun",
+      "The Young Turk Manifesto",
+      "The Tanzimat Edict"
+    ],
+    "answer": "The Kanûn-ı Esâsî",
+    "explanation": "Abdulhamid II suspended it in 1878; it was restored in 1908. The Tanzimat began with the Gülhane edict of 1839.",
+    "source": "Hanioğlu, A Brief History of the Late Ottoman Empire",
+    "url": "https://en.wikipedia.org/wiki/Ottoman_constitution_of_1876"
+  },
+  {
+    "id": "hist-0177",
+    "field": "History",
+    "subfield": "Modern",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "What was the Herero and Nama genocide (1904–08)?",
+    "choices": [
+      "The killing of Congolese rubber workers under King Leopold II's Congo Free State",
+      "The destruction of peoples in German South West Africa by colonial forces",
+      "A massacre in Portuguese Angola during a forced labour revolt",
+      "The deaths of Boer civilians in British concentration camps"
+    ],
+    "answer": "The destruction of peoples in German South West Africa by colonial forces",
+    "explanation": "General von Trotha issued an extermination order. Germany acknowledged it as genocide in 2021.",
+    "source": "Olusoga and Erichsen, The Kaiser's Holocaust",
+    "url": "https://en.wikipedia.org/wiki/Herero_and_Nama_genocide"
+  },
+  {
+    "id": "hist-0178",
+    "field": "History",
+    "subfield": "Modern",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "What was the Zimmermann Telegram (1917)?",
+    "choices": [
+      "A British ultimatum demanding that Germany halt unrestricted submarine warfare in the Atlantic",
+      "A US warning to Germany that sinking another liner would mean war",
+      "A German offer to Mexico of an alliance against the US, with lost territory restored",
+      "A Russian appeal to the US for loans to continue fighting on the Eastern Front"
+    ],
+    "answer": "A German offer to Mexico of an alliance against the US, with lost territory restored",
+    "explanation": "British codebreakers intercepted it. It helped bring the US into the war that April.",
+    "source": "Tuchman, The Zimmermann Telegram",
+    "url": "https://en.wikipedia.org/wiki/Zimmermann_Telegram"
+  },
+  {
+    "id": "hist-0179",
+    "field": "History",
+    "subfield": "Medieval",
+    "tier": 3,
+    "format": "numeric",
+    "prompt": "In what year did the Battle of Ain Jalut halt the Mongol advance into Egypt?",
+    "answer": "1260",
+    "toleranceAbs": 0,
+    "explanation": "The Mamluks under Qutuz and Baibars defeated a Mongol force in Galilee.",
+    "source": "Amitai-Preiss, Mongols and Mamluks",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Ain_Jalut"
+  },
+  {
+    "id": "hist-0180",
+    "field": "History",
+    "subfield": "Early modern",
+    "tier": 3,
+    "format": "numeric",
+    "prompt": "In what year did the Ming dynasty fall, when Li Zicheng took Beijing?",
+    "answer": "1644",
+    "toleranceAbs": 0,
+    "explanation": "The Chongzhen Emperor hanged himself. The Qing entered Beijing weeks later.",
+    "source": "Cambridge History of China, vol. 7",
+    "url": "https://en.wikipedia.org/wiki/Transition_from_Ming_to_Qing"
+  },
+  {
+    "id": "hist-0181",
+    "field": "History",
+    "subfield": "Ancient",
+    "tier": 3,
+    "format": "free_text",
+    "prompt": "Which Greek historian of Rome's rise described the 'mixed constitution' of the Republic in his Histories?",
+    "answer": "Polybius",
+    "accepted": [
+      "Polybius"
+    ],
+    "explanation": "A hostage in Rome after 167 BCE, he watched the destruction of Carthage in 146.",
+    "source": "Polybius, Histories VI",
+    "url": "https://en.wikipedia.org/wiki/Polybius"
+  },
+  {
+    "id": "hist-0182",
+    "field": "History",
+    "subfield": "Modern",
+    "tier": 3,
+    "format": "ordering",
+    "prompt": "Put these decolonization events in order, earliest first.",
+    "answer": "Independence of the Philippines → Independence of Indonesia recognized by the Netherlands → Independence of Ghana → Independence of Algeria",
+    "items": [
+      "Independence of the Philippines",
+      "Independence of Indonesia recognized by the Netherlands",
+      "Independence of Ghana",
+      "Independence of Algeria"
+    ],
+    "explanation": "1946, 1949, 1957 and 1962.",
+    "source": "Jansen and Osterhammel, Decolonization",
+    "url": "https://en.wikipedia.org/wiki/Decolonization"
   }
 ]

@@ -1698,5 +1698,1613 @@
     "explanation": "Haydn wrote about 68 quartets and is called the 'father of the string quartet'. Goethe compared the form to four rational people conversing.",
     "source": "Grove Music Online",
     "url": "https://en.wikipedia.org/wiki/String_quartet"
+  },
+  {
+    "id": "arts-0092",
+    "field": "Arts and other fields",
+    "subfield": "Art history",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Who painted The Last Supper in the refectory of Santa Maria delle Grazie, Milan?",
+    "choices": [
+      "Sandro Botticelli",
+      "Michelangelo",
+      "Leonardo da Vinci",
+      "Raphael"
+    ],
+    "answer": "Leonardo da Vinci",
+    "explanation": "Leonardo used an experimental tempera on dry plaster, which began flaking within decades.",
+    "source": "Gombrich, The Story of Art",
+    "url": "https://en.wikipedia.org/wiki/The_Last_Supper_(Leonardo)"
+  },
+  {
+    "id": "arts-0093",
+    "field": "Arts and other fields",
+    "subfield": "Art history",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Who sculpted the marble David (1501–04) in Florence?",
+    "choices": [
+      "Michelangelo",
+      "Donatello",
+      "Lorenzo Ghiberti",
+      "Gian Lorenzo Bernini"
+    ],
+    "answer": "Michelangelo",
+    "explanation": "Donatello and Bernini made famous Davids too, in bronze and marble respectively.",
+    "source": "Gombrich, The Story of Art",
+    "url": "https://en.wikipedia.org/wiki/David_(Michelangelo)"
+  },
+  {
+    "id": "arts-0094",
+    "field": "Arts and other fields",
+    "subfield": "Art history",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Who painted The Persistence of Memory (1931), with its melting clocks?",
+    "choices": [
+      "René Magritte",
+      "Salvador Dalí",
+      "Max Ernst",
+      "Joan Miró"
+    ],
+    "answer": "Salvador Dalí",
+    "explanation": "It is in the Museum of Modern Art in New York.",
+    "source": "Gombrich, The Story of Art",
+    "url": "https://en.wikipedia.org/wiki/The_Persistence_of_Memory"
+  },
+  {
+    "id": "arts-0095",
+    "field": "Arts and other fields",
+    "subfield": "Art history",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Which artist is known for Campbell's Soup Cans and Marilyn Monroe prints?",
+    "choices": [
+      "Jasper Johns",
+      "Andy Warhol",
+      "Keith Haring",
+      "Roy Lichtenstein"
+    ],
+    "answer": "Andy Warhol",
+    "explanation": "Warhol was a leading figure of Pop Art and ran a studio called the Factory.",
+    "source": "Gombrich, The Story of Art",
+    "url": "https://en.wikipedia.org/wiki/Andy_Warhol"
+  },
+  {
+    "id": "arts-0096",
+    "field": "Arts and other fields",
+    "subfield": "Art history",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Who painted Guernica (1937) in response to the bombing of a Basque town?",
+    "choices": [
+      "Joan Miró",
+      "Diego Rivera",
+      "Salvador Dalí",
+      "Pablo Picasso"
+    ],
+    "answer": "Pablo Picasso",
+    "explanation": "German and Italian aircraft bombed Guernica during the Spanish Civil War.",
+    "source": "Gombrich, The Story of Art",
+    "url": "https://en.wikipedia.org/wiki/Guernica_(Picasso)"
+  },
+  {
+    "id": "arts-0097",
+    "field": "Arts and other fields",
+    "subfield": "Art history",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Which Norwegian artist painted The Scream?",
+    "choices": [
+      "Edvard Munch",
+      "Egon Schiele",
+      "Gustav Klimt",
+      "James Ensor"
+    ],
+    "answer": "Edvard Munch",
+    "explanation": "Munch made several versions, from 1893 onward, in paint and pastel and as a lithograph.",
+    "source": "Gombrich, The Story of Art",
+    "url": "https://en.wikipedia.org/wiki/The_Scream"
+  },
+  {
+    "id": "arts-0098",
+    "field": "Arts and other fields",
+    "subfield": "Art history",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Who painted The Birth of Venus, showing the goddess on a scallop shell?",
+    "choices": [
+      "Raphael",
+      "Sandro Botticelli",
+      "Giorgione",
+      "Titian (Tiziano Vecellio)"
+    ],
+    "answer": "Sandro Botticelli",
+    "explanation": "It was painted in the 1480s and hangs in the Uffizi, Florence.",
+    "source": "Gombrich, The Story of Art",
+    "url": "https://en.wikipedia.org/wiki/The_Birth_of_Venus"
+  },
+  {
+    "id": "arts-0099",
+    "field": "Arts and other fields",
+    "subfield": "Art history",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What is a fresco?",
+    "choices": [
+      "Painting with wax colours",
+      "Painting on wet plaster",
+      "Painting with egg yolk binder",
+      "Painting on wooden panels"
+    ],
+    "answer": "Painting on wet plaster",
+    "explanation": "As the plaster dries, the pigment is bound in. The other options are tempera, panel painting and encaustic.",
+    "source": "Gombrich, The Story of Art",
+    "url": "https://en.wikipedia.org/wiki/Fresco"
+  },
+  {
+    "id": "arts-0100",
+    "field": "Arts and other fields",
+    "subfield": "Architecture",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Which ancient wonder was built for the pharaoh Khufu?",
+    "choices": [
+      "The Lighthouse of Alexandria",
+      "The Temple of Artemis",
+      "The Great Pyramid of Giza",
+      "The Colossus of Rhodes"
+    ],
+    "answer": "The Great Pyramid of Giza",
+    "explanation": "It was the tallest human-made structure for nearly 4,000 years.",
+    "source": "Fletcher, A History of Architecture",
+    "url": "https://en.wikipedia.org/wiki/Great_Pyramid_of_Giza"
+  },
+  {
+    "id": "arts-0101",
+    "field": "Arts and other fields",
+    "subfield": "Architecture",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Which Mughal emperor built the Taj Mahal as a tomb for his wife?",
+    "choices": [
+      "Akbar",
+      "Humayun",
+      "Aurangzeb",
+      "Shah Jahan"
+    ],
+    "answer": "Shah Jahan",
+    "explanation": "It was built from 1632 for Mumtaz Mahal.",
+    "source": "Fletcher, A History of Architecture",
+    "url": "https://en.wikipedia.org/wiki/Taj_Mahal"
+  },
+  {
+    "id": "arts-0102",
+    "field": "Arts and other fields",
+    "subfield": "Architecture",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Which architect designed the glass pyramid at the Louvre (1989)?",
+    "choices": [
+      "Frank Gehry",
+      "Norman Foster",
+      "Renzo Piano",
+      "I. M. Pei"
+    ],
+    "answer": "I. M. Pei",
+    "explanation": "Pei's pyramid was controversial at first but became a landmark.",
+    "source": "Fletcher, A History of Architecture",
+    "url": "https://en.wikipedia.org/wiki/Louvre_Pyramid"
+  },
+  {
+    "id": "arts-0103",
+    "field": "Arts and other fields",
+    "subfield": "Architecture",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Which architect designed the Guggenheim Museum Bilbao (1997)?",
+    "choices": [
+      "Zaha Hadid",
+      "Santiago Calatrava",
+      "Rem Koolhaas",
+      "Frank Gehry"
+    ],
+    "answer": "Frank Gehry",
+    "explanation": "Its titanium curves started talk of a 'Bilbao effect' on cities.",
+    "source": "Fletcher, A History of Architecture",
+    "url": "https://en.wikipedia.org/wiki/Guggenheim_Museum_Bilbao"
+  },
+  {
+    "id": "arts-0104",
+    "field": "Arts and other fields",
+    "subfield": "Architecture",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What are the three classical Greek orders of columns?",
+    "choices": [
+      "Corinthian, Baroque and Tuscan",
+      "Tuscan, Doric and Composite",
+      "Doric, Ionic and Corinthian",
+      "Ionic, Gothic and Romanesque"
+    ],
+    "answer": "Doric, Ionic and Corinthian",
+    "explanation": "The Romans added Tuscan and Composite.",
+    "source": "Fletcher, A History of Architecture",
+    "url": "https://en.wikipedia.org/wiki/Classical_order"
+  },
+  {
+    "id": "arts-0105",
+    "field": "Arts and other fields",
+    "subfield": "Music history",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Which composer wrote the opera Carmen?",
+    "choices": [
+      "Jules Massenet",
+      "Georges Bizet",
+      "Giuseppe Verdi",
+      "Giacomo Puccini"
+    ],
+    "answer": "Georges Bizet",
+    "explanation": "It premiered in Paris in 1875; Bizet died three months later.",
+    "source": "Grove Music Online",
+    "url": "https://en.wikipedia.org/wiki/Carmen"
+  },
+  {
+    "id": "arts-0106",
+    "field": "Arts and other fields",
+    "subfield": "Music history",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Which composer wrote The Nutcracker ballet?",
+    "choices": [
+      "Nikolai Rimsky-Korsakov",
+      "Igor Stravinsky",
+      "Sergei Prokofiev",
+      "Pyotr Ilyich Tchaikovsky"
+    ],
+    "answer": "Pyotr Ilyich Tchaikovsky",
+    "explanation": "It premiered in St Petersburg in 1892. Tchaikovsky also wrote Swan Lake and The Sleeping Beauty.",
+    "source": "Grove Music Online",
+    "url": "https://en.wikipedia.org/wiki/The_Nutcracker"
+  },
+  {
+    "id": "arts-0107",
+    "field": "Arts and other fields",
+    "subfield": "Music history",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Which composer wrote the opera La traviata?",
+    "choices": [
+      "Giacomo Puccini",
+      "Gaetano Donizetti",
+      "Giuseppe Verdi",
+      "Gioachino Rossini"
+    ],
+    "answer": "Giuseppe Verdi",
+    "explanation": "It premiered in Venice in 1853, based on Dumas fils' La Dame aux camélias.",
+    "source": "Grove Music Online",
+    "url": "https://en.wikipedia.org/wiki/La_traviata"
+  },
+  {
+    "id": "arts-0108",
+    "field": "Arts and other fields",
+    "subfield": "Music history",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Which composer wrote the 'Moonlight' Sonata?",
+    "choices": [
+      "Ludwig van Beethoven",
+      "Wolfgang Amadeus Mozart",
+      "Franz Schubert",
+      "Frédéric Chopin"
+    ],
+    "answer": "Ludwig van Beethoven",
+    "explanation": "The nickname came from the critic Ludwig Rellstab after Beethoven's death.",
+    "source": "Grove Music Online",
+    "url": "https://en.wikipedia.org/wiki/Piano_Sonata_No._14_(Beethoven)"
+  },
+  {
+    "id": "arts-0109",
+    "field": "Arts and other fields",
+    "subfield": "Music history",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Which instrument family does the oboe belong to?",
+    "choices": [
+      "Woodwind",
+      "Strings",
+      "Brass",
+      "Percussion"
+    ],
+    "answer": "Woodwind",
+    "explanation": "The oboe is a double-reed instrument; the clarinet uses a single reed.",
+    "source": "Grove Music Online",
+    "url": "https://en.wikipedia.org/wiki/Oboe"
+  },
+  {
+    "id": "arts-0110",
+    "field": "Arts and other fields",
+    "subfield": "Music theory",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "How many beats are in a measure of 3/4 time?",
+    "choices": [
+      "3",
+      "4",
+      "2",
+      "6"
+    ],
+    "answer": "3",
+    "explanation": "The top number gives beats per measure and the bottom the note value that gets one beat.",
+    "source": "Kostka and Payne, Tonal Harmony",
+    "url": "https://en.wikipedia.org/wiki/Time_signature"
+  },
+  {
+    "id": "arts-0111",
+    "field": "Arts and other fields",
+    "subfield": "Music theory",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What does 'crescendo' mean?",
+    "choices": [
+      "Gradually getting faster",
+      "Gradually getting louder",
+      "Gradually getting slower",
+      "Gradually getting softer"
+    ],
+    "answer": "Gradually getting louder",
+    "explanation": "The opposite is decrescendo or diminuendo. Ritardando means slowing down.",
+    "source": "Kostka and Payne, Tonal Harmony",
+    "url": "https://en.wikipedia.org/wiki/Dynamics_(music)"
+  },
+  {
+    "id": "arts-0112",
+    "field": "Arts and other fields",
+    "subfield": "Music theory",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What is a chord made of a root, a major third and a perfect fifth?",
+    "choices": [
+      "A diminished triad",
+      "A minor triad",
+      "A major triad",
+      "An augmented triad"
+    ],
+    "answer": "A major triad",
+    "explanation": "C–E–G is a C major triad. A minor triad has a minor third instead.",
+    "source": "Kostka and Payne, Tonal Harmony",
+    "url": "https://en.wikipedia.org/wiki/Major_chord"
+  },
+  {
+    "id": "arts-0113",
+    "field": "Arts and other fields",
+    "subfield": "Economics",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What is a recession commonly defined as?",
+    "choices": [
+      "Two consecutive quarters of falling real GDP",
+      "A rise in prices of more than 10% in one year",
+      "A fall in the stock market of more than 20%",
+      "A year in which unemployment rises at all"
+    ],
+    "answer": "Two consecutive quarters of falling real GDP",
+    "explanation": "In the US the NBER uses a broader judgment of economic activity.",
+    "source": "Mankiw, Principles of Economics",
+    "url": "https://en.wikipedia.org/wiki/Recession"
+  },
+  {
+    "id": "arts-0114",
+    "field": "Arts and other fields",
+    "subfield": "Economics",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What does a central bank usually do to fight high inflation?",
+    "choices": [
+      "Increase government spending",
+      "Print more money",
+      "Lower taxes",
+      "Raise interest rates"
+    ],
+    "answer": "Raise interest rates",
+    "explanation": "Higher rates make borrowing costlier and cool demand.",
+    "source": "Mankiw, Principles of Economics",
+    "url": "https://en.wikipedia.org/wiki/Monetary_policy"
+  },
+  {
+    "id": "arts-0115",
+    "field": "Arts and other fields",
+    "subfield": "Economics",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What is a tariff?",
+    "choices": [
+      "A ban on trade with a country",
+      "A limit on the number of imports",
+      "A tax on imported goods",
+      "A payment to domestic exporters"
+    ],
+    "answer": "A tax on imported goods",
+    "explanation": "The others are a quota, an export subsidy and an embargo.",
+    "source": "Mankiw, Principles of Economics",
+    "url": "https://en.wikipedia.org/wiki/Tariff"
+  },
+  {
+    "id": "arts-0116",
+    "field": "Arts and other fields",
+    "subfield": "Economics",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Which economist wrote The General Theory of Employment, Interest and Money (1936)?",
+    "choices": [
+      "John Maynard Keynes",
+      "Joseph Schumpeter",
+      "Milton Friedman",
+      "Friedrich Hayek"
+    ],
+    "answer": "John Maynard Keynes",
+    "explanation": "Keynes argued that demand can stay too low for full employment without government action.",
+    "source": "Mankiw, Principles of Economics",
+    "url": "https://en.wikipedia.org/wiki/The_General_Theory_of_Employment,_Interest_and_Money"
+  },
+  {
+    "id": "arts-0117",
+    "field": "Arts and other fields",
+    "subfield": "Economics",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What is supply and demand's 'equilibrium price'?",
+    "choices": [
+      "The price at which quantity supplied equals quantity demanded",
+      "The price at which a firm's costs are lowest per unit made",
+      "The price set by the government to protect consumers from rises",
+      "The highest price any consumer would ever be willing to pay"
+    ],
+    "answer": "The price at which quantity supplied equals quantity demanded",
+    "explanation": "Above it there is a surplus; below it, a shortage.",
+    "source": "Mankiw, Principles of Economics",
+    "url": "https://en.wikipedia.org/wiki/Economic_equilibrium"
+  },
+  {
+    "id": "arts-0118",
+    "field": "Arts and other fields",
+    "subfield": "Linguistics",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What is syntax the study of?",
+    "choices": [
+      "How sounds are produced by the vocal tract",
+      "How word meanings change over time",
+      "How words combine into phrases and sentences",
+      "How children learn their first language"
+    ],
+    "answer": "How words combine into phrases and sentences",
+    "explanation": "The others are phonetics, historical semantics and language acquisition.",
+    "source": "Fromkin, Rodman and Hyams, An Introduction to Language",
+    "url": "https://en.wikipedia.org/wiki/Syntax"
+  },
+  {
+    "id": "arts-0119",
+    "field": "Arts and other fields",
+    "subfield": "Linguistics",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Which language is the source of most English words related to law, like 'judge' and 'jury'?",
+    "choices": [
+      "Greek",
+      "Latin",
+      "Old Norse",
+      "French"
+    ],
+    "answer": "French",
+    "explanation": "After 1066, Anglo-Norman French was the language of courts for centuries.",
+    "source": "Crystal, The Cambridge Encyclopedia of Language",
+    "url": "https://en.wikipedia.org/wiki/Law_French"
+  },
+  {
+    "id": "arts-0120",
+    "field": "Arts and other fields",
+    "subfield": "Linguistics",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Which writing system is used for Russian?",
+    "choices": [
+      "Glagolitic",
+      "Latin",
+      "Cyrillic",
+      "Greek"
+    ],
+    "answer": "Cyrillic",
+    "explanation": "Cyrillic was developed in the First Bulgarian Empire in the 9th–10th centuries, after Glagolitic.",
+    "source": "Crystal, The Cambridge Encyclopedia of Language",
+    "url": "https://en.wikipedia.org/wiki/Cyrillic_script"
+  },
+  {
+    "id": "arts-0121",
+    "field": "Arts and other fields",
+    "subfield": "Linguistics",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What is a dialect?",
+    "choices": [
+      "A language that has no native speakers left",
+      "A secret code used by a group of speakers",
+      "A language with no written form at all",
+      "A regional or social variety of a language"
+    ],
+    "answer": "A regional or social variety of a language",
+    "explanation": "The line between dialect and language is often political: 'a language is a dialect with an army and navy'.",
+    "source": "Crystal, The Cambridge Encyclopedia of Language",
+    "url": "https://en.wikipedia.org/wiki/Dialect"
+  },
+  {
+    "id": "arts-0122",
+    "field": "Arts and other fields",
+    "subfield": "Music theory",
+    "tier": 1,
+    "format": "numeric",
+    "prompt": "How many lines and spaces does a standard five-line staff have in total?",
+    "answer": "9",
+    "toleranceAbs": 0,
+    "explanation": "Five lines and four spaces.",
+    "source": "Kostka and Payne, Tonal Harmony",
+    "url": "https://en.wikipedia.org/wiki/Staff_(music)"
+  },
+  {
+    "id": "arts-0123",
+    "field": "Arts and other fields",
+    "subfield": "Music history",
+    "tier": 1,
+    "format": "numeric",
+    "prompt": "How many symphonies did Brahms write?",
+    "answer": "4",
+    "toleranceAbs": 0,
+    "explanation": "He finished his First only in 1876, aged 43, feeling the weight of Beethoven.",
+    "source": "Grove Music Online",
+    "url": "https://en.wikipedia.org/wiki/Johannes_Brahms"
+  },
+  {
+    "id": "arts-0124",
+    "field": "Arts and other fields",
+    "subfield": "Art history",
+    "tier": 1,
+    "format": "free_text",
+    "prompt": "Which Dutch painter made The Night Watch (1642)?",
+    "answer": "Rembrandt",
+    "accepted": [
+      "Rembrandt",
+      "Rembrandt van Rijn",
+      "Rembrandt Harmenszoon van Rijn"
+    ],
+    "explanation": "It shows a militia company in motion and hangs in the Rijksmuseum.",
+    "source": "Gombrich, The Story of Art",
+    "url": "https://en.wikipedia.org/wiki/The_Night_Watch"
+  },
+  {
+    "id": "arts-0125",
+    "field": "Arts and other fields",
+    "subfield": "Music history",
+    "tier": 1,
+    "format": "free_text",
+    "prompt": "Which Austrian composer wrote Eine kleine Nachtmusik?",
+    "answer": "Mozart",
+    "accepted": [
+      "Mozart",
+      "Wolfgang Amadeus Mozart",
+      "W. A. Mozart"
+    ],
+    "explanation": "It is a serenade for strings from 1787, published only after his death.",
+    "source": "Grove Music Online",
+    "url": "https://en.wikipedia.org/wiki/Eine_kleine_Nachtmusik"
+  },
+  {
+    "id": "arts-0126",
+    "field": "Arts and other fields",
+    "subfield": "Music history",
+    "tier": 1,
+    "format": "ordering",
+    "prompt": "Put these musical eras in order, earliest first.",
+    "answer": "Medieval → Renaissance → Baroque → Classical → Romantic",
+    "items": [
+      "Medieval",
+      "Renaissance",
+      "Baroque",
+      "Classical",
+      "Romantic"
+    ],
+    "explanation": "Roughly before 1400, 1400–1600, 1600–1750, 1750–1820 and 1820–1900.",
+    "source": "Taruskin, Oxford History of Western Music",
+    "url": "https://en.wikipedia.org/wiki/Music_history"
+  },
+  {
+    "id": "arts-0127",
+    "field": "Arts and other fields",
+    "subfield": "Architecture",
+    "tier": 1,
+    "format": "ordering",
+    "prompt": "Put these buildings in order of completion, earliest first.",
+    "answer": "Parthenon → Hagia Sophia → Notre-Dame de Paris → Eiffel Tower",
+    "items": [
+      "Parthenon",
+      "Hagia Sophia",
+      "Notre-Dame de Paris",
+      "Eiffel Tower"
+    ],
+    "explanation": "438 BCE, 537, c. 1260 and 1889.",
+    "source": "Fletcher, A History of Architecture",
+    "url": "https://en.wikipedia.org/wiki/History_of_architecture"
+  },
+  {
+    "id": "arts-0128",
+    "field": "Arts and other fields",
+    "subfield": "Art history",
+    "tier": 1,
+    "format": "ordering",
+    "prompt": "Put these painters in order of birth, earliest first.",
+    "answer": "Jan van Eyck → Leonardo da Vinci → Rembrandt → Claude Monet",
+    "items": [
+      "Jan van Eyck",
+      "Leonardo da Vinci",
+      "Rembrandt",
+      "Claude Monet"
+    ],
+    "explanation": "c. 1390, 1452, 1606 and 1840.",
+    "source": "Gombrich, The Story of Art",
+    "url": "https://en.wikipedia.org/wiki/History_of_painting"
+  },
+  {
+    "id": "arts-0129",
+    "field": "Arts and other fields",
+    "subfield": "Art history",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What is sfumato, a technique Leonardo used?",
+    "choices": [
+      "Strong contrasts of light and dark for dramatic effect",
+      "Thick application of paint so brushstrokes stand out",
+      "Painting tiny dots of pure colour that blend in the eye",
+      "Soft, gradual blending of tones without hard outlines"
+    ],
+    "answer": "Soft, gradual blending of tones without hard outlines",
+    "explanation": "It means 'smoky'. The others are chiaroscuro, impasto and pointillism.",
+    "source": "Gombrich, The Story of Art",
+    "url": "https://en.wikipedia.org/wiki/Sfumato"
+  },
+  {
+    "id": "arts-0130",
+    "field": "Arts and other fields",
+    "subfield": "Art history",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "Which Baroque painter is known for dramatic tenebrism, as in The Calling of Saint Matthew?",
+    "choices": [
+      "Nicolas Poussin",
+      "Guido Reni",
+      "Caravaggio",
+      "Annibale Carracci"
+    ],
+    "answer": "Caravaggio",
+    "explanation": "His followers across Europe are called Caravaggisti.",
+    "source": "Gombrich, The Story of Art",
+    "url": "https://en.wikipedia.org/wiki/Caravaggio"
+  },
+  {
+    "id": "arts-0131",
+    "field": "Arts and other fields",
+    "subfield": "Art history",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "Which movement did Georges Seurat lead with A Sunday Afternoon on the Island of La Grande Jatte?",
+    "choices": [
+      "Pointillism (Neo-Impressionism)",
+      "Fauvism (the 'wild beasts')",
+      "Art Nouveau",
+      "Cubism"
+    ],
+    "answer": "Pointillism (Neo-Impressionism)",
+    "explanation": "Seurat painted it in 1884–86 with tiny dots of pure colour.",
+    "source": "Gombrich, The Story of Art",
+    "url": "https://en.wikipedia.org/wiki/A_Sunday_Afternoon_on_the_Island_of_La_Grande_Jatte"
+  },
+  {
+    "id": "arts-0132",
+    "field": "Arts and other fields",
+    "subfield": "Art history",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "Which artist led the Fauves, known for bold, non-natural colour?",
+    "choices": [
+      "Henri Matisse",
+      "Raoul Dufy",
+      "Maurice de Vlaminck",
+      "André Derain"
+    ],
+    "answer": "Henri Matisse",
+    "explanation": "A critic called them 'fauves' (wild beasts) at the 1905 Salon d'Automne.",
+    "source": "Gombrich, The Story of Art",
+    "url": "https://en.wikipedia.org/wiki/Fauvism"
+  },
+  {
+    "id": "arts-0133",
+    "field": "Arts and other fields",
+    "subfield": "Art history",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "Which German school, founded by Walter Gropius in 1919, joined art, craft and technology?",
+    "choices": [
+      "De Stijl",
+      "Deutscher Werkbund",
+      "Wiener Werkstätte",
+      "Bauhaus"
+    ],
+    "answer": "Bauhaus",
+    "explanation": "It moved from Weimar to Dessau to Berlin and closed under Nazi pressure in 1933. De Stijl was Dutch.",
+    "source": "Gombrich, The Story of Art",
+    "url": "https://en.wikipedia.org/wiki/Bauhaus"
+  },
+  {
+    "id": "arts-0134",
+    "field": "Arts and other fields",
+    "subfield": "Art history",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "Which American painter is famous for 'drip' paintings like Number 1A (1948)?",
+    "choices": [
+      "Willem de Kooning",
+      "Barnett Newman",
+      "Jackson Pollock",
+      "Mark Rothko"
+    ],
+    "answer": "Jackson Pollock",
+    "explanation": "Harold Rosenberg's term 'action painting' fits his method.",
+    "source": "Gombrich, The Story of Art",
+    "url": "https://en.wikipedia.org/wiki/Jackson_Pollock"
+  },
+  {
+    "id": "arts-0135",
+    "field": "Arts and other fields",
+    "subfield": "Art history",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "Which Mexican painter is known for self-portraits such as The Two Fridas (1939)?",
+    "choices": [
+      "Remedios Varo",
+      "Leonora Carrington",
+      "Tina Modotti",
+      "Frida Kahlo"
+    ],
+    "answer": "Frida Kahlo",
+    "explanation": "She was married to the muralist Diego Rivera.",
+    "source": "Gombrich, The Story of Art",
+    "url": "https://en.wikipedia.org/wiki/Frida_Kahlo"
+  },
+  {
+    "id": "arts-0136",
+    "field": "Arts and other fields",
+    "subfield": "Art history",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What is the Bayeux Tapestry, strictly speaking?",
+    "choices": [
+      "A painted frieze",
+      "A woven tapestry",
+      "A carved relief",
+      "An embroidery"
+    ],
+    "answer": "An embroidery",
+    "explanation": "It is wool stitched onto linen, about 70 m long, showing the Norman Conquest.",
+    "source": "Gombrich, The Story of Art",
+    "url": "https://en.wikipedia.org/wiki/Bayeux_Tapestry"
+  },
+  {
+    "id": "arts-0137",
+    "field": "Arts and other fields",
+    "subfield": "Architecture",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What is a flying buttress?",
+    "choices": [
+      "A stone beam laid across the tops of two columns to carry a load",
+      "An external arched support that carries a wall's thrust outward",
+      "A projecting bay window supported on brackets",
+      "A curved roof formed by rotating an arch around its axis"
+    ],
+    "answer": "An external arched support that carries a wall's thrust outward",
+    "explanation": "It let Gothic builders open walls for large windows. The others are a lintel, a dome and an oriel.",
+    "source": "Fletcher, A History of Architecture",
+    "url": "https://en.wikipedia.org/wiki/Flying_buttress"
+  },
+  {
+    "id": "arts-0138",
+    "field": "Arts and other fields",
+    "subfield": "Architecture",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "Which architect said 'Less is more' and designed the Barcelona Pavilion (1929)?",
+    "choices": [
+      "Le Corbusier",
+      "Charles-Édouard Jeanneret",
+      "Ludwig Mies van der Rohe",
+      "Adolf Loos"
+    ],
+    "answer": "Ludwig Mies van der Rohe",
+    "explanation": "Robert Venturi answered 'Less is a bore'. Loos wrote 'Ornament and Crime'.",
+    "source": "Fletcher, A History of Architecture",
+    "url": "https://en.wikipedia.org/wiki/Ludwig_Mies_van_der_Rohe"
+  },
+  {
+    "id": "arts-0139",
+    "field": "Arts and other fields",
+    "subfield": "Architecture",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "Which Ottoman architect designed the Süleymaniye Mosque in Istanbul?",
+    "choices": [
+      "Mimar Hayreddin",
+      "Davud Ağa",
+      "Sedefkâr Mehmed Ağa",
+      "Mimar Sinan"
+    ],
+    "answer": "Mimar Sinan",
+    "explanation": "Sinan served as chief architect for about 50 years; Mehmed Ağa, his pupil, built the Blue Mosque.",
+    "source": "Fletcher, A History of Architecture",
+    "url": "https://en.wikipedia.org/wiki/Mimar_Sinan"
+  },
+  {
+    "id": "arts-0140",
+    "field": "Arts and other fields",
+    "subfield": "Architecture",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What is the Brutalist style known for?",
+    "choices": [
+      "Ornate decoration in gilded plaster and stucco",
+      "Raw, exposed concrete and massive, blocky forms",
+      "Curving organic shapes inspired by plants",
+      "Glass curtain walls hung on thin steel frames"
+    ],
+    "answer": "Raw, exposed concrete and massive, blocky forms",
+    "explanation": "The name comes from béton brut, raw concrete, as in Le Corbusier's Unité d'habitation.",
+    "source": "Fletcher, A History of Architecture",
+    "url": "https://en.wikipedia.org/wiki/Brutalist_architecture"
+  },
+  {
+    "id": "arts-0141",
+    "field": "Arts and other fields",
+    "subfield": "Music history",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "Which composer wrote the St Matthew Passion?",
+    "choices": [
+      "George Frideric Handel",
+      "Georg Philipp Telemann",
+      "Heinrich Schütz",
+      "Johann Sebastian Bach"
+    ],
+    "answer": "Johann Sebastian Bach",
+    "explanation": "Mendelssohn's 1829 revival helped start the Bach revival.",
+    "source": "Grove Music Online",
+    "url": "https://en.wikipedia.org/wiki/St_Matthew_Passion"
+  },
+  {
+    "id": "arts-0142",
+    "field": "Arts and other fields",
+    "subfield": "Music history",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "Which composer wrote Prelude to the Afternoon of a Faun (1894)?",
+    "choices": [
+      "Claude Debussy",
+      "Erik Satie",
+      "Gabriel Fauré",
+      "Maurice Ravel"
+    ],
+    "answer": "Claude Debussy",
+    "explanation": "It sets Mallarmé's poem. Boulez said modern music was awakened by it.",
+    "source": "Grove Music Online",
+    "url": "https://en.wikipedia.org/wiki/Prélude_à_l%27après-midi_d%27un_faune"
+  },
+  {
+    "id": "arts-0143",
+    "field": "Arts and other fields",
+    "subfield": "Music history",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "Which composer wrote the Symphonie fantastique (1830)?",
+    "choices": [
+      "Felix Mendelssohn",
+      "Hector Berlioz",
+      "Franz Liszt",
+      "Robert Schumann"
+    ],
+    "answer": "Hector Berlioz",
+    "explanation": "It uses an idée fixe, a recurring theme for the beloved.",
+    "source": "Grove Music Online",
+    "url": "https://en.wikipedia.org/wiki/Symphonie_fantastique"
+  },
+  {
+    "id": "arts-0144",
+    "field": "Arts and other fields",
+    "subfield": "Music history",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "Which minimalist composer wrote Music for 18 Musicians?",
+    "choices": [
+      "Steve Reich",
+      "Terry Riley",
+      "John Adams",
+      "Philip Glass"
+    ],
+    "answer": "Steve Reich",
+    "explanation": "It premiered in 1976. Riley's In C (1964) is an earlier minimalist landmark.",
+    "source": "Grove Music Online",
+    "url": "https://en.wikipedia.org/wiki/Music_for_18_Musicians"
+  },
+  {
+    "id": "arts-0145",
+    "field": "Arts and other fields",
+    "subfield": "Music history",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "Which composer wrote 4′33″ (1952), in which the performer plays nothing?",
+    "choices": [
+      "Karlheinz Stockhausen",
+      "La Monte Young",
+      "John Cage",
+      "Morton Feldman"
+    ],
+    "answer": "John Cage",
+    "explanation": "The 'music' is the ambient sound of the room.",
+    "source": "Grove Music Online",
+    "url": "https://en.wikipedia.org/wiki/4%E2%80%B233%E2%80%B3"
+  },
+  {
+    "id": "arts-0146",
+    "field": "Arts and other fields",
+    "subfield": "Music theory",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What is a 'leading tone'?",
+    "choices": [
+      "The highest note in a chord, which carries the tune",
+      "The note a whole tone above the tonic of the scale",
+      "The first note of a melody, which sets the key for the rest",
+      "The seventh degree of the scale, a semitone below the tonic"
+    ],
+    "answer": "The seventh degree of the scale, a semitone below the tonic",
+    "explanation": "It pulls strongly up to the tonic. In natural minor the seventh is a whole tone below and is called the subtonic.",
+    "source": "Kostka and Payne, Tonal Harmony",
+    "url": "https://en.wikipedia.org/wiki/Leading-tone"
+  },
+  {
+    "id": "arts-0147",
+    "field": "Arts and other fields",
+    "subfield": "Music theory",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What is a 'plagal cadence'?",
+    "choices": [
+      "V to vi",
+      "I to V",
+      "V to I",
+      "IV to I"
+    ],
+    "answer": "IV to I",
+    "explanation": "It is the 'Amen' cadence of hymns. V–I is authentic, V–vi deceptive and ending on V a half cadence.",
+    "source": "Kostka and Payne, Tonal Harmony",
+    "url": "https://en.wikipedia.org/wiki/Cadence"
+  },
+  {
+    "id": "arts-0148",
+    "field": "Arts and other fields",
+    "subfield": "Music theory",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What is the relative minor of C major?",
+    "choices": [
+      "C minor",
+      "A minor",
+      "G minor",
+      "E minor"
+    ],
+    "answer": "A minor",
+    "explanation": "It shares C major's key signature, with no sharps or flats.",
+    "source": "Kostka and Payne, Tonal Harmony",
+    "url": "https://en.wikipedia.org/wiki/Relative_key"
+  },
+  {
+    "id": "arts-0149",
+    "field": "Arts and other fields",
+    "subfield": "Music theory",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What is 'syncopation'?",
+    "choices": [
+      "Gradually changing tempo through a passage",
+      "Stressing normally weak beats or off-beats",
+      "Repeating a short pattern throughout a piece",
+      "Playing two different rhythms at the same time"
+    ],
+    "answer": "Stressing normally weak beats or off-beats",
+    "explanation": "The others are polyrhythm, rubato or accelerando, and ostinato.",
+    "source": "Kostka and Payne, Tonal Harmony",
+    "url": "https://en.wikipedia.org/wiki/Syncopation"
+  },
+  {
+    "id": "arts-0150",
+    "field": "Arts and other fields",
+    "subfield": "Economics",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What is a Giffen good?",
+    "choices": [
+      "A good whose demand falls when consumer incomes rise, such as cheap food",
+      "A good whose demand does not change at all when its price changes",
+      "A good whose demand rises when its price rises, because of a strong income effect",
+      "A good whose demand rises when its price rises because a high price signals prestige"
+    ],
+    "answer": "A good whose demand rises when its price rises, because of a strong income effect",
+    "explanation": "The second option is a Veblen good; the third, an inferior good. Giffen goods are a special kind of inferior good.",
+    "source": "Mas-Colell, Whinston and Green, Microeconomic Theory",
+    "url": "https://en.wikipedia.org/wiki/Giffen_good"
+  },
+  {
+    "id": "arts-0151",
+    "field": "Arts and other fields",
+    "subfield": "Economics",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What does Okun's law relate?",
+    "choices": [
+      "Changes in the money supply to changes in prices",
+      "Changes in interest rates to changes in investment",
+      "Changes in unemployment to changes in output",
+      "Changes in inflation to changes in unemployment"
+    ],
+    "answer": "Changes in unemployment to changes in output",
+    "explanation": "Roughly, each point of unemployment above normal goes with about 2% lower output. The second option is the Phillips curve.",
+    "source": "Mankiw, Principles of Economics",
+    "url": "https://en.wikipedia.org/wiki/Okun%27s_law"
+  },
+  {
+    "id": "arts-0152",
+    "field": "Arts and other fields",
+    "subfield": "Economics",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What is the 'tragedy of the commons'?",
+    "choices": [
+      "Overuse of a shared resource because each user bears little of the cost",
+      "Underprovision of goods that everyone can use once they are produced",
+      "The tendency of public companies to ignore their shareholders",
+      "The loss of small farms when large farms buy up common land"
+    ],
+    "answer": "Overuse of a shared resource because each user bears little of the cost",
+    "explanation": "Garrett Hardin popularized it in 1968. Elinor Ostrom showed communities often manage commons well.",
+    "source": "Mankiw, Principles of Economics",
+    "url": "https://en.wikipedia.org/wiki/Tragedy_of_the_commons"
+  },
+  {
+    "id": "arts-0153",
+    "field": "Arts and other fields",
+    "subfield": "Economics",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What is 'adverse selection'?",
+    "choices": [
+      "When hidden information leads mostly high-risk parties to trade",
+      "When a party takes more risk after being insured against it",
+      "When sellers raise prices because buyers have few choices",
+      "When firms choose the cheapest workers regardless of skill"
+    ],
+    "answer": "When hidden information leads mostly high-risk parties to trade",
+    "explanation": "Akerlof's 'Market for Lemons' (1970) is the classic model. The second option is moral hazard.",
+    "source": "Mas-Colell, Whinston and Green, Microeconomic Theory",
+    "url": "https://en.wikipedia.org/wiki/Adverse_selection"
+  },
+  {
+    "id": "arts-0154",
+    "field": "Arts and other fields",
+    "subfield": "Economics",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What is the 'quantity theory of money' equation?",
+    "choices": [
+      "MV = PY",
+      "S = I",
+      "P = MC",
+      "Y = C + I + G"
+    ],
+    "answer": "MV = PY",
+    "explanation": "Money times velocity equals the price level times real output. The second is the national income identity.",
+    "source": "Mankiw, Principles of Economics",
+    "url": "https://en.wikipedia.org/wiki/Quantity_theory_of_money"
+  },
+  {
+    "id": "arts-0155",
+    "field": "Arts and other fields",
+    "subfield": "Linguistics",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What is 'code-switching'?",
+    "choices": [
+      "Learning a second language through immersion as an adult",
+      "Alternating between languages or varieties within a conversation",
+      "Replacing old words with new ones as a language changes",
+      "Translating a text from one language into another in writing"
+    ],
+    "answer": "Alternating between languages or varieties within a conversation",
+    "explanation": "It is common among bilingual speakers and follows grammatical patterns.",
+    "source": "Fromkin, Rodman and Hyams, An Introduction to Language",
+    "url": "https://en.wikipedia.org/wiki/Code-switching"
+  },
+  {
+    "id": "arts-0156",
+    "field": "Arts and other fields",
+    "subfield": "Linguistics",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What is a 'pidgin'?",
+    "choices": [
+      "A regional dialect spoken mainly in a capital city",
+      "A simplified contact language with no native speakers",
+      "A sign language used in a single village",
+      "A language that uses only borrowed words"
+    ],
+    "answer": "A simplified contact language with no native speakers",
+    "explanation": "When a pidgin gains native speakers it becomes a creole.",
+    "source": "Fromkin, Rodman and Hyams, An Introduction to Language",
+    "url": "https://en.wikipedia.org/wiki/Pidgin"
+  },
+  {
+    "id": "arts-0157",
+    "field": "Arts and other fields",
+    "subfield": "Linguistics",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "Which language family do Swahili and Zulu belong to?",
+    "choices": [
+      "Niger–Congo (Bantu)",
+      "Khoisan",
+      "Nilo-Saharan",
+      "Afro-Asiatic (Cushitic)"
+    ],
+    "answer": "Niger–Congo (Bantu)",
+    "explanation": "Bantu languages share noun class systems. Arabic, Hebrew and Amharic are Afro-Asiatic.",
+    "source": "Crystal, The Cambridge Encyclopedia of Language",
+    "url": "https://en.wikipedia.org/wiki/Bantu_languages"
+  },
+  {
+    "id": "arts-0158",
+    "field": "Arts and other fields",
+    "subfield": "Linguistics",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What is the 'critical period hypothesis'?",
+    "choices": [
+      "Every language passes through a stage of rapid change in its early history",
+      "Native-like language acquisition is hard after a window ending around puberty",
+      "Children learn vocabulary before grammar during their first two years",
+      "Languages die out once fewer than a critical number of people speak them"
+    ],
+    "answer": "Native-like language acquisition is hard after a window ending around puberty",
+    "explanation": "Lenneberg proposed it in 1967. Cases like Genie's were cited as evidence.",
+    "source": "Fromkin, Rodman and Hyams, An Introduction to Language",
+    "url": "https://en.wikipedia.org/wiki/Critical_period_hypothesis"
+  },
+  {
+    "id": "arts-0159",
+    "field": "Arts and other fields",
+    "subfield": "Music theory",
+    "tier": 2,
+    "format": "numeric",
+    "prompt": "How many sharps does the key of E major have?",
+    "answer": "4",
+    "toleranceAbs": 0,
+    "explanation": "F♯, C♯, G♯ and D♯.",
+    "source": "Kostka and Payne, Tonal Harmony",
+    "url": "https://en.wikipedia.org/wiki/E_major"
+  },
+  {
+    "id": "arts-0160",
+    "field": "Arts and other fields",
+    "subfield": "Economics",
+    "tier": 2,
+    "format": "numeric",
+    "prompt": "If nominal GDP grows 5% and the GDP deflator rises 2%, about what is real GDP growth, in percent?",
+    "answer": "3",
+    "toleranceAbs": 0.1,
+    "unit": "%",
+    "explanation": "Real growth ≈ nominal growth − inflation.",
+    "source": "Mankiw, Principles of Economics",
+    "url": "https://en.wikipedia.org/wiki/Real_gross_domestic_product"
+  },
+  {
+    "id": "arts-0161",
+    "field": "Arts and other fields",
+    "subfield": "Art history",
+    "tier": 2,
+    "format": "free_text",
+    "prompt": "Which Spanish painter made the 'Black Paintings', including Saturn Devouring His Son, on the walls of his house?",
+    "answer": "Goya",
+    "accepted": [
+      "Goya",
+      "Francisco Goya",
+      "Francisco de Goya"
+    ],
+    "explanation": "He painted them around 1819–23 at the Quinta del Sordo; they were transferred to canvas later.",
+    "source": "Gombrich, The Story of Art",
+    "url": "https://en.wikipedia.org/wiki/Black_Paintings"
+  },
+  {
+    "id": "arts-0162",
+    "field": "Arts and other fields",
+    "subfield": "Economics",
+    "tier": 2,
+    "format": "free_text",
+    "prompt": "What term names the cost a firm pays to produce one more unit of output?",
+    "answer": "marginal cost",
+    "accepted": [
+      "marginal cost",
+      "MC"
+    ],
+    "explanation": "Profit is maximized where marginal cost equals marginal revenue.",
+    "source": "Mankiw, Principles of Economics",
+    "url": "https://en.wikipedia.org/wiki/Marginal_cost"
+  },
+  {
+    "id": "arts-0163",
+    "field": "Arts and other fields",
+    "subfield": "Music theory",
+    "tier": 2,
+    "format": "free_text",
+    "prompt": "What is the Italian term for a gradual slowing of tempo?",
+    "answer": "ritardando",
+    "accepted": [
+      "ritardando",
+      "rallentando",
+      "rit.",
+      "ritard",
+      "rall."
+    ],
+    "explanation": "Ritardando and rallentando are near synonyms. Accelerando is the opposite.",
+    "source": "Kostka and Payne, Tonal Harmony",
+    "url": "https://en.wikipedia.org/wiki/Tempo"
+  },
+  {
+    "id": "arts-0164",
+    "field": "Arts and other fields",
+    "subfield": "Economics",
+    "tier": 2,
+    "format": "ordering",
+    "prompt": "Put these economists in order of birth, earliest first.",
+    "answer": "Adam Smith → David Ricardo → Karl Marx → John Maynard Keynes → Milton Friedman",
+    "items": [
+      "Adam Smith",
+      "David Ricardo",
+      "Karl Marx",
+      "John Maynard Keynes",
+      "Milton Friedman"
+    ],
+    "explanation": "1723, 1772, 1818, 1883 and 1912.",
+    "source": "Mankiw, Principles of Economics",
+    "url": "https://en.wikipedia.org/wiki/History_of_economic_thought"
+  },
+  {
+    "id": "arts-0165",
+    "field": "Arts and other fields",
+    "subfield": "Art history",
+    "tier": 2,
+    "format": "ordering",
+    "prompt": "Put these art movements in order of emergence, earliest first.",
+    "answer": "Mannerism → Rococo → Romanticism → Fauvism → Abstract Expressionism",
+    "items": [
+      "Mannerism",
+      "Rococo",
+      "Romanticism",
+      "Fauvism",
+      "Abstract Expressionism"
+    ],
+    "explanation": "c. 1520, c. 1730, c. 1800, 1905 and the 1940s.",
+    "source": "Gombrich, The Story of Art",
+    "url": "https://en.wikipedia.org/wiki/Art_movement"
+  },
+  {
+    "id": "arts-0166",
+    "field": "Arts and other fields",
+    "subfield": "Art history",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "What did Walter Benjamin argue in 'The Work of Art in the Age of Mechanical Reproduction' (1935)?",
+    "choices": [
+      "Reproduction strips art of its 'aura', its unique presence in time and space",
+      "Photography would never be accepted as a fine art by museums, collectors or critics",
+      "Mass audiences prefer realist painting to modernist experiment",
+      "Only abstract art can resist being used as political propaganda"
+    ],
+    "answer": "Reproduction strips art of its 'aura', its unique presence in time and space",
+    "explanation": "He linked the loss of aura to art's shift from ritual to politics.",
+    "source": "Benjamin, Illuminations",
+    "url": "https://en.wikipedia.org/wiki/The_Work_of_Art_in_the_Age_of_Mechanical_Reproduction"
+  },
+  {
+    "id": "arts-0167",
+    "field": "Arts and other fields",
+    "subfield": "Art history",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "Which Flemish painter made The Garden of Earthly Delights?",
+    "choices": [
+      "Hieronymus Bosch",
+      "Rogier van der Weyden",
+      "Pieter Bruegel the Elder",
+      "Hans Memling"
+    ],
+    "answer": "Hieronymus Bosch",
+    "explanation": "It is a triptych from about 1490–1510, now in the Prado.",
+    "source": "Gombrich, The Story of Art",
+    "url": "https://en.wikipedia.org/wiki/The_Garden_of_Earthly_Delights"
+  },
+  {
+    "id": "arts-0168",
+    "field": "Arts and other fields",
+    "subfield": "Art history",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "What does the art historian's term 'contrapposto' describe?",
+    "choices": [
+      "A painted figure that seems to step out of its frame toward us",
+      "A standing figure with weight on one leg, shifting hips and shoulders",
+      "Two figures placed facing each other in strict mirror-image symmetry on a frieze",
+      "A sharp foreshortening of a figure seen from below or above"
+    ],
+    "answer": "A standing figure with weight on one leg, shifting hips and shoulders",
+    "explanation": "Polykleitos' Doryphoros is the classic example; Renaissance sculptors revived it.",
+    "source": "Gombrich, The Story of Art",
+    "url": "https://en.wikipedia.org/wiki/Contrapposto"
+  },
+  {
+    "id": "arts-0169",
+    "field": "Arts and other fields",
+    "subfield": "Architecture",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "What is a 'squinch'?",
+    "choices": [
+      "A small round tower placed at the corner of a castle's outer wall",
+      "A carved stone gutter that throws water from a roof",
+      "A narrow window splayed wider on the inside",
+      "An arch across a corner that lets a dome sit on a square base"
+    ],
+    "answer": "An arch across a corner that lets a dome sit on a square base",
+    "explanation": "Pendentives do the same job with curved triangles, as at Hagia Sophia. The second is a bartizan; the third a gargoyle.",
+    "source": "Fletcher, A History of Architecture",
+    "url": "https://en.wikipedia.org/wiki/Squinch"
+  },
+  {
+    "id": "arts-0170",
+    "field": "Arts and other fields",
+    "subfield": "Architecture",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "Which architect wrote Ten Books on Architecture, the only major work on the subject from antiquity?",
+    "choices": [
+      "Apollodorus of Damascus",
+      "Hippodamus of Miletus",
+      "Ictinus",
+      "Vitruvius"
+    ],
+    "answer": "Vitruvius",
+    "explanation": "His triad firmitas, utilitas, venustas (strength, utility, beauty) shaped Renaissance theory.",
+    "source": "Fletcher, A History of Architecture",
+    "url": "https://en.wikipedia.org/wiki/De_architectura"
+  },
+  {
+    "id": "arts-0171",
+    "field": "Arts and other fields",
+    "subfield": "Music history",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "Which composer wrote the motet Spem in alium for 40 voices?",
+    "choices": [
+      "William Byrd",
+      "John Taverner",
+      "Orlando Gibbons",
+      "Thomas Tallis"
+    ],
+    "answer": "Thomas Tallis",
+    "explanation": "It is for eight five-part choirs, probably from around 1570.",
+    "source": "Grove Music Online",
+    "url": "https://en.wikipedia.org/wiki/Spem_in_alium"
+  },
+  {
+    "id": "arts-0172",
+    "field": "Arts and other fields",
+    "subfield": "Music history",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "Which composer's Ars nova notation treatise is linked with the 14th-century French style named after it?",
+    "choices": [
+      "Johannes Ciconia",
+      "Guillaume de Machaut",
+      "Philippe de Vitry",
+      "Pérotin"
+    ],
+    "answer": "Philippe de Vitry",
+    "explanation": "Ars nova (c. 1322) introduced new rhythmic divisions. Machaut was its greatest composer; Pérotin belongs to the earlier Notre-Dame school.",
+    "source": "Taruskin, Oxford History of Western Music",
+    "url": "https://en.wikipedia.org/wiki/Ars_nova"
+  },
+  {
+    "id": "arts-0173",
+    "field": "Arts and other fields",
+    "subfield": "Music theory",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "What is the 'circle of fifths' progression through keys?",
+    "choices": [
+      "Each key is a major third from the next, cycling through only three keys",
+      "Each chord moves down by a third, returning to the tonic after 4 steps",
+      "Each key is a perfect fifth from the next, cycling through all 12 keys",
+      "Each key adds one flat and one sharp at once until all 12 are used"
+    ],
+    "answer": "Each key is a perfect fifth from the next, cycling through all 12 keys",
+    "explanation": "Going clockwise adds a sharp; anticlockwise adds a flat.",
+    "source": "Kostka and Payne, Tonal Harmony",
+    "url": "https://en.wikipedia.org/wiki/Circle_of_fifths"
+  },
+  {
+    "id": "arts-0174",
+    "field": "Arts and other fields",
+    "subfield": "Economics",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "What does the 'Balassa–Samuelson effect' explain?",
+    "choices": [
+      "Why poorer countries grow faster than richer ones in the long run",
+      "Why exchange rates overshoot their long-run values for a time after a monetary shock",
+      "Why price levels are higher in richer countries, via productivity in traded goods",
+      "Why trade between similar rich countries is larger than theory predicts"
+    ],
+    "answer": "Why price levels are higher in richer countries, via productivity in traded goods",
+    "explanation": "Productivity gains in tradables raise wages, which raise non-tradable prices. The second is Dornbusch overshooting.",
+    "source": "Mas-Colell, Whinston and Green, Microeconomic Theory",
+    "url": "https://en.wikipedia.org/wiki/Balassa–Samuelson_effect"
+  },
+  {
+    "id": "arts-0175",
+    "field": "Arts and other fields",
+    "subfield": "Economics",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "What did the Arrow–Debreu model (1954) prove?",
+    "choices": [
+      "Markets with asymmetric information always fail to clear",
+      "Any Pareto-efficient allocation is a Nash equilibrium",
+      "Monopolies are always less efficient than duopolies",
+      "A competitive equilibrium exists under general conditions"
+    ],
+    "answer": "A competitive equilibrium exists under general conditions",
+    "explanation": "Its welfare theorems connect equilibria with Pareto efficiency.",
+    "source": "Mas-Colell, Whinston and Green, Microeconomic Theory",
+    "url": "https://en.wikipedia.org/wiki/Arrow–Debreu_model"
+  },
+  {
+    "id": "arts-0176",
+    "field": "Arts and other fields",
+    "subfield": "Linguistics",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "What is the 'Great Vowel Shift' NOT responsible for in English?",
+    "choices": [
+      "The loss of grammatical gender",
+      "The modern sound of 'bite' compared with Chaucer's",
+      "The mismatch of spelling and long-vowel sounds",
+      "The diphthong in 'house'"
+    ],
+    "answer": "The loss of grammatical gender",
+    "explanation": "Grammatical gender was lost earlier, in Late Old and Early Middle English. The Shift happened c. 1400–1700.",
+    "source": "Crystal, The Cambridge Encyclopedia of Language",
+    "url": "https://en.wikipedia.org/wiki/Great_Vowel_Shift"
+  },
+  {
+    "id": "arts-0177",
+    "field": "Arts and other fields",
+    "subfield": "Linguistics",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "Which language isolate is spoken in the western Pyrenees?",
+    "choices": [
+      "Catalan",
+      "Occitan",
+      "Aragonese",
+      "Basque"
+    ],
+    "answer": "Basque",
+    "explanation": "Basque has no proven relatives. The others are Romance languages.",
+    "source": "Crystal, The Cambridge Encyclopedia of Language",
+    "url": "https://en.wikipedia.org/wiki/Basque_language"
+  },
+  {
+    "id": "arts-0178",
+    "field": "Arts and other fields",
+    "subfield": "Linguistics",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "What does 'evidentiality' mark grammatically, as in Turkish or Quechua?",
+    "choices": [
+      "The source of the speaker's information, such as seeing or hearsay",
+      "Whether the subject of a verb acted on purpose or not",
+      "The degree of politeness that the speaker owes to the person being addressed",
+      "The time of an event relative to the moment of speaking"
+    ],
+    "answer": "The source of the speaker's information, such as seeing or hearsay",
+    "explanation": "Turkish -miş marks hearsay or inference. The others are honorifics, tense and volitionality.",
+    "source": "Crystal, The Cambridge Encyclopedia of Language",
+    "url": "https://en.wikipedia.org/wiki/Evidentiality"
+  },
+  {
+    "id": "arts-0179",
+    "field": "Arts and other fields",
+    "subfield": "Music theory",
+    "tier": 3,
+    "format": "numeric",
+    "prompt": "In just intonation, what is the frequency ratio of a major third, written as a decimal?",
+    "answer": "1.25",
+    "toleranceAbs": 0.001,
+    "explanation": "5:4. The equal-tempered major third is about 1.2599, roughly 14 cents sharp.",
+    "source": "Grove Music Online",
+    "url": "https://en.wikipedia.org/wiki/Major_third"
+  },
+  {
+    "id": "arts-0180",
+    "field": "Arts and other fields",
+    "subfield": "Economics",
+    "tier": 3,
+    "format": "numeric",
+    "prompt": "Under a 20% reserve requirement, what is the simple money multiplier?",
+    "answer": "5",
+    "toleranceAbs": 0,
+    "explanation": "1 divided by the reserve ratio. Real multipliers are smaller because of cash holdings and excess reserves.",
+    "source": "Mankiw, Principles of Economics",
+    "url": "https://en.wikipedia.org/wiki/Money_multiplier"
+  },
+  {
+    "id": "arts-0181",
+    "field": "Arts and other fields",
+    "subfield": "Linguistics",
+    "tier": 3,
+    "format": "free_text",
+    "prompt": "Which reconstructed ancestor language of Hindi, Greek and English is abbreviated PIE?",
+    "answer": "Proto-Indo-European",
+    "accepted": [
+      "Proto-Indo-European",
+      "Proto Indo European",
+      "Proto-Indo-European language"
+    ],
+    "explanation": "Laryngeal theory, proposed by Saussure, was confirmed when Hittite was deciphered.",
+    "source": "Crystal, The Cambridge Encyclopedia of Language",
+    "url": "https://en.wikipedia.org/wiki/Proto-Indo-European_language"
+  },
+  {
+    "id": "arts-0182",
+    "field": "Arts and other fields",
+    "subfield": "Music history",
+    "tier": 3,
+    "format": "ordering",
+    "prompt": "Put these composers from the Middle Ages to the Classical era in order of birth, earliest first.",
+    "answer": "Hildegard of Bingen → Josquin des Prez → Claudio Monteverdi → Henry Purcell → Joseph Haydn",
+    "items": [
+      "Hildegard of Bingen",
+      "Josquin des Prez",
+      "Claudio Monteverdi",
+      "Henry Purcell",
+      "Joseph Haydn"
+    ],
+    "explanation": "1098, c. 1450, 1567, 1659 and 1732.",
+    "source": "Taruskin, Oxford History of Western Music",
+    "url": "https://en.wikipedia.org/wiki/List_of_classical_music_composers_by_era"
   }
 ]
