@@ -636,5 +636,1080 @@
       "historical jesus",
       "method"
     ]
+  },
+  {
+    "id": "rel-0031",
+    "field": "Religion",
+    "subfield": "Religious texts",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What is the holy book of Islam?",
+    "choices": [
+      "The Qur'an",
+      "The Avesta",
+      "The Torah",
+      "The Hadith"
+    ],
+    "answer": "The Qur'an",
+    "explanation": "Muslims hold it was revealed to Muhammad over about 23 years. Hadith are reports of the Prophet's sayings and deeds.",
+    "source": "Berkey, The Formation of Islam",
+    "url": "https://en.wikipedia.org/wiki/Quran"
+  },
+  {
+    "id": "rel-0032",
+    "field": "Religion",
+    "subfield": "Religious texts",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What are the first five books of the Hebrew Bible called in Jewish tradition?",
+    "choices": [
+      "The Writings",
+      "The Talmud",
+      "The Prophets",
+      "The Torah"
+    ],
+    "answer": "The Torah",
+    "explanation": "Genesis, Exodus, Leviticus, Numbers and Deuteronomy. Scholars also call them the Pentateuch.",
+    "source": "Collins, Introduction to the Hebrew Bible",
+    "url": "https://en.wikipedia.org/wiki/Torah"
+  },
+  {
+    "id": "rel-0033",
+    "field": "Religion",
+    "subfield": "Comparative religion",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "In which city did Jesus die, according to the Gospels?",
+    "choices": [
+      "Jerusalem",
+      "Capernaum",
+      "Nazareth",
+      "Bethlehem"
+    ],
+    "answer": "Jerusalem",
+    "explanation": "He was crucified outside the walls under Pontius Pilate, prefect of Judaea from 26 to 36 CE.",
+    "source": "Ehrman, The New Testament: A Historical Introduction",
+    "url": "https://en.wikipedia.org/wiki/Crucifixion_of_Jesus"
+  },
+  {
+    "id": "rel-0034",
+    "field": "Religion",
+    "subfield": "Comparative religion",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Which religion's founder is known as the Buddha?",
+    "choices": [
+      "Sikhism",
+      "Buddhism",
+      "Hinduism",
+      "Jainism"
+    ],
+    "answer": "Buddhism",
+    "explanation": "Siddhārtha Gautama lived in northern India, probably in the 5th century BCE. Jainism's 24th tīrthaṅkara is Mahāvīra.",
+    "source": "Harvey, An Introduction to Buddhism",
+    "url": "https://en.wikipedia.org/wiki/The_Buddha"
+  },
+  {
+    "id": "rel-0035",
+    "field": "Religion",
+    "subfield": "Comparative religion",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What are the Five Pillars of Islam?",
+    "choices": [
+      "The five daily prayers only",
+      "Prayer, fasting, charity, jihad and study",
+      "Shahada, prayer, almsgiving, fasting in Ramadan and pilgrimage",
+      "Faith, hope, love, peace and justice"
+    ],
+    "answer": "Shahada, prayer, almsgiving, fasting in Ramadan and pilgrimage",
+    "explanation": "Shahada is the declaration of faith; salat prayer; zakat almsgiving; sawm fasting; hajj pilgrimage.",
+    "source": "Berkey, The Formation of Islam",
+    "url": "https://en.wikipedia.org/wiki/Five_Pillars_of_Islam"
+  },
+  {
+    "id": "rel-0036",
+    "field": "Religion",
+    "subfield": "Religious thought",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What does monotheism mean?",
+    "choices": [
+      "Belief that god is everything",
+      "Belief in no god",
+      "Belief in many gods",
+      "Belief in one god"
+    ],
+    "answer": "Belief in one god",
+    "explanation": "Judaism, Christianity and Islam are monotheistic. Belief in many gods is polytheism and identifying god with everything is pantheism.",
+    "source": "Encyclopedia of Religion (2nd ed.)",
+    "url": "https://en.wikipedia.org/wiki/Monotheism"
+  },
+  {
+    "id": "rel-0037",
+    "field": "Religion",
+    "subfield": "Comparative religion",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What is karma in Indian religions?",
+    "choices": [
+      "A form of prayer",
+      "A priestly class",
+      "A holy city",
+      "The principle that actions shape future experiences and rebirths"
+    ],
+    "answer": "The principle that actions shape future experiences and rebirths",
+    "explanation": "Hindu, Buddhist and Jain traditions interpret it differently; Jains treat karma as a fine material substance that clings to the soul.",
+    "source": "Flood, An Introduction to Hinduism",
+    "url": "https://en.wikipedia.org/wiki/Karma"
+  },
+  {
+    "id": "rel-0038",
+    "field": "Religion",
+    "subfield": "Comparative religion",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Which festival celebrates the resurrection of Jesus?",
+    "choices": [
+      "Pentecost",
+      "Easter",
+      "Epiphany",
+      "Christmas"
+    ],
+    "answer": "Easter",
+    "explanation": "Its date follows the first full moon after the spring equinox, as set by the Council of Nicaea's tradition. Pentecost marks the Spirit's descent.",
+    "source": "McGrath, Christian Theology: An Introduction",
+    "url": "https://en.wikipedia.org/wiki/Easter"
+  },
+  {
+    "id": "rel-0039",
+    "field": "Religion",
+    "subfield": "Comparative religion",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What is the name of the Jewish day of rest?",
+    "choices": [
+      "Yom Kippur",
+      "Hanukkah",
+      "Rosh Hashanah",
+      "Shabbat"
+    ],
+    "answer": "Shabbat",
+    "explanation": "From Friday sunset to Saturday nightfall, commemorating God's rest after creation (Genesis 2).",
+    "source": "Fishbane, Judaism",
+    "url": "https://en.wikipedia.org/wiki/Shabbat"
+  },
+  {
+    "id": "rel-0040",
+    "field": "Religion",
+    "subfield": "History of religions",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Which emperor's Edict of Milan (313) granted toleration to Christians?",
+    "choices": [
+      "Constantine",
+      "Diocletian",
+      "Theodosius I",
+      "Nero"
+    ],
+    "answer": "Constantine",
+    "explanation": "Issued with Licinius. Theodosius made Nicene Christianity the state religion in 380; Diocletian led the last great persecution.",
+    "source": "Lane Fox, Pagans and Christians",
+    "url": "https://en.wikipedia.org/wiki/Edict_of_Milan"
+  },
+  {
+    "id": "rel-0041",
+    "field": "Religion",
+    "subfield": "History of religions",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Which prophet is considered the founder of Islam?",
+    "choices": [
+      "Moses",
+      "Abraham",
+      "Muhammad",
+      "Ali"
+    ],
+    "answer": "Muhammad",
+    "explanation": "Born in Mecca around 570, he emigrated to Medina in 622 (the Hijra, year 1 of the Islamic calendar) and died in 632.",
+    "source": "Berkey, The Formation of Islam",
+    "url": "https://en.wikipedia.org/wiki/Muhammad"
+  },
+  {
+    "id": "rel-0042",
+    "field": "Religion",
+    "subfield": "Religious thought",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What is the Christian doctrine of the Trinity?",
+    "choices": [
+      "One God in three persons: Father, Son and Holy Spirit",
+      "Three separate gods",
+      "Jesus as a prophet only",
+      "God appearing in three historical periods"
+    ],
+    "answer": "One God in three persons: Father, Son and Holy Spirit",
+    "explanation": "Formalized at the councils of Nicaea (325) and Constantinople (381). The 'three periods' view resembles modalism, rejected as heresy.",
+    "source": "McGrath, Christian Theology: An Introduction",
+    "url": "https://en.wikipedia.org/wiki/Trinity"
+  },
+  {
+    "id": "rel-0043",
+    "field": "Religion",
+    "subfield": "Comparative religion",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Which religion's sacred texts include the Upaniṣads?",
+    "choices": [
+      "Zoroastrianism",
+      "Sikhism",
+      "Hinduism",
+      "Buddhism"
+    ],
+    "answer": "Hinduism",
+    "explanation": "Philosophical texts closing the Vedic corpus, often dated from about 800 BCE onward.",
+    "source": "Flood, An Introduction to Hinduism",
+    "url": "https://en.wikipedia.org/wiki/Upanishads"
+  },
+  {
+    "id": "rel-0044",
+    "field": "Religion",
+    "subfield": "Comparative religion",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Which religion did Guru Nanak found in the Punjab?",
+    "choices": [
+      "Jainism",
+      "Sikhism",
+      "Baháʼí Faith",
+      "Bhakti Hinduism"
+    ],
+    "answer": "Sikhism",
+    "explanation": "Born 1469; he was the first of ten human Gurus. The Khalsa was founded by the tenth, Gobind Singh, in 1699.",
+    "source": "Mandair, Sikhism: A Guide for the Perplexed",
+    "url": "https://en.wikipedia.org/wiki/Guru_Nanak"
+  },
+  {
+    "id": "rel-0045",
+    "field": "Religion",
+    "subfield": "Study of religion",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What does 'theology' literally mean?",
+    "choices": [
+      "The study of religions comparatively",
+      "The history of the church",
+      "The study of ritual",
+      "The study of God"
+    ],
+    "answer": "The study of God",
+    "explanation": "From Greek theos (god) and logos (word, study). The comparative study of religions is a separate, non-confessional discipline.",
+    "source": "McGrath, Christian Theology: An Introduction",
+    "url": "https://en.wikipedia.org/wiki/Theology"
+  },
+  {
+    "id": "rel-0046",
+    "field": "Religion",
+    "subfield": "Biblical studies",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Which language was most of the Hebrew Bible written in?",
+    "choices": [
+      "Hebrew",
+      "Aramaic",
+      "Latin",
+      "Greek"
+    ],
+    "answer": "Hebrew",
+    "explanation": "Parts of Daniel and Ezra are in Aramaic. The New Testament was written in Koine Greek.",
+    "source": "Collins, Introduction to the Hebrew Bible",
+    "url": "https://en.wikipedia.org/wiki/Biblical_Hebrew"
+  },
+  {
+    "id": "rel-0047",
+    "field": "Religion",
+    "subfield": "Biblical studies",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "How many Gospels are in the New Testament?",
+    "choices": [
+      "3",
+      "12",
+      "5",
+      "4"
+    ],
+    "answer": "4",
+    "explanation": "Matthew, Mark, Luke and John. The first three are called synoptic because they share much material.",
+    "source": "Ehrman, The New Testament: A Historical Introduction",
+    "url": "https://en.wikipedia.org/wiki/Gospel"
+  },
+  {
+    "id": "rel-0048",
+    "field": "Religion",
+    "subfield": "Comparative religion",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Which religion has the Tao Te Ching as a central text?",
+    "choices": [
+      "Zen Buddhism",
+      "Confucianism",
+      "Taoism",
+      "Shinto"
+    ],
+    "answer": "Taoism",
+    "explanation": "Traditionally attributed to Laozi; most scholars date it to the 4th century BCE as a compiled text.",
+    "source": "Kohn, Daoism and Chinese Culture",
+    "url": "https://en.wikipedia.org/wiki/Tao_Te_Ching"
+  },
+  {
+    "id": "rel-0049",
+    "field": "Religion",
+    "subfield": "History of religions",
+    "tier": 1,
+    "format": "numeric",
+    "prompt": "In what year does the Islamic calendar begin, by the Common Era?",
+    "answer": "622",
+    "toleranceAbs": 0,
+    "explanation": "Year 1 AH begins with the Hijra, Muhammad's emigration from Mecca to Medina.",
+    "source": "Berkey, The Formation of Islam",
+    "url": "https://en.wikipedia.org/wiki/Hijri_year"
+  },
+  {
+    "id": "rel-0050",
+    "field": "Religion",
+    "subfield": "Biblical studies",
+    "tier": 1,
+    "format": "numeric",
+    "prompt": "How many books are in the New Testament?",
+    "answer": "27",
+    "toleranceAbs": 0,
+    "explanation": "Athanasius's Festal Letter of 367 is the earliest list matching today's 27 exactly.",
+    "source": "Ehrman, The New Testament: A Historical Introduction",
+    "url": "https://en.wikipedia.org/wiki/New_Testament"
+  },
+  {
+    "id": "rel-0051",
+    "field": "Religion",
+    "subfield": "Comparative religion",
+    "tier": 1,
+    "format": "free_text",
+    "prompt": "What is the name of the Hindu festival of lights?",
+    "answer": "Diwali",
+    "accepted": [
+      "Diwali",
+      "Deepavali",
+      "Divali"
+    ],
+    "explanation": "It celebrates, among other things, Rama's return to Ayodhya; Jains and Sikhs observe it too with their own meanings.",
+    "source": "Flood, An Introduction to Hinduism",
+    "url": "https://en.wikipedia.org/wiki/Diwali"
+  },
+  {
+    "id": "rel-0052",
+    "field": "Religion",
+    "subfield": "Comparative religion",
+    "tier": 1,
+    "format": "free_text",
+    "prompt": "What is the Buddhist term for the release from the cycle of rebirth and the extinguishing of craving?",
+    "answer": "Nirvana",
+    "accepted": [
+      "nirvana",
+      "nibbana",
+      "nirvāṇa"
+    ],
+    "explanation": "Literally 'blowing out', as of a flame.",
+    "source": "Harvey, An Introduction to Buddhism",
+    "url": "https://en.wikipedia.org/wiki/Nirvana"
+  },
+  {
+    "id": "rel-0053",
+    "field": "Religion",
+    "subfield": "History of religions",
+    "tier": 1,
+    "format": "ordering",
+    "prompt": "Put these founders in order of when they lived, earliest first.",
+    "answer": "Moses (traditional dating) → Siddhārtha Gautama → Jesus → Muhammad → Guru Nanak",
+    "items": [
+      "Moses (traditional dating)",
+      "Siddhārtha Gautama",
+      "Jesus",
+      "Muhammad",
+      "Guru Nanak"
+    ],
+    "explanation": "Moses traditionally 13th century BCE, the Buddha 5th century BCE, Jesus died c. 30 CE, Muhammad 570–632 and Guru Nanak 1469–1539.",
+    "source": "Encyclopedia of Religion (2nd ed.)",
+    "url": "https://en.wikipedia.org/wiki/Timeline_of_religion"
+  },
+  {
+    "id": "rel-0054",
+    "field": "Religion",
+    "subfield": "History of religions",
+    "tier": 1,
+    "format": "ordering",
+    "prompt": "Put these events in religious history in order, earliest first.",
+    "answer": "Destruction of the Second Temple → Council of Nicaea → Hijra → Great Schism between East and West",
+    "items": [
+      "Destruction of the Second Temple",
+      "Council of Nicaea",
+      "Hijra",
+      "Great Schism between East and West"
+    ],
+    "explanation": "70 CE, 325, 622 and 1054.",
+    "source": "Encyclopedia of Religion (2nd ed.)",
+    "url": "https://en.wikipedia.org/wiki/Timeline_of_Christianity"
+  },
+  {
+    "id": "rel-0055",
+    "field": "Religion",
+    "subfield": "Biblical studies",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What is the Septuagint?",
+    "choices": [
+      "An Aramaic paraphrase of scripture",
+      "The 70 books of the Christian Bible",
+      "The Greek translation of the Hebrew Bible made in the last centuries BCE",
+      "The Latin Bible of Jerome"
+    ],
+    "answer": "The Greek translation of the Hebrew Bible made in the last centuries BCE",
+    "explanation": "Legend in the Letter of Aristeas tells of 72 translators in Alexandria. The New Testament mostly quotes it. Jerome's Latin is the Vulgate; Aramaic paraphrases are targums.",
+    "source": "Collins, Introduction to the Hebrew Bible",
+    "url": "https://en.wikipedia.org/wiki/Septuagint"
+  },
+  {
+    "id": "rel-0056",
+    "field": "Religion",
+    "subfield": "Biblical studies",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "Which New Testament letters do most scholars agree Paul himself wrote?",
+    "choices": [
+      "All thirteen letters bearing his name",
+      "Hebrews and the pastoral epistles",
+      "Only Romans",
+      "Romans, 1–2 Corinthians, Galatians, Philippians, 1 Thessalonians and Philemon"
+    ],
+    "answer": "Romans, 1–2 Corinthians, Galatians, Philippians, 1 Thessalonians and Philemon",
+    "explanation": "The pastoral epistles (1–2 Timothy, Titus) are widely considered pseudonymous; Hebrews does not name Paul at all.",
+    "source": "Ehrman, The New Testament: A Historical Introduction",
+    "url": "https://en.wikipedia.org/wiki/Authorship_of_the_Pauline_epistles"
+  },
+  {
+    "id": "rel-0057",
+    "field": "Religion",
+    "subfield": "Biblical studies",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What is the 'synoptic problem'?",
+    "choices": [
+      "Reconciling Paul with James",
+      "Explaining the literary relationships among Matthew, Mark and Luke",
+      "Dating the Gospel of John",
+      "Translating Hebrew poetry"
+    ],
+    "answer": "Explaining the literary relationships among Matthew, Mark and Luke",
+    "explanation": "The two-source hypothesis says Matthew and Luke used Mark and Q. The Farrer hypothesis dispenses with Q, holding Luke used Matthew.",
+    "source": "Ehrman, The New Testament: A Historical Introduction",
+    "url": "https://en.wikipedia.org/wiki/Synoptic_problem"
+  },
+  {
+    "id": "rel-0058",
+    "field": "Religion",
+    "subfield": "Biblical studies",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What is the Deuteronomistic History, in Martin Noth's hypothesis?",
+    "choices": [
+      "The book of Chronicles",
+      "The Torah's priestly source",
+      "A unified history from Deuteronomy through 2 Kings, shaped by Deuteronomy's theology",
+      "A lost history of Israel"
+    ],
+    "answer": "A unified history from Deuteronomy through 2 Kings, shaped by Deuteronomy's theology",
+    "explanation": "Noth (1943) argued an exilic author shaped Joshua, Judges, Samuel and Kings. Frank Moore Cross proposed a pre-exilic Josianic edition.",
+    "source": "Collins, Introduction to the Hebrew Bible",
+    "url": "https://en.wikipedia.org/wiki/Deuteronomist"
+  },
+  {
+    "id": "rel-0059",
+    "field": "Religion",
+    "subfield": "Religious thought",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What is Martin Luther's doctrine of sola fide?",
+    "choices": [
+      "Salvation for all",
+      "Justification by faith alone, not by works",
+      "Grace through the sacraments",
+      "Scripture as the sole authority"
+    ],
+    "answer": "Justification by faith alone, not by works",
+    "explanation": "One of the Reformation 'solas', with sola scriptura and sola gratia. The Council of Trent rejected it in 1547.",
+    "source": "McGrath, Christian Theology: An Introduction",
+    "url": "https://en.wikipedia.org/wiki/Sola_fide"
+  },
+  {
+    "id": "rel-0060",
+    "field": "Religion",
+    "subfield": "Religious thought",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What is Calvin's doctrine of double predestination?",
+    "choices": [
+      "Christ died twice",
+      "Grace comes in two stages",
+      "Everyone gets two chances at salvation",
+      "God eternally decrees some to salvation and others to damnation"
+    ],
+    "answer": "God eternally decrees some to salvation and others to damnation",
+    "explanation": "Calvin set it out in the Institutes. The Synod of Dort (1618–19) codified Calvinist positions against the Remonstrants.",
+    "source": "McGrath, Christian Theology: An Introduction",
+    "url": "https://en.wikipedia.org/wiki/Predestination_in_Calvinism"
+  },
+  {
+    "id": "rel-0061",
+    "field": "Religion",
+    "subfield": "Religious thought",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "In Thomas Aquinas, what are the 'Five Ways'?",
+    "choices": [
+      "Five stages of prayer",
+      "Five sacraments",
+      "Five arguments for God's existence",
+      "Five virtues"
+    ],
+    "answer": "Five arguments for God's existence",
+    "explanation": "From the Summa Theologiae I.2.3: motion, efficient causation, contingency, degrees of perfection and governance (design).",
+    "source": "Aquinas, Summa Theologiae I, q. 2, a. 3",
+    "url": "https://en.wikipedia.org/wiki/Five_Ways_(Aquinas)"
+  },
+  {
+    "id": "rel-0062",
+    "field": "Religion",
+    "subfield": "Religious thought",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What is Sufism?",
+    "choices": [
+      "A legal school of Sunni Islam",
+      "An Islamic political movement",
+      "Islamic mysticism seeking direct experience of God",
+      "A Shia sect"
+    ],
+    "answer": "Islamic mysticism seeking direct experience of God",
+    "explanation": "Rūmī, Ibn ʿArabī and al-Ghazālī are central figures; orders (ṭarīqas) like the Mevlevi practise dhikr and sama.",
+    "source": "Schimmel, Mystical Dimensions of Islam",
+    "url": "https://en.wikipedia.org/wiki/Sufism"
+  },
+  {
+    "id": "rel-0063",
+    "field": "Religion",
+    "subfield": "Religious thought",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What is the Jain principle of anekāntavāda?",
+    "choices": [
+      "The eternity of the soul",
+      "Non-violence toward all beings",
+      "Many-sidedness: reality is complex and no single viewpoint grasps it fully",
+      "Renunciation of possessions"
+    ],
+    "answer": "Many-sidedness: reality is complex and no single viewpoint grasps it fully",
+    "explanation": "Illustrated by the parable of the blind men and the elephant. Non-violence is ahiṃsā.",
+    "source": "Dundas, The Jains",
+    "url": "https://en.wikipedia.org/wiki/Anekantavada"
+  },
+  {
+    "id": "rel-0064",
+    "field": "Religion",
+    "subfield": "Comparative religion",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "How do the ideals of Theravāda and Mahāyāna Buddhism differ?",
+    "choices": [
+      "Mahāyāna rejects the Buddha",
+      "Theravāda worships many gods",
+      "Theravāda rejects meditation",
+      "Theravāda emphasizes the arhat; Mahāyāna the bodhisattva who delays nirvana to help all beings"
+    ],
+    "answer": "Theravāda emphasizes the arhat; Mahāyāna the bodhisattva who delays nirvana to help all beings",
+    "explanation": "Theravāda dominates Sri Lanka and Southeast Asia; Mahāyāna East Asia and, with Vajrayāna, Tibet.",
+    "source": "Harvey, An Introduction to Buddhism",
+    "url": "https://en.wikipedia.org/wiki/Bodhisattva"
+  },
+  {
+    "id": "rel-0065",
+    "field": "Religion",
+    "subfield": "Comparative religion",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What split Sunni and Shia Muslims originally?",
+    "choices": [
+      "Disagreement over the Qur'an's text",
+      "The dating of Ramadan",
+      "Disagreement over who should lead the community after Muhammad",
+      "The Crusades"
+    ],
+    "answer": "Disagreement over who should lead the community after Muhammad",
+    "explanation": "Shia hold that leadership belonged to ʿAlī and his descendants; the killing of Ḥusayn at Karbala in 680 deepened the rift.",
+    "source": "Berkey, The Formation of Islam",
+    "url": "https://en.wikipedia.org/wiki/Shia–Sunni_relations"
+  },
+  {
+    "id": "rel-0066",
+    "field": "Religion",
+    "subfield": "Comparative religion",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "In Zoroastrianism, who is the supreme god opposed by Angra Mainyu?",
+    "choices": [
+      "Zurvan",
+      "Mithra",
+      "Anahita",
+      "Ahura Mazda"
+    ],
+    "answer": "Ahura Mazda",
+    "explanation": "The Gathas attributed to Zarathustra exalt Ahura Mazda. Zurvanism later made Time (Zurvan) father of both spirits.",
+    "source": "Boyce, Zoroastrians",
+    "url": "https://en.wikipedia.org/wiki/Ahura_Mazda"
+  },
+  {
+    "id": "rel-0067",
+    "field": "Religion",
+    "subfield": "History of religions",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What did the First Council of Nicaea (325) condemn?",
+    "choices": [
+      "Nestorianism",
+      "Pelagianism",
+      "Iconoclasm",
+      "Arianism, which held the Son was created"
+    ],
+    "answer": "Arianism, which held the Son was created",
+    "explanation": "It declared the Son 'homoousios', of one substance with the Father. Nestorianism was condemned at Ephesus (431), Pelagianism in 418 and 431.",
+    "source": "Ayres, Nicaea and Its Legacy",
+    "url": "https://en.wikipedia.org/wiki/First_Council_of_Nicaea"
+  },
+  {
+    "id": "rel-0068",
+    "field": "Religion",
+    "subfield": "History of religions",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What was the Second Vatican Council (1962–65) known for?",
+    "choices": [
+      "Condemning Luther",
+      "Defining papal infallibility",
+      "Launching the Counter-Reformation",
+      "Reforms including the Mass in vernacular languages and openness to other religions"
+    ],
+    "answer": "Reforms including the Mass in vernacular languages and openness to other religions",
+    "explanation": "Nostra Aetate repudiated collective Jewish guilt for Jesus' death. Papal infallibility was defined at Vatican I (1870).",
+    "source": "O'Malley, What Happened at Vatican II",
+    "url": "https://en.wikipedia.org/wiki/Second_Vatican_Council"
+  },
+  {
+    "id": "rel-0069",
+    "field": "Religion",
+    "subfield": "Sociology of religion",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What is the secularization thesis?",
+    "choices": [
+      "Religious belief is innate",
+      "Religion and state should be separated by law",
+      "Religions all share a common core",
+      "Modernization leads to declining religious influence"
+    ],
+    "answer": "Modernization leads to declining religious influence",
+    "explanation": "Associated with Weber, Bryan and the early Berger. Berger later recanted, pointing to resurgent religion worldwide.",
+    "source": "Berger (ed.), The Desecularization of the World (1999)",
+    "url": "https://en.wikipedia.org/wiki/Secularization"
+  },
+  {
+    "id": "rel-0070",
+    "field": "Religion",
+    "subfield": "Study of religion",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "Which scholar's 'patterns' of the sacred and profane, and idea of hierophany, shaped the history of religions at Chicago?",
+    "choices": [
+      "Jonathan Z. Smith",
+      "Clifford Geertz",
+      "Max Müller",
+      "Mircea Eliade"
+    ],
+    "answer": "Mircea Eliade",
+    "explanation": "Eliade's The Sacred and the Profane (1957) stressed sacred space and time. J. Z. Smith later criticized his approach.",
+    "source": "Eliade, The Sacred and the Profane (1957)",
+    "url": "https://en.wikipedia.org/wiki/Mircea_Eliade"
+  },
+  {
+    "id": "rel-0071",
+    "field": "Religion",
+    "subfield": "Study of religion",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "How did Clifford Geertz define religion?",
+    "choices": [
+      "A system of symbols establishing powerful moods and motivations by formulating conceptions of a general order of existence",
+      "Belief in spiritual beings",
+      "A collective representation of society",
+      "The opium of the people"
+    ],
+    "answer": "A system of symbols establishing powerful moods and motivations by formulating conceptions of a general order of existence",
+    "explanation": "From 'Religion as a Cultural System' (1966). 'Belief in spiritual beings' is Tylor's minimal definition; 'opium of the people' is Marx.",
+    "source": "Geertz, The Interpretation of Cultures (1973)",
+    "url": "https://en.wikipedia.org/wiki/Clifford_Geertz"
+  },
+  {
+    "id": "rel-0072",
+    "field": "Religion",
+    "subfield": "Religious texts",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "How does the Babylonian Talmud compare with the Jerusalem Talmud?",
+    "choices": [
+      "Written in Greek",
+      "Larger and more authoritative in later Jewish law",
+      "Older and shorter",
+      "Not accepted by rabbinic Judaism"
+    ],
+    "answer": "Larger and more authoritative in later Jewish law",
+    "explanation": "The Babylonian Talmud was redacted around 500–600 CE; the Jerusalem (Palestinian) Talmud earlier, around 400.",
+    "source": "Strack and Stemberger, Introduction to the Talmud and Midrash",
+    "url": "https://en.wikipedia.org/wiki/Talmud"
+  },
+  {
+    "id": "rel-0073",
+    "field": "Religion",
+    "subfield": "Religious texts",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What are the Nag Hammadi codices?",
+    "choices": [
+      "A collection of mainly Gnostic texts found in Egypt in 1945",
+      "Buddhist sutras from Dunhuang",
+      "The oldest copies of the Hebrew Bible",
+      "The earliest Qur'an manuscripts"
+    ],
+    "answer": "A collection of mainly Gnostic texts found in Egypt in 1945",
+    "explanation": "Found near Nag Hammadi in Upper Egypt, they include the Gospel of Thomas in Coptic.",
+    "source": "Pagels, The Gnostic Gospels",
+    "url": "https://en.wikipedia.org/wiki/Nag_Hammadi_library"
+  },
+  {
+    "id": "rel-0074",
+    "field": "Religion",
+    "subfield": "Religious texts",
+    "tier": 2,
+    "format": "numeric",
+    "prompt": "How many suras (chapters) does the Qur'an have?",
+    "answer": "114",
+    "toleranceAbs": 0,
+    "explanation": "They are arranged roughly from longest to shortest, after the short opening sura al-Fātiḥa, not in order of revelation.",
+    "source": "Berkey, The Formation of Islam",
+    "url": "https://en.wikipedia.org/wiki/Surah"
+  },
+  {
+    "id": "rel-0075",
+    "field": "Religion",
+    "subfield": "Religious thought",
+    "tier": 2,
+    "format": "free_text",
+    "prompt": "What Arabic term names the Islamic doctrine of God's absolute oneness?",
+    "answer": "Tawhid",
+    "accepted": [
+      "tawhid",
+      "tawheed",
+      "tawḥīd"
+    ],
+    "explanation": "Associating partners with God is shirk, the gravest sin.",
+    "source": "Berkey, The Formation of Islam",
+    "url": "https://en.wikipedia.org/wiki/Tawhid"
+  },
+  {
+    "id": "rel-0076",
+    "field": "Religion",
+    "subfield": "Biblical studies",
+    "tier": 2,
+    "format": "ordering",
+    "prompt": "Put these texts in order of probable composition, earliest first, according to mainstream scholarship.",
+    "answer": "1 Thessalonians → Gospel of Mark → Gospel of Matthew → Gospel of John",
+    "items": [
+      "1 Thessalonians",
+      "Gospel of Mark",
+      "Gospel of Matthew",
+      "Gospel of John"
+    ],
+    "explanation": "1 Thessalonians c. 50 CE, Mark c. 70, Matthew c. 80–90 and John c. 90–110.",
+    "source": "Ehrman, The New Testament: A Historical Introduction",
+    "url": "https://en.wikipedia.org/wiki/Dating_the_Bible"
+  },
+  {
+    "id": "rel-0077",
+    "field": "Religion",
+    "subfield": "Biblical studies",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "What is the 'Two Powers in Heaven' heresy, studied by Alan Segal?",
+    "choices": [
+      "A Gnostic dualism of good and evil gods",
+      "Zoroastrian influence on Judaism",
+      "The Arian controversy",
+      "Rabbinic polemic against the belief in a second divine figure alongside God"
+    ],
+    "answer": "Rabbinic polemic against the belief in a second divine figure alongside God",
+    "explanation": "Segal (1977) argued the rabbis opposed views of a principal angel or 'second power', relevant to early Christology.",
+    "source": "Segal, Two Powers in Heaven (1977)",
+    "url": "https://en.wikipedia.org/wiki/Two_Powers_in_Heaven"
+  },
+  {
+    "id": "rel-0078",
+    "field": "Religion",
+    "subfield": "Biblical studies",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "Why are the Elephantine papyri important for the history of Judaism?",
+    "choices": [
+      "They are the earliest New Testament fragments",
+      "They show a 5th-century BCE Jewish colony in Egypt with its own temple to YHW",
+      "They record the Exodus",
+      "They contain the oldest Torah scroll"
+    ],
+    "answer": "They show a 5th-century BCE Jewish colony in Egypt with its own temple to YHW",
+    "explanation": "The community wrote to Jerusalem and Samaria for help rebuilding its temple after its destruction in 410 BCE, and names Anat-Yahu among its deities.",
+    "source": "Porten, Archives from Elephantine",
+    "url": "https://en.wikipedia.org/wiki/Elephantine_papyri_and_ostraca"
+  },
+  {
+    "id": "rel-0079",
+    "field": "Religion",
+    "subfield": "Biblical studies",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "Which German scholar's Prolegomena to the History of Israel (1878/1883) gave the documentary hypothesis its classic form?",
+    "choices": [
+      "Julius Wellhausen",
+      "Martin Noth",
+      "Hermann Gunkel",
+      "Gerhard von Rad"
+    ],
+    "answer": "Julius Wellhausen",
+    "explanation": "Wellhausen dated P last (exilic or post-exilic), reversing earlier views. Gunkel pioneered form criticism.",
+    "source": "Wellhausen, Prolegomena zur Geschichte Israels",
+    "url": "https://en.wikipedia.org/wiki/Julius_Wellhausen"
+  },
+  {
+    "id": "rel-0080",
+    "field": "Religion",
+    "subfield": "Religious thought",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "What is Karl Barth's main objection to natural theology?",
+    "choices": [
+      "Natural theology is too pessimistic",
+      "Reason proves God too easily, making faith unnecessary",
+      "Nature does not exist",
+      "God is known only through his self-revelation in Christ, not by human reason from nature"
+    ],
+    "answer": "God is known only through his self-revelation in Christ, not by human reason from nature",
+    "explanation": "Barth's 'Nein!' to Emil Brunner (1934) rejected any 'point of contact' in human nature for revelation.",
+    "source": "Barth, Nein! Antwort an Emil Brunner (1934)",
+    "url": "https://en.wikipedia.org/wiki/Karl_Barth"
+  },
+  {
+    "id": "rel-0081",
+    "field": "Religion",
+    "subfield": "Religious thought",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "In Mahāyāna Yogācāra Buddhism, what is the ālayavijñāna?",
+    "choices": [
+      "The Pure Land of Amitābha",
+      "The emptiness of all phenomena",
+      "The 'storehouse consciousness' holding karmic seeds",
+      "The body of the Buddha"
+    ],
+    "answer": "The 'storehouse consciousness' holding karmic seeds",
+    "explanation": "Asaṅga and Vasubandhu developed it in the 4th–5th centuries; it carries continuity between lives without a permanent self.",
+    "source": "Williams, Mahāyāna Buddhism",
+    "url": "https://en.wikipedia.org/wiki/Ālaya-vijñāna"
+  },
+  {
+    "id": "rel-0082",
+    "field": "Religion",
+    "subfield": "Religious thought",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "What is Rāmānuja's Viśiṣṭādvaita ('qualified non-dualism')?",
+    "choices": [
+      "There is no god at all",
+      "Brahman alone is real and the world is illusion",
+      "God and souls are entirely separate",
+      "Brahman is real and one, with souls and matter as its real body or modes"
+    ],
+    "answer": "Brahman is real and one, with souls and matter as its real body or modes",
+    "explanation": "Rāmānuja (11th–12th century) opposed Śaṅkara's view of the world as māyā. Madhva taught full dualism (Dvaita).",
+    "source": "Flood, An Introduction to Hinduism",
+    "url": "https://en.wikipedia.org/wiki/Vishishtadvaita"
+  },
+  {
+    "id": "rel-0083",
+    "field": "Religion",
+    "subfield": "History of religions",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "What was the Arian controversy's key Greek word dispute about?",
+    "choices": [
+      "Whether the Spirit proceeds from the Son",
+      "Whether icons were allowed",
+      "Whether the Son was homoousios (same substance) or homoiousios (similar substance) with the Father",
+      "Whether Mary was Theotokos"
+    ],
+    "answer": "Whether the Son was homoousios (same substance) or homoiousios (similar substance) with the Father",
+    "explanation": "Gibbon mocked the dispute over a single iota. 'Theotokos' was the Nestorian issue; the filioque divided East and West.",
+    "source": "Hanson, The Search for the Christian Doctrine of God",
+    "url": "https://en.wikipedia.org/wiki/Homoousion"
+  },
+  {
+    "id": "rel-0084",
+    "field": "Religion",
+    "subfield": "History of religions",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "Which Mughal-era Sikh text compiled by Guru Arjan in 1604 included hymns of Hindu and Muslim saints?",
+    "choices": [
+      "The Rahitnāmā",
+      "The Dasam Granth",
+      "The Ādi Granth",
+      "The Janamsākhīs"
+    ],
+    "answer": "The Ādi Granth",
+    "explanation": "It includes verses of Kabir, Namdev and the Sufi Sheikh Farid. Gobind Singh added his father's hymns and declared it Guru in 1708.",
+    "source": "McLeod, Sikhism",
+    "url": "https://en.wikipedia.org/wiki/Adi_Granth"
+  },
+  {
+    "id": "rel-0085",
+    "field": "Religion",
+    "subfield": "Sociology of religion",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "What did Rodney Stark and others' 'religious economies' model argue?",
+    "choices": [
+      "Religious belief is declining everywhere",
+      "Religious pluralism and competition increase participation",
+      "Religion is irrational and will vanish",
+      "State churches increase participation"
+    ],
+    "answer": "Religious pluralism and competition increase participation",
+    "explanation": "A supply-side theory using rational choice, explaining high US participation by its unregulated market. Critics cite European data and measurement issues.",
+    "source": "Stark and Finke, Acts of Faith (2000)",
+    "url": "https://en.wikipedia.org/wiki/Rational_choice_theory_(sociology_of_religion)"
+  },
+  {
+    "id": "rel-0086",
+    "field": "Religion",
+    "subfield": "Study of religion",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "What did Wilfred Cantwell Smith argue in The Meaning and End of Religion (1962)?",
+    "choices": [
+      "All religions are the same",
+      "'Religion' as a reified system is a modern Western concept; he proposed 'faith' and 'cumulative tradition' instead",
+      "Religion is a psychological illness",
+      "Religion will soon disappear"
+    ],
+    "answer": "'Religion' as a reified system is a modern Western concept; he proposed 'faith' and 'cumulative tradition' instead",
+    "explanation": "His critique anticipated later work by Talal Asad, Tomoko Masuzawa and others on the genealogy of 'religion'.",
+    "source": "Smith, The Meaning and End of Religion (1962)",
+    "url": "https://en.wikipedia.org/wiki/Wilfred_Cantwell_Smith"
+  },
+  {
+    "id": "rel-0087",
+    "field": "Religion",
+    "subfield": "Religious texts",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "Why is the Sanaa palimpsest important for Qur'anic studies?",
+    "choices": [
+      "It is the original Qur'an written by Muhammad",
+      "Its lower text is one of the earliest Qur'an manuscripts, with variants from the standard ʿUthmānic text",
+      "It contains the Gospel in Arabic",
+      "It records the Battle of Badr"
+    ],
+    "answer": "Its lower text is one of the earliest Qur'an manuscripts, with variants from the standard ʿUthmānic text",
+    "explanation": "Found in 1972 in Sanaa's Great Mosque; radiocarbon dating puts the parchment before about 671 CE.",
+    "source": "Sadeghi and Goudarzi, Der Islam 87 (2012)",
+    "url": "https://en.wikipedia.org/wiki/Sanaa_manuscript"
+  },
+  {
+    "id": "rel-0088",
+    "field": "Religion",
+    "subfield": "History of religions",
+    "tier": 3,
+    "format": "numeric",
+    "prompt": "In what year did the Council of Trent open?",
+    "answer": "1545",
+    "toleranceAbs": 0,
+    "explanation": "It met in three periods until 1563, responding to the Reformation on scripture, justification and the sacraments.",
+    "source": "O'Malley, Trent: What Happened at the Council",
+    "url": "https://en.wikipedia.org/wiki/Council_of_Trent"
+  },
+  {
+    "id": "rel-0089",
+    "field": "Religion",
+    "subfield": "Religious thought",
+    "tier": 3,
+    "format": "free_text",
+    "prompt": "What name does Sufi thought give to the 'annihilation' of the self in God?",
+    "answer": "Fana",
+    "accepted": [
+      "fana",
+      "fanaa",
+      "fanāʾ"
+    ],
+    "explanation": "It is often paired with baqāʾ, subsistence in God. Junayd of Baghdad gave classic formulations.",
+    "source": "Schimmel, Mystical Dimensions of Islam",
+    "url": "https://en.wikipedia.org/wiki/Fana_(Sufism)"
+  },
+  {
+    "id": "rel-0090",
+    "field": "Religion",
+    "subfield": "Biblical studies",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "Which Gospel's prologue begins 'In the beginning was the Word'?",
+    "choices": [
+      "John",
+      "Luke",
+      "Mark",
+      "Matthew"
+    ],
+    "answer": "John",
+    "explanation": "John 1:1 identifies the Logos with God and, in 1:14, with Jesus. The other three are the synoptics, which begin with genealogy, John the Baptist or a dedication to Theophilus.",
+    "source": "Ehrman, The New Testament: A Historical Introduction",
+    "url": "https://en.wikipedia.org/wiki/Gospel_of_John"
+  },
+  {
+    "id": "rel-0091",
+    "field": "Religion",
+    "subfield": "Religious thought",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What does the Buddhist doctrine of anattā teach?",
+    "choices": [
+      "The Buddha is a god",
+      "The soul is reborn unchanged",
+      "Everything is suffering",
+      "There is no permanent, unchanging self"
+    ],
+    "answer": "There is no permanent, unchanging self",
+    "explanation": "Together with impermanence (anicca) and suffering (dukkha) it forms the three marks of existence. The person is analysed into five aggregates (skandhas).",
+    "source": "Harvey, An Introduction to Buddhism",
+    "url": "https://en.wikipedia.org/wiki/Anattā"
   }
 ]

@@ -621,5 +621,1076 @@
       "united nations",
       "use of force"
     ]
+  },
+  {
+    "id": "law-0031",
+    "field": "Law",
+    "subfield": "Constitutional law",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Which amendment to the US Constitution protects freedom of speech?",
+    "choices": [
+      "The First",
+      "The Fourteenth",
+      "The Fifth",
+      "The Second"
+    ],
+    "answer": "The First",
+    "explanation": "The First Amendment (1791) covers religion, speech, press, assembly and petition.",
+    "source": "Chemerinsky, Constitutional Law: Principles and Policies",
+    "url": "https://en.wikipedia.org/wiki/First_Amendment_to_the_United_States_Constitution"
+  },
+  {
+    "id": "law-0032",
+    "field": "Law",
+    "subfield": "Constitutional law",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What are the three branches of the US federal government?",
+    "choices": [
+      "House, Senate and President",
+      "Legislative, executive and judicial",
+      "Federal, state and local",
+      "Civil, criminal and military"
+    ],
+    "answer": "Legislative, executive and judicial",
+    "explanation": "Articles I, II and III of the Constitution set up Congress, the President and the courts, following Montesquieu's separation of powers.",
+    "source": "Chemerinsky, Constitutional Law: Principles and Policies",
+    "url": "https://en.wikipedia.org/wiki/Separation_of_powers_under_the_United_States_Constitution"
+  },
+  {
+    "id": "law-0033",
+    "field": "Law",
+    "subfield": "Constitutional law",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Which amendment abolished slavery in the United States?",
+    "choices": [
+      "The Thirteenth",
+      "The Nineteenth",
+      "The Fourteenth",
+      "The Fifteenth"
+    ],
+    "answer": "The Thirteenth",
+    "explanation": "Ratified in December 1865. The Fourteenth (1868) guarantees equal protection and the Fifteenth (1870) bars racial voting discrimination.",
+    "source": "Chemerinsky, Constitutional Law: Principles and Policies",
+    "url": "https://en.wikipedia.org/wiki/Thirteenth_Amendment_to_the_United_States_Constitution"
+  },
+  {
+    "id": "law-0034",
+    "field": "Law",
+    "subfield": "Criminal law",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What is 'double jeopardy'?",
+    "choices": [
+      "Being charged with two crimes at once",
+      "Being tried twice for the same offence after acquittal or conviction",
+      "Facing both civil and criminal cases",
+      "Having two lawyers"
+    ],
+    "answer": "Being tried twice for the same offence after acquittal or conviction",
+    "explanation": "Barred by the Fifth Amendment in the US. Separate sovereigns (state and federal) can each prosecute.",
+    "source": "Black's Law Dictionary",
+    "url": "https://en.wikipedia.org/wiki/Double_jeopardy"
+  },
+  {
+    "id": "law-0035",
+    "field": "Law",
+    "subfield": "Criminal law",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What does 'actus reus' mean in criminal law?",
+    "choices": [
+      "A plea bargain",
+      "The guilty act, the physical element of a crime",
+      "The guilty mind",
+      "A pardon"
+    ],
+    "answer": "The guilty act, the physical element of a crime",
+    "explanation": "Most crimes require both actus reus and mens rea, the guilty mind.",
+    "source": "Black's Law Dictionary",
+    "url": "https://en.wikipedia.org/wiki/Actus_reus"
+  },
+  {
+    "id": "law-0036",
+    "field": "Law",
+    "subfield": "Contract law",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What is needed for a valid contract in common law, besides offer and acceptance?",
+    "choices": [
+      "A notary's stamp",
+      "Consideration and an intention to create legal relations",
+      "A witness",
+      "A written document in every case"
+    ],
+    "answer": "Consideration and an intention to create legal relations",
+    "explanation": "Many contracts are valid orally; statutes of frauds require writing only for certain kinds, such as land sales.",
+    "source": "Treitel, The Law of Contract",
+    "url": "https://en.wikipedia.org/wiki/Contract"
+  },
+  {
+    "id": "law-0037",
+    "field": "Law",
+    "subfield": "Tort law",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What is negligence in tort law?",
+    "choices": [
+      "Failure to take reasonable care, causing harm to someone owed a duty",
+      "Committing a crime",
+      "Breaking a contract",
+      "Intentionally harming someone"
+    ],
+    "answer": "Failure to take reasonable care, causing harm to someone owed a duty",
+    "explanation": "Its elements are duty, breach, causation and damage.",
+    "source": "Prosser and Keeton on Torts",
+    "url": "https://en.wikipedia.org/wiki/Negligence"
+  },
+  {
+    "id": "law-0038",
+    "field": "Law",
+    "subfield": "Legal history",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Which ancient Babylonian king issued one of the oldest surviving law codes?",
+    "choices": [
+      "Nebuchadnezzar II",
+      "Sargon",
+      "Hammurabi",
+      "Ur-Nammu"
+    ],
+    "answer": "Hammurabi",
+    "explanation": "About 1754 BCE, inscribed on a basalt stele now in the Louvre. Ur-Nammu's code is older but less complete.",
+    "source": "Roth, Law Collections from Mesopotamia and Asia Minor",
+    "url": "https://en.wikipedia.org/wiki/Code_of_Hammurabi"
+  },
+  {
+    "id": "law-0039",
+    "field": "Law",
+    "subfield": "Legal history",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Which Roman emperor commissioned the Corpus Juris Civilis?",
+    "choices": [
+      "Augustus",
+      "Hadrian",
+      "Justinian I",
+      "Constantine"
+    ],
+    "answer": "Justinian I",
+    "explanation": "Compiled 529–534 under Tribonian. Its rediscovery in 11th-century Bologna shaped European civil law.",
+    "source": "Stein, Roman Law in European History",
+    "url": "https://en.wikipedia.org/wiki/Corpus_Juris_Civilis"
+  },
+  {
+    "id": "law-0040",
+    "field": "Law",
+    "subfield": "International law",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Where is the International Court of Justice based?",
+    "choices": [
+      "New York",
+      "The Hague",
+      "Geneva",
+      "Brussels"
+    ],
+    "answer": "The Hague",
+    "explanation": "It sits in the Peace Palace, as does the Permanent Court of Arbitration. The International Criminal Court is also in The Hague.",
+    "source": "Shaw, International Law",
+    "url": "https://en.wikipedia.org/wiki/International_Court_of_Justice"
+  },
+  {
+    "id": "law-0041",
+    "field": "Law",
+    "subfield": "International law",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What is the International Criminal Court's main role?",
+    "choices": [
+      "Enforcing trade rules",
+      "Settling disputes between states",
+      "Prosecuting individuals for genocide, crimes against humanity, war crimes and aggression",
+      "Hearing appeals from national courts"
+    ],
+    "answer": "Prosecuting individuals for genocide, crimes against humanity, war crimes and aggression",
+    "explanation": "Created by the Rome Statute (1998, in force 2002). Disputes between states go to the ICJ.",
+    "source": "Rome Statute of the International Criminal Court",
+    "url": "https://en.wikipedia.org/wiki/International_Criminal_Court"
+  },
+  {
+    "id": "law-0042",
+    "field": "Law",
+    "subfield": "Landmark cases",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Which 1973 Supreme Court decision recognized a constitutional right to abortion, later overturned in 2022?",
+    "choices": [
+      "Griswold v. Connecticut",
+      "Roe v. Wade",
+      "Planned Parenthood v. Casey",
+      "Dobbs v. Jackson"
+    ],
+    "answer": "Roe v. Wade",
+    "explanation": "Dobbs v. Jackson Women's Health Organization overruled Roe and Casey. Griswold (1965) concerned contraception.",
+    "source": "Dobbs v. Jackson Women's Health Organization, 597 U.S. 215 (2022)",
+    "url": "https://en.wikipedia.org/wiki/Roe_v._Wade"
+  },
+  {
+    "id": "law-0043",
+    "field": "Law",
+    "subfield": "Landmark cases",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Which 2015 Supreme Court case recognized a constitutional right to same-sex marriage?",
+    "choices": [
+      "United States v. Windsor",
+      "Obergefell v. Hodges",
+      "Lawrence v. Texas",
+      "Bostock v. Clayton County"
+    ],
+    "answer": "Obergefell v. Hodges",
+    "explanation": "Decided 5–4 under the Fourteenth Amendment. Windsor (2013) struck down part of DOMA; Lawrence (2003) struck down sodomy laws.",
+    "source": "Obergefell v. Hodges, 576 U.S. 644 (2015)",
+    "url": "https://en.wikipedia.org/wiki/Obergefell_v._Hodges"
+  },
+  {
+    "id": "law-0044",
+    "field": "Law",
+    "subfield": "Jurisprudence",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What does 'legal positivism' hold?",
+    "choices": [
+      "Judges should ignore statutes",
+      "Law comes from God",
+      "The existence of law depends on social facts, not its moral merit",
+      "Law must be morally good to be valid"
+    ],
+    "answer": "The existence of law depends on social facts, not its moral merit",
+    "explanation": "Bentham, Austin, Hart and Raz are positivists. Natural law theorists link validity to morality.",
+    "source": "Oxford Handbook of Jurisprudence and Philosophy of Law",
+    "url": "https://en.wikipedia.org/wiki/Legal_positivism"
+  },
+  {
+    "id": "law-0045",
+    "field": "Law",
+    "subfield": "Jurisprudence",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What is natural law theory?",
+    "choices": [
+      "The view that law's authority depends at least partly on moral principles knowable by reason",
+      "The view that only written law counts",
+      "The view that judges make all law",
+      "The study of environmental law"
+    ],
+    "answer": "The view that law's authority depends at least partly on moral principles knowable by reason",
+    "explanation": "Aquinas, and in modern times John Finnis, are central figures. 'An unjust law is no law at all' is a classic slogan.",
+    "source": "Oxford Handbook of Jurisprudence and Philosophy of Law",
+    "url": "https://en.wikipedia.org/wiki/Natural_law"
+  },
+  {
+    "id": "law-0046",
+    "field": "Law",
+    "subfield": "Criminal law",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "In the US, what is a 'grand jury'?",
+    "choices": [
+      "A body that decides whether there is enough evidence to indict",
+      "A jury of more than 20 people that decides guilt",
+      "The jury in a murder trial",
+      "A panel of appeals judges"
+    ],
+    "answer": "A body that decides whether there is enough evidence to indict",
+    "explanation": "Required by the Fifth Amendment for federal felonies. Most countries, including England since 1933 in practice, have abandoned it.",
+    "source": "Black's Law Dictionary",
+    "url": "https://en.wikipedia.org/wiki/Grand_jury"
+  },
+  {
+    "id": "law-0047",
+    "field": "Law",
+    "subfield": "Legal history",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Which country's legal system is the main origin of the common law?",
+    "choices": [
+      "France",
+      "Germany",
+      "Italy",
+      "England"
+    ],
+    "answer": "England",
+    "explanation": "Royal courts after 1066 built law from judicial decisions. The civil law tradition derives from Roman law via continental codes.",
+    "source": "Baker, An Introduction to English Legal History",
+    "url": "https://en.wikipedia.org/wiki/Common_law"
+  },
+  {
+    "id": "law-0048",
+    "field": "Law",
+    "subfield": "Constitutional law",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What is the minimum age to be President of the United States?",
+    "choices": [
+      "40",
+      "35",
+      "25",
+      "30"
+    ],
+    "answer": "35",
+    "explanation": "Article II also requires being a natural-born citizen and a resident for 14 years. Senators must be 30 and Representatives 25.",
+    "source": "US Constitution, Article II",
+    "url": "https://en.wikipedia.org/wiki/President_of_the_United_States"
+  },
+  {
+    "id": "law-0049",
+    "field": "Law",
+    "subfield": "Constitutional law",
+    "tier": 1,
+    "format": "numeric",
+    "prompt": "How many US senators does each state have?",
+    "answer": "2",
+    "toleranceAbs": 0,
+    "explanation": "Fixed by Article I. The Seventeenth Amendment (1913) made them directly elected.",
+    "source": "US Constitution, Article I",
+    "url": "https://en.wikipedia.org/wiki/United_States_Senate"
+  },
+  {
+    "id": "law-0050",
+    "field": "Law",
+    "subfield": "Constitutional law",
+    "tier": 1,
+    "format": "numeric",
+    "prompt": "In what year was the US Constitution signed?",
+    "answer": "1787",
+    "toleranceAbs": 0,
+    "explanation": "Signed in Philadelphia on 17 September 1787; it took effect in 1789.",
+    "source": "US Constitution",
+    "url": "https://en.wikipedia.org/wiki/Constitution_of_the_United_States"
+  },
+  {
+    "id": "law-0051",
+    "field": "Law",
+    "subfield": "Criminal law",
+    "tier": 1,
+    "format": "free_text",
+    "prompt": "What is the Latin term for the 'guilty mind' required for most crimes?",
+    "answer": "Mens rea",
+    "accepted": [
+      "mens rea"
+    ],
+    "explanation": "Standards range from purpose and knowledge to recklessness and negligence (as in the Model Penal Code).",
+    "source": "Black's Law Dictionary",
+    "url": "https://en.wikipedia.org/wiki/Mens_rea"
+  },
+  {
+    "id": "law-0052",
+    "field": "Law",
+    "subfield": "Legal history",
+    "tier": 1,
+    "format": "free_text",
+    "prompt": "What 1689 English statute limited the Crown's powers and set out rights of Parliament?",
+    "answer": "Bill of Rights",
+    "accepted": [
+      "Bill of Rights",
+      "Bill of Rights 1689",
+      "English Bill of Rights"
+    ],
+    "explanation": "It followed the Glorious Revolution; it banned cruel and unusual punishments, a phrase echoed in the Eighth Amendment.",
+    "source": "Baker, An Introduction to English Legal History",
+    "url": "https://en.wikipedia.org/wiki/Bill_of_Rights_1689"
+  },
+  {
+    "id": "law-0053",
+    "field": "Law",
+    "subfield": "Constitutional law",
+    "tier": 1,
+    "format": "ordering",
+    "prompt": "Put these amendments in order of ratification, earliest first.",
+    "answer": "Bill of Rights (First–Tenth) → Fourteenth (equal protection) → Nineteenth (women's suffrage) → Twenty-second (presidential term limit) → Twenty-sixth (voting age 18)",
+    "items": [
+      "Bill of Rights (First–Tenth)",
+      "Fourteenth (equal protection)",
+      "Nineteenth (women's suffrage)",
+      "Twenty-second (presidential term limit)",
+      "Twenty-sixth (voting age 18)"
+    ],
+    "explanation": "1791, 1868, 1920, 1951 and 1971.",
+    "source": "Chemerinsky, Constitutional Law: Principles and Policies",
+    "url": "https://en.wikipedia.org/wiki/List_of_amendments_to_the_United_States_Constitution"
+  },
+  {
+    "id": "law-0054",
+    "field": "Law",
+    "subfield": "International law",
+    "tier": 1,
+    "format": "ordering",
+    "prompt": "Put these in order, earliest first.",
+    "answer": "Peace of Westphalia → First Geneva Convention → League of Nations Covenant → UN Charter → Rome Statute",
+    "items": [
+      "Peace of Westphalia",
+      "First Geneva Convention",
+      "League of Nations Covenant",
+      "UN Charter",
+      "Rome Statute"
+    ],
+    "explanation": "1648, 1864, 1919, 1945 and 1998.",
+    "source": "Shaw, International Law",
+    "url": "https://en.wikipedia.org/wiki/History_of_international_law"
+  },
+  {
+    "id": "law-0055",
+    "field": "Law",
+    "subfield": "Constitutional law",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What does the dormant Commerce Clause doctrine prohibit?",
+    "choices": [
+      "Congress regulating commerce",
+      "State laws that discriminate against or unduly burden interstate commerce",
+      "Trade with foreign nations",
+      "Federal taxes on imports"
+    ],
+    "answer": "State laws that discriminate against or unduly burden interstate commerce",
+    "explanation": "Inferred from Congress's commerce power even when Congress has not acted; see Philadelphia v. New Jersey (1978).",
+    "source": "Chemerinsky, Constitutional Law: Principles and Policies",
+    "url": "https://en.wikipedia.org/wiki/Dormant_Commerce_Clause"
+  },
+  {
+    "id": "law-0056",
+    "field": "Law",
+    "subfield": "Constitutional law",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What is 'strict scrutiny' in US constitutional law?",
+    "choices": [
+      "The standard for ordinary economic regulation",
+      "The test for search warrants",
+      "The test requiring a law to be narrowly tailored to a compelling government interest",
+      "A review of a judge's conduct"
+    ],
+    "answer": "The test requiring a law to be narrowly tailored to a compelling government interest",
+    "explanation": "It applies to racial classifications and burdens on fundamental rights. Rational basis review applies to most economic laws.",
+    "source": "Chemerinsky, Constitutional Law: Principles and Policies",
+    "url": "https://en.wikipedia.org/wiki/Strict_scrutiny"
+  },
+  {
+    "id": "law-0057",
+    "field": "Law",
+    "subfield": "Constitutional law",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "In McCulloch v. Maryland (1819), what did the Supreme Court hold?",
+    "choices": [
+      "States may secede",
+      "The President may veto any law",
+      "Slavery was constitutional",
+      "Congress could charter a national bank under implied powers, and states could not tax it"
+    ],
+    "answer": "Congress could charter a national bank under implied powers, and states could not tax it",
+    "explanation": "Marshall wrote that 'the power to tax involves the power to destroy' and read the Necessary and Proper Clause broadly.",
+    "source": "McCulloch v. Maryland, 17 U.S. 316 (1819)",
+    "url": "https://en.wikipedia.org/wiki/McCulloch_v._Maryland"
+  },
+  {
+    "id": "law-0058",
+    "field": "Law",
+    "subfield": "Landmark cases",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What did Gideon v. Wainwright (1963) establish?",
+    "choices": [
+      "Police must give Miranda warnings",
+      "Juries must be unanimous",
+      "States must provide counsel to defendants in felony cases who cannot afford one",
+      "Evidence from illegal searches is excluded"
+    ],
+    "answer": "States must provide counsel to defendants in felony cases who cannot afford one",
+    "explanation": "Clarence Gideon petitioned by hand from prison. Miranda is 1966 and Mapp 1961.",
+    "source": "Gideon v. Wainwright, 372 U.S. 335 (1963)",
+    "url": "https://en.wikipedia.org/wiki/Gideon_v._Wainwright"
+  },
+  {
+    "id": "law-0059",
+    "field": "Law",
+    "subfield": "Landmark cases",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What did the Supreme Court hold in Dred Scott v. Sandford (1857)?",
+    "choices": [
+      "People of African descent could not be US citizens, and Congress could not ban slavery in the territories",
+      "Segregation was legal",
+      "Slavery was unconstitutional",
+      "Free states must return fugitive slaves"
+    ],
+    "answer": "People of African descent could not be US citizens, and Congress could not ban slavery in the territories",
+    "explanation": "Often called the worst decision in the Court's history, it was overturned by the Thirteenth and Fourteenth Amendments.",
+    "source": "Dred Scott v. Sandford, 60 U.S. 393 (1857)",
+    "url": "https://en.wikipedia.org/wiki/Dred_Scott_v._Sandford"
+  },
+  {
+    "id": "law-0060",
+    "field": "Law",
+    "subfield": "Landmark cases",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "Which 1896 case upheld racial segregation under 'separate but equal'?",
+    "choices": [
+      "Loving v. Virginia",
+      "Brown v. Board of Education",
+      "Plessy v. Ferguson",
+      "Korematsu v. United States"
+    ],
+    "answer": "Plessy v. Ferguson",
+    "explanation": "Justice Harlan dissented: 'Our Constitution is color-blind.' Brown overruled it for schools in 1954.",
+    "source": "Plessy v. Ferguson, 163 U.S. 537 (1896)",
+    "url": "https://en.wikipedia.org/wiki/Plessy_v._Ferguson"
+  },
+  {
+    "id": "law-0061",
+    "field": "Law",
+    "subfield": "Landmark cases",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What did Loving v. Virginia (1967) strike down?",
+    "choices": [
+      "School segregation",
+      "Bans on contraception",
+      "Poll taxes",
+      "Laws banning interracial marriage"
+    ],
+    "answer": "Laws banning interracial marriage",
+    "explanation": "Mildred and Richard Loving had been sentenced to a year in prison. The Court held the ban violated equal protection and due process.",
+    "source": "Loving v. Virginia, 388 U.S. 1 (1967)",
+    "url": "https://en.wikipedia.org/wiki/Loving_v._Virginia"
+  },
+  {
+    "id": "law-0062",
+    "field": "Law",
+    "subfield": "Landmark cases",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "Which English case established the rule that damages for breach of contract cover only losses reasonably foreseeable at the time of contracting?",
+    "choices": [
+      "Donoghue v Stevenson (1932)",
+      "Hadley v Baxendale (1854)",
+      "Carlill v Carbolic Smoke Ball Co (1893)",
+      "Rylands v Fletcher (1868)"
+    ],
+    "answer": "Hadley v Baxendale (1854)",
+    "explanation": "A mill's crankshaft was delayed; the lost profits were too remote. Carlill concerns unilateral offers and Rylands strict liability.",
+    "source": "Hadley v Baxendale (1854) 9 Ex 341",
+    "url": "https://en.wikipedia.org/wiki/Hadley_v_Baxendale"
+  },
+  {
+    "id": "law-0063",
+    "field": "Law",
+    "subfield": "Contract law",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What did Carlill v Carbolic Smoke Ball Co (1893) establish?",
+    "choices": [
+      "Minors cannot make contracts",
+      "Contracts must be in writing",
+      "Consideration must be adequate",
+      "An advertisement can be a unilateral offer accepted by performing its conditions"
+    ],
+    "answer": "An advertisement can be a unilateral offer accepted by performing its conditions",
+    "explanation": "The company promised £100 to anyone who caught flu after using its smoke ball, and had deposited £1,000 to show sincerity.",
+    "source": "Carlill v Carbolic Smoke Ball Co [1893] 1 QB 256",
+    "url": "https://en.wikipedia.org/wiki/Carlill_v_Carbolic_Smoke_Ball_Co"
+  },
+  {
+    "id": "law-0064",
+    "field": "Law",
+    "subfield": "Contract law",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What is the doctrine of promissory estoppel?",
+    "choices": [
+      "A contract cannot be changed once signed",
+      "A promise relied on to one's detriment may be enforced even without consideration",
+      "A party cannot sue twice",
+      "Only written promises are binding"
+    ],
+    "answer": "A promise relied on to one's detriment may be enforced even without consideration",
+    "explanation": "Central London Property Trust v High Trees House (1947), Lord Denning, is the leading English case; US law uses Restatement §90.",
+    "source": "Restatement (Second) of Contracts §90",
+    "url": "https://en.wikipedia.org/wiki/Promissory_estoppel"
+  },
+  {
+    "id": "law-0065",
+    "field": "Law",
+    "subfield": "Tort law",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What is the rule in Rylands v Fletcher?",
+    "choices": [
+      "Strict liability for escape of dangerous things brought onto land",
+      "Damages limited to foreseeable loss",
+      "Duty of care to neighbours",
+      "No liability for omissions"
+    ],
+    "answer": "Strict liability for escape of dangerous things brought onto land",
+    "explanation": "A reservoir flooded a neighbouring mine. The House of Lords added the 'non-natural use' requirement.",
+    "source": "Rylands v Fletcher (1868) LR 3 HL 330",
+    "url": "https://en.wikipedia.org/wiki/Rylands_v_Fletcher"
+  },
+  {
+    "id": "law-0066",
+    "field": "Law",
+    "subfield": "Tort law",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "In US law, what was the 'Hand formula' from United States v. Carroll Towing (1947)?",
+    "choices": [
+      "Negligence if the burden of precautions is less than the probability of harm times its magnitude",
+      "A formula for punitive damages",
+      "A rule of strict liability",
+      "A test for proximate cause"
+    ],
+    "answer": "Negligence if the burden of precautions is less than the probability of harm times its magnitude",
+    "explanation": "B < PL. Judge Learned Hand's formula is a foundation of law-and-economics analysis.",
+    "source": "United States v. Carroll Towing Co., 159 F.2d 169 (2d Cir. 1947)",
+    "url": "https://en.wikipedia.org/wiki/United_States_v._Carroll_Towing_Co."
+  },
+  {
+    "id": "law-0067",
+    "field": "Law",
+    "subfield": "International law",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What is customary international law based on?",
+    "choices": [
+      "Only treaties",
+      "Judgments of national courts",
+      "General state practice accepted as law (opinio juris)",
+      "UN General Assembly resolutions alone"
+    ],
+    "answer": "General state practice accepted as law (opinio juris)",
+    "explanation": "ICJ Statute Article 38(1)(b). The North Sea Continental Shelf cases (1969) discuss both elements.",
+    "source": "Shaw, International Law",
+    "url": "https://en.wikipedia.org/wiki/Customary_international_law"
+  },
+  {
+    "id": "law-0068",
+    "field": "Law",
+    "subfield": "International law",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What does the principle of non-refoulement forbid?",
+    "choices": [
+      "Extraditing nationals",
+      "Granting asylum to criminals",
+      "Returning refugees to a place where they face serious threats to life or freedom",
+      "Expelling diplomats"
+    ],
+    "answer": "Returning refugees to a place where they face serious threats to life or freedom",
+    "explanation": "Article 33 of the 1951 Refugee Convention; it is widely considered customary law.",
+    "source": "Convention Relating to the Status of Refugees (1951), Art. 33",
+    "url": "https://en.wikipedia.org/wiki/Non-refoulement"
+  },
+  {
+    "id": "law-0069",
+    "field": "Law",
+    "subfield": "International law",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "Under the Vienna Convention on Diplomatic Relations (1961), what is a diplomat's personal immunity?",
+    "choices": [
+      "Freedom from their own state's laws",
+      "Immunity only for official acts",
+      "Immunity from the host state's criminal jurisdiction",
+      "Exemption from all laws everywhere"
+    ],
+    "answer": "Immunity from the host state's criminal jurisdiction",
+    "explanation": "The host state can declare a diplomat persona non grata, and the sending state can waive immunity.",
+    "source": "Vienna Convention on Diplomatic Relations (1961), Art. 31",
+    "url": "https://en.wikipedia.org/wiki/Diplomatic_immunity"
+  },
+  {
+    "id": "law-0070",
+    "field": "Law",
+    "subfield": "Jurisprudence",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What is John Austin's command theory of law?",
+    "choices": [
+      "Law is natural reason",
+      "Law is a command of a sovereign backed by a threat of sanction",
+      "Law is the will of the people",
+      "Law is what judges will decide"
+    ],
+    "answer": "Law is a command of a sovereign backed by a threat of sanction",
+    "explanation": "Hart criticized it in The Concept of Law: it cannot explain power-conferring rules or the continuity of law across sovereigns.",
+    "source": "Austin, The Province of Jurisprudence Determined (1832)",
+    "url": "https://en.wikipedia.org/wiki/John_Austin_(legal_philosopher)"
+  },
+  {
+    "id": "law-0071",
+    "field": "Law",
+    "subfield": "Jurisprudence",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What did the American legal realists, such as Oliver Wendell Holmes and Karl Llewellyn, emphasize?",
+    "choices": [
+      "Law is a closed logical system",
+      "Law must reflect divine command",
+      "Statutes always determine outcomes",
+      "Law is best understood by predicting what courts actually do"
+    ],
+    "answer": "Law is best understood by predicting what courts actually do",
+    "explanation": "Holmes: 'The prophecies of what the courts will do in fact… are what I mean by the law' ('The Path of the Law', 1897).",
+    "source": "Holmes, Harvard Law Review 10 (1897)",
+    "url": "https://en.wikipedia.org/wiki/Legal_realism"
+  },
+  {
+    "id": "law-0072",
+    "field": "Law",
+    "subfield": "Legal history",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What was the Court of Chancery in England known for?",
+    "choices": [
+      "Hearing ecclesiastical disputes",
+      "Trying treason cases",
+      "Collecting royal taxes",
+      "Administering equity, softening the rigidity of common law"
+    ],
+    "answer": "Administering equity, softening the rigidity of common law",
+    "explanation": "Its slowness was satirized in Dickens's Bleak House (Jarndyce v Jarndyce). The Judicature Acts of 1873–75 fused it with the common law courts.",
+    "source": "Baker, An Introduction to English Legal History",
+    "url": "https://en.wikipedia.org/wiki/Court_of_Chancery"
+  },
+  {
+    "id": "law-0073",
+    "field": "Law",
+    "subfield": "Criminal law",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What is the M'Naghten rule?",
+    "choices": [
+      "The standard for self-defence",
+      "A rule on sentencing",
+      "A test of legal insanity: not knowing the nature of the act, or that it was wrong",
+      "A rule against hearsay"
+    ],
+    "answer": "A test of legal insanity: not knowing the nature of the act, or that it was wrong",
+    "explanation": "From the 1843 trial of Daniel M'Naghten, who killed Robert Peel's secretary. Many US states still use it.",
+    "source": "M'Naghten's Case (1843) 10 Cl & F 200",
+    "url": "https://en.wikipedia.org/wiki/M'Naghten_rules"
+  },
+  {
+    "id": "law-0074",
+    "field": "Law",
+    "subfield": "Constitutional law",
+    "tier": 2,
+    "format": "numeric",
+    "prompt": "Under the Supreme Court's 'rule of four', how many justices must vote to grant a petition for certiorari?",
+    "answer": "4",
+    "toleranceAbs": 0,
+    "explanation": "The rule is a custom, not a statute or written rule, allowing a minority of the nine justices to put a case on the docket.",
+    "source": "Stern and Gressman, Supreme Court Practice",
+    "url": "https://en.wikipedia.org/wiki/Rule_of_four"
+  },
+  {
+    "id": "law-0075",
+    "field": "Law",
+    "subfield": "Criminal law",
+    "tier": 2,
+    "format": "free_text",
+    "prompt": "What Latin phrase names the requirement that the body of a crime be proved, for example that a death occurred by criminal means?",
+    "answer": "Corpus delicti",
+    "accepted": [
+      "corpus delicti"
+    ],
+    "explanation": "It does not literally require a corpse; a murder conviction can rest on circumstantial evidence of death.",
+    "source": "Black's Law Dictionary",
+    "url": "https://en.wikipedia.org/wiki/Corpus_delicti"
+  },
+  {
+    "id": "law-0076",
+    "field": "Law",
+    "subfield": "Landmark cases",
+    "tier": 2,
+    "format": "ordering",
+    "prompt": "Put these landmark US decisions in chronological order, earliest first.",
+    "answer": "Dred Scott v. Sandford → Plessy v. Ferguson → Korematsu v. United States → Roe v. Wade → Citizens United v. FEC",
+    "items": [
+      "Dred Scott v. Sandford",
+      "Plessy v. Ferguson",
+      "Korematsu v. United States",
+      "Roe v. Wade",
+      "Citizens United v. FEC"
+    ],
+    "explanation": "1857, 1896, 1944, 1973 and 2010.",
+    "source": "Oyez",
+    "url": "https://en.wikipedia.org/wiki/List_of_landmark_court_decisions_in_the_United_States"
+  },
+  {
+    "id": "law-0077",
+    "field": "Law",
+    "subfield": "Constitutional law",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "What did the Slaughter-House Cases (1873) do to the Fourteenth Amendment's Privileges or Immunities Clause?",
+    "choices": [
+      "Used it to incorporate the Bill of Rights",
+      "Held it applied only to women",
+      "Extended it to corporations",
+      "Read it so narrowly that it became nearly a dead letter"
+    ],
+    "answer": "Read it so narrowly that it became nearly a dead letter",
+    "explanation": "Later incorporation went through the Due Process Clause instead. Saenz v. Roe (1999) briefly revived the clause for the right to travel.",
+    "source": "Slaughter-House Cases, 83 U.S. 36 (1873)",
+    "url": "https://en.wikipedia.org/wiki/Slaughter-House_Cases"
+  },
+  {
+    "id": "law-0078",
+    "field": "Law",
+    "subfield": "Constitutional law",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "What did Lochner v. New York (1905) strike down, giving its name to an era?",
+    "choices": [
+      "A law limiting bakers' working hours, as violating liberty of contract",
+      "A federal income tax",
+      "A minimum wage for women",
+      "A state ban on child labour"
+    ],
+    "answer": "A law limiting bakers' working hours, as violating liberty of contract",
+    "explanation": "West Coast Hotel v. Parrish (1937) ended the Lochner era. Holmes dissented that the Constitution does not enact Herbert Spencer's Social Statics.",
+    "source": "Lochner v. New York, 198 U.S. 45 (1905)",
+    "url": "https://en.wikipedia.org/wiki/Lochner_v._New_York"
+  },
+  {
+    "id": "law-0079",
+    "field": "Law",
+    "subfield": "Constitutional law",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "Which case set out the 'Youngstown' tripartite framework for presidential power?",
+    "choices": [
+      "Youngstown Sheet & Tube Co. v. Sawyer (1952), in Justice Jackson's concurrence",
+      "Marbury v. Madison (1803)",
+      "Ex parte Milligan (1866)",
+      "United States v. Nixon (1974)"
+    ],
+    "answer": "Youngstown Sheet & Tube Co. v. Sawyer (1952), in Justice Jackson's concurrence",
+    "explanation": "Truman's seizure of steel mills was struck down. Jackson sorted presidential action by whether Congress authorized, was silent or forbade it.",
+    "source": "Youngstown Sheet & Tube Co. v. Sawyer, 343 U.S. 579 (1952)",
+    "url": "https://en.wikipedia.org/wiki/Youngstown_Sheet_%26_Tube_Co._v._Sawyer"
+  },
+  {
+    "id": "law-0080",
+    "field": "Law",
+    "subfield": "International law",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "What did the ICJ decide in the Nicaragua case (1986)?",
+    "choices": [
+      "The US violated international law by supporting the Contras and mining harbours",
+      "Nicaragua had attacked the United States",
+      "The Court lacked jurisdiction entirely",
+      "The US acted in collective self-defence"
+    ],
+    "answer": "The US violated international law by supporting the Contras and mining harbours",
+    "explanation": "It also distinguished 'armed attack' from lesser uses of force and set the 'effective control' test for attribution.",
+    "source": "Military and Paramilitary Activities in and against Nicaragua, ICJ Reports 1986",
+    "url": "https://en.wikipedia.org/wiki/Nicaragua_v._United_States"
+  },
+  {
+    "id": "law-0081",
+    "field": "Law",
+    "subfield": "International law",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "What was decided in the Lotus case (1927) before the Permanent Court of International Justice?",
+    "choices": [
+      "Customary law requires unanimity",
+      "Turkey had violated French sovereignty",
+      "Ships on the high seas are subject to universal jurisdiction",
+      "Restrictions on state jurisdiction cannot be presumed; what is not prohibited is permitted"
+    ],
+    "answer": "Restrictions on state jurisdiction cannot be presumed; what is not prohibited is permitted",
+    "explanation": "Turkey prosecuted a French officer after a collision. The 'Lotus principle' is now much criticized.",
+    "source": "S.S. Lotus (France v. Turkey), PCIJ Series A No. 10 (1927)",
+    "url": "https://en.wikipedia.org/wiki/S.S._Lotus_case"
+  },
+  {
+    "id": "law-0082",
+    "field": "Law",
+    "subfield": "Jurisprudence",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "What is Joseph Raz's 'service conception' of authority?",
+    "choices": [
+      "Authority is legitimate if following its directives helps subjects better conform to reasons that already apply to them",
+      "Authority is legitimate if democratically elected",
+      "Authority comes from consent alone",
+      "Authority rests on coercion"
+    ],
+    "answer": "Authority is legitimate if following its directives helps subjects better conform to reasons that already apply to them",
+    "explanation": "Set out in The Morality of Freedom (1986). His 'normal justification thesis' is central.",
+    "source": "Raz, The Morality of Freedom (1986)",
+    "url": "https://en.wikipedia.org/wiki/Joseph_Raz"
+  },
+  {
+    "id": "law-0083",
+    "field": "Law",
+    "subfield": "Jurisprudence",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "What was the Hart–Fuller debate (1958) mainly about?",
+    "choices": [
+      "Judicial review in Britain",
+      "The separation of law and morality, including the validity of Nazi-era law",
+      "The death penalty",
+      "The jury system"
+    ],
+    "answer": "The separation of law and morality, including the validity of Nazi-era law",
+    "explanation": "Published in the Harvard Law Review. Fuller later developed the 'internal morality of law' in The Morality of Law (1964).",
+    "source": "Hart and Fuller, Harvard Law Review 71 (1958)",
+    "url": "https://en.wikipedia.org/wiki/Hart–Fuller_debate"
+  },
+  {
+    "id": "law-0084",
+    "field": "Law",
+    "subfield": "Legal history",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "What was the 1215 Fourth Lateran Council's significance for English legal procedure?",
+    "choices": [
+      "It forbade clergy to take part in ordeals, leading to the rise of the jury trial",
+      "It created the Court of Chancery",
+      "It established Parliament",
+      "It abolished trial by combat"
+    ],
+    "answer": "It forbade clergy to take part in ordeals, leading to the rise of the jury trial",
+    "explanation": "Without ordeals, English courts turned to juries in criminal cases. Trial by battle was formally abolished only in 1819.",
+    "source": "Baker, An Introduction to English Legal History",
+    "url": "https://en.wikipedia.org/wiki/Trial_by_ordeal"
+  },
+  {
+    "id": "law-0085",
+    "field": "Law",
+    "subfield": "Legal history",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "Which jurist's Institutes, rediscovered in 1816 in a palimpsest in Verona, are the best-preserved classical Roman legal text?",
+    "choices": [
+      "Ulpian",
+      "Papinian",
+      "Gaius",
+      "Paul"
+    ],
+    "answer": "Gaius",
+    "explanation": "Niebuhr found the manuscript under writings of St Jerome. Justinian's own Institutes were modelled on it.",
+    "source": "Stein, Roman Law in European History",
+    "url": "https://en.wikipedia.org/wiki/Institutes_of_Gaius"
+  },
+  {
+    "id": "law-0086",
+    "field": "Law",
+    "subfield": "Contract law",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "What does the Uniform Commercial Code's 'battle of the forms' provision (§2-207) address?",
+    "choices": [
+      "Contracts with minors",
+      "Contracts formed when buyer's and seller's standard forms contain conflicting terms",
+      "Contracts for land",
+      "Unconscionable contracts"
+    ],
+    "answer": "Contracts formed when buyer's and seller's standard forms contain conflicting terms",
+    "explanation": "It departs from the common-law 'mirror image' rule, which required acceptance to match the offer exactly.",
+    "source": "UCC §2-207",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_the_forms"
+  },
+  {
+    "id": "law-0087",
+    "field": "Law",
+    "subfield": "Tort law",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "In Palsgraf v. Long Island Railroad (1928), what did Judge Cardozo hold?",
+    "choices": [
+      "The plaintiff could recover for any loss",
+      "Duty is owed only to foreseeable plaintiffs within the zone of danger",
+      "Causation must be direct and immediate",
+      "Railroads owe absolute duty to passengers"
+    ],
+    "answer": "Duty is owed only to foreseeable plaintiffs within the zone of danger",
+    "explanation": "Fireworks dropped by a passenger exploded; scales fell on Mrs Palsgraf far away. Andrews dissented, focusing on proximate cause.",
+    "source": "Palsgraf v. Long Island Railroad Co., 248 N.Y. 339 (1928)",
+    "url": "https://en.wikipedia.org/wiki/Palsgraf_v._Long_Island_Railroad_Co."
+  },
+  {
+    "id": "law-0088",
+    "field": "Law",
+    "subfield": "Landmark cases",
+    "tier": 3,
+    "format": "numeric",
+    "prompt": "In what year did the Court decide Korematsu v. United States, upholding Japanese-American internment?",
+    "answer": "1944",
+    "toleranceAbs": 0,
+    "explanation": "Trump v. Hawaii (2018) declared Korematsu 'gravely wrong the day it was decided'.",
+    "source": "Korematsu v. United States, 323 U.S. 214 (1944)",
+    "url": "https://en.wikipedia.org/wiki/Korematsu_v._United_States"
+  },
+  {
+    "id": "law-0089",
+    "field": "Law",
+    "subfield": "International law",
+    "tier": 3,
+    "format": "free_text",
+    "prompt": "What Latin phrase, meaning 'enemy of all mankind', was applied to pirates and lies behind universal jurisdiction?",
+    "answer": "Hostis humani generis",
+    "accepted": [
+      "hostis humani generis"
+    ],
+    "explanation": "Pirates were called 'enemies of all mankind'. Spain's case against Pinochet (1998) relied on universal jurisdiction for torture.",
+    "source": "Shaw, International Law",
+    "url": "https://en.wikipedia.org/wiki/Hostis_humani_generis"
+  },
+  {
+    "id": "law-0090",
+    "field": "Law",
+    "subfield": "Constitutional law",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What did the Supreme Court hold in United States v. Nixon (1974)?",
+    "choices": [
+      "Executive privilege does not shield evidence needed in a criminal trial",
+      "Wiretapping by the executive is always lawful",
+      "Congress cannot impeach a sitting President",
+      "The President is immune from all subpoenas"
+    ],
+    "answer": "Executive privilege does not shield evidence needed in a criminal trial",
+    "explanation": "The 8–0 decision ordered Nixon to release the White House tapes; he resigned sixteen days later.",
+    "source": "United States v. Nixon, 418 U.S. 683 (1974)",
+    "url": "https://en.wikipedia.org/wiki/United_States_v._Nixon"
+  },
+  {
+    "id": "law-0091",
+    "field": "Law",
+    "subfield": "International law",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What does the principle of uti possidetis juris mean for newly independent states?",
+    "choices": [
+      "Borders are set by referendum",
+      "They inherit the administrative borders they had as colonies or units",
+      "They may claim any land they occupy",
+      "They take the borders of the pre-colonial kingdoms"
+    ],
+    "answer": "They inherit the administrative borders they had as colonies or units",
+    "explanation": "Applied across Latin America and Africa; the ICJ endorsed it in Burkina Faso/Mali (1986), and it guided the breakup of Yugoslavia.",
+    "source": "Frontier Dispute (Burkina Faso/Republic of Mali), ICJ Reports 1986",
+    "url": "https://en.wikipedia.org/wiki/Uti_possidetis_juris"
   }
 ]

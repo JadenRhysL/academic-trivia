@@ -631,5 +631,1079 @@
       "persian literature",
       "sufism"
     ]
+  },
+  {
+    "id": "lit-0031",
+    "field": "Literature",
+    "subfield": "Authors and works",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Who wrote Pride and Prejudice (1813)?",
+    "choices": [
+      "Jane Austen",
+      "Charlotte Brontë",
+      "George Eliot",
+      "Mary Shelley"
+    ],
+    "answer": "Jane Austen",
+    "explanation": "Austen's second published novel, about Elizabeth Bennet and Mr Darcy; it opens 'It is a truth universally acknowledged…'.",
+    "source": "Oxford Companion to English Literature",
+    "url": "https://en.wikipedia.org/wiki/Pride_and_Prejudice"
+  },
+  {
+    "id": "lit-0032",
+    "field": "Literature",
+    "subfield": "Authors and works",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Who wrote Moby-Dick (1851)?",
+    "choices": [
+      "Mark Twain",
+      "Herman Melville",
+      "Nathaniel Hawthorne",
+      "Edgar Allan Poe"
+    ],
+    "answer": "Herman Melville",
+    "explanation": "It opens 'Call me Ishmael.' Melville dedicated it to Hawthorne. It sold poorly in his lifetime.",
+    "source": "Delbanco, Melville",
+    "url": "https://en.wikipedia.org/wiki/Moby-Dick"
+  },
+  {
+    "id": "lit-0033",
+    "field": "Literature",
+    "subfield": "Authors and works",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "In which Shakespeare play does the line 'To be, or not to be' appear?",
+    "choices": [
+      "Macbeth",
+      "King Lear",
+      "Hamlet",
+      "Othello"
+    ],
+    "answer": "Hamlet",
+    "explanation": "Act 3, scene 1, Hamlet's soliloquy on life and death.",
+    "source": "Shakespeare, Hamlet III.i",
+    "url": "https://en.wikipedia.org/wiki/To_be,_or_not_to_be"
+  },
+  {
+    "id": "lit-0034",
+    "field": "Literature",
+    "subfield": "Authors and works",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Who wrote Don Quixote?",
+    "choices": [
+      "Miguel de Cervantes",
+      "Lope de Vega",
+      "Federico García Lorca",
+      "Calderón de la Barca"
+    ],
+    "answer": "Miguel de Cervantes",
+    "explanation": "Published in two parts (1605 and 1615), it is often called the first modern novel.",
+    "source": "Encyclopaedia Britannica",
+    "url": "https://en.wikipedia.org/wiki/Don_Quixote"
+  },
+  {
+    "id": "lit-0035",
+    "field": "Literature",
+    "subfield": "Authors and works",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Which novel features the character Jay Gatsby?",
+    "choices": [
+      "The Great Gatsby",
+      "The Sun Also Rises",
+      "This Side of Paradise",
+      "Tender Is the Night"
+    ],
+    "answer": "The Great Gatsby",
+    "explanation": "F. Scott Fitzgerald published it in 1925; Nick Carraway narrates.",
+    "source": "Encyclopaedia Britannica",
+    "url": "https://en.wikipedia.org/wiki/The_Great_Gatsby"
+  },
+  {
+    "id": "lit-0036",
+    "field": "Literature",
+    "subfield": "Authors and works",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Who wrote Frankenstein (1818)?",
+    "choices": [
+      "Ann Radcliffe",
+      "Mary Shelley",
+      "Lord Byron",
+      "Percy Bysshe Shelley"
+    ],
+    "answer": "Mary Shelley",
+    "explanation": "She began it at Villa Diodati in 1816 during a ghost-story contest with Byron and Polidori.",
+    "source": "Seymour, Mary Shelley",
+    "url": "https://en.wikipedia.org/wiki/Frankenstein"
+  },
+  {
+    "id": "lit-0037",
+    "field": "Literature",
+    "subfield": "Poetry",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Which poet wrote 'The Road Not Taken'?",
+    "choices": [
+      "Walt Whitman",
+      "Emily Dickinson",
+      "Robert Frost",
+      "Carl Sandburg"
+    ],
+    "answer": "Robert Frost",
+    "explanation": "Published in 1916. Frost reportedly meant it partly as a gentle joke on his indecisive friend Edward Thomas.",
+    "source": "Frost, Mountain Interval (1916)",
+    "url": "https://en.wikipedia.org/wiki/The_Road_Not_Taken"
+  },
+  {
+    "id": "lit-0038",
+    "field": "Literature",
+    "subfield": "Poetry",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "How many lines does a Shakespearean sonnet have?",
+    "choices": [
+      "14",
+      "12",
+      "19",
+      "16"
+    ],
+    "answer": "14",
+    "explanation": "Three quatrains and a couplet, rhymed abab cdcd efef gg. A villanelle has 19.",
+    "source": "Abrams, A Glossary of Literary Terms",
+    "url": "https://en.wikipedia.org/wiki/Shakespeare's_sonnets"
+  },
+  {
+    "id": "lit-0039",
+    "field": "Literature",
+    "subfield": "Poetry",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What is a haiku in its traditional Japanese form?",
+    "choices": [
+      "A poem with no fixed form",
+      "A poem of 17 morae in three phrases of 5, 7 and 5",
+      "A long narrative poem",
+      "A 14-line love poem"
+    ],
+    "answer": "A poem of 17 morae in three phrases of 5, 7 and 5",
+    "explanation": "Bashō is its most celebrated master. Traditional haiku include a seasonal word (kigo).",
+    "source": "Shirane, Traces of Dreams",
+    "url": "https://en.wikipedia.org/wiki/Haiku"
+  },
+  {
+    "id": "lit-0040",
+    "field": "Literature",
+    "subfield": "Classical",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Who is the hero of Homer's Odyssey?",
+    "choices": [
+      "Achilles",
+      "Odysseus",
+      "Aeneas",
+      "Hector"
+    ],
+    "answer": "Odysseus",
+    "explanation": "The Odyssey follows his ten-year voyage home to Ithaca after the Trojan War.",
+    "source": "Homer, Odyssey",
+    "url": "https://en.wikipedia.org/wiki/Odysseus"
+  },
+  {
+    "id": "lit-0041",
+    "field": "Literature",
+    "subfield": "Classical",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Which Roman poet wrote the Metamorphoses?",
+    "choices": [
+      "Ovid",
+      "Catullus",
+      "Virgil",
+      "Horace"
+    ],
+    "answer": "Ovid",
+    "explanation": "Completed in 8 CE, its fifteen books tell some 250 myths of transformation.",
+    "source": "Ovid, Metamorphoses",
+    "url": "https://en.wikipedia.org/wiki/Metamorphoses"
+  },
+  {
+    "id": "lit-0042",
+    "field": "Literature",
+    "subfield": "World literature",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Who wrote The Little Prince?",
+    "choices": [
+      "Victor Hugo",
+      "Albert Camus",
+      "Jules Verne",
+      "Antoine de Saint-Exupéry"
+    ],
+    "answer": "Antoine de Saint-Exupéry",
+    "explanation": "An aviator, Saint-Exupéry published it in 1943 in New York and vanished on a reconnaissance flight in 1944.",
+    "source": "Encyclopaedia Britannica",
+    "url": "https://en.wikipedia.org/wiki/The_Little_Prince"
+  },
+  {
+    "id": "lit-0043",
+    "field": "Literature",
+    "subfield": "World literature",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Who wrote War and Peace?",
+    "choices": [
+      "Fyodor Dostoevsky",
+      "Anton Chekhov",
+      "Ivan Turgenev",
+      "Leo Tolstoy"
+    ],
+    "answer": "Leo Tolstoy",
+    "explanation": "Published 1865–69, set during the Napoleonic Wars.",
+    "source": "Bartlett, Tolstoy",
+    "url": "https://en.wikipedia.org/wiki/War_and_Peace"
+  },
+  {
+    "id": "lit-0044",
+    "field": "Literature",
+    "subfield": "Literary movements",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Which movement do Wordsworth and Coleridge belong to?",
+    "choices": [
+      "Realism",
+      "Neoclassicism",
+      "Romanticism",
+      "Modernism"
+    ],
+    "answer": "Romanticism",
+    "explanation": "Their Lyrical Ballads (1798) is usually counted the start of English Romanticism.",
+    "source": "Oxford Companion to English Literature",
+    "url": "https://en.wikipedia.org/wiki/Romanticism"
+  },
+  {
+    "id": "lit-0045",
+    "field": "Literature",
+    "subfield": "Literary movements",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What is magical realism?",
+    "choices": [
+      "Stories about magicians",
+      "Realistic fiction with no symbolism",
+      "Fiction in which fantastic events are told in a matter-of-fact, realistic manner",
+      "Fantasy set in imaginary worlds"
+    ],
+    "answer": "Fiction in which fantastic events are told in a matter-of-fact, realistic manner",
+    "explanation": "Associated with Latin American writers like García Márquez, though the term comes from German art criticism (Franz Roh, 1925).",
+    "source": "Abrams, A Glossary of Literary Terms",
+    "url": "https://en.wikipedia.org/wiki/Magic_realism"
+  },
+  {
+    "id": "lit-0046",
+    "field": "Literature",
+    "subfield": "Authors and works",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Who wrote the dystopian novel Brave New World (1932)?",
+    "choices": [
+      "Aldous Huxley",
+      "George Orwell",
+      "Ray Bradbury",
+      "H. G. Wells"
+    ],
+    "answer": "Aldous Huxley",
+    "explanation": "Its World State uses conditioning and the drug soma. Orwell's dystopia is Nineteen Eighty-Four.",
+    "source": "Encyclopaedia Britannica",
+    "url": "https://en.wikipedia.org/wiki/Brave_New_World"
+  },
+  {
+    "id": "lit-0047",
+    "field": "Literature",
+    "subfield": "Authors and works",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Who wrote the Harlem Renaissance novel Their Eyes Were Watching God (1937)?",
+    "choices": [
+      "Zora Neale Hurston",
+      "Alice Walker",
+      "Nella Larsen",
+      "Toni Morrison"
+    ],
+    "answer": "Zora Neale Hurston",
+    "explanation": "Alice Walker's 1975 essay revived interest in Hurston, who had died in obscurity.",
+    "source": "Encyclopaedia Britannica",
+    "url": "https://en.wikipedia.org/wiki/Their_Eyes_Were_Watching_God"
+  },
+  {
+    "id": "lit-0048",
+    "field": "Literature",
+    "subfield": "Authors and works",
+    "tier": 1,
+    "format": "numeric",
+    "prompt": "In what year was Shakespeare born?",
+    "answer": "1564",
+    "toleranceAbs": 0,
+    "explanation": "He was baptized in Stratford-upon-Avon on 26 April 1564 and died in 1616.",
+    "source": "Greenblatt, Will in the World",
+    "url": "https://en.wikipedia.org/wiki/William_Shakespeare"
+  },
+  {
+    "id": "lit-0049",
+    "field": "Literature",
+    "subfield": "Poetry",
+    "tier": 1,
+    "format": "numeric",
+    "prompt": "How many syllables are in a line of iambic pentameter?",
+    "answer": "10",
+    "toleranceAbs": 0,
+    "explanation": "Five iambs, each an unstressed then a stressed syllable.",
+    "source": "Abrams, A Glossary of Literary Terms",
+    "url": "https://en.wikipedia.org/wiki/Iambic_pentameter"
+  },
+  {
+    "id": "lit-0050",
+    "field": "Literature",
+    "subfield": "Authors and works",
+    "tier": 1,
+    "format": "free_text",
+    "prompt": "Which English author created the detective Sherlock Holmes?",
+    "answer": "Arthur Conan Doyle",
+    "accepted": [
+      "Arthur Conan Doyle",
+      "Conan Doyle",
+      "Doyle"
+    ],
+    "explanation": "Holmes first appeared in A Study in Scarlet (1887).",
+    "source": "Oxford Companion to English Literature",
+    "url": "https://en.wikipedia.org/wiki/Arthur_Conan_Doyle"
+  },
+  {
+    "id": "lit-0051",
+    "field": "Literature",
+    "subfield": "Classical",
+    "tier": 1,
+    "format": "free_text",
+    "prompt": "What is the name of the Greek epic poem about the Trojan War attributed to Homer, centred on Achilles' wrath?",
+    "answer": "Iliad",
+    "accepted": [
+      "Iliad",
+      "The Iliad"
+    ],
+    "explanation": "It covers a few weeks in the war's tenth year. Its first word is 'mēnin', wrath.",
+    "source": "Homer, Iliad",
+    "url": "https://en.wikipedia.org/wiki/Iliad"
+  },
+  {
+    "id": "lit-0052",
+    "field": "Literature",
+    "subfield": "Authors and works",
+    "tier": 1,
+    "format": "ordering",
+    "prompt": "Put these authors in order of birth, earliest first.",
+    "answer": "Geoffrey Chaucer → William Shakespeare → John Milton → Charles Dickens → Virginia Woolf",
+    "items": [
+      "Geoffrey Chaucer",
+      "William Shakespeare",
+      "John Milton",
+      "Charles Dickens",
+      "Virginia Woolf"
+    ],
+    "explanation": "Chaucer c. 1343, Shakespeare 1564, Milton 1608, Dickens 1812 and Woolf 1882.",
+    "source": "Oxford Companion to English Literature",
+    "url": "https://en.wikipedia.org/wiki/English_literature"
+  },
+  {
+    "id": "lit-0053",
+    "field": "Literature",
+    "subfield": "World literature",
+    "tier": 1,
+    "format": "ordering",
+    "prompt": "Put these novels in order of publication, earliest first.",
+    "answer": "Robinson Crusoe → Les Misérables → The Brothers Karamazov → Ulysses → Beloved",
+    "items": [
+      "Robinson Crusoe",
+      "Les Misérables",
+      "The Brothers Karamazov",
+      "Ulysses",
+      "Beloved"
+    ],
+    "explanation": "1719, 1862, 1880, 1922 and 1987.",
+    "source": "Encyclopaedia Britannica",
+    "url": "https://en.wikipedia.org/wiki/Novel"
+  },
+  {
+    "id": "lit-0054",
+    "field": "Literature",
+    "subfield": "Poetry",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What is enjambment?",
+    "choices": [
+      "Repetition of initial consonants",
+      "A rhyme within a single line",
+      "A pause in the middle of a line",
+      "A sentence running over a line break without a pause"
+    ],
+    "answer": "A sentence running over a line break without a pause",
+    "explanation": "A mid-line pause is a caesura; repeated initial consonants are alliteration.",
+    "source": "Abrams, A Glossary of Literary Terms",
+    "url": "https://en.wikipedia.org/wiki/Enjambment"
+  },
+  {
+    "id": "lit-0055",
+    "field": "Literature",
+    "subfield": "Poetry",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "Which poem begins 'April is the cruellest month'?",
+    "choices": [
+      "The Love Song of J. Alfred Prufrock",
+      "Howl",
+      "Four Quartets",
+      "The Waste Land"
+    ],
+    "answer": "The Waste Land",
+    "explanation": "T. S. Eliot's 1922 poem, its first section titled 'The Burial of the Dead'.",
+    "source": "Eliot, The Waste Land (1922)",
+    "url": "https://en.wikipedia.org/wiki/The_Waste_Land"
+  },
+  {
+    "id": "lit-0056",
+    "field": "Literature",
+    "subfield": "Poetry",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "Which Romantic poet wrote 'Ode on a Grecian Urn'?",
+    "choices": [
+      "Lord Byron",
+      "Percy Bysshe Shelley",
+      "William Blake",
+      "John Keats"
+    ],
+    "answer": "John Keats",
+    "explanation": "Written in 1819, it ends 'Beauty is truth, truth beauty'. Keats died of tuberculosis in Rome in 1821 aged 25.",
+    "source": "Motion, Keats",
+    "url": "https://en.wikipedia.org/wiki/Ode_on_a_Grecian_Urn"
+  },
+  {
+    "id": "lit-0057",
+    "field": "Literature",
+    "subfield": "Poetry",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What form is Dante's Divine Comedy written in?",
+    "choices": [
+      "Rhyming couplets",
+      "Ottava rima",
+      "Terza rima",
+      "Blank verse"
+    ],
+    "answer": "Terza rima",
+    "explanation": "Interlocking tercets rhymed aba bcb cdc…, possibly echoing the Trinity. Ottava rima is the stanza of Ariosto and Byron's Don Juan.",
+    "source": "Abrams, A Glossary of Literary Terms",
+    "url": "https://en.wikipedia.org/wiki/Terza_rima"
+  },
+  {
+    "id": "lit-0058",
+    "field": "Literature",
+    "subfield": "Authors and works",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "Which Joyce novel is set on a single day, 16 June 1904, in Dublin?",
+    "choices": [
+      "Ulysses",
+      "A Portrait of the Artist as a Young Man",
+      "Dubliners",
+      "Finnegans Wake"
+    ],
+    "answer": "Ulysses",
+    "explanation": "The day, Bloomsday, was the date of Joyce's first outing with Nora Barnacle. Its episodes parallel the Odyssey.",
+    "source": "Ellmann, James Joyce",
+    "url": "https://en.wikipedia.org/wiki/Ulysses_(novel)"
+  },
+  {
+    "id": "lit-0059",
+    "field": "Literature",
+    "subfield": "Authors and works",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "In Woolf's Mrs Dalloway, what is Clarissa Dalloway preparing for during the day?",
+    "choices": [
+      "Her daughter's wedding",
+      "A party she is hosting that evening",
+      "A trip to the country",
+      "Her husband's election"
+    ],
+    "answer": "A party she is hosting that evening",
+    "explanation": "The day in June 1923 runs in parallel with that of the shell-shocked veteran Septimus Warren Smith.",
+    "source": "Woolf, Mrs Dalloway (1925)",
+    "url": "https://en.wikipedia.org/wiki/Mrs_Dalloway"
+  },
+  {
+    "id": "lit-0060",
+    "field": "Literature",
+    "subfield": "Authors and works",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "In Melville's 'Bartleby, the Scrivener', what does Bartleby keep saying?",
+    "choices": [
+      "'It is finished'",
+      "'Call me Ishmael'",
+      "'I would prefer not to'",
+      "'Nevermore'"
+    ],
+    "answer": "'I would prefer not to'",
+    "explanation": "The copyist's passive refusal drives the 1853 story. 'Nevermore' is Poe's raven.",
+    "source": "Melville, 'Bartleby, the Scrivener' (1853)",
+    "url": "https://en.wikipedia.org/wiki/Bartleby,_the_Scrivener"
+  },
+  {
+    "id": "lit-0061",
+    "field": "Literature",
+    "subfield": "Authors and works",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "Which Brontë sister wrote Wuthering Heights?",
+    "choices": [
+      "Anne",
+      "Branwell",
+      "Emily",
+      "Charlotte"
+    ],
+    "answer": "Emily",
+    "explanation": "Published in 1847 under the pseudonym Ellis Bell. Charlotte wrote Jane Eyre and Anne Agnes Grey.",
+    "source": "Oxford Companion to English Literature",
+    "url": "https://en.wikipedia.org/wiki/Wuthering_Heights"
+  },
+  {
+    "id": "lit-0062",
+    "field": "Literature",
+    "subfield": "Classical",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "Which Greek tragedy features a queen who kills her husband Agamemnon on his return from Troy?",
+    "choices": [
+      "Euripides, Medea",
+      "Sophocles, Electra (opening scene)",
+      "Aeschylus, Agamemnon",
+      "Sophocles, Antigone"
+    ],
+    "answer": "Aeschylus, Agamemnon",
+    "explanation": "Clytemnestra murders him in his bath. It opens the Oresteia trilogy (458 BCE), the only surviving complete Greek trilogy.",
+    "source": "Aeschylus, Oresteia",
+    "url": "https://en.wikipedia.org/wiki/Agamemnon_(play)"
+  },
+  {
+    "id": "lit-0063",
+    "field": "Literature",
+    "subfield": "Classical",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "Which Roman author wrote the Satyricon, including the feast of Trimalchio?",
+    "choices": [
+      "Martial",
+      "Petronius",
+      "Juvenal",
+      "Apuleius"
+    ],
+    "answer": "Petronius",
+    "explanation": "Petronius, probably Nero's 'arbiter of elegance', wrote it in the 1st century CE. Apuleius wrote The Golden Ass.",
+    "source": "Petronius, Satyricon",
+    "url": "https://en.wikipedia.org/wiki/Satyricon"
+  },
+  {
+    "id": "lit-0064",
+    "field": "Literature",
+    "subfield": "World literature",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "Which Japanese author wrote Kokoro and I Am a Cat?",
+    "choices": [
+      "Ryūnosuke Akutagawa",
+      "Yasunari Kawabata",
+      "Natsume Sōseki",
+      "Yukio Mishima"
+    ],
+    "answer": "Natsume Sōseki",
+    "explanation": "Sōseki's face appeared on the 1,000-yen note from 1984 to 2004.",
+    "source": "Keene, Dawn to the West",
+    "url": "https://en.wikipedia.org/wiki/Natsume_Sōseki"
+  },
+  {
+    "id": "lit-0065",
+    "field": "Literature",
+    "subfield": "World literature",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "Which Chinese novel, one of the Four Great Classical Novels, follows the Jia family's decline?",
+    "choices": [
+      "Water Margin",
+      "Dream of the Red Chamber",
+      "Journey to the West",
+      "Romance of the Three Kingdoms"
+    ],
+    "answer": "Dream of the Red Chamber",
+    "explanation": "Written by Cao Xueqin in the mid-18th century; its study has its own field, 'Redology'.",
+    "source": "Cao Xueqin, Dream of the Red Chamber",
+    "url": "https://en.wikipedia.org/wiki/Dream_of_the_Red_Chamber"
+  },
+  {
+    "id": "lit-0066",
+    "field": "Literature",
+    "subfield": "World literature",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "Which Nigerian author wrote the play Death and the King's Horseman (1975)?",
+    "choices": [
+      "Ben Okri",
+      "Wole Soyinka",
+      "Chimamanda Ngozi Adichie",
+      "Chinua Achebe"
+    ],
+    "answer": "Wole Soyinka",
+    "explanation": "Soyinka became the first African Nobel laureate in Literature in 1986.",
+    "source": "Soyinka, Death and the King's Horseman (1975)",
+    "url": "https://en.wikipedia.org/wiki/Wole_Soyinka"
+  },
+  {
+    "id": "lit-0067",
+    "field": "Literature",
+    "subfield": "World literature",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "Who wrote Pedro Páramo (1955), a short novel set in a town of ghosts?",
+    "choices": [
+      "Juan Rulfo",
+      "Carlos Fuentes",
+      "Mario Vargas Llosa",
+      "Octavio Paz"
+    ],
+    "answer": "Juan Rulfo",
+    "explanation": "García Márquez said reading it showed him how to write One Hundred Years of Solitude.",
+    "source": "Rulfo, Pedro Páramo (1955)",
+    "url": "https://en.wikipedia.org/wiki/Pedro_Páramo"
+  },
+  {
+    "id": "lit-0068",
+    "field": "Literature",
+    "subfield": "Literary movements",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What was the nouveau roman?",
+    "choices": [
+      "A Victorian serial novel",
+      "A 1950s–60s French movement rejecting traditional plot and character, led by Robbe-Grillet",
+      "A medieval romance",
+      "A Romantic historical novel"
+    ],
+    "answer": "A 1950s–60s French movement rejecting traditional plot and character, led by Robbe-Grillet",
+    "explanation": "Alain Robbe-Grillet, Nathalie Sarraute and Michel Butor led it.",
+    "source": "Robbe-Grillet, For a New Novel (1963)",
+    "url": "https://en.wikipedia.org/wiki/Nouveau_roman"
+  },
+  {
+    "id": "lit-0069",
+    "field": "Literature",
+    "subfield": "Literary movements",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "Which group of 1950s American writers included Kerouac and Ginsberg?",
+    "choices": [
+      "The Fugitives",
+      "The New York School",
+      "The Beat Generation",
+      "The Lost Generation"
+    ],
+    "answer": "The Beat Generation",
+    "explanation": "Kerouac's On the Road (1957) and Ginsberg's Howl (1956) are their defining works. The Lost Generation was Hemingway and Fitzgerald's.",
+    "source": "Encyclopaedia Britannica",
+    "url": "https://en.wikipedia.org/wiki/Beat_Generation"
+  },
+  {
+    "id": "lit-0070",
+    "field": "Literature",
+    "subfield": "Literary movements",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What is the 'stream of consciousness' technique?",
+    "choices": [
+      "A narrator addressing the reader directly",
+      "Depicting the continuous flow of a character's thoughts and feelings",
+      "A story told through letters",
+      "Rapid alternation between viewpoints"
+    ],
+    "answer": "Depicting the continuous flow of a character's thoughts and feelings",
+    "explanation": "William James coined the phrase in psychology (1890). Joyce, Woolf and Faulkner are its great practitioners.",
+    "source": "Abrams, A Glossary of Literary Terms",
+    "url": "https://en.wikipedia.org/wiki/Stream_of_consciousness"
+  },
+  {
+    "id": "lit-0071",
+    "field": "Literature",
+    "subfield": "Literary movements",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What is an epistolary novel?",
+    "choices": [
+      "A novel about saints",
+      "A novel with multiple endings",
+      "A novel written as letters or documents",
+      "A novel in verse"
+    ],
+    "answer": "A novel written as letters or documents",
+    "explanation": "Richardson's Pamela and Clarissa, Laclos's Les Liaisons dangereuses, and Stoker's Dracula all use the form.",
+    "source": "Abrams, A Glossary of Literary Terms",
+    "url": "https://en.wikipedia.org/wiki/Epistolary_novel"
+  },
+  {
+    "id": "lit-0072",
+    "field": "Literature",
+    "subfield": "Authors and works",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "Which Faulkner novel opens with the section narrated by Benjy Compson?",
+    "choices": [
+      "As I Lay Dying",
+      "The Sound and the Fury",
+      "Light in August",
+      "Absalom, Absalom!"
+    ],
+    "answer": "The Sound and the Fury",
+    "explanation": "Benjy, an intellectually disabled man, narrates out of time order. The title comes from Macbeth's 'tale told by an idiot'.",
+    "source": "Faulkner, The Sound and the Fury (1929)",
+    "url": "https://en.wikipedia.org/wiki/The_Sound_and_the_Fury"
+  },
+  {
+    "id": "lit-0073",
+    "field": "Literature",
+    "subfield": "Classical",
+    "tier": 2,
+    "format": "numeric",
+    "prompt": "How many books does the Odyssey have in its standard division?",
+    "answer": "24",
+    "toleranceAbs": 0,
+    "explanation": "Alexandrian scholars divided both the Iliad and the Odyssey into 24 books, one per letter of the Greek alphabet.",
+    "source": "Homer, Odyssey",
+    "url": "https://en.wikipedia.org/wiki/Odyssey"
+  },
+  {
+    "id": "lit-0074",
+    "field": "Literature",
+    "subfield": "Poetry",
+    "tier": 2,
+    "format": "free_text",
+    "prompt": "What name is given to a 19-line poem with two refrains and only two rhymes, like Dylan Thomas's 'Do not go gentle into that good night'?",
+    "answer": "Villanelle",
+    "accepted": [
+      "villanelle"
+    ],
+    "explanation": "Five tercets and a quatrain; refrains alternate at the end of each tercet and both close the poem.",
+    "source": "Abrams, A Glossary of Literary Terms",
+    "url": "https://en.wikipedia.org/wiki/Villanelle"
+  },
+  {
+    "id": "lit-0075",
+    "field": "Literature",
+    "subfield": "Literary movements",
+    "tier": 2,
+    "format": "ordering",
+    "prompt": "Put these literary movements in order, earliest first.",
+    "answer": "Metaphysical poetry → Romanticism → Realism → Modernism → Postmodernism",
+    "items": [
+      "Metaphysical poetry",
+      "Romanticism",
+      "Realism",
+      "Modernism",
+      "Postmodernism"
+    ],
+    "explanation": "Donne's metaphysical poets in the early 17th century, Romanticism c. 1790–1840, Realism mid-19th century, Modernism c. 1900–40 and Postmodernism after 1945.",
+    "source": "Abrams, A Glossary of Literary Terms",
+    "url": "https://en.wikipedia.org/wiki/Literary_movement"
+  },
+  {
+    "id": "lit-0076",
+    "field": "Literature",
+    "subfield": "Classical",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "Which Hellenistic poet wrote the Argonautica, the epic of Jason and the Golden Fleece?",
+    "choices": [
+      "Callimachus",
+      "Lycophron",
+      "Apollonius of Rhodes",
+      "Theocritus"
+    ],
+    "answer": "Apollonius of Rhodes",
+    "explanation": "Apollonius was a librarian at Alexandria in the 3rd century BCE; ancient gossip says he quarrelled with Callimachus over long epic.",
+    "source": "Apollonius of Rhodes, Argonautica",
+    "url": "https://en.wikipedia.org/wiki/Argonautica"
+  },
+  {
+    "id": "lit-0077",
+    "field": "Literature",
+    "subfield": "Classical",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "What is the 'Homeric question'?",
+    "choices": [
+      "Whether Homer was blind",
+      "Which city Homer was born in, as a matter of law",
+      "Whether Troy was real",
+      "The scholarly debate over who composed the Iliad and Odyssey and how"
+    ],
+    "answer": "The scholarly debate over who composed the Iliad and Odyssey and how",
+    "explanation": "F. A. Wolf's Prolegomena (1795) launched the modern debate; Milman Parry's 1920s fieldwork showed the poems' oral-formulaic composition.",
+    "source": "Wolf, Prolegomena ad Homerum (1795)",
+    "url": "https://en.wikipedia.org/wiki/Homeric_Question"
+  },
+  {
+    "id": "lit-0078",
+    "field": "Literature",
+    "subfield": "Poetry",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "What is a ghazal?",
+    "choices": [
+      "A Japanese poem of 31 syllables",
+      "A lyric form of rhyming couplets with a refrain, prominent in Persian and Urdu poetry",
+      "An Arabic epic poem",
+      "A French medieval ballad"
+    ],
+    "answer": "A lyric form of rhyming couplets with a refrain, prominent in Persian and Urdu poetry",
+    "explanation": "Hafez and Ghalib are its masters. Each couplet ends with the radif (refrain), and the poet's name often appears in the last couplet.",
+    "source": "Schimmel, A Two-Colored Brocade",
+    "url": "https://en.wikipedia.org/wiki/Ghazal"
+  },
+  {
+    "id": "lit-0079",
+    "field": "Literature",
+    "subfield": "Poetry",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "Which medieval poem in Middle English alliterative verse tells of a green knight's beheading game?",
+    "choices": [
+      "The Pearl",
+      "Piers Plowman",
+      "Le Morte d'Arthur",
+      "Sir Gawain and the Green Knight"
+    ],
+    "answer": "Sir Gawain and the Green Knight",
+    "explanation": "It survives in one manuscript (Cotton Nero A.x) with Pearl, Patience and Cleanness, all probably by the anonymous 'Pearl Poet'.",
+    "source": "Tolkien and Gordon (eds.), Sir Gawain and the Green Knight",
+    "url": "https://en.wikipedia.org/wiki/Sir_Gawain_and_the_Green_Knight"
+  },
+  {
+    "id": "lit-0080",
+    "field": "Literature",
+    "subfield": "Literary movements",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "What is 'the anxiety of influence', in Harold Bloom's theory?",
+    "choices": [
+      "Readers fear being influenced by books",
+      "Strong poets create by misreading powerful precursors to clear imaginative space",
+      "Writers avoid reading others",
+      "Critics are influenced by politics"
+    ],
+    "answer": "Strong poets create by misreading powerful precursors to clear imaginative space",
+    "explanation": "Bloom (1973) described six 'revisionary ratios', such as clinamen and tessera.",
+    "source": "Bloom, The Anxiety of Influence (1973)",
+    "url": "https://en.wikipedia.org/wiki/The_Anxiety_of_Influence"
+  },
+  {
+    "id": "lit-0081",
+    "field": "Literature",
+    "subfield": "Literary movements",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "Which essay by Roland Barthes argued that a text's meaning is not fixed by its author's intentions?",
+    "choices": [
+      "What Is an Author?",
+      "Writing Degree Zero",
+      "Mythologies",
+      "The Death of the Author"
+    ],
+    "answer": "The Death of the Author",
+    "explanation": "Published in 1967, it ends: 'the birth of the reader must be at the cost of the death of the Author.' 'What Is an Author?' is Foucault's reply (1969).",
+    "source": "Barthes, Image–Music–Text",
+    "url": "https://en.wikipedia.org/wiki/The_Death_of_the_Author"
+  },
+  {
+    "id": "lit-0082",
+    "field": "Literature",
+    "subfield": "World literature",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "Which 14th-century Persian poet's Divan is used for bibliomancy (fal-e Hafez) in Iran?",
+    "choices": [
+      "Ferdowsi",
+      "Saadi",
+      "Omar Khayyam",
+      "Hafez"
+    ],
+    "answer": "Hafez",
+    "explanation": "Iranians open it at random for guidance, especially at Yalda night and Nowruz. Ferdowsi wrote the Shahnameh.",
+    "source": "Lewisohn (ed.), Hafiz and the Religion of Love",
+    "url": "https://en.wikipedia.org/wiki/Hafez"
+  },
+  {
+    "id": "lit-0083",
+    "field": "Literature",
+    "subfield": "World literature",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "Which Sanskrit poet wrote the play Abhijñānaśākuntalam (The Recognition of Shakuntala)?",
+    "choices": [
+      "Kālidāsa",
+      "Vālmīki",
+      "Bhāsa",
+      "Bhartṛhari"
+    ],
+    "answer": "Kālidāsa",
+    "explanation": "Its 1789 translation by William Jones excited Goethe and Herder. Vālmīki is credited with the Rāmāyaṇa.",
+    "source": "Miller (ed.), Theater of Memory",
+    "url": "https://en.wikipedia.org/wiki/Shakuntala_(play)"
+  },
+  {
+    "id": "lit-0084",
+    "field": "Literature",
+    "subfield": "Authors and works",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "Which novel by Laurence Sterne includes a black page and a marbled page?",
+    "choices": [
+      "Tristram Shandy",
+      "Clarissa",
+      "Tom Jones",
+      "A Sentimental Journey"
+    ],
+    "answer": "Tristram Shandy",
+    "explanation": "Published 1759–67, it constantly digresses; the black page mourns Parson Yorick.",
+    "source": "Sterne, Tristram Shandy",
+    "url": "https://en.wikipedia.org/wiki/The_Life_and_Opinions_of_Tristram_Shandy,_Gentleman"
+  },
+  {
+    "id": "lit-0085",
+    "field": "Literature",
+    "subfield": "Authors and works",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "Which Russian Formalist distinguished fabula from syuzhet?",
+    "choices": [
+      "Roman Jakobson",
+      "Yuri Lotman",
+      "Mikhail Bakhtin",
+      "Viktor Shklovsky"
+    ],
+    "answer": "Viktor Shklovsky",
+    "explanation": "Fabula is the chronological story; syuzhet is how the text arranges it. Shklovsky used Tristram Shandy as his showcase.",
+    "source": "Shklovsky, Theory of Prose (1925)",
+    "url": "https://en.wikipedia.org/wiki/Fabula_and_syuzhet"
+  },
+  {
+    "id": "lit-0086",
+    "field": "Literature",
+    "subfield": "Poetry",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "What is 'sprung rhythm', associated with Gerard Manley Hopkins?",
+    "choices": [
+      "Unrhymed free verse",
+      "A Welsh rhyme scheme",
+      "A meter counting only stressed syllables per foot, with variable unstressed ones",
+      "Iambic pentameter with feminine endings"
+    ],
+    "answer": "A meter counting only stressed syllables per foot, with variable unstressed ones",
+    "explanation": "Hopkins named it in his preface. 'The Windhover' is a famous example. He also borrowed Welsh cynghanedd sound patterns.",
+    "source": "Hopkins, Poems (1918), Author's Preface",
+    "url": "https://en.wikipedia.org/wiki/Sprung_rhythm"
+  },
+  {
+    "id": "lit-0087",
+    "field": "Literature",
+    "subfield": "Authors and works",
+    "tier": 3,
+    "format": "numeric",
+    "prompt": "In what year was Cervantes' Don Quixote Part I published?",
+    "answer": "1605",
+    "toleranceAbs": 0,
+    "explanation": "Part II followed in 1615, after a spurious sequel by 'Avellaneda' appeared in 1614.",
+    "source": "Cervantes, Don Quixote",
+    "url": "https://en.wikipedia.org/wiki/Don_Quixote"
+  },
+  {
+    "id": "lit-0088",
+    "field": "Literature",
+    "subfield": "Classical",
+    "tier": 3,
+    "format": "free_text",
+    "prompt": "What is the name of the Latin epic by Lucan about the civil war between Caesar and Pompey?",
+    "answer": "Pharsalia",
+    "accepted": [
+      "Pharsalia",
+      "De Bello Civili",
+      "Bellum Civile"
+    ],
+    "explanation": "Lucan, Seneca's nephew, left it unfinished when Nero forced him to suicide in 65 CE.",
+    "source": "Lucan, Pharsalia",
+    "url": "https://en.wikipedia.org/wiki/Pharsalia"
+  },
+  {
+    "id": "lit-0089",
+    "field": "Literature",
+    "subfield": "Authors and works",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Which novel by Charles Dickens begins 'It was the best of times, it was the worst of times'?",
+    "choices": [
+      "A Tale of Two Cities",
+      "Great Expectations",
+      "Bleak House",
+      "Oliver Twist"
+    ],
+    "answer": "A Tale of Two Cities",
+    "explanation": "Published in 1859 and set in London and Paris around the French Revolution.",
+    "source": "Dickens, A Tale of Two Cities (1859)",
+    "url": "https://en.wikipedia.org/wiki/A_Tale_of_Two_Cities"
+  },
+  {
+    "id": "lit-0090",
+    "field": "Literature",
+    "subfield": "Authors and works",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "In Kafka's The Trial, what is Josef K. accused of?",
+    "choices": [
+      "Embezzlement from his bank",
+      "He is never told",
+      "Murder",
+      "Treason"
+    ],
+    "answer": "He is never told",
+    "explanation": "He is arrested on his thirtieth birthday and executed a year later without ever learning the charge. Max Brod published the unfinished novel in 1925 against Kafka's wishes.",
+    "source": "Kafka, The Trial (1925)",
+    "url": "https://en.wikipedia.org/wiki/The_Trial"
+  },
+  {
+    "id": "lit-0091",
+    "field": "Literature",
+    "subfield": "Poetry",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "Which poet wrote Leaves of Grass, revising and expanding it from 1855 until his death?",
+    "choices": [
+      "Emily Dickinson",
+      "Henry Wadsworth Longfellow",
+      "Walt Whitman",
+      "Ralph Waldo Emerson"
+    ],
+    "answer": "Walt Whitman",
+    "explanation": "The first edition had 12 untitled poems; the 'deathbed edition' of 1891–92 had nearly 400. Emerson greeted the first with a famous letter of praise.",
+    "source": "Reynolds, Walt Whitman's America",
+    "url": "https://en.wikipedia.org/wiki/Leaves_of_Grass"
   }
 ]

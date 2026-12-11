@@ -619,5 +619,1071 @@
     "tags": [
       "consensus"
     ]
+  },
+  {
+    "id": "cs-0031",
+    "field": "Computer science",
+    "subfield": "Algorithms and complexity",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Which data structure processes items first in, first out?",
+    "choices": [
+      "Queue",
+      "Binary heap",
+      "Stack",
+      "Hash table"
+    ],
+    "answer": "Queue",
+    "explanation": "A queue removes the oldest item; a stack the newest. Breadth-first search uses a queue.",
+    "source": "Cormen et al., Introduction to Algorithms, §10.1",
+    "url": "https://en.wikipedia.org/wiki/Queue_(abstract_data_type)"
+  },
+  {
+    "id": "cs-0032",
+    "field": "Computer science",
+    "subfield": "Algorithms and complexity",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What is the average-case running time of merge sort?",
+    "choices": [
+      "O(n log n)",
+      "O(n²)",
+      "O(log n)",
+      "O(n)"
+    ],
+    "answer": "O(n log n)",
+    "explanation": "Merge sort is O(n log n) in every case, since it always splits in half and merges in linear time. It needs O(n) extra space for arrays.",
+    "source": "Cormen et al., Introduction to Algorithms, §2.3",
+    "url": "https://en.wikipedia.org/wiki/Merge_sort"
+  },
+  {
+    "id": "cs-0033",
+    "field": "Computer science",
+    "subfield": "Systems",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What does RAM stand for?",
+    "choices": [
+      "Remote access machine",
+      "Random-access memory",
+      "Read-and-modify memory",
+      "Rapid array module"
+    ],
+    "answer": "Random-access memory",
+    "explanation": "Any address can be read in about the same time, unlike sequential tape. Main memory is usually volatile DRAM.",
+    "source": "Hennessy and Patterson, Computer Architecture: A Quantitative Approach, ch. 2",
+    "url": "https://en.wikipedia.org/wiki/Random-access_memory"
+  },
+  {
+    "id": "cs-0034",
+    "field": "Computer science",
+    "subfield": "Networks",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What is the main job of DNS?",
+    "choices": [
+      "Routing packets between networks",
+      "Translating domain names into IP addresses",
+      "Assigning IP addresses to devices",
+      "Encrypting web traffic"
+    ],
+    "answer": "Translating domain names into IP addresses",
+    "explanation": "The Domain Name System is a distributed, hierarchical database. Assigning addresses is DHCP's job and encryption is TLS's.",
+    "source": "Kurose and Ross, Computer Networking: A Top-Down Approach, §2.4",
+    "url": "https://en.wikipedia.org/wiki/Domain_Name_System"
+  },
+  {
+    "id": "cs-0035",
+    "field": "Computer science",
+    "subfield": "Programming languages",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Which of these languages is primarily functional?",
+    "choices": [
+      "Haskell",
+      "C",
+      "COBOL",
+      "Fortran"
+    ],
+    "answer": "Haskell",
+    "explanation": "Haskell is purely functional and lazily evaluated, named after logician Haskell Curry. The others are imperative.",
+    "source": "Hutton, Programming in Haskell",
+    "url": "https://en.wikipedia.org/wiki/Haskell"
+  },
+  {
+    "id": "cs-0036",
+    "field": "Computer science",
+    "subfield": "History of computing",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Who is often called the first computer programmer, for notes on Babbage's Analytical Engine?",
+    "choices": [
+      "Ada Lovelace",
+      "Grace Hopper",
+      "Alan Turing",
+      "Charles Babbage"
+    ],
+    "answer": "Ada Lovelace",
+    "explanation": "Her 1843 Note G gave an algorithm to compute Bernoulli numbers. Grace Hopper wrote an early compiler a century later.",
+    "source": "Ceruzzi, A History of Modern Computing",
+    "url": "https://en.wikipedia.org/wiki/Ada_Lovelace"
+  },
+  {
+    "id": "cs-0037",
+    "field": "Computer science",
+    "subfield": "Systems",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "How many bits are in a byte?",
+    "choices": [
+      "16",
+      "8",
+      "10",
+      "4"
+    ],
+    "answer": "8",
+    "explanation": "The 8-bit byte became standard with IBM's System/360 (1964). A 4-bit unit is a nibble.",
+    "source": "Bryant and O'Hallaron, Computer Systems: A Programmer's Perspective, ch. 2",
+    "url": "https://en.wikipedia.org/wiki/Byte"
+  },
+  {
+    "id": "cs-0038",
+    "field": "Computer science",
+    "subfield": "Databases",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What does SQL stand for?",
+    "choices": [
+      "Sequential Query Logic",
+      "Simple Question Language",
+      "System Quality Language",
+      "Structured Query Language"
+    ],
+    "answer": "Structured Query Language",
+    "explanation": "Developed at IBM in the 1970s as SEQUEL for System R, based on Codd's relational model.",
+    "source": "Silberschatz, Korth and Sudarshan, Database System Concepts, ch. 3",
+    "url": "https://en.wikipedia.org/wiki/SQL"
+  },
+  {
+    "id": "cs-0039",
+    "field": "Computer science",
+    "subfield": "Algorithms and complexity",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "In a binary tree, what is a leaf?",
+    "choices": [
+      "A node with no children",
+      "A node with exactly two children",
+      "The deepest node only",
+      "The root node"
+    ],
+    "answer": "A node with no children",
+    "explanation": "A full binary tree with n internal nodes has n + 1 leaves.",
+    "source": "Cormen et al., Introduction to Algorithms, §B.5",
+    "url": "https://en.wikipedia.org/wiki/Tree_(data_structure)"
+  },
+  {
+    "id": "cs-0040",
+    "field": "Computer science",
+    "subfield": "Cryptography",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What kind of cipher is the Caesar cipher?",
+    "choices": [
+      "A substitution cipher shifting each letter by a fixed amount",
+      "A one-time pad",
+      "A transposition cipher rearranging letters",
+      "A public-key cipher"
+    ],
+    "answer": "A substitution cipher shifting each letter by a fixed amount",
+    "explanation": "Suetonius says Caesar used a shift of three. With only 25 non-trivial keys it falls to brute force or frequency analysis.",
+    "source": "Singh, The Code Book, ch. 1",
+    "url": "https://en.wikipedia.org/wiki/Caesar_cipher"
+  },
+  {
+    "id": "cs-0041",
+    "field": "Computer science",
+    "subfield": "Networks",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Which protocol does the web use to send secure, encrypted pages?",
+    "choices": [
+      "FTP",
+      "Telnet",
+      "HTTPS",
+      "SMTP"
+    ],
+    "answer": "HTTPS",
+    "explanation": "HTTPS is HTTP over TLS, on port 443. SMTP sends email and Telnet is unencrypted remote login.",
+    "source": "Kurose and Ross, Computer Networking: A Top-Down Approach, §8.6",
+    "url": "https://en.wikipedia.org/wiki/HTTPS"
+  },
+  {
+    "id": "cs-0042",
+    "field": "Computer science",
+    "subfield": "Programming languages",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What is recursion?",
+    "choices": [
+      "A function calling itself, directly or indirectly",
+      "Code that runs in parallel",
+      "A variable that cannot change",
+      "A loop that runs a fixed number of times"
+    ],
+    "answer": "A function calling itself, directly or indirectly",
+    "explanation": "Each call should move toward a base case. Factorial: n! = n·(n−1)!, with 0! = 1.",
+    "source": "Abelson and Sussman, Structure and Interpretation of Computer Programs, §1.2",
+    "url": "https://en.wikipedia.org/wiki/Recursion_(computer_science)"
+  },
+  {
+    "id": "cs-0043",
+    "field": "Computer science",
+    "subfield": "Machine learning",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What is overfitting?",
+    "choices": [
+      "A model fitting training data so closely that it generalizes poorly to new data",
+      "Training a model for too little time",
+      "A model too simple to learn the data",
+      "Using too little memory"
+    ],
+    "answer": "A model fitting training data so closely that it generalizes poorly to new data",
+    "explanation": "The model learns noise. Regularization, more data, early stopping or cross-validation help. Too simple a model underfits.",
+    "source": "Goodfellow, Bengio and Courville, Deep Learning, ch. 5",
+    "url": "https://en.wikipedia.org/wiki/Overfitting"
+  },
+  {
+    "id": "cs-0044",
+    "field": "Computer science",
+    "subfield": "Systems",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What does an operating system's scheduler decide?",
+    "choices": [
+      "Which files are deleted",
+      "Which programs a user may install",
+      "Which process or thread runs on a CPU next",
+      "How fast the CPU clock ticks"
+    ],
+    "answer": "Which process or thread runs on a CPU next",
+    "explanation": "Policies include round-robin, priority and Linux's Completely Fair Scheduler.",
+    "source": "Silberschatz, Galvin and Gagne, Operating System Concepts, ch. 5",
+    "url": "https://en.wikipedia.org/wiki/Scheduling_(computing)"
+  },
+  {
+    "id": "cs-0045",
+    "field": "Computer science",
+    "subfield": "History of computing",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What was ENIAC?",
+    "choices": [
+      "A programming language",
+      "The first transistor",
+      "The first personal computer",
+      "An early general-purpose electronic digital computer, completed in 1945"
+    ],
+    "answer": "An early general-purpose electronic digital computer, completed in 1945",
+    "explanation": "Built at the University of Pennsylvania for artillery tables, it used about 18,000 vacuum tubes.",
+    "source": "Ceruzzi, A History of Modern Computing, ch. 1",
+    "url": "https://en.wikipedia.org/wiki/ENIAC"
+  },
+  {
+    "id": "cs-0046",
+    "field": "Computer science",
+    "subfield": "Algorithms and complexity",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What is the time complexity of looking up an element by index in an array?",
+    "choices": [
+      "O(n²)",
+      "O(n)",
+      "O(log n)",
+      "O(1)"
+    ],
+    "answer": "O(1)",
+    "explanation": "The address is base + index × element size, computed directly. A linked list needs O(n).",
+    "source": "Cormen et al., Introduction to Algorithms, §10.1",
+    "url": "https://en.wikipedia.org/wiki/Array_(data_structure)"
+  },
+  {
+    "id": "cs-0047",
+    "field": "Computer science",
+    "subfield": "Databases",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "In a relational database, what is a primary key?",
+    "choices": [
+      "A password for the database",
+      "A column or set of columns that uniquely identifies each row",
+      "The first column of every table",
+      "A key that links to another table"
+    ],
+    "answer": "A column or set of columns that uniquely identifies each row",
+    "explanation": "It must be unique and not null. A key referring to another table's primary key is a foreign key.",
+    "source": "Silberschatz, Korth and Sudarshan, Database System Concepts, ch. 2",
+    "url": "https://en.wikipedia.org/wiki/Primary_key"
+  },
+  {
+    "id": "cs-0048",
+    "field": "Computer science",
+    "subfield": "Machine learning",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What is supervised learning?",
+    "choices": [
+      "Learning from examples labelled with the correct outputs",
+      "Learning by trial and error with rewards",
+      "Learning rules written by hand",
+      "Learning without any labels"
+    ],
+    "answer": "Learning from examples labelled with the correct outputs",
+    "explanation": "Classification and regression are supervised. Clustering is unsupervised; learning from rewards is reinforcement learning.",
+    "source": "Goodfellow, Bengio and Courville, Deep Learning, ch. 5",
+    "url": "https://en.wikipedia.org/wiki/Supervised_learning"
+  },
+  {
+    "id": "cs-0049",
+    "field": "Computer science",
+    "subfield": "Systems",
+    "tier": 1,
+    "format": "numeric",
+    "prompt": "How many bytes are in a kibibyte (KiB)?",
+    "answer": "1024",
+    "toleranceAbs": 0,
+    "explanation": "A kibibyte is 2¹⁰ bytes. The IEC introduced binary prefixes in 1998 to distinguish them from the decimal kilobyte (1,000 bytes).",
+    "source": "IEC 80000-13",
+    "url": "https://en.wikipedia.org/wiki/Kibibyte"
+  },
+  {
+    "id": "cs-0050",
+    "field": "Computer science",
+    "subfield": "Algorithms and complexity",
+    "tier": 1,
+    "format": "numeric",
+    "prompt": "What is 1011 in binary, written in decimal?",
+    "answer": "11",
+    "toleranceAbs": 0,
+    "explanation": "8 + 0 + 2 + 1 = 11.",
+    "source": "Bryant and O'Hallaron, Computer Systems: A Programmer's Perspective, ch. 2",
+    "url": "https://en.wikipedia.org/wiki/Binary_number"
+  },
+  {
+    "id": "cs-0051",
+    "field": "Computer science",
+    "subfield": "Programming languages",
+    "tier": 1,
+    "format": "free_text",
+    "prompt": "Which language, created by Guido van Rossum and released in 1991, is named after a British comedy group?",
+    "answer": "Python",
+    "accepted": [
+      "Python"
+    ],
+    "explanation": "Van Rossum named it after Monty Python's Flying Circus. Python 3.0 was released in December 2008.",
+    "source": "van Rossum, foreword to Programming Python",
+    "url": "https://en.wikipedia.org/wiki/Python_(programming_language)"
+  },
+  {
+    "id": "cs-0052",
+    "field": "Computer science",
+    "subfield": "Networks",
+    "tier": 1,
+    "format": "free_text",
+    "prompt": "What is the name for a unique numerical label assigned to each device on an IP network?",
+    "answer": "IP address",
+    "accepted": [
+      "IP address",
+      "IP",
+      "internet protocol address"
+    ],
+    "explanation": "IPv4 addresses are 32 bits (about 4.3 billion); IPv6 uses 128 bits.",
+    "source": "Kurose and Ross, Computer Networking: A Top-Down Approach, §4.3",
+    "url": "https://en.wikipedia.org/wiki/IP_address"
+  },
+  {
+    "id": "cs-0053",
+    "field": "Computer science",
+    "subfield": "History of computing",
+    "tier": 1,
+    "format": "ordering",
+    "prompt": "Put these in order of release, earliest first.",
+    "answer": "UNIX → Apple Macintosh → World Wide Web → Google Search → iPhone",
+    "items": [
+      "UNIX",
+      "Apple Macintosh",
+      "World Wide Web",
+      "Google Search",
+      "iPhone"
+    ],
+    "explanation": "UNIX 1969–71, Macintosh 1984, the Web 1991 (proposed 1989), Google 1998 and iPhone 2007.",
+    "source": "Ceruzzi, A History of Modern Computing",
+    "url": "https://en.wikipedia.org/wiki/Timeline_of_computing"
+  },
+  {
+    "id": "cs-0054",
+    "field": "Computer science",
+    "subfield": "Systems",
+    "tier": 1,
+    "format": "ordering",
+    "prompt": "Put these memory types in order of typical access speed, fastest first.",
+    "answer": "CPU registers → L1 cache → Main memory (DRAM) → Solid-state drive → Hard disk drive",
+    "items": [
+      "CPU registers",
+      "L1 cache",
+      "Main memory (DRAM)",
+      "Solid-state drive",
+      "Hard disk drive"
+    ],
+    "explanation": "Registers take under a nanosecond, L1 about a nanosecond, DRAM around 100 ns, SSDs tens of microseconds and HDDs milliseconds.",
+    "source": "Hennessy and Patterson, Computer Architecture: A Quantitative Approach, ch. 2",
+    "url": "https://en.wikipedia.org/wiki/Memory_hierarchy"
+  },
+  {
+    "id": "cs-0055",
+    "field": "Computer science",
+    "subfield": "Algorithms and complexity",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What is the amortized cost of appending to a dynamic array that doubles its capacity when full?",
+    "choices": [
+      "O(1)",
+      "O(n)",
+      "O(n log n)",
+      "O(log n)"
+    ],
+    "answer": "O(1)",
+    "explanation": "Copying costs n occasionally, but the total for n appends is under 3n. Growing by a constant amount instead would make appends O(n) amortized.",
+    "source": "Cormen et al., Introduction to Algorithms, §17.4",
+    "url": "https://en.wikipedia.org/wiki/Dynamic_array"
+  },
+  {
+    "id": "cs-0056",
+    "field": "Computer science",
+    "subfield": "Algorithms and complexity",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "Which algorithm finds a minimum spanning tree by repeatedly adding the cheapest edge that does not form a cycle?",
+    "choices": [
+      "Prim's algorithm",
+      "Bellman–Ford algorithm",
+      "Dijkstra's algorithm",
+      "Kruskal's algorithm"
+    ],
+    "answer": "Kruskal's algorithm",
+    "explanation": "Kruskal sorts edges and uses union–find. Prim grows one tree from a start vertex. Dijkstra and Bellman–Ford find shortest paths.",
+    "source": "Cormen et al., Introduction to Algorithms, ch. 23",
+    "url": "https://en.wikipedia.org/wiki/Kruskal's_algorithm"
+  },
+  {
+    "id": "cs-0057",
+    "field": "Computer science",
+    "subfield": "Algorithms and complexity",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What does a Bloom filter guarantee?",
+    "choices": [
+      "Exact membership answers",
+      "Sorted iteration over elements",
+      "No false positives, but possible false negatives",
+      "No false negatives, but possible false positives"
+    ],
+    "answer": "No false negatives, but possible false positives",
+    "explanation": "It sets k hashed bits per item. If any bit is 0 the item is definitely absent; all 1s means 'probably present'. Burton Bloom proposed it in 1970.",
+    "source": "Bloom, Communications of the ACM 13 (1970)",
+    "url": "https://en.wikipedia.org/wiki/Bloom_filter"
+  },
+  {
+    "id": "cs-0058",
+    "field": "Computer science",
+    "subfield": "Theory of computation",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "Which problem did Turing prove undecidable in 1936?",
+    "choices": [
+      "The halting problem",
+      "Graph isomorphism",
+      "The travelling salesman problem",
+      "Primality testing"
+    ],
+    "answer": "The halting problem",
+    "explanation": "No algorithm decides for every program and input whether it halts. TSP is NP-hard but decidable, and primality is in P (AKS, 2002).",
+    "source": "Turing, Proceedings of the London Mathematical Society (1936)",
+    "url": "https://en.wikipedia.org/wiki/Halting_problem"
+  },
+  {
+    "id": "cs-0059",
+    "field": "Computer science",
+    "subfield": "Theory of computation",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What does the pumping lemma for regular languages let you prove?",
+    "choices": [
+      "That a grammar is ambiguous",
+      "That a problem is NP-complete",
+      "That a language is regular",
+      "That a language is not regular"
+    ],
+    "answer": "That a language is not regular",
+    "explanation": "It gives a necessary property of regular languages. {aⁿbⁿ} fails it, so no finite automaton recognizes it.",
+    "source": "Sipser, Introduction to the Theory of Computation, §1.4",
+    "url": "https://en.wikipedia.org/wiki/Pumping_lemma_for_regular_languages"
+  },
+  {
+    "id": "cs-0060",
+    "field": "Computer science",
+    "subfield": "Theory of computation",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What does Rice's theorem say?",
+    "choices": [
+      "P is contained in NP",
+      "Every computable function is primitive recursive",
+      "Every non-trivial semantic property of programs is undecidable",
+      "Every regular language is context-free"
+    ],
+    "answer": "Every non-trivial semantic property of programs is undecidable",
+    "explanation": "Whether a program computes a total function, or ever outputs 42, cannot be decided in general. Syntactic properties can be.",
+    "source": "Sipser, Introduction to the Theory of Computation, ch. 5",
+    "url": "https://en.wikipedia.org/wiki/Rice's_theorem"
+  },
+  {
+    "id": "cs-0061",
+    "field": "Computer science",
+    "subfield": "Systems",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What is thrashing in a virtual memory system?",
+    "choices": [
+      "The CPU overheats",
+      "The system spends most of its time paging data in and out instead of doing useful work",
+      "Disk sectors becoming corrupted",
+      "Two processes deadlocking"
+    ],
+    "answer": "The system spends most of its time paging data in and out instead of doing useful work",
+    "explanation": "It happens when the working sets of running processes exceed physical memory. Reducing the number of processes fixes it.",
+    "source": "Silberschatz, Galvin and Gagne, Operating System Concepts, ch. 10",
+    "url": "https://en.wikipedia.org/wiki/Thrashing_(computer_science)"
+  },
+  {
+    "id": "cs-0062",
+    "field": "Computer science",
+    "subfield": "Systems",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "Which four conditions (Coffman conditions) must all hold for a deadlock?",
+    "choices": [
+      "Mutual exclusion, hold and wait, no preemption, circular wait",
+      "Starvation, livelock, priority inversion, race",
+      "Atomicity, consistency, isolation, durability",
+      "Paging, swapping, caching, buffering"
+    ],
+    "answer": "Mutual exclusion, hold and wait, no preemption, circular wait",
+    "explanation": "Breaking any one prevents deadlock. ACID describes database transactions.",
+    "source": "Silberschatz, Galvin and Gagne, Operating System Concepts, ch. 8",
+    "url": "https://en.wikipedia.org/wiki/Deadlock"
+  },
+  {
+    "id": "cs-0063",
+    "field": "Computer science",
+    "subfield": "Systems",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What is a cache's 'write-back' policy?",
+    "choices": [
+      "Writes go to the cache only and reach memory when the line is evicted",
+      "Writes are discarded",
+      "Every write goes to memory immediately",
+      "Writes skip the cache entirely"
+    ],
+    "answer": "Writes go to the cache only and reach memory when the line is evicted",
+    "explanation": "It saves bandwidth but needs a dirty bit. Writing to memory every time is write-through.",
+    "source": "Hennessy and Patterson, Computer Architecture: A Quantitative Approach, App. B",
+    "url": "https://en.wikipedia.org/wiki/Cache_(computing)"
+  },
+  {
+    "id": "cs-0064",
+    "field": "Computer science",
+    "subfield": "Networks",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "Which layer of the OSI model does IP operate at?",
+    "choices": [
+      "Application layer (7)",
+      "Data link layer (2)",
+      "Transport layer (4)",
+      "Network layer (3)"
+    ],
+    "answer": "Network layer (3)",
+    "explanation": "IP handles addressing and routing. TCP and UDP are transport; Ethernet is data link.",
+    "source": "Kurose and Ross, Computer Networking: A Top-Down Approach, ch. 4",
+    "url": "https://en.wikipedia.org/wiki/OSI_model"
+  },
+  {
+    "id": "cs-0065",
+    "field": "Computer science",
+    "subfield": "Networks",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What distinguishes UDP from TCP?",
+    "choices": [
+      "UDP is connectionless and does not guarantee delivery or order",
+      "UDP only works on local networks",
+      "UDP encrypts all traffic",
+      "UDP is slower because of handshakes"
+    ],
+    "answer": "UDP is connectionless and does not guarantee delivery or order",
+    "explanation": "UDP has no handshake, retransmission or congestion control, which suits DNS lookups, games and video calls.",
+    "source": "Kurose and Ross, Computer Networking: A Top-Down Approach, §3.3",
+    "url": "https://en.wikipedia.org/wiki/User_Datagram_Protocol"
+  },
+  {
+    "id": "cs-0066",
+    "field": "Computer science",
+    "subfield": "Databases",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What does the I in ACID stand for, and what does it mean?",
+    "choices": [
+      "Isolation: concurrent transactions behave as if run one at a time",
+      "Indexing: tables are indexed",
+      "Integrity: data is always valid",
+      "Immutability: data cannot change"
+    ],
+    "answer": "Isolation: concurrent transactions behave as if run one at a time",
+    "explanation": "ACID is atomicity, consistency, isolation and durability. Isolation levels range from read uncommitted to serializable.",
+    "source": "Silberschatz, Korth and Sudarshan, Database System Concepts, ch. 17",
+    "url": "https://en.wikipedia.org/wiki/ACID"
+  },
+  {
+    "id": "cs-0067",
+    "field": "Computer science",
+    "subfield": "Databases",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What is the goal of database normalization?",
+    "choices": [
+      "Reducing redundancy to avoid update anomalies",
+      "Encrypting sensitive columns",
+      "Storing data in a single table",
+      "Making queries always faster"
+    ],
+    "answer": "Reducing redundancy to avoid update anomalies",
+    "explanation": "Codd introduced normal forms from 1970 on. Denormalizing is sometimes done for read performance.",
+    "source": "Silberschatz, Korth and Sudarshan, Database System Concepts, ch. 7",
+    "url": "https://en.wikipedia.org/wiki/Database_normalization"
+  },
+  {
+    "id": "cs-0068",
+    "field": "Computer science",
+    "subfield": "Programming languages",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What is tail-call optimization?",
+    "choices": [
+      "Inlining every function",
+      "Removing unused code at the end of a program",
+      "Caching function results",
+      "Reusing the current stack frame when a function's last action is a call"
+    ],
+    "answer": "Reusing the current stack frame when a function's last action is a call",
+    "explanation": "It lets tail-recursive functions run in constant stack space. Scheme requires it; CPython does not do it.",
+    "source": "Abelson and Sussman, Structure and Interpretation of Computer Programs, §1.2",
+    "url": "https://en.wikipedia.org/wiki/Tail_call"
+  },
+  {
+    "id": "cs-0069",
+    "field": "Computer science",
+    "subfield": "Programming languages",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What does garbage collection by reference counting fail to reclaim on its own?",
+    "choices": [
+      "Large objects",
+      "Objects on the stack",
+      "Cyclic structures that refer to each other",
+      "Strings"
+    ],
+    "answer": "Cyclic structures that refer to each other",
+    "explanation": "Two objects pointing at each other never reach zero count. CPython adds a cycle detector; tracing collectors avoid the problem.",
+    "source": "Jones, Hosking and Moss, The Garbage Collection Handbook, ch. 5",
+    "url": "https://en.wikipedia.org/wiki/Reference_counting"
+  },
+  {
+    "id": "cs-0070",
+    "field": "Computer science",
+    "subfield": "Programming languages",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What is Hindley–Milner type inference known for?",
+    "choices": [
+      "Checking types only at run time",
+      "Supporting dependent types",
+      "Requiring explicit types on every variable",
+      "Inferring the most general types of programs without annotations"
+    ],
+    "answer": "Inferring the most general types of programs without annotations",
+    "explanation": "Used in ML and Haskell, algorithm W finds principal types for let-polymorphism.",
+    "source": "Pierce, Types and Programming Languages, ch. 22",
+    "url": "https://en.wikipedia.org/wiki/Hindley–Milner_type_system"
+  },
+  {
+    "id": "cs-0071",
+    "field": "Computer science",
+    "subfield": "Cryptography",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What is the main weakness of ECB mode for block ciphers?",
+    "choices": [
+      "It needs a different key for every block",
+      "It cannot be decrypted",
+      "Identical plaintext blocks produce identical ciphertext blocks, leaking patterns",
+      "It is too slow"
+    ],
+    "answer": "Identical plaintext blocks produce identical ciphertext blocks, leaking patterns",
+    "explanation": "The 'ECB penguin' image shows the outline surviving encryption. CBC, CTR and GCM use an IV or nonce to avoid this.",
+    "source": "Katz and Lindell, Introduction to Modern Cryptography, ch. 3",
+    "url": "https://en.wikipedia.org/wiki/Block_cipher_mode_of_operation"
+  },
+  {
+    "id": "cs-0072",
+    "field": "Computer science",
+    "subfield": "Cryptography",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What is a digital signature used for?",
+    "choices": [
+      "Encrypting a message so only the recipient can read it",
+      "Generating random numbers",
+      "Proving who signed a message and that it was not altered",
+      "Compressing a message"
+    ],
+    "answer": "Proving who signed a message and that it was not altered",
+    "explanation": "The signer uses a private key, anyone verifies with the public key. RSA, ECDSA and Ed25519 are common schemes.",
+    "source": "Katz and Lindell, Introduction to Modern Cryptography, ch. 13",
+    "url": "https://en.wikipedia.org/wiki/Digital_signature"
+  },
+  {
+    "id": "cs-0073",
+    "field": "Computer science",
+    "subfield": "Machine learning",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What problem do LSTMs address in recurrent neural networks?",
+    "choices": [
+      "Lack of labelled data",
+      "Slow matrix multiplication",
+      "Overfitting on small datasets",
+      "Vanishing gradients over long sequences"
+    ],
+    "answer": "Vanishing gradients over long sequences",
+    "explanation": "Hochreiter and Schmidhuber (1997) used gated memory cells that let gradients flow over many steps.",
+    "source": "Hochreiter and Schmidhuber, Neural Computation 9 (1997)",
+    "url": "https://en.wikipedia.org/wiki/Long_short-term_memory"
+  },
+  {
+    "id": "cs-0074",
+    "field": "Computer science",
+    "subfield": "Networks",
+    "tier": 2,
+    "format": "numeric",
+    "prompt": "How many bits long is an IPv6 address?",
+    "answer": "128",
+    "toleranceAbs": 0,
+    "explanation": "IPv4 uses 32 bits. 2¹²⁸ is about 3.4 × 10³⁸ addresses.",
+    "source": "Kurose and Ross, Computer Networking: A Top-Down Approach, §4.3",
+    "url": "https://en.wikipedia.org/wiki/IPv6"
+  },
+  {
+    "id": "cs-0075",
+    "field": "Computer science",
+    "subfield": "Algorithms and complexity",
+    "tier": 2,
+    "format": "numeric",
+    "prompt": "What is the maximum height of a complete binary tree with 1,023 nodes (counting the root as height 0)?",
+    "answer": "9",
+    "toleranceAbs": 0,
+    "explanation": "A perfect tree of height h has 2^(h+1) − 1 nodes, and 2¹⁰ − 1 = 1,023, so h = 9.",
+    "source": "Cormen et al., Introduction to Algorithms, §B.5",
+    "url": "https://en.wikipedia.org/wiki/Binary_tree"
+  },
+  {
+    "id": "cs-0076",
+    "field": "Computer science",
+    "subfield": "Theory of computation",
+    "tier": 2,
+    "format": "free_text",
+    "prompt": "What is the name of the class of decision problems solvable in polynomial time by a deterministic Turing machine?",
+    "answer": "P",
+    "accepted": [
+      "P",
+      "PTIME",
+      "class P"
+    ],
+    "explanation": "Cobham and Edmonds proposed it in the 1960s as the formal notion of 'efficiently solvable'.",
+    "source": "Sipser, Introduction to the Theory of Computation, §7.2",
+    "url": "https://en.wikipedia.org/wiki/P_(complexity)"
+  },
+  {
+    "id": "cs-0077",
+    "field": "Computer science",
+    "subfield": "Systems",
+    "tier": 2,
+    "format": "free_text",
+    "prompt": "What is the name of the bug where a high-priority task waits on a low-priority one that holds a lock, famously hitting Mars Pathfinder in 1997?",
+    "answer": "Priority inversion",
+    "accepted": [
+      "priority inversion"
+    ],
+    "explanation": "Pathfinder kept resetting until engineers enabled priority inheritance on the mutex remotely.",
+    "source": "Jones, 'What really happened on Mars?' (1997)",
+    "url": "https://en.wikipedia.org/wiki/Priority_inversion"
+  },
+  {
+    "id": "cs-0078",
+    "field": "Computer science",
+    "subfield": "Theory of computation",
+    "tier": 2,
+    "format": "ordering",
+    "prompt": "Put these language classes in order from smallest to largest.",
+    "answer": "Regular → Context-free → Context-sensitive → Recursively enumerable",
+    "items": [
+      "Regular",
+      "Context-free",
+      "Context-sensitive",
+      "Recursively enumerable"
+    ],
+    "explanation": "This is the Chomsky hierarchy (1956): each class strictly contains the one before.",
+    "source": "Sipser, Introduction to the Theory of Computation, ch. 1–4",
+    "url": "https://en.wikipedia.org/wiki/Chomsky_hierarchy"
+  },
+  {
+    "id": "cs-0079",
+    "field": "Computer science",
+    "subfield": "Algorithms and complexity",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "With a Fibonacci heap as its priority queue, what is the running time of Dijkstra's algorithm?",
+    "choices": [
+      "O(E + V log V)",
+      "O(V²)",
+      "O(E log V)",
+      "O(E·V)"
+    ],
+    "answer": "O(E + V log V)",
+    "explanation": "Fibonacci heaps give O(1) amortized decrease-key, so Dijkstra runs in O(E + V log V), versus O(E log V) with a binary heap.",
+    "source": "Fredman and Tarjan, Journal of the ACM 34 (1987)",
+    "url": "https://en.wikipedia.org/wiki/Fibonacci_heap"
+  },
+  {
+    "id": "cs-0080",
+    "field": "Computer science",
+    "subfield": "Algorithms and complexity",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "What is the inverse Ackermann function α(n) known for bounding?",
+    "choices": [
+      "The depth of recursion in merge sort",
+      "The height of a red–black tree",
+      "The amortized cost of union–find with union by rank and path compression",
+      "The number of comparisons in quicksort"
+    ],
+    "answer": "The amortized cost of union–find with union by rank and path compression",
+    "explanation": "Tarjan (1975) proved O(α(n)) per operation; α(n) ≤ 4 for any n that could ever arise.",
+    "source": "Tarjan, Journal of the ACM 22 (1975)",
+    "url": "https://en.wikipedia.org/wiki/Disjoint-set_data_structure"
+  },
+  {
+    "id": "cs-0081",
+    "field": "Computer science",
+    "subfield": "Theory of computation",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "What did Ladner's theorem show?",
+    "choices": [
+      "Graph isomorphism is NP-complete",
+      "Every NP problem is NP-complete",
+      "If P ≠ NP, there are problems in NP that are neither in P nor NP-complete",
+      "P = NP"
+    ],
+    "answer": "If P ≠ NP, there are problems in NP that are neither in P nor NP-complete",
+    "explanation": "Ladner (1975) built such NP-intermediate problems by diagonalization. Factoring and graph isomorphism are natural candidates.",
+    "source": "Ladner, Journal of the ACM 22 (1975)",
+    "url": "https://en.wikipedia.org/wiki/NP-intermediate"
+  },
+  {
+    "id": "cs-0082",
+    "field": "Computer science",
+    "subfield": "Theory of computation",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "What does the Immerman–Szelepcsényi theorem state?",
+    "choices": [
+      "P = PSPACE",
+      "NP = co-NP",
+      "L = NL",
+      "NL = co-NL"
+    ],
+    "answer": "NL = co-NL",
+    "explanation": "Proved independently in 1987, it shows nondeterministic space classes are closed under complement. Whether L = NL is open.",
+    "source": "Immerman, SIAM Journal on Computing 17 (1988)",
+    "url": "https://en.wikipedia.org/wiki/Immerman–Szelepcsényi_theorem"
+  },
+  {
+    "id": "cs-0083",
+    "field": "Computer science",
+    "subfield": "Cryptography",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "Which problem underlies the security of most lattice-based post-quantum schemes, such as ML-KEM (Kyber)?",
+    "choices": [
+      "Learning with errors (LWE) and its module variants",
+      "Integer factorization",
+      "Discrete logarithm on elliptic curves",
+      "Subset sum over the integers"
+    ],
+    "answer": "Learning with errors (LWE) and its module variants",
+    "explanation": "Regev introduced LWE in 2005 with a reduction from worst-case lattice problems. NIST standardized ML-KEM as FIPS 203 in 2024. Shor's algorithm breaks factoring and discrete logs.",
+    "source": "NIST FIPS 203 (2024)",
+    "url": "https://en.wikipedia.org/wiki/Learning_with_errors"
+  },
+  {
+    "id": "cs-0084",
+    "field": "Computer science",
+    "subfield": "Cryptography",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "What property does a zero-knowledge proof have?",
+    "choices": [
+      "The proof reveals the witness in encrypted form",
+      "The proof is always non-interactive",
+      "The verifier learns nothing beyond the truth of the statement",
+      "The prover learns the verifier's secret"
+    ],
+    "answer": "The verifier learns nothing beyond the truth of the statement",
+    "explanation": "Goldwasser, Micali and Rackoff (1985) defined it via a simulator that can produce transcripts without the witness.",
+    "source": "Goldwasser, Micali and Rackoff, STOC (1985)",
+    "url": "https://en.wikipedia.org/wiki/Zero-knowledge_proof"
+  },
+  {
+    "id": "cs-0085",
+    "field": "Computer science",
+    "subfield": "Systems",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "What does the FLP impossibility result state?",
+    "choices": [
+      "Two-phase commit always blocks",
+      "No deterministic consensus protocol is guaranteed to terminate in an asynchronous system with even one crash failure",
+      "Consensus needs 3f + 1 nodes",
+      "Distributed clocks cannot be synchronized"
+    ],
+    "answer": "No deterministic consensus protocol is guaranteed to terminate in an asynchronous system with even one crash failure",
+    "explanation": "Fischer, Lynch and Paterson (1985). Real protocols escape via randomization, timeouts or partial synchrony.",
+    "source": "Fischer, Lynch and Paterson, Journal of the ACM 32 (1985)",
+    "url": "https://en.wikipedia.org/wiki/Consensus_(computer_science)"
+  },
+  {
+    "id": "cs-0086",
+    "field": "Computer science",
+    "subfield": "Systems",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "What are Lamport clocks used for?",
+    "choices": [
+      "Scheduling real-time tasks",
+      "Synchronizing wall-clock time to UTC",
+      "Ordering events consistently with causality in a distributed system",
+      "Measuring CPU cycles"
+    ],
+    "answer": "Ordering events consistently with causality in a distributed system",
+    "explanation": "If a happened before b then C(a) < C(b), though not conversely. Vector clocks capture causality exactly.",
+    "source": "Lamport, Communications of the ACM 21 (1978)",
+    "url": "https://en.wikipedia.org/wiki/Lamport_timestamp"
+  },
+  {
+    "id": "cs-0087",
+    "field": "Computer science",
+    "subfield": "Programming languages",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "In type theory, what does parametricity give you 'for free', as Wadler put it?",
+    "choices": [
+      "Automatic garbage collection",
+      "Faster compiled code",
+      "Type inference without annotations",
+      "Theorems about a polymorphic function derived from its type alone"
+    ],
+    "answer": "Theorems about a polymorphic function derived from its type alone",
+    "explanation": "For example, any function of type ∀a. [a] → [a] commutes with map. Reynolds introduced parametricity in 1983.",
+    "source": "Wadler, 'Theorems for Free!', FPCA (1989)",
+    "url": "https://en.wikipedia.org/wiki/Parametricity"
+  },
+  {
+    "id": "cs-0088",
+    "field": "Computer science",
+    "subfield": "Machine learning",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "What is the main idea of the transformer's self-attention?",
+    "choices": [
+      "Tokens are processed strictly one at a time in order",
+      "Each token's representation is a weighted sum of all tokens' values, with weights from query–key similarity",
+      "Words are replaced by their dictionary definitions",
+      "Each token is processed only with its immediate neighbours"
+    ],
+    "answer": "Each token's representation is a weighted sum of all tokens' values, with weights from query–key similarity",
+    "explanation": "Introduced in 'Attention Is All You Need' (2017). Scaled dot-product attention is softmax(QKᵀ/√d)V.",
+    "source": "Vaswani et al., NeurIPS (2017)",
+    "url": "https://en.wikipedia.org/wiki/Transformer_(deep_learning_architecture)"
+  },
+  {
+    "id": "cs-0089",
+    "field": "Computer science",
+    "subfield": "Networks",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "What problem does TCP's slow start address?",
+    "choices": [
+      "Probing available bandwidth without flooding the network at the start of a connection",
+      "Choosing a port number",
+      "Encrypting the handshake",
+      "Detecting corrupted packets"
+    ],
+    "answer": "Probing available bandwidth without flooding the network at the start of a connection",
+    "explanation": "The congestion window starts small and doubles each round trip until loss or a threshold, as Van Jacobson proposed after the 1986 congestion collapses.",
+    "source": "Jacobson, SIGCOMM (1988)",
+    "url": "https://en.wikipedia.org/wiki/TCP_congestion_control"
+  },
+  {
+    "id": "cs-0090",
+    "field": "Computer science",
+    "subfield": "Cryptography",
+    "tier": 3,
+    "format": "numeric",
+    "prompt": "With a 128-bit hash, about how many random inputs do you need for a 50% chance of a collision, as a power of 2? Give the exponent.",
+    "answer": "64",
+    "toleranceAbs": 0,
+    "explanation": "The birthday bound is about √(2ⁿ) = 2^(n/2) inputs, so 2⁶⁴ for n = 128.",
+    "source": "Katz and Lindell, Introduction to Modern Cryptography, ch. 5",
+    "url": "https://en.wikipedia.org/wiki/Birthday_attack"
+  },
+  {
+    "id": "cs-0091",
+    "field": "Computer science",
+    "subfield": "Theory of computation",
+    "tier": 3,
+    "format": "free_text",
+    "prompt": "What name is given to a model of computation equivalent to Turing machines, built from function abstraction and application and introduced by Alonzo Church?",
+    "answer": "Lambda calculus",
+    "accepted": [
+      "lambda calculus",
+      "λ-calculus",
+      "the lambda calculus"
+    ],
+    "explanation": "Church used it to show the Entscheidungsproblem unsolvable in 1936, just before Turing.",
+    "source": "Pierce, Types and Programming Languages, ch. 5",
+    "url": "https://en.wikipedia.org/wiki/Lambda_calculus"
   }
 ]

@@ -628,5 +628,1079 @@
       "qing",
       "religion"
     ]
+  },
+  {
+    "id": "hist-0031",
+    "field": "History",
+    "subfield": "Ancient",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Which river was the lifeline of ancient Egyptian civilization?",
+    "choices": [
+      "Tigris",
+      "Nile",
+      "Indus",
+      "Euphrates"
+    ],
+    "answer": "Nile",
+    "explanation": "Its annual flood deposited fertile silt; Herodotus called Egypt 'the gift of the Nile'. The Tigris and Euphrates watered Mesopotamia.",
+    "source": "Herodotus, Histories II.5",
+    "url": "https://en.wikipedia.org/wiki/Nile"
+  },
+  {
+    "id": "hist-0032",
+    "field": "History",
+    "subfield": "Ancient",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Who was the first Roman emperor?",
+    "choices": [
+      "Nero",
+      "Julius Caesar",
+      "Augustus",
+      "Constantine"
+    ],
+    "answer": "Augustus",
+    "explanation": "Octavian took the title Augustus in 27 BCE. Julius Caesar was dictator but never emperor.",
+    "source": "Goldsworthy, Augustus",
+    "url": "https://en.wikipedia.org/wiki/Augustus"
+  },
+  {
+    "id": "hist-0033",
+    "field": "History",
+    "subfield": "Ancient",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Which civilization developed cuneiform writing?",
+    "choices": [
+      "The Sumerians",
+      "The Phoenicians",
+      "The Egyptians",
+      "The Minoans"
+    ],
+    "answer": "The Sumerians",
+    "explanation": "Wedge-shaped signs on clay appeared in Sumer around 3200 BCE. Egyptians used hieroglyphs.",
+    "source": "Robinson, The Story of Writing",
+    "url": "https://en.wikipedia.org/wiki/Cuneiform"
+  },
+  {
+    "id": "hist-0034",
+    "field": "History",
+    "subfield": "Ancient",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Which Carthaginian general crossed the Alps with elephants in 218 BCE?",
+    "choices": [
+      "Scipio",
+      "Hannibal",
+      "Hamilcar",
+      "Hasdrubal"
+    ],
+    "answer": "Hannibal",
+    "explanation": "Hannibal invaded Italy in the Second Punic War and crushed Rome at Cannae in 216 BCE, but Scipio defeated him at Zama in 202 BCE.",
+    "source": "Polybius, Histories III",
+    "url": "https://en.wikipedia.org/wiki/Hannibal"
+  },
+  {
+    "id": "hist-0035",
+    "field": "History",
+    "subfield": "Medieval",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "In what year did William the Conqueror win the Battle of Hastings?",
+    "choices": [
+      "966",
+      "1215",
+      "1066",
+      "1096"
+    ],
+    "answer": "1066",
+    "explanation": "He defeated Harold II on 14 October 1066 and was crowned on Christmas Day.",
+    "source": "Bates, William the Conqueror",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Hastings"
+  },
+  {
+    "id": "hist-0036",
+    "field": "History",
+    "subfield": "Medieval",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What was the Black Death?",
+    "choices": [
+      "A war between England and France",
+      "A pandemic of bubonic plague in the mid-14th century",
+      "A famine in Ireland",
+      "A volcanic eruption in Italy"
+    ],
+    "answer": "A pandemic of bubonic plague in the mid-14th century",
+    "explanation": "It killed perhaps a third to a half of Europe's population between 1347 and 1351. The bacterium was Yersinia pestis.",
+    "source": "Benedictow, The Black Death 1346–1353",
+    "url": "https://en.wikipedia.org/wiki/Black_Death"
+  },
+  {
+    "id": "hist-0037",
+    "field": "History",
+    "subfield": "Medieval",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Who was crowned Emperor of the Romans by Pope Leo III on Christmas Day 800?",
+    "choices": [
+      "Clovis",
+      "Pepin the Short",
+      "Charlemagne",
+      "Otto I"
+    ],
+    "answer": "Charlemagne",
+    "explanation": "The coronation revived a western emperorship; Otto I's coronation in 962 is usually counted the start of the Holy Roman Empire proper.",
+    "source": "Einhard, Life of Charlemagne",
+    "url": "https://en.wikipedia.org/wiki/Charlemagne"
+  },
+  {
+    "id": "hist-0038",
+    "field": "History",
+    "subfield": "Early modern",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Who led the first expedition to circumnavigate the globe, though he died on the way?",
+    "choices": [
+      "Ferdinand Magellan",
+      "Francis Drake",
+      "Christopher Columbus",
+      "Vasco da Gama"
+    ],
+    "answer": "Ferdinand Magellan",
+    "explanation": "Magellan was killed in the Philippines in 1521; Juan Sebastián Elcano brought the Victoria home in 1522.",
+    "source": "Bergreen, Over the Edge of the World",
+    "url": "https://en.wikipedia.org/wiki/Magellan_expedition"
+  },
+  {
+    "id": "hist-0039",
+    "field": "History",
+    "subfield": "Early modern",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Which Tudor monarch broke with the Roman Catholic Church to annul his first marriage?",
+    "choices": [
+      "Henry VII",
+      "Edward VI",
+      "Henry VIII",
+      "Elizabeth I"
+    ],
+    "answer": "Henry VIII",
+    "explanation": "The 1534 Act of Supremacy made him head of the Church of England after Rome would not annul his marriage to Catherine of Aragon.",
+    "source": "Scarisbrick, Henry VIII",
+    "url": "https://en.wikipedia.org/wiki/English_Reformation"
+  },
+  {
+    "id": "hist-0040",
+    "field": "History",
+    "subfield": "Early modern",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Which document did the American colonies adopt on 4 July 1776?",
+    "choices": [
+      "The Constitution",
+      "The Declaration of Independence",
+      "The Articles of Confederation",
+      "The Bill of Rights"
+    ],
+    "answer": "The Declaration of Independence",
+    "explanation": "Drafted mainly by Thomas Jefferson. The Constitution was written in 1787.",
+    "source": "Maier, American Scripture",
+    "url": "https://en.wikipedia.org/wiki/United_States_Declaration_of_Independence"
+  },
+  {
+    "id": "hist-0041",
+    "field": "History",
+    "subfield": "Modern",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Which event triggered the start of the First World War?",
+    "choices": [
+      "The sinking of the Lusitania",
+      "Germany's invasion of Poland",
+      "The assassination of Archduke Franz Ferdinand in Sarajevo",
+      "The Russian Revolution"
+    ],
+    "answer": "The assassination of Archduke Franz Ferdinand in Sarajevo",
+    "explanation": "Gavrilo Princip shot him on 28 June 1914; Austria-Hungary declared war on Serbia a month later. Poland's invasion began the Second World War.",
+    "source": "Clark, The Sleepwalkers",
+    "url": "https://en.wikipedia.org/wiki/Assassination_of_Archduke_Franz_Ferdinand"
+  },
+  {
+    "id": "hist-0042",
+    "field": "History",
+    "subfield": "Modern",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "In what year did the Second World War end?",
+    "choices": [
+      "1944",
+      "1946",
+      "1945",
+      "1939"
+    ],
+    "answer": "1945",
+    "explanation": "Germany surrendered in May and Japan in August, signing on 2 September 1945.",
+    "source": "Weinberg, A World at Arms",
+    "url": "https://en.wikipedia.org/wiki/End_of_World_War_II_in_Europe"
+  },
+  {
+    "id": "hist-0043",
+    "field": "History",
+    "subfield": "Modern",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Who led India's nonviolent independence movement?",
+    "choices": [
+      "Jawaharlal Nehru",
+      "Mahatma Gandhi",
+      "Muhammad Ali Jinnah",
+      "B. R. Ambedkar"
+    ],
+    "answer": "Mahatma Gandhi",
+    "explanation": "Gandhi's satyagraha campaigns included the 1930 Salt March. Nehru became the first prime minister in 1947.",
+    "source": "Guha, Gandhi",
+    "url": "https://en.wikipedia.org/wiki/Mahatma_Gandhi"
+  },
+  {
+    "id": "hist-0044",
+    "field": "History",
+    "subfield": "Modern",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What was the Cold War?",
+    "choices": [
+      "A war fought in Antarctica",
+      "A trade dispute in Europe",
+      "A 19th-century conflict in Russia",
+      "A geopolitical rivalry between the US and USSR without direct war between them"
+    ],
+    "answer": "A geopolitical rivalry between the US and USSR without direct war between them",
+    "explanation": "Lasting from about 1947 to 1991, it was marked by an arms race, proxy wars and the space race.",
+    "source": "Gaddis, The Cold War",
+    "url": "https://en.wikipedia.org/wiki/Cold_War"
+  },
+  {
+    "id": "hist-0045",
+    "field": "History",
+    "subfield": "Modern",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Which ship sank on its maiden voyage in April 1912 after hitting an iceberg?",
+    "choices": [
+      "RMS Titanic",
+      "SS Great Eastern",
+      "HMHS Britannic",
+      "RMS Lusitania"
+    ],
+    "answer": "RMS Titanic",
+    "explanation": "About 1,500 died. The Lusitania was torpedoed in 1915.",
+    "source": "Lord, A Night to Remember",
+    "url": "https://en.wikipedia.org/wiki/Titanic"
+  },
+  {
+    "id": "hist-0046",
+    "field": "History",
+    "subfield": "History of science",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Who formulated the laws of motion and universal gravitation in the Principia (1687)?",
+    "choices": [
+      "Isaac Newton",
+      "Johannes Kepler",
+      "Galileo Galilei",
+      "Robert Hooke"
+    ],
+    "answer": "Isaac Newton",
+    "explanation": "Philosophiæ Naturalis Principia Mathematica was published with Edmond Halley's help and money.",
+    "source": "Westfall, Never at Rest",
+    "url": "https://en.wikipedia.org/wiki/Philosophiæ_Naturalis_Principia_Mathematica"
+  },
+  {
+    "id": "hist-0047",
+    "field": "History",
+    "subfield": "History of science",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Who discovered penicillin in 1928?",
+    "choices": [
+      "Louis Pasteur",
+      "Alexander Fleming",
+      "Joseph Lister",
+      "Howard Florey"
+    ],
+    "answer": "Alexander Fleming",
+    "explanation": "Fleming noticed mould killing Staphylococcus. Florey and Chain made it a usable drug in the 1940s; all three shared the 1945 Nobel Prize.",
+    "source": "Lax, The Mould in Dr Florey's Coat",
+    "url": "https://en.wikipedia.org/wiki/Penicillin"
+  },
+  {
+    "id": "hist-0048",
+    "field": "History",
+    "subfield": "Medieval",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Which city was the capital of the Abbasid Caliphate and home of the House of Wisdom?",
+    "choices": [
+      "Cairo",
+      "Damascus",
+      "Baghdad",
+      "Córdoba"
+    ],
+    "answer": "Baghdad",
+    "explanation": "Al-Mansur founded Baghdad in 762. Damascus had been the Umayyad capital.",
+    "source": "Kennedy, When Baghdad Ruled the Muslim World",
+    "url": "https://en.wikipedia.org/wiki/House_of_Wisdom"
+  },
+  {
+    "id": "hist-0049",
+    "field": "History",
+    "subfield": "Early modern",
+    "tier": 1,
+    "format": "numeric",
+    "prompt": "In what year did Columbus first reach the Americas?",
+    "answer": "1492",
+    "toleranceAbs": 0,
+    "explanation": "He landed in the Bahamas on 12 October 1492, sailing for Ferdinand and Isabella.",
+    "source": "Phillips and Phillips, The Worlds of Christopher Columbus",
+    "url": "https://en.wikipedia.org/wiki/Voyages_of_Christopher_Columbus"
+  },
+  {
+    "id": "hist-0050",
+    "field": "History",
+    "subfield": "Modern",
+    "tier": 1,
+    "format": "numeric",
+    "prompt": "In what year did the Russian Revolution bring the Bolsheviks to power?",
+    "answer": "1917",
+    "toleranceAbs": 0,
+    "explanation": "The October Revolution (7 November New Style) followed the February Revolution that ended the monarchy.",
+    "source": "Figes, A People's Tragedy",
+    "url": "https://en.wikipedia.org/wiki/October_Revolution"
+  },
+  {
+    "id": "hist-0051",
+    "field": "History",
+    "subfield": "Ancient",
+    "tier": 1,
+    "format": "free_text",
+    "prompt": "Which Macedonian king conquered the Persian Empire and reached India by 326 BCE?",
+    "answer": "Alexander the Great",
+    "accepted": [
+      "Alexander",
+      "Alexander the Great",
+      "Alexander III of Macedon"
+    ],
+    "explanation": "He died in Babylon in 323 BCE aged 32; his generals divided the empire among the Diadochi.",
+    "source": "Arrian, Anabasis of Alexander",
+    "url": "https://en.wikipedia.org/wiki/Alexander_the_Great"
+  },
+  {
+    "id": "hist-0052",
+    "field": "History",
+    "subfield": "Early modern",
+    "tier": 1,
+    "format": "free_text",
+    "prompt": "What name is given to the 14th–17th-century European revival of classical learning and art that began in Italy?",
+    "answer": "Renaissance",
+    "accepted": [
+      "Renaissance",
+      "the Renaissance"
+    ],
+    "explanation": "The term, French for 'rebirth', was popularized by Michelet and Burckhardt in the 19th century.",
+    "source": "Burckhardt, The Civilization of the Renaissance in Italy (1860)",
+    "url": "https://en.wikipedia.org/wiki/Renaissance"
+  },
+  {
+    "id": "hist-0053",
+    "field": "History",
+    "subfield": "Ancient",
+    "tier": 1,
+    "format": "ordering",
+    "prompt": "Put these in order, earliest first.",
+    "answer": "Building of the Great Pyramid of Giza → Code of Hammurabi → Founding of Rome (traditional date) → Death of Julius Caesar",
+    "items": [
+      "Building of the Great Pyramid of Giza",
+      "Code of Hammurabi",
+      "Founding of Rome (traditional date)",
+      "Death of Julius Caesar"
+    ],
+    "explanation": "The Great Pyramid c. 2560 BCE, Hammurabi's code c. 1754 BCE, Rome's legendary founding 753 BCE and Caesar's assassination 44 BCE.",
+    "source": "Encyclopaedia Britannica",
+    "url": "https://en.wikipedia.org/wiki/Timeline_of_ancient_history"
+  },
+  {
+    "id": "hist-0054",
+    "field": "History",
+    "subfield": "Modern",
+    "tier": 1,
+    "format": "ordering",
+    "prompt": "Put these 20th-century events in order, earliest first.",
+    "answer": "Treaty of Versailles → Wall Street Crash → Cuban Missile Crisis → Moon landing → Dissolution of the Soviet Union",
+    "items": [
+      "Treaty of Versailles",
+      "Wall Street Crash",
+      "Cuban Missile Crisis",
+      "Moon landing",
+      "Dissolution of the Soviet Union"
+    ],
+    "explanation": "1919, 1929, 1962, 1969 and 1991.",
+    "source": "Encyclopaedia Britannica",
+    "url": "https://en.wikipedia.org/wiki/Timeline_of_the_20th_century"
+  },
+  {
+    "id": "hist-0055",
+    "field": "History",
+    "subfield": "Ancient",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "Which reformer gave Athens its democratic constitution in 508/507 BCE, reorganizing citizens into ten tribes?",
+    "choices": [
+      "Draco",
+      "Solon",
+      "Cleisthenes",
+      "Pericles"
+    ],
+    "answer": "Cleisthenes",
+    "explanation": "Solon's earlier reforms (594 BCE) cancelled debts; Draco's laws were notoriously harsh; Pericles led Athens at its height later.",
+    "source": "Ober, The Rise and Fall of Classical Greece",
+    "url": "https://en.wikipedia.org/wiki/Cleisthenes"
+  },
+  {
+    "id": "hist-0056",
+    "field": "History",
+    "subfield": "Ancient",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "Which Persian king's cylinder records his conquest of Babylon in 539 BCE?",
+    "choices": [
+      "Cyrus the Great",
+      "Cambyses II",
+      "Xerxes I",
+      "Darius I"
+    ],
+    "answer": "Cyrus the Great",
+    "explanation": "The Cyrus Cylinder presents him as restoring cults and returning deported peoples; Ezra credits him with letting Jews return to Jerusalem.",
+    "source": "Kuhrt, The Persian Empire",
+    "url": "https://en.wikipedia.org/wiki/Cyrus_Cylinder"
+  },
+  {
+    "id": "hist-0057",
+    "field": "History",
+    "subfield": "Ancient",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "Which Indian emperor converted to Buddhism after the bloody Kalinga war?",
+    "choices": [
+      "Harsha",
+      "Ashoka",
+      "Kanishka",
+      "Chandragupta Maurya"
+    ],
+    "answer": "Ashoka",
+    "explanation": "Ashoka's rock edicts (c. 260 BCE onward) proclaim dhamma. His grandfather Chandragupta founded the Maurya Empire.",
+    "source": "Thapar, Aśoka and the Decline of the Mauryas",
+    "url": "https://en.wikipedia.org/wiki/Ashoka"
+  },
+  {
+    "id": "hist-0058",
+    "field": "History",
+    "subfield": "Ancient",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What were the Gracchi brothers best known for in the Roman Republic?",
+    "choices": [
+      "Writing the Twelve Tables",
+      "Conquering Gaul",
+      "Founding the Senate",
+      "Land reform for the poor that ended in their violent deaths"
+    ],
+    "answer": "Land reform for the poor that ended in their violent deaths",
+    "explanation": "Tiberius (133 BCE) and Gaius (121 BCE) Gracchus were tribunes killed by senatorial opponents, an early sign of the Republic's breakdown.",
+    "source": "Beard, SPQR",
+    "url": "https://en.wikipedia.org/wiki/Gracchi"
+  },
+  {
+    "id": "hist-0059",
+    "field": "History",
+    "subfield": "Medieval",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "Which 1356 decree of Charles IV fixed the procedure for electing the Holy Roman Emperor by seven electors?",
+    "choices": [
+      "The Edict of Worms",
+      "The Golden Bull",
+      "The Pragmatic Sanction",
+      "The Concordat of Worms"
+    ],
+    "answer": "The Golden Bull",
+    "explanation": "It named three archbishops and four lay princes. The Concordat of Worms (1122) ended the investiture crisis.",
+    "source": "Wilson, Heart of Europe",
+    "url": "https://en.wikipedia.org/wiki/Golden_Bull_of_1356"
+  },
+  {
+    "id": "hist-0060",
+    "field": "History",
+    "subfield": "Medieval",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What triggered the Great Schism of 1054?",
+    "choices": [
+      "The fall of Jerusalem",
+      "Mutual excommunications between the papal legate and the Patriarch of Constantinople",
+      "The Protestant Reformation",
+      "The sack of Rome by Vandals"
+    ],
+    "answer": "Mutual excommunications between the papal legate and the Patriarch of Constantinople",
+    "explanation": "Cardinal Humbert and Patriarch Michael Cerularius excommunicated each other over authority and practice, including the filioque.",
+    "source": "Chadwick, East and West",
+    "url": "https://en.wikipedia.org/wiki/East–West_Schism"
+  },
+  {
+    "id": "hist-0061",
+    "field": "History",
+    "subfield": "Medieval",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "Which empire did Mansa Musa rule, whose 1324 pilgrimage to Mecca made it famous for gold?",
+    "choices": [
+      "The Kingdom of Aksum",
+      "The Mali Empire",
+      "The Ghana Empire",
+      "The Songhai Empire"
+    ],
+    "answer": "The Mali Empire",
+    "explanation": "His spending in Cairo reportedly depressed the price of gold there for years. Songhai later absorbed much of Mali.",
+    "source": "Levtzion, Ancient Ghana and Mali",
+    "url": "https://en.wikipedia.org/wiki/Mansa_Musa"
+  },
+  {
+    "id": "hist-0062",
+    "field": "History",
+    "subfield": "Medieval",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What did the Fourth Crusade notoriously do in 1204?",
+    "choices": [
+      "Capture Jerusalem",
+      "Sack Constantinople",
+      "Conquer Egypt",
+      "Defeat the Mongols"
+    ],
+    "answer": "Sack Constantinople",
+    "explanation": "Diverted by Venetian debts and Byzantine politics, the crusaders sacked the city and set up a Latin Empire until 1261.",
+    "source": "Phillips, The Fourth Crusade and the Sack of Constantinople",
+    "url": "https://en.wikipedia.org/wiki/Fourth_Crusade"
+  },
+  {
+    "id": "hist-0063",
+    "field": "History",
+    "subfield": "Medieval",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "Which Song-dynasty development made paper money widely used for the first time?",
+    "choices": [
+      "The invention of gunpowder",
+      "The compass",
+      "The printing of the Diamond Sutra",
+      "Government-issued jiaozi notes"
+    ],
+    "answer": "Government-issued jiaozi notes",
+    "explanation": "Merchants in Sichuan used promissory notes; the government took over issuing jiaozi in 1023.",
+    "source": "von Glahn, The Economic History of China",
+    "url": "https://en.wikipedia.org/wiki/Jiaozi_(currency)"
+  },
+  {
+    "id": "hist-0064",
+    "field": "History",
+    "subfield": "Early modern",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "Which battle in 1588 marked the defeat of Philip II's invasion fleet against England?",
+    "choices": [
+      "The Spanish Armada at Gravelines",
+      "Lepanto",
+      "Trafalgar",
+      "The Downs"
+    ],
+    "answer": "The Spanish Armada at Gravelines",
+    "explanation": "Fireships broke the Armada's formation off Calais, and storms wrecked many ships on the voyage home around Scotland and Ireland.",
+    "source": "Mattingly, The Armada",
+    "url": "https://en.wikipedia.org/wiki/Spanish_Armada"
+  },
+  {
+    "id": "hist-0065",
+    "field": "History",
+    "subfield": "Early modern",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What was the Columbian exchange?",
+    "choices": [
+      "Columbus's payment from Spain",
+      "A trade route across the Pacific",
+      "The transfer of crops, animals, people and diseases between the Old and New Worlds after 1492",
+      "A treaty dividing the Americas"
+    ],
+    "answer": "The transfer of crops, animals, people and diseases between the Old and New Worlds after 1492",
+    "explanation": "Alfred Crosby coined it in 1972. Potatoes and maize went east; horses, wheat and smallpox went west.",
+    "source": "Crosby, The Columbian Exchange (1972)",
+    "url": "https://en.wikipedia.org/wiki/Columbian_exchange"
+  },
+  {
+    "id": "hist-0066",
+    "field": "History",
+    "subfield": "Early modern",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "Which Ottoman sultan besieged Vienna in 1529?",
+    "choices": [
+      "Suleiman the Magnificent",
+      "Murad IV",
+      "Selim I",
+      "Mehmed II"
+    ],
+    "answer": "Suleiman the Magnificent",
+    "explanation": "Suleiman's siege failed as winter approached. The second siege, in 1683, was broken by Jan III Sobieski.",
+    "source": "Finkel, Osman's Dream",
+    "url": "https://en.wikipedia.org/wiki/Siege_of_Vienna_(1529)"
+  },
+  {
+    "id": "hist-0067",
+    "field": "History",
+    "subfield": "Early modern",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What was the Tokugawa shogunate's policy of sakoku?",
+    "choices": [
+      "Converting Japan to Christianity",
+      "Severely restricting foreign contact and trade",
+      "Opening Japan to Western trade",
+      "Invading Korea"
+    ],
+    "answer": "Severely restricting foreign contact and trade",
+    "explanation": "From the 1630s, trade was limited mostly to the Dutch and Chinese at Nagasaki, until Perry's arrival in 1853.",
+    "source": "Jansen, The Making of Modern Japan",
+    "url": "https://en.wikipedia.org/wiki/Sakoku"
+  },
+  {
+    "id": "hist-0068",
+    "field": "History",
+    "subfield": "Early modern",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "In the English Civil War, what was the New Model Army?",
+    "choices": [
+      "A Scottish invasion force",
+      "The royalist cavalry",
+      "Parliament's professional army, led by Fairfax and Cromwell",
+      "Charles II's exile guard"
+    ],
+    "answer": "Parliament's professional army, led by Fairfax and Cromwell",
+    "explanation": "Formed in 1645, it won at Naseby that year. Its leaders later purged Parliament and tried Charles I.",
+    "source": "Gentles, The New Model Army",
+    "url": "https://en.wikipedia.org/wiki/New_Model_Army"
+  },
+  {
+    "id": "hist-0069",
+    "field": "History",
+    "subfield": "Modern",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "Which 1884–85 conference set rules for European claims to African territory?",
+    "choices": [
+      "The Conference of Algeciras",
+      "The Berlin Conference",
+      "The Yalta Conference",
+      "The Congress of Vienna"
+    ],
+    "answer": "The Berlin Conference",
+    "explanation": "Called by Bismarck, it required 'effective occupation' and recognized Leopold II's Congo Free State.",
+    "source": "Pakenham, The Scramble for Africa",
+    "url": "https://en.wikipedia.org/wiki/Berlin_Conference"
+  },
+  {
+    "id": "hist-0070",
+    "field": "History",
+    "subfield": "Modern",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What was the main cause of the Irish Great Famine of 1845–52?",
+    "choices": [
+      "A cholera epidemic",
+      "War with England",
+      "Potato blight combined with British policy and land structure",
+      "A volcanic winter"
+    ],
+    "answer": "Potato blight combined with British policy and land structure",
+    "explanation": "Phytophthora infestans destroyed the staple crop; exports continued and relief was inadequate. About a million died and a million emigrated.",
+    "source": "Ó Gráda, Black '47 and Beyond",
+    "url": "https://en.wikipedia.org/wiki/Great_Famine_(Ireland)"
+  },
+  {
+    "id": "hist-0071",
+    "field": "History",
+    "subfield": "Modern",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "Which treaty ended the First Opium War in 1842?",
+    "choices": [
+      "Treaty of Shimonoseki",
+      "Treaty of Portsmouth",
+      "Treaty of Tianjin",
+      "Treaty of Nanking"
+    ],
+    "answer": "Treaty of Nanking",
+    "explanation": "China ceded Hong Kong Island to Britain and opened five treaty ports. Tianjin (1858) followed the Second Opium War.",
+    "source": "Platt, Imperial Twilight",
+    "url": "https://en.wikipedia.org/wiki/Treaty_of_Nanking"
+  },
+  {
+    "id": "hist-0072",
+    "field": "History",
+    "subfield": "Modern",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "Which 1947 US policy provided billions in aid to rebuild Western Europe?",
+    "choices": [
+      "The Marshall Plan",
+      "The Monroe Doctrine",
+      "The New Deal",
+      "The Truman Doctrine"
+    ],
+    "answer": "The Marshall Plan",
+    "explanation": "About $13 billion went out under the European Recovery Program from 1948. The Truman Doctrine pledged support against communist pressure.",
+    "source": "Steil, The Marshall Plan",
+    "url": "https://en.wikipedia.org/wiki/Marshall_Plan"
+  },
+  {
+    "id": "hist-0073",
+    "field": "History",
+    "subfield": "History of science",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "Who first described the circulation of the blood, in De Motu Cordis (1628)?",
+    "choices": [
+      "Galen",
+      "Marcello Malpighi",
+      "William Harvey",
+      "Andreas Vesalius"
+    ],
+    "answer": "William Harvey",
+    "explanation": "Harvey argued the heart pumps blood in a circuit. Malpighi later saw the capillaries that close the loop (1661).",
+    "source": "Harvey, De Motu Cordis (1628)",
+    "url": "https://en.wikipedia.org/wiki/William_Harvey"
+  },
+  {
+    "id": "hist-0074",
+    "field": "History",
+    "subfield": "History of science",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "Which scientist was tried by the Roman Inquisition in 1633 for advocating heliocentrism?",
+    "choices": [
+      "Johannes Kepler",
+      "Galileo Galilei",
+      "Giordano Bruno",
+      "Nicolaus Copernicus"
+    ],
+    "answer": "Galileo Galilei",
+    "explanation": "After his Dialogue Concerning the Two Chief World Systems (1632), he was forced to recant and spent his last years under house arrest. Bruno was burned in 1600 mainly for theological heresies.",
+    "source": "Finocchiaro, The Galileo Affair",
+    "url": "https://en.wikipedia.org/wiki/Galileo_affair"
+  },
+  {
+    "id": "hist-0075",
+    "field": "History",
+    "subfield": "Modern",
+    "tier": 2,
+    "format": "numeric",
+    "prompt": "In what year did the Meiji government abolish the samurai's right to wear swords in public?",
+    "answer": "1876",
+    "toleranceAbs": 0,
+    "explanation": "The Haitorei edict of 1876 helped provoke the Satsuma Rebellion the next year.",
+    "source": "Ravina, The Last Samurai",
+    "url": "https://en.wikipedia.org/wiki/Haitōrei"
+  },
+  {
+    "id": "hist-0076",
+    "field": "History",
+    "subfield": "Medieval",
+    "tier": 2,
+    "format": "free_text",
+    "prompt": "Which dynasty of Muslim rulers governed al-Andalus from Córdoba and declared a caliphate in 929?",
+    "answer": "Umayyads",
+    "accepted": [
+      "Umayyad",
+      "Umayyads",
+      "Umayyad dynasty",
+      "Umayyad Caliphate of Córdoba"
+    ],
+    "explanation": "Abd al-Rahman III proclaimed himself caliph in 929; the Umayyads had ruled the emirate since 756 after fleeing the Abbasids.",
+    "source": "Kennedy, Muslim Spain and Portugal",
+    "url": "https://en.wikipedia.org/wiki/Caliphate_of_Córdoba"
+  },
+  {
+    "id": "hist-0077",
+    "field": "History",
+    "subfield": "Early modern",
+    "tier": 2,
+    "format": "ordering",
+    "prompt": "Put these 15th–17th-century events in order, earliest first.",
+    "answer": "Fall of Granada → Sack of Rome by imperial troops → Council of Trent opens → St Bartholomew's Day massacre → Defenestration of Prague (1618)",
+    "items": [
+      "Fall of Granada",
+      "Sack of Rome by imperial troops",
+      "Council of Trent opens",
+      "St Bartholomew's Day massacre",
+      "Defenestration of Prague (1618)"
+    ],
+    "explanation": "1492, 1527, 1545, 1572 and 1618.",
+    "source": "Encyclopaedia Britannica",
+    "url": "https://en.wikipedia.org/wiki/16th_century"
+  },
+  {
+    "id": "hist-0078",
+    "field": "History",
+    "subfield": "Ancient",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "What was the 'Late Bronze Age collapse' of around 1200–1150 BCE?",
+    "choices": [
+      "The breakdown of several eastern Mediterranean palace societies, including the Hittite Empire and Mycenaean Greece",
+      "The end of the Old Kingdom of Egypt",
+      "The fall of the Roman Republic",
+      "The conquest of Persia by Alexander"
+    ],
+    "answer": "The breakdown of several eastern Mediterranean palace societies, including the Hittite Empire and Mycenaean Greece",
+    "explanation": "Causes debated include drought, earthquakes, systems collapse and the 'Sea Peoples'. Egypt survived but weakened.",
+    "source": "Cline, 1177 B.C.: The Year Civilization Collapsed",
+    "url": "https://en.wikipedia.org/wiki/Late_Bronze_Age_collapse"
+  },
+  {
+    "id": "hist-0079",
+    "field": "History",
+    "subfield": "Ancient",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "Which Roman emperor's reforms created the Tetrarchy, dividing rule among four emperors?",
+    "choices": [
+      "Diocletian",
+      "Constantine",
+      "Septimius Severus",
+      "Aurelian"
+    ],
+    "answer": "Diocletian",
+    "explanation": "From 293 two Augusti and two Caesares shared power. Diocletian also reformed taxation and the currency, and abdicated in 305.",
+    "source": "Potter, The Roman Empire at Bay",
+    "url": "https://en.wikipedia.org/wiki/Tetrarchy"
+  },
+  {
+    "id": "hist-0080",
+    "field": "History",
+    "subfield": "Medieval",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "What was the Investiture Controversy's resolution in the Concordat of Worms (1122)?",
+    "choices": [
+      "The pope surrendered all control over bishops",
+      "The emperor appointed the pope",
+      "The emperor gave up investing bishops with ring and staff but could be present at elections and grant regalia",
+      "Bishops became elected by the people"
+    ],
+    "answer": "The emperor gave up investing bishops with ring and staff but could be present at elections and grant regalia",
+    "explanation": "Henry V and Calixtus II separated spiritual from temporal investiture.",
+    "source": "Tellenbach, The Church in Western Europe",
+    "url": "https://en.wikipedia.org/wiki/Concordat_of_Worms"
+  },
+  {
+    "id": "hist-0081",
+    "field": "History",
+    "subfield": "Medieval",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "Which battle in 751 between the Abbasids and the Tang dynasty marked the western limit of Chinese expansion in Central Asia?",
+    "choices": [
+      "The Battle of Ain Jalut",
+      "The Battle of Manzikert",
+      "The Battle of Talas",
+      "The Battle of Yarmouk"
+    ],
+    "answer": "The Battle of Talas",
+    "explanation": "Fought near the Talas River in present-day Kazakhstan/Kyrgyzstan. Legend says captured Chinese papermakers brought the craft to Samarkand.",
+    "source": "Beckwith, Empires of the Silk Road",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Talas"
+  },
+  {
+    "id": "hist-0082",
+    "field": "History",
+    "subfield": "Medieval",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "Who was the Byzantine emperor whose defeat at Manzikert in 1071 opened Anatolia to the Seljuks?",
+    "choices": [
+      "Manuel I Komnenos",
+      "Basil II",
+      "Alexios I Komnenos",
+      "Romanos IV Diogenes"
+    ],
+    "answer": "Romanos IV Diogenes",
+    "explanation": "Alp Arslan captured him. Alexios I's later appeal to the West helped launch the First Crusade.",
+    "source": "Haldon, The Byzantine Wars",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Manzikert"
+  },
+  {
+    "id": "hist-0083",
+    "field": "History",
+    "subfield": "Early modern",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "What was the 'General Crisis' of the 17th century, in the historiography of Hobsbawm and Trevor-Roper?",
+    "choices": [
+      "The bankruptcy of the Spanish crown in 1557",
+      "The crisis of the papacy at Avignon",
+      "A wave of revolts, wars and economic contraction across much of the world",
+      "The plague of London in 1665"
+    ],
+    "answer": "A wave of revolts, wars and economic contraction across much of the world",
+    "explanation": "Geoffrey Parker later linked it to the Little Ice Age in Global Crisis (2013).",
+    "source": "Parker, Global Crisis (2013)",
+    "url": "https://en.wikipedia.org/wiki/General_Crisis"
+  },
+  {
+    "id": "hist-0084",
+    "field": "History",
+    "subfield": "Early modern",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "Which 1648–53 series of French civil wars did the young Louis XIV live through?",
+    "choices": [
+      "The War of the Spanish Succession",
+      "The Camisard revolt",
+      "The Wars of Religion",
+      "The Fronde"
+    ],
+    "answer": "The Fronde",
+    "explanation": "The Fronde pitted parlements and nobles against Mazarin's government, shaping Louis's later distrust of Paris and the nobility.",
+    "source": "Ranum, The Fronde",
+    "url": "https://en.wikipedia.org/wiki/Fronde"
+  },
+  {
+    "id": "hist-0085",
+    "field": "History",
+    "subfield": "Modern",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "What was the Schlieffen Plan's basic strategy?",
+    "choices": [
+      "Blockade Britain with submarines",
+      "Defend the Rhine and attack Russia first",
+      "Defeat France quickly through Belgium before turning on Russia",
+      "Invade Italy through the Alps"
+    ],
+    "answer": "Defeat France quickly through Belgium before turning on Russia",
+    "explanation": "Germany expected Russia to mobilize slowly. Its execution in 1914 stalled at the Marne.",
+    "source": "Zuber, Inventing the Schlieffen Plan",
+    "url": "https://en.wikipedia.org/wiki/Schlieffen_Plan"
+  },
+  {
+    "id": "hist-0086",
+    "field": "History",
+    "subfield": "Modern",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "Which 1905 event in St Petersburg, when troops fired on peaceful petitioners led by Father Gapon, set off the 1905 Revolution?",
+    "choices": [
+      "The Lena goldfields massacre",
+      "The Kronstadt rebellion",
+      "Bloody Sunday",
+      "The July Days"
+    ],
+    "answer": "Bloody Sunday",
+    "explanation": "On 22 January 1905 (9 January Old Style) hundreds were killed. The Kronstadt revolt was 1921; the July Days 1917.",
+    "source": "Figes, A People's Tragedy",
+    "url": "https://en.wikipedia.org/wiki/Bloody_Sunday_(1905)"
+  },
+  {
+    "id": "hist-0087",
+    "field": "History",
+    "subfield": "Modern",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "What was the capital of the Taiping Heavenly Kingdom from 1853 to 1864?",
+    "choices": [
+      "Nanjing",
+      "Wuhan",
+      "Beijing",
+      "Guangzhou"
+    ],
+    "answer": "Nanjing",
+    "explanation": "Renamed Tianjing ('Heavenly Capital'); its fall to Zeng Guofan's Hunan Army in 1864 effectively ended the rebellion.",
+    "source": "Platt, Autumn in the Heavenly Kingdom",
+    "url": "https://en.wikipedia.org/wiki/Taiping_Rebellion"
+  },
+  {
+    "id": "hist-0088",
+    "field": "History",
+    "subfield": "History of science",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "Which 1543 work besides Vesalius's Fabrica is often taken to mark the beginning of the Scientific Revolution?",
+    "choices": [
+      "Galileo, Sidereus Nuncius",
+      "Kepler, Astronomia nova",
+      "Copernicus, De revolutionibus orbium coelestium",
+      "Bacon, Novum Organum"
+    ],
+    "answer": "Copernicus, De revolutionibus orbium coelestium",
+    "explanation": "Copernicus's heliocentric work appeared as he died. Kepler's Astronomia nova is 1609 and Sidereus Nuncius 1610.",
+    "source": "Westman, The Copernican Question",
+    "url": "https://en.wikipedia.org/wiki/De_revolutionibus_orbium_coelestium"
+  },
+  {
+    "id": "hist-0089",
+    "field": "History",
+    "subfield": "Medieval",
+    "tier": 3,
+    "format": "numeric",
+    "prompt": "In what year did the Mongols sack Baghdad, ending the Abbasid Caliphate there?",
+    "answer": "1258",
+    "toleranceAbs": 0,
+    "explanation": "Hulagu Khan's army took the city in February 1258 and killed the caliph al-Mustaʿsim.",
+    "source": "Jackson, The Mongols and the Islamic World",
+    "url": "https://en.wikipedia.org/wiki/Siege_of_Baghdad_(1258)"
+  },
+  {
+    "id": "hist-0090",
+    "field": "History",
+    "subfield": "Ancient",
+    "tier": 3,
+    "format": "free_text",
+    "prompt": "Which Greek historian wrote the history of the Peloponnesian War and is known for his methodical approach to evidence?",
+    "answer": "Thucydides",
+    "accepted": [
+      "Thucydides"
+    ],
+    "explanation": "An Athenian general exiled after losing Amphipolis in 424 BCE, he aimed for a 'possession for all time'. His narrative breaks off in 411 BCE.",
+    "source": "Thucydides, History of the Peloponnesian War",
+    "url": "https://en.wikipedia.org/wiki/Thucydides"
+  },
+  {
+    "id": "hist-0091",
+    "field": "History",
+    "subfield": "Modern",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "Which revolution of 1791–1804 created the first independent nation founded by formerly enslaved people?",
+    "choices": [
+      "The Mexican War of Independence",
+      "The Haitian Revolution",
+      "The Brazilian independence movement",
+      "The Cuban War of Independence"
+    ],
+    "answer": "The Haitian Revolution",
+    "explanation": "Led by Toussaint Louverture and then Jean-Jacques Dessalines, it defeated French forces and declared Haiti independent on 1 January 1804.",
+    "source": "Dubois, Avengers of the New World",
+    "url": "https://en.wikipedia.org/wiki/Haitian_Revolution"
   }
 ]

@@ -620,5 +620,1054 @@
     "tags": [
       "kinetics"
     ]
+  },
+  {
+    "id": "chbi-0031",
+    "field": "Chemistry and biology",
+    "subfield": "Genetics",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Which base in DNA is replaced by uracil in RNA?",
+    "choices": [
+      "Cytosine",
+      "Thymine",
+      "Guanine",
+      "Adenine"
+    ],
+    "answer": "Thymine",
+    "explanation": "RNA uses uracil, which lacks thymine's methyl group. Cytosine deaminates to uracil, so using thymine lets DNA repair spot that damage.",
+    "source": "Alberts et al., Molecular Biology of the Cell, ch. 6",
+    "url": "https://en.wikipedia.org/wiki/Uracil"
+  },
+  {
+    "id": "chbi-0032",
+    "field": "Chemistry and biology",
+    "subfield": "Genetics",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What is a codon?",
+    "choices": [
+      "A sequence of three nucleotides that specifies an amino acid or a stop",
+      "A single amino acid",
+      "A gene's promoter region",
+      "A section of a chromosome's end"
+    ],
+    "answer": "A sequence of three nucleotides that specifies an amino acid or a stop",
+    "explanation": "The 64 codons encode 20 amino acids plus three stop signals. AUG codes for methionine and usually starts translation.",
+    "source": "Alberts et al., Molecular Biology of the Cell, ch. 6",
+    "url": "https://en.wikipedia.org/wiki/Genetic_code"
+  },
+  {
+    "id": "chbi-0033",
+    "field": "Chemistry and biology",
+    "subfield": "Biochemistry",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What type of molecule are enzymes, in most cases?",
+    "choices": [
+      "Carbohydrates",
+      "Nucleic acids",
+      "Lipids",
+      "Proteins"
+    ],
+    "answer": "Proteins",
+    "explanation": "Most are proteins, though some RNAs (ribozymes), such as the ribosome's peptidyl transferase centre, are catalysts too.",
+    "source": "Berg, Tymoczko and Stryer, Biochemistry, ch. 8",
+    "url": "https://en.wikipedia.org/wiki/Enzyme"
+  },
+  {
+    "id": "chbi-0034",
+    "field": "Chemistry and biology",
+    "subfield": "Organic chemistry",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What is the functional group of an alcohol?",
+    "choices": [
+      "Amino (–NH₂)",
+      "Carbonyl (C=O)",
+      "Carboxyl (–COOH)",
+      "Hydroxyl (–OH)"
+    ],
+    "answer": "Hydroxyl (–OH)",
+    "explanation": "Alcohols carry –OH on a saturated carbon. Aldehydes and ketones contain the carbonyl, and carboxylic acids –COOH.",
+    "source": "Clayden, Greeves and Warren, Organic Chemistry, ch. 2",
+    "url": "https://en.wikipedia.org/wiki/Alcohol_(chemistry)"
+  },
+  {
+    "id": "chbi-0035",
+    "field": "Chemistry and biology",
+    "subfield": "Inorganic chemistry",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Which element has the highest electronegativity?",
+    "choices": [
+      "Oxygen",
+      "Fluorine",
+      "Chlorine",
+      "Nitrogen"
+    ],
+    "answer": "Fluorine",
+    "explanation": "Fluorine is 3.98 on the Pauling scale, followed by oxygen at 3.44. Electronegativity rises across a period and up a group.",
+    "source": "Housecroft and Sharpe, Inorganic Chemistry, ch. 2",
+    "url": "https://en.wikipedia.org/wiki/Electronegativity"
+  },
+  {
+    "id": "chbi-0036",
+    "field": "Chemistry and biology",
+    "subfield": "Physical chemistry",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What is the pH of a neutral aqueous solution at 25 °C?",
+    "choices": [
+      "7",
+      "0",
+      "1",
+      "14"
+    ],
+    "answer": "7",
+    "explanation": "At 25 °C, Kw = 10⁻¹⁴, so neutral water has [H⁺] = 10⁻⁷ M. Neutral pH falls to about 6.14 at 100 °C because Kw rises.",
+    "source": "Atkins, Physical Chemistry, ch. 6",
+    "url": "https://en.wikipedia.org/wiki/PH"
+  },
+  {
+    "id": "chbi-0037",
+    "field": "Chemistry and biology",
+    "subfield": "Ecology",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What is a keystone species?",
+    "choices": [
+      "A species found nowhere else",
+      "The most numerous species in an ecosystem",
+      "A species with an effect on its ecosystem far larger than its abundance suggests",
+      "The first species to colonize bare ground"
+    ],
+    "answer": "A species with an effect on its ecosystem far larger than its abundance suggests",
+    "explanation": "Robert Paine coined the term after removing the sea star Pisaster from tide pools in 1966: mussels took over and diversity collapsed.",
+    "source": "Paine, American Naturalist 103 (1969)",
+    "url": "https://en.wikipedia.org/wiki/Keystone_species"
+  },
+  {
+    "id": "chbi-0038",
+    "field": "Chemistry and biology",
+    "subfield": "Evolution",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Who published On the Origin of Species in 1859?",
+    "choices": [
+      "Jean-Baptiste Lamarck",
+      "Charles Darwin",
+      "Alfred Russel Wallace",
+      "Gregor Mendel"
+    ],
+    "answer": "Charles Darwin",
+    "explanation": "Darwin rushed it out after Wallace independently arrived at natural selection; their papers were read together at the Linnean Society in 1858.",
+    "source": "Darwin, On the Origin of Species (1859)",
+    "url": "https://en.wikipedia.org/wiki/On_the_Origin_of_Species"
+  },
+  {
+    "id": "chbi-0039",
+    "field": "Chemistry and biology",
+    "subfield": "Genetics",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "How many chromosomes does a normal human body cell have?",
+    "choices": [
+      "23",
+      "44",
+      "48",
+      "46"
+    ],
+    "answer": "46",
+    "explanation": "23 pairs: 22 pairs of autosomes and one pair of sex chromosomes. Gametes have 23. Great apes have 48; human chromosome 2 is a fusion of two ancestral ones.",
+    "source": "Alberts et al., Molecular Biology of the Cell, ch. 4",
+    "url": "https://en.wikipedia.org/wiki/Human_genome"
+  },
+  {
+    "id": "chbi-0040",
+    "field": "Chemistry and biology",
+    "subfield": "Biochemistry",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Which molecule stores genetic information in most organisms?",
+    "choices": [
+      "Cholesterol",
+      "Glucose",
+      "DNA",
+      "ATP"
+    ],
+    "answer": "DNA",
+    "explanation": "Deoxyribonucleic acid. Some viruses, such as influenza and SARS-CoV-2, use RNA genomes instead.",
+    "source": "Alberts et al., Molecular Biology of the Cell, ch. 4",
+    "url": "https://en.wikipedia.org/wiki/DNA"
+  },
+  {
+    "id": "chbi-0041",
+    "field": "Chemistry and biology",
+    "subfield": "Inorganic chemistry",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Which group of the periodic table are the noble gases in?",
+    "choices": [
+      "Group 2",
+      "Group 1",
+      "Group 17",
+      "Group 18"
+    ],
+    "answer": "Group 18",
+    "explanation": "He, Ne, Ar, Kr, Xe and Rn have full valence shells. Xenon nonetheless forms compounds, first shown by Neil Bartlett in 1962.",
+    "source": "Housecroft and Sharpe, Inorganic Chemistry, ch. 18",
+    "url": "https://en.wikipedia.org/wiki/Noble_gas"
+  },
+  {
+    "id": "chbi-0042",
+    "field": "Chemistry and biology",
+    "subfield": "Organic chemistry",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What is an isomer?",
+    "choices": [
+      "An atom with a different number of neutrons",
+      "A molecule with an unpaired electron",
+      "A positively charged ion",
+      "A compound with the same molecular formula as another but a different structure"
+    ],
+    "answer": "A compound with the same molecular formula as another but a different structure",
+    "explanation": "Ethanol and dimethyl ether are both C₂H₆O. Atoms with different neutron numbers are isotopes.",
+    "source": "Clayden, Greeves and Warren, Organic Chemistry, ch. 2",
+    "url": "https://en.wikipedia.org/wiki/Isomer"
+  },
+  {
+    "id": "chbi-0043",
+    "field": "Chemistry and biology",
+    "subfield": "Ecology",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "In a food chain, what are organisms that make their own food from sunlight called?",
+    "choices": [
+      "Apex predators",
+      "Primary producers",
+      "Primary consumers",
+      "Decomposers"
+    ],
+    "answer": "Primary producers",
+    "explanation": "Producers (autotrophs) such as plants and algae fix carbon; herbivores are primary consumers.",
+    "source": "Begon, Townsend and Harper, Ecology, ch. 17",
+    "url": "https://en.wikipedia.org/wiki/Primary_producers"
+  },
+  {
+    "id": "chbi-0044",
+    "field": "Chemistry and biology",
+    "subfield": "Biochemistry",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What is the main structural polysaccharide of plant cell walls?",
+    "choices": [
+      "Glycogen",
+      "Starch",
+      "Cellulose",
+      "Chitin"
+    ],
+    "answer": "Cellulose",
+    "explanation": "Cellulose is β(1→4)-linked glucose; starch uses α-linkages that humans can digest. Chitin builds fungal walls and arthropod exoskeletons.",
+    "source": "Berg, Tymoczko and Stryer, Biochemistry, ch. 11",
+    "url": "https://en.wikipedia.org/wiki/Cellulose"
+  },
+  {
+    "id": "chbi-0045",
+    "field": "Chemistry and biology",
+    "subfield": "Physical chemistry",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What does a catalyst do to a reaction?",
+    "choices": [
+      "Shifts the equilibrium toward products",
+      "Lowers its activation energy without being consumed",
+      "Increases the energy released",
+      "Raises the temperature"
+    ],
+    "answer": "Lowers its activation energy without being consumed",
+    "explanation": "It provides a lower-energy pathway, speeding forward and reverse reactions equally, so equilibrium position is unchanged.",
+    "source": "Atkins, Physical Chemistry, ch. 17",
+    "url": "https://en.wikipedia.org/wiki/Catalysis"
+  },
+  {
+    "id": "chbi-0046",
+    "field": "Chemistry and biology",
+    "subfield": "Genetics",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Which scientist's pea experiments established the basic laws of inheritance?",
+    "choices": [
+      "Francis Crick",
+      "Thomas Hunt Morgan",
+      "Rosalind Franklin",
+      "Gregor Mendel"
+    ],
+    "answer": "Gregor Mendel",
+    "explanation": "Mendel published in 1866; his work was rediscovered in 1900 by de Vries, Correns and von Tschermak.",
+    "source": "Griffiths et al., Introduction to Genetic Analysis, ch. 2",
+    "url": "https://en.wikipedia.org/wiki/Gregor_Mendel"
+  },
+  {
+    "id": "chbi-0047",
+    "field": "Chemistry and biology",
+    "subfield": "Evolution",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What is genetic drift?",
+    "choices": [
+      "Random change in allele frequencies, strongest in small populations",
+      "Movement of genes between populations",
+      "Mutation of a gene over time",
+      "Change driven by natural selection"
+    ],
+    "answer": "Random change in allele frequencies, strongest in small populations",
+    "explanation": "Drift is sampling error between generations. Gene flow is movement between populations.",
+    "source": "Futuyma and Kirkpatrick, Evolution, ch. 7",
+    "url": "https://en.wikipedia.org/wiki/Genetic_drift"
+  },
+  {
+    "id": "chbi-0048",
+    "field": "Chemistry and biology",
+    "subfield": "Inorganic chemistry",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What is the chemical symbol for sodium?",
+    "choices": [
+      "Na",
+      "S",
+      "Sd",
+      "So"
+    ],
+    "answer": "Na",
+    "explanation": "Na comes from the Latin natrium. S is sulfur.",
+    "source": "IUPAC Periodic Table",
+    "url": "https://en.wikipedia.org/wiki/Sodium"
+  },
+  {
+    "id": "chbi-0049",
+    "field": "Chemistry and biology",
+    "subfield": "Physical chemistry",
+    "tier": 1,
+    "format": "numeric",
+    "prompt": "What is the molar mass of water (H₂O) in grams per mole, to the nearest whole number?",
+    "answer": "18",
+    "toleranceAbs": 0.5,
+    "unit": "g/mol",
+    "explanation": "2 × 1.008 + 16.00 ≈ 18.02 g/mol.",
+    "source": "IUPAC standard atomic weights",
+    "url": "https://en.wikipedia.org/wiki/Properties_of_water"
+  },
+  {
+    "id": "chbi-0050",
+    "field": "Chemistry and biology",
+    "subfield": "Inorganic chemistry",
+    "tier": 1,
+    "format": "numeric",
+    "prompt": "What is the atomic number of carbon?",
+    "answer": "6",
+    "toleranceAbs": 0,
+    "explanation": "Six protons. Carbon-12 defined the atomic mass unit until 2019.",
+    "source": "IUPAC Periodic Table",
+    "url": "https://en.wikipedia.org/wiki/Carbon"
+  },
+  {
+    "id": "chbi-0051",
+    "field": "Chemistry and biology",
+    "subfield": "Biochemistry",
+    "tier": 1,
+    "format": "free_text",
+    "prompt": "Which molecule is called the cell's 'energy currency'?",
+    "answer": "ATP",
+    "accepted": [
+      "ATP",
+      "adenosine triphosphate"
+    ],
+    "explanation": "Hydrolysis of ATP to ADP releases about 30.5 kJ/mol under standard conditions, coupling to many endergonic reactions.",
+    "source": "Berg, Tymoczko and Stryer, Biochemistry, ch. 15",
+    "url": "https://en.wikipedia.org/wiki/Adenosine_triphosphate"
+  },
+  {
+    "id": "chbi-0052",
+    "field": "Chemistry and biology",
+    "subfield": "Ecology",
+    "tier": 1,
+    "format": "free_text",
+    "prompt": "What term names the variety of life in a habitat or on Earth, at genetic, species and ecosystem levels?",
+    "answer": "Biodiversity",
+    "accepted": [
+      "biodiversity",
+      "biological diversity"
+    ],
+    "explanation": "The word was popularized by E. O. Wilson's 1988 volume BioDiversity.",
+    "source": "Wilson (ed.), BioDiversity (1988)",
+    "url": "https://en.wikipedia.org/wiki/Biodiversity"
+  },
+  {
+    "id": "chbi-0053",
+    "field": "Chemistry and biology",
+    "subfield": "Biochemistry",
+    "tier": 1,
+    "format": "ordering",
+    "prompt": "Put the levels of protein structure in order, simplest first.",
+    "answer": "Primary → Secondary → Tertiary → Quaternary",
+    "items": [
+      "Primary",
+      "Secondary",
+      "Tertiary",
+      "Quaternary"
+    ],
+    "explanation": "Primary is sequence; secondary is local folding such as α-helices; tertiary is the full 3D fold; quaternary is the assembly of several chains, as in haemoglobin.",
+    "source": "Berg, Tymoczko and Stryer, Biochemistry, ch. 2",
+    "url": "https://en.wikipedia.org/wiki/Protein_structure"
+  },
+  {
+    "id": "chbi-0054",
+    "field": "Chemistry and biology",
+    "subfield": "Evolution",
+    "tier": 1,
+    "format": "ordering",
+    "prompt": "Put these in order of first appearance on Earth, earliest first.",
+    "answer": "Prokaryotes → Eukaryotes → Land plants → Dinosaurs → Hominins",
+    "items": [
+      "Prokaryotes",
+      "Eukaryotes",
+      "Land plants",
+      "Dinosaurs",
+      "Hominins"
+    ],
+    "explanation": "Prokaryotes by about 3.5 billion years ago, eukaryotes around 1.8 bya, land plants about 470 mya, dinosaurs about 235 mya and hominins about 7 mya.",
+    "source": "Futuyma and Kirkpatrick, Evolution, ch. 5",
+    "url": "https://en.wikipedia.org/wiki/Timeline_of_the_evolutionary_history_of_life"
+  },
+  {
+    "id": "chbi-0055",
+    "field": "Chemistry and biology",
+    "subfield": "Organic chemistry",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What does Markovnikov's rule predict for HBr adding to propene?",
+    "choices": [
+      "No reaction occurs",
+      "Both carbons get a bromine",
+      "Br adds to the terminal carbon, giving 1-bromopropane",
+      "H adds to the carbon with more hydrogens, giving 2-bromopropane"
+    ],
+    "answer": "H adds to the carbon with more hydrogens, giving 2-bromopropane",
+    "explanation": "Protonation gives the more stable secondary carbocation. With peroxides, a radical mechanism gives the anti-Markovnikov product instead.",
+    "source": "Clayden, Greeves and Warren, Organic Chemistry, ch. 19",
+    "url": "https://en.wikipedia.org/wiki/Markovnikov's_rule"
+  },
+  {
+    "id": "chbi-0056",
+    "field": "Chemistry and biology",
+    "subfield": "Organic chemistry",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What is a racemic mixture?",
+    "choices": [
+      "Equal amounts of two enantiomers",
+      "A pure single enantiomer",
+      "A mixture of an acid and a base",
+      "A mixture of structural isomers"
+    ],
+    "answer": "Equal amounts of two enantiomers",
+    "explanation": "It shows no optical rotation. Thalidomide was sold as a racemate; its enantiomers interconvert in the body anyway.",
+    "source": "Clayden, Greeves and Warren, Organic Chemistry, ch. 14",
+    "url": "https://en.wikipedia.org/wiki/Racemic_mixture"
+  },
+  {
+    "id": "chbi-0057",
+    "field": "Chemistry and biology",
+    "subfield": "Organic chemistry",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "Which reagent reduces a ketone to a secondary alcohol but generally leaves esters untouched?",
+    "choices": [
+      "Potassium permanganate",
+      "Lithium aluminium hydride (LiAlH₄)",
+      "Ozone",
+      "Sodium borohydride (NaBH₄)"
+    ],
+    "answer": "Sodium borohydride (NaBH₄)",
+    "explanation": "NaBH₄ is milder than LiAlH₄, which also reduces esters and carboxylic acids. KMnO₄ and ozone are oxidants.",
+    "source": "Clayden, Greeves and Warren, Organic Chemistry, ch. 6",
+    "url": "https://en.wikipedia.org/wiki/Sodium_borohydride"
+  },
+  {
+    "id": "chbi-0058",
+    "field": "Chemistry and biology",
+    "subfield": "Biochemistry",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What does the Michaelis constant Km represent?",
+    "choices": [
+      "The number of active sites",
+      "The enzyme's molecular weight",
+      "The maximum reaction rate",
+      "The substrate concentration at which the reaction runs at half its maximum rate"
+    ],
+    "answer": "The substrate concentration at which the reaction runs at half its maximum rate",
+    "explanation": "A lower Km often (not always) indicates tighter substrate binding. Vmax is the rate at saturation.",
+    "source": "Berg, Tymoczko and Stryer, Biochemistry, ch. 8",
+    "url": "https://en.wikipedia.org/wiki/Michaelis–Menten_kinetics"
+  },
+  {
+    "id": "chbi-0059",
+    "field": "Chemistry and biology",
+    "subfield": "Biochemistry",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "Which vitamin is a precursor of the coenzyme NAD⁺?",
+    "choices": [
+      "Thiamine (B1)",
+      "Riboflavin (B2)",
+      "Niacin (B3)",
+      "Cobalamin (B12)"
+    ],
+    "answer": "Niacin (B3)",
+    "explanation": "Niacin provides the nicotinamide ring. Riboflavin makes FAD and FMN, and thiamine makes thiamine pyrophosphate. Niacin deficiency causes pellagra.",
+    "source": "Berg, Tymoczko and Stryer, Biochemistry, ch. 15",
+    "url": "https://en.wikipedia.org/wiki/Nicotinamide_adenine_dinucleotide"
+  },
+  {
+    "id": "chbi-0060",
+    "field": "Chemistry and biology",
+    "subfield": "Biochemistry",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What is the role of the enzyme reverse transcriptase?",
+    "choices": [
+      "Making DNA from an RNA template",
+      "Cutting DNA at specific sites",
+      "Joining DNA fragments",
+      "Making RNA from a DNA template"
+    ],
+    "answer": "Making DNA from an RNA template",
+    "explanation": "Discovered by Temin and Baltimore in 1970 in retroviruses, it is essential to HIV and to cDNA cloning and RT-PCR.",
+    "source": "Alberts et al., Molecular Biology of the Cell, ch. 5",
+    "url": "https://en.wikipedia.org/wiki/Reverse_transcriptase"
+  },
+  {
+    "id": "chbi-0061",
+    "field": "Chemistry and biology",
+    "subfield": "Genetics",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What does the Hardy–Weinberg principle predict, absent evolutionary forces?",
+    "choices": [
+      "Recessive alleles disappear",
+      "Allele and genotype frequencies stay constant across generations",
+      "Dominant alleles become more common over time",
+      "Mutation rates stay constant"
+    ],
+    "answer": "Allele and genotype frequencies stay constant across generations",
+    "explanation": "With random mating, no selection, mutation, migration or drift, genotype frequencies settle at p², 2pq, q² after one generation and stay there.",
+    "source": "Griffiths et al., Introduction to Genetic Analysis, ch. 18",
+    "url": "https://en.wikipedia.org/wiki/Hardy–Weinberg_principle"
+  },
+  {
+    "id": "chbi-0062",
+    "field": "Chemistry and biology",
+    "subfield": "Genetics",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What is a frameshift mutation?",
+    "choices": [
+      "A single base swapped for another",
+      "An insertion or deletion of nucleotides not a multiple of three, shifting the reading frame",
+      "A gene being duplicated",
+      "Two chromosomes exchanging arms"
+    ],
+    "answer": "An insertion or deletion of nucleotides not a multiple of three, shifting the reading frame",
+    "explanation": "Every codon downstream is misread, usually producing a premature stop. A single base change is a point substitution.",
+    "source": "Griffiths et al., Introduction to Genetic Analysis, ch. 16",
+    "url": "https://en.wikipedia.org/wiki/Frameshift_mutation"
+  },
+  {
+    "id": "chbi-0063",
+    "field": "Chemistry and biology",
+    "subfield": "Genetics",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What does the CRISPR-Cas9 system use to find its target DNA?",
+    "choices": [
+      "Random cutting followed by repair",
+      "A zinc-finger domain",
+      "A guide RNA complementary to the target, next to a PAM motif",
+      "A protein that reads DNA sequence directly"
+    ],
+    "answer": "A guide RNA complementary to the target, next to a PAM motif",
+    "explanation": "Cas9 checks for a PAM (NGG for Streptococcus pyogenes Cas9) then pairs the guide RNA with DNA. Doudna and Charpentier won the 2020 Nobel Prize in Chemistry.",
+    "source": "Jinek et al., Science 337 (2012)",
+    "url": "https://en.wikipedia.org/wiki/CRISPR"
+  },
+  {
+    "id": "chbi-0064",
+    "field": "Chemistry and biology",
+    "subfield": "Evolution",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What is the Red Queen hypothesis?",
+    "choices": [
+      "Species must keep evolving just to keep pace with co-evolving rivals and parasites",
+      "The first species in a niche always wins",
+      "Sexual selection favors brightly coloured males",
+      "Species evolve faster when isolated on islands"
+    ],
+    "answer": "Species must keep evolving just to keep pace with co-evolving rivals and parasites",
+    "explanation": "Leigh Van Valen (1973) named it after Lewis Carroll's queen, who must run to stay in place. It is also proposed to explain the maintenance of sex.",
+    "source": "Van Valen, Evolutionary Theory 1 (1973)",
+    "url": "https://en.wikipedia.org/wiki/Red_Queen_hypothesis"
+  },
+  {
+    "id": "chbi-0065",
+    "field": "Chemistry and biology",
+    "subfield": "Evolution",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What is punctuated equilibrium?",
+    "choices": [
+      "Constant, slow change in every lineage",
+      "Extinction of all species at regular intervals",
+      "Long periods of morphological stasis broken by rapid bursts of change at speciation",
+      "Equal birth and death rates in a population"
+    ],
+    "answer": "Long periods of morphological stasis broken by rapid bursts of change at speciation",
+    "explanation": "Proposed by Niles Eldredge and Stephen Jay Gould in 1972 to explain patterns in the fossil record, as opposed to phyletic gradualism.",
+    "source": "Eldredge and Gould, in Models in Paleobiology (1972)",
+    "url": "https://en.wikipedia.org/wiki/Punctuated_equilibrium"
+  },
+  {
+    "id": "chbi-0066",
+    "field": "Chemistry and biology",
+    "subfield": "Ecology",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "In r/K selection theory, what characterizes r-selected species?",
+    "choices": [
+      "Few large offspring with extensive care",
+      "Many small offspring with little parental care",
+      "Stable populations near carrying capacity",
+      "Long lifespans and slow maturation"
+    ],
+    "answer": "Many small offspring with little parental care",
+    "explanation": "r is the intrinsic growth rate; K the carrying capacity. Mice and dandelions tend toward r, elephants toward K. Modern life-history theory treats this as a simplification.",
+    "source": "Begon, Townsend and Harper, Ecology, ch. 4",
+    "url": "https://en.wikipedia.org/wiki/R/K_selection_theory"
+  },
+  {
+    "id": "chbi-0067",
+    "field": "Chemistry and biology",
+    "subfield": "Ecology",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What does the competitive exclusion principle state?",
+    "choices": [
+      "Invasive species always win",
+      "Predators always exclude prey",
+      "Species with more offspring exclude others",
+      "Two species competing for exactly the same limiting resource cannot coexist indefinitely"
+    ],
+    "answer": "Two species competing for exactly the same limiting resource cannot coexist indefinitely",
+    "explanation": "Gause's principle, from his Paramecium experiments (1934). Coexistence requires niche differentiation.",
+    "source": "Gause, The Struggle for Existence (1934)",
+    "url": "https://en.wikipedia.org/wiki/Competitive_exclusion_principle"
+  },
+  {
+    "id": "chbi-0068",
+    "field": "Chemistry and biology",
+    "subfield": "Physical chemistry",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What does a negative Gibbs free energy change (ΔG < 0) indicate?",
+    "choices": [
+      "The reaction is at equilibrium",
+      "The reaction is fast",
+      "The reaction absorbs heat",
+      "The reaction is spontaneous at constant temperature and pressure"
+    ],
+    "answer": "The reaction is spontaneous at constant temperature and pressure",
+    "explanation": "ΔG = ΔH − TΔS. Spontaneous does not mean fast: diamond turning to graphite has ΔG < 0 but is immeasurably slow.",
+    "source": "Atkins, Physical Chemistry, ch. 3",
+    "url": "https://en.wikipedia.org/wiki/Gibbs_free_energy"
+  },
+  {
+    "id": "chbi-0069",
+    "field": "Chemistry and biology",
+    "subfield": "Physical chemistry",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "How does the rate of a first-order reaction depend on reactant concentration?",
+    "choices": [
+      "Proportional to its square",
+      "Inversely proportional to it",
+      "Independent of it",
+      "Directly proportional to it"
+    ],
+    "answer": "Directly proportional to it",
+    "explanation": "Rate = k[A], giving exponential decay and a concentration-independent half-life of ln 2 / k, as in radioactive decay.",
+    "source": "Atkins, Physical Chemistry, ch. 17",
+    "url": "https://en.wikipedia.org/wiki/Rate_equation"
+  },
+  {
+    "id": "chbi-0070",
+    "field": "Chemistry and biology",
+    "subfield": "Inorganic chemistry",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What shape does VSEPR theory predict for a water molecule?",
+    "choices": [
+      "Tetrahedral, with all four positions holding atoms",
+      "Trigonal planar",
+      "Linear",
+      "Bent, with an angle of about 104.5°"
+    ],
+    "answer": "Bent, with an angle of about 104.5°",
+    "explanation": "Two bonding pairs and two lone pairs give a tetrahedral electron arrangement; lone pairs squeeze the H–O–H angle below 109.5°.",
+    "source": "Housecroft and Sharpe, Inorganic Chemistry, ch. 2",
+    "url": "https://en.wikipedia.org/wiki/VSEPR_theory"
+  },
+  {
+    "id": "chbi-0071",
+    "field": "Chemistry and biology",
+    "subfield": "Inorganic chemistry",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What makes a ligand 'chelating'?",
+    "choices": [
+      "It carries a positive charge",
+      "It only binds noble metals",
+      "It forms a covalent bond to carbon",
+      "It binds a single metal ion through two or more donor atoms"
+    ],
+    "answer": "It binds a single metal ion through two or more donor atoms",
+    "explanation": "EDTA binds through six donor atoms. The chelate effect is mostly entropic: one chelate displaces several monodentate ligands.",
+    "source": "Housecroft and Sharpe, Inorganic Chemistry, ch. 7",
+    "url": "https://en.wikipedia.org/wiki/Chelation"
+  },
+  {
+    "id": "chbi-0072",
+    "field": "Chemistry and biology",
+    "subfield": "Biochemistry",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What does the sodium–potassium pump move with each ATP it hydrolyses?",
+    "choices": [
+      "2 Na⁺ out and 3 K⁺ in",
+      "3 Na⁺ out and 2 K⁺ in",
+      "1 Na⁺ in and 1 K⁺ out",
+      "3 Na⁺ in and 2 K⁺ out"
+    ],
+    "answer": "3 Na⁺ out and 2 K⁺ in",
+    "explanation": "The unequal exchange makes it electrogenic. Jens Skou discovered it and shared the 1997 Nobel Prize in Chemistry.",
+    "source": "Berg, Tymoczko and Stryer, Biochemistry, ch. 13",
+    "url": "https://en.wikipedia.org/wiki/Na⁺/K⁺-ATPase"
+  },
+  {
+    "id": "chbi-0073",
+    "field": "Chemistry and biology",
+    "subfield": "Genetics",
+    "tier": 2,
+    "format": "numeric",
+    "prompt": "About how many protein-coding genes are in the human genome? Give your answer to the nearest thousand.",
+    "answer": "20000",
+    "tolerance": 0.1,
+    "explanation": "Current estimates are roughly 19,000–20,000, far fewer than the 100,000 once expected.",
+    "source": "GENCODE; Amaral et al., Nature 2023",
+    "url": "https://en.wikipedia.org/wiki/Human_genome"
+  },
+  {
+    "id": "chbi-0074",
+    "field": "Chemistry and biology",
+    "subfield": "Physical chemistry",
+    "tier": 2,
+    "format": "numeric",
+    "prompt": "What is the pH of a 0.01 M solution of hydrochloric acid?",
+    "answer": "2",
+    "toleranceAbs": 0.05,
+    "explanation": "HCl is a strong acid and dissociates completely, so [H⁺] = 10⁻² M and pH = −log 10⁻² = 2.",
+    "source": "Atkins, Physical Chemistry, ch. 6",
+    "url": "https://en.wikipedia.org/wiki/PH"
+  },
+  {
+    "id": "chbi-0075",
+    "field": "Chemistry and biology",
+    "subfield": "Organic chemistry",
+    "tier": 2,
+    "format": "free_text",
+    "prompt": "What is the name for a molecule that is not superimposable on its mirror image?",
+    "answer": "Chiral",
+    "accepted": [
+      "chiral",
+      "chiral molecule",
+      "chirality"
+    ],
+    "explanation": "Lord Kelvin coined the term from the Greek for hand. A carbon with four different substituents is the usual source.",
+    "source": "Clayden, Greeves and Warren, Organic Chemistry, ch. 14",
+    "url": "https://en.wikipedia.org/wiki/Chirality_(chemistry)"
+  },
+  {
+    "id": "chbi-0076",
+    "field": "Chemistry and biology",
+    "subfield": "Genetics",
+    "tier": 2,
+    "format": "free_text",
+    "prompt": "What technique, invented by Kary Mullis in 1983, amplifies a DNA segment exponentially through repeated heating and cooling cycles?",
+    "answer": "Polymerase chain reaction",
+    "accepted": [
+      "PCR",
+      "polymerase chain reaction"
+    ],
+    "explanation": "Thermostable Taq polymerase made it practical. Mullis shared the 1993 Nobel Prize in Chemistry.",
+    "source": "Saiki et al., Science 239 (1988)",
+    "url": "https://en.wikipedia.org/wiki/Polymerase_chain_reaction"
+  },
+  {
+    "id": "chbi-0077",
+    "field": "Chemistry and biology",
+    "subfield": "Biochemistry",
+    "tier": 2,
+    "format": "ordering",
+    "prompt": "Put the flow of information in gene expression in order.",
+    "answer": "DNA → Pre-mRNA → Mature mRNA → Polypeptide",
+    "items": [
+      "DNA",
+      "Pre-mRNA",
+      "Mature mRNA",
+      "Polypeptide"
+    ],
+    "explanation": "Transcription makes pre-mRNA; splicing, capping and polyadenylation make mature mRNA in eukaryotes; translation makes protein.",
+    "source": "Alberts et al., Molecular Biology of the Cell, ch. 6",
+    "url": "https://en.wikipedia.org/wiki/Central_dogma_of_molecular_biology"
+  },
+  {
+    "id": "chbi-0078",
+    "field": "Chemistry and biology",
+    "subfield": "Biochemistry",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "Which enzyme catalyses the committed, rate-limiting step of cholesterol synthesis and is the target of statins?",
+    "choices": [
+      "HMG-CoA reductase",
+      "Squalene synthase",
+      "Fatty acid synthase",
+      "Acetyl-CoA carboxylase"
+    ],
+    "answer": "HMG-CoA reductase",
+    "explanation": "It reduces HMG-CoA to mevalonate. Acetyl-CoA carboxylase controls fatty acid synthesis instead.",
+    "source": "Berg, Tymoczko and Stryer, Biochemistry, ch. 26",
+    "url": "https://en.wikipedia.org/wiki/HMG-CoA_reductase"
+  },
+  {
+    "id": "chbi-0079",
+    "field": "Chemistry and biology",
+    "subfield": "Biochemistry",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "What does the Bohr effect describe?",
+    "choices": [
+      "Haemoglobin binding oxygen cooperatively",
+      "Myoglobin releasing oxygen at high altitude",
+      "Lower pH and higher CO₂ reduce haemoglobin's oxygen affinity",
+      "Carbon monoxide binding haemoglobin more tightly than oxygen"
+    ],
+    "answer": "Lower pH and higher CO₂ reduce haemoglobin's oxygen affinity",
+    "explanation": "Christian Bohr (1904) found that acid and CO₂ shift the curve right, helping release O₂ to active tissue. Cooperative binding gives the sigmoid curve itself.",
+    "source": "Berg, Tymoczko and Stryer, Biochemistry, ch. 7",
+    "url": "https://en.wikipedia.org/wiki/Bohr_effect"
+  },
+  {
+    "id": "chbi-0080",
+    "field": "Chemistry and biology",
+    "subfield": "Organic chemistry",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "What does Baldwin's rules predict for ring closures?",
+    "choices": [
+      "Which ring-forming reactions are favoured based on ring size and the geometry of the attack",
+      "Which enantiomer forms in a Diels–Alder reaction",
+      "The stability of carbocations",
+      "The acidity of alcohols"
+    ],
+    "answer": "Which ring-forming reactions are favoured based on ring size and the geometry of the attack",
+    "explanation": "Jack Baldwin (1976) classified closures as exo/endo and tet/trig/dig; for example, 5-exo-trig is favoured and 5-endo-trig disfavoured.",
+    "source": "Baldwin, Journal of the Chemical Society, Chemical Communications (1976)",
+    "url": "https://en.wikipedia.org/wiki/Baldwin's_rules"
+  },
+  {
+    "id": "chbi-0081",
+    "field": "Chemistry and biology",
+    "subfield": "Organic chemistry",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "Why does trans-decalin not undergo ring flipping, while cis-decalin does?",
+    "choices": [
+      "Cis-decalin has no ring strain",
+      "Trans-decalin is planar",
+      "The trans ring fusion would need both junction bonds to become axial, which is impossible",
+      "Trans-decalin has a double bond"
+    ],
+    "answer": "The trans ring fusion would need both junction bonds to become axial, which is impossible",
+    "explanation": "In trans-decalin the bonds to the second ring are both equatorial; flipping would make them axial, too far apart to span a ring.",
+    "source": "Clayden, Greeves and Warren, Organic Chemistry, ch. 18",
+    "url": "https://en.wikipedia.org/wiki/Decalin"
+  },
+  {
+    "id": "chbi-0082",
+    "field": "Chemistry and biology",
+    "subfield": "Genetics",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "What is the Lyon hypothesis?",
+    "choices": [
+      "One X chromosome is randomly inactivated in each cell of female mammals",
+      "Mitochondria are inherited only from the mother",
+      "Y chromosomes are progressively shrinking",
+      "Genes on the same chromosome are inherited together"
+    ],
+    "answer": "One X chromosome is randomly inactivated in each cell of female mammals",
+    "explanation": "Mary Lyon proposed it in 1961, explaining calico cats' mosaic coats. The inactive X condenses into a Barr body, silenced by the XIST RNA.",
+    "source": "Lyon, Nature 190 (1961)",
+    "url": "https://en.wikipedia.org/wiki/X-inactivation"
+  },
+  {
+    "id": "chbi-0083",
+    "field": "Chemistry and biology",
+    "subfield": "Genetics",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "What phenomenon causes Huntington's disease to appear earlier and more severely in successive generations?",
+    "choices": [
+      "Mitochondrial heteroplasmy",
+      "Anticipation from CAG-repeat expansion",
+      "Genomic imprinting",
+      "Incomplete dominance"
+    ],
+    "answer": "Anticipation from CAG-repeat expansion",
+    "explanation": "Repeats of more than about 36 CAGs cause disease and tend to expand, especially through the paternal line.",
+    "source": "Griffiths et al., Introduction to Genetic Analysis, ch. 16",
+    "url": "https://en.wikipedia.org/wiki/Genetic_anticipation"
+  },
+  {
+    "id": "chbi-0084",
+    "field": "Chemistry and biology",
+    "subfield": "Evolution",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "What does Fisher's fundamental theorem of natural selection state?",
+    "choices": [
+      "Fitness always increases in small populations",
+      "The fittest genotype always becomes fixed",
+      "Neutral mutations accumulate at the mutation rate",
+      "The rate of increase in mean fitness equals the additive genetic variance in fitness"
+    ],
+    "answer": "The rate of increase in mean fitness equals the additive genetic variance in fitness",
+    "explanation": "Fisher (1930) stated it obscurely; Price (1972) clarified that it refers only to the partial change due to selection, holding the environment fixed.",
+    "source": "Fisher, The Genetical Theory of Natural Selection (1930)",
+    "url": "https://en.wikipedia.org/wiki/Fisher's_fundamental_theorem_of_natural_selection"
+  },
+  {
+    "id": "chbi-0085",
+    "field": "Chemistry and biology",
+    "subfield": "Evolution",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "What did Kimura's neutral theory claim about molecular evolution?",
+    "choices": [
+      "Mutations never become fixed",
+      "Natural selection drives most changes at the DNA level",
+      "Molecular change is always adaptive",
+      "Most fixed mutations are selectively neutral and fixed by drift"
+    ],
+    "answer": "Most fixed mutations are selectively neutral and fixed by drift",
+    "explanation": "Kimura (1968) argued that the substitution rate of neutral alleles equals the mutation rate, explaining the molecular clock's regularity.",
+    "source": "Kimura, Nature 217 (1968)",
+    "url": "https://en.wikipedia.org/wiki/Neutral_theory_of_molecular_evolution"
+  },
+  {
+    "id": "chbi-0086",
+    "field": "Chemistry and biology",
+    "subfield": "Inorganic chemistry",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "Why are octahedral copper(II) complexes usually elongated along one axis?",
+    "choices": [
+      "The lanthanide contraction",
+      "A trans influence",
+      "Steric repulsion of large ligands",
+      "Jahn–Teller distortion of the degenerate d⁹ configuration"
+    ],
+    "answer": "Jahn–Teller distortion of the degenerate d⁹ configuration",
+    "explanation": "An uneven occupation of the eg orbitals is unstable; distortion lifts the degeneracy and lowers the energy.",
+    "source": "Housecroft and Sharpe, Inorganic Chemistry, ch. 20",
+    "url": "https://en.wikipedia.org/wiki/Jahn–Teller_effect"
+  },
+  {
+    "id": "chbi-0087",
+    "field": "Chemistry and biology",
+    "subfield": "Physical chemistry",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "What does the Eyring equation relate a reaction's rate constant to?",
+    "choices": [
+      "The equilibrium constant of the overall reaction",
+      "Only the collision frequency",
+      "The Gibbs energy of activation of the transition state",
+      "The heat capacity of the products"
+    ],
+    "answer": "The Gibbs energy of activation of the transition state",
+    "explanation": "k = (k_BT/h) e^(−ΔG‡/RT), from transition state theory (Eyring, Evans and Polanyi, 1935).",
+    "source": "Atkins, Physical Chemistry, ch. 18",
+    "url": "https://en.wikipedia.org/wiki/Eyring_equation"
+  },
+  {
+    "id": "chbi-0088",
+    "field": "Chemistry and biology",
+    "subfield": "Ecology",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "What does the theory of island biogeography predict sets the number of species on an island?",
+    "choices": [
+      "The island's age alone",
+      "Its latitude alone",
+      "A balance between immigration and extinction, depending on island size and isolation",
+      "The number of predators present"
+    ],
+    "answer": "A balance between immigration and extinction, depending on island size and isolation",
+    "explanation": "MacArthur and Wilson (1967): larger islands have lower extinction, nearer islands higher immigration. Simberloff and Wilson tested it by fumigating mangrove islets.",
+    "source": "MacArthur and Wilson, The Theory of Island Biogeography (1967)",
+    "url": "https://en.wikipedia.org/wiki/Insular_biogeography"
+  },
+  {
+    "id": "chbi-0089",
+    "field": "Chemistry and biology",
+    "subfield": "Biochemistry",
+    "tier": 3,
+    "format": "numeric",
+    "prompt": "How many ATP equivalents does the urea cycle consume to make one molecule of urea?",
+    "answer": "4",
+    "toleranceAbs": 0,
+    "explanation": "Three ATP are used, but argininosuccinate synthetase cleaves one to AMP and pyrophosphate, costing two high-energy bonds, so the total is four.",
+    "source": "Berg, Tymoczko and Stryer, Biochemistry, ch. 23",
+    "url": "https://en.wikipedia.org/wiki/Urea_cycle"
+  },
+  {
+    "id": "chbi-0090",
+    "field": "Chemistry and biology",
+    "subfield": "Biochemistry",
+    "tier": 3,
+    "format": "free_text",
+    "prompt": "Which enzyme, the most abundant protein on Earth, fixes CO₂ in the Calvin cycle?",
+    "answer": "RuBisCO",
+    "accepted": [
+      "rubisco",
+      "ribulose-1,5-bisphosphate carboxylase/oxygenase",
+      "ribulose bisphosphate carboxylase"
+    ],
+    "explanation": "It is slow, a few reactions a second, and also reacts with O₂, causing photorespiration; C4 and CAM plants evolved to concentrate CO₂ around it.",
+    "source": "Berg, Tymoczko and Stryer, Biochemistry, ch. 20",
+    "url": "https://en.wikipedia.org/wiki/RuBisCO"
   }
 ]

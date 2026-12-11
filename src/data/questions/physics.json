@@ -632,5 +632,1078 @@
     "tags": [
       "electroweak"
     ]
+  },
+  {
+    "id": "phys-0031",
+    "field": "Physics",
+    "subfield": "Classical mechanics",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Which of Newton's laws says that every action has an equal and opposite reaction?",
+    "choices": [
+      "The second law",
+      "The first law",
+      "The third law",
+      "The law of universal gravitation"
+    ],
+    "answer": "The third law",
+    "explanation": "Forces come in pairs acting on different bodies: a rocket pushes exhaust backward and the exhaust pushes the rocket forward.",
+    "source": "Halliday, Resnick and Walker, Fundamentals of Physics, ch. 5",
+    "url": "https://en.wikipedia.org/wiki/Newton's_laws_of_motion"
+  },
+  {
+    "id": "phys-0032",
+    "field": "Physics",
+    "subfield": "Classical mechanics",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What is the SI unit of force?",
+    "choices": [
+      "Watt",
+      "Newton",
+      "Pascal",
+      "Joule"
+    ],
+    "answer": "Newton",
+    "explanation": "One newton is the force that accelerates 1 kg at 1 m/s². The joule measures energy, the watt power and the pascal pressure.",
+    "source": "BIPM, The International System of Units (2019)",
+    "url": "https://en.wikipedia.org/wiki/Newton_(unit)"
+  },
+  {
+    "id": "phys-0033",
+    "field": "Physics",
+    "subfield": "Electromagnetism",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Ohm's law relates which three quantities?",
+    "choices": [
+      "Voltage, current and resistance",
+      "Force, charge and field",
+      "Power, energy and time",
+      "Charge, mass and time"
+    ],
+    "answer": "Voltage, current and resistance",
+    "explanation": "V = IR. It holds for ohmic conductors like metals at constant temperature but not for diodes or gas discharges.",
+    "source": "Halliday, Resnick and Walker, Fundamentals of Physics, ch. 26",
+    "url": "https://en.wikipedia.org/wiki/Ohm's_law"
+  },
+  {
+    "id": "phys-0034",
+    "field": "Physics",
+    "subfield": "Optics",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Why does a straw look bent where it enters a glass of water?",
+    "choices": [
+      "The straw really bends under water pressure",
+      "Light reflects off the surface of the water",
+      "Water magnifies everything inside it",
+      "Light refracts as it crosses between water and air"
+    ],
+    "answer": "Light refracts as it crosses between water and air",
+    "explanation": "Light changes speed and direction at the boundary, so rays from the submerged part reach the eye from a shifted direction. Snell's law gives the angles.",
+    "source": "Hecht, Optics, ch. 4",
+    "url": "https://en.wikipedia.org/wiki/Refraction"
+  },
+  {
+    "id": "phys-0035",
+    "field": "Physics",
+    "subfield": "Thermodynamics",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What does the first law of thermodynamics express?",
+    "choices": [
+      "That absolute zero cannot be reached",
+      "Conservation of energy",
+      "That heat flows from cold to hot",
+      "That entropy always increases"
+    ],
+    "answer": "Conservation of energy",
+    "explanation": "ΔU = Q − W: a system's internal energy changes by the heat added minus the work it does. The entropy statement is the second law.",
+    "source": "Schroeder, An Introduction to Thermal Physics, ch. 1",
+    "url": "https://en.wikipedia.org/wiki/First_law_of_thermodynamics"
+  },
+  {
+    "id": "phys-0036",
+    "field": "Physics",
+    "subfield": "Astrophysics",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "About how long does sunlight take to reach Earth?",
+    "choices": [
+      "About 1 day",
+      "About 8 minutes",
+      "About 8 seconds",
+      "About 1 hour"
+    ],
+    "answer": "About 8 minutes",
+    "explanation": "At an average distance of about 150 million km and light speed of about 300,000 km/s the trip takes roughly 499 seconds, a little over 8 minutes.",
+    "source": "IAU, astronomical unit (2012)",
+    "url": "https://en.wikipedia.org/wiki/Astronomical_unit"
+  },
+  {
+    "id": "phys-0037",
+    "field": "Physics",
+    "subfield": "Nuclear physics",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Which particles make up an atomic nucleus?",
+    "choices": [
+      "Protons and electrons",
+      "Only protons",
+      "Electrons and neutrons",
+      "Protons and neutrons"
+    ],
+    "answer": "Protons and neutrons",
+    "explanation": "Nucleons, protons and neutrons, are bound by the residual strong force. Electrons occupy orbitals around the nucleus.",
+    "source": "Krane, Introductory Nuclear Physics, ch. 3",
+    "url": "https://en.wikipedia.org/wiki/Atomic_nucleus"
+  },
+  {
+    "id": "phys-0038",
+    "field": "Physics",
+    "subfield": "Electromagnetism",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What happens when two like magnetic poles are brought together?",
+    "choices": [
+      "Nothing happens",
+      "They cancel and both lose their magnetism",
+      "They attract",
+      "They repel"
+    ],
+    "answer": "They repel",
+    "explanation": "Like poles (north–north or south–south) repel and unlike poles attract, mirroring the rule for electric charges.",
+    "source": "Halliday, Resnick and Walker, Fundamentals of Physics, ch. 32",
+    "url": "https://en.wikipedia.org/wiki/Magnet"
+  },
+  {
+    "id": "phys-0039",
+    "field": "Physics",
+    "subfield": "Classical mechanics",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What is the formula for kinetic energy?",
+    "choices": [
+      "mv",
+      "Fd²",
+      "½mv²",
+      "mgh"
+    ],
+    "answer": "½mv²",
+    "explanation": "Kinetic energy is ½mv². mgh is gravitational potential energy near Earth's surface, and mv is momentum.",
+    "source": "Halliday, Resnick and Walker, Fundamentals of Physics, ch. 7",
+    "url": "https://en.wikipedia.org/wiki/Kinetic_energy"
+  },
+  {
+    "id": "phys-0040",
+    "field": "Physics",
+    "subfield": "Quantum",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Who first proposed that energy is emitted in discrete quanta, to explain black-body radiation?",
+    "choices": [
+      "Erwin Schrödinger",
+      "Albert Einstein",
+      "Max Planck",
+      "Niels Bohr"
+    ],
+    "answer": "Max Planck",
+    "explanation": "In December 1900 Planck assumed oscillators emit energy in units of hν. Einstein extended the idea to light itself in 1905.",
+    "source": "Kragh, Quantum Generations, ch. 5",
+    "url": "https://en.wikipedia.org/wiki/Planck's_law"
+  },
+  {
+    "id": "phys-0041",
+    "field": "Physics",
+    "subfield": "Optics",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Which colour of visible light has the longest wavelength?",
+    "choices": [
+      "Violet",
+      "Green",
+      "Red",
+      "Blue"
+    ],
+    "answer": "Red",
+    "explanation": "Visible light runs from about 380 nm (violet) to about 750 nm (red). Longer than red is infrared.",
+    "source": "Hecht, Optics, ch. 3",
+    "url": "https://en.wikipedia.org/wiki/Visible_spectrum"
+  },
+  {
+    "id": "phys-0042",
+    "field": "Physics",
+    "subfield": "Fluid dynamics",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Why does an object float?",
+    "choices": [
+      "Air trapped inside always lifts it",
+      "Water pressure is lower underneath it",
+      "The buoyant force, equal to the weight of displaced fluid, balances its weight",
+      "Surface tension holds it up"
+    ],
+    "answer": "The buoyant force, equal to the weight of displaced fluid, balances its weight",
+    "explanation": "Archimedes' principle: the upward force equals the weight of fluid displaced. A steel ship floats because its hull displaces a large volume of water.",
+    "source": "Halliday, Resnick and Walker, Fundamentals of Physics, ch. 14",
+    "url": "https://en.wikipedia.org/wiki/Archimedes'_principle"
+  },
+  {
+    "id": "phys-0043",
+    "field": "Physics",
+    "subfield": "Relativity",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "According to special relativity, what is the same for all inertial observers?",
+    "choices": [
+      "The length of a moving rod",
+      "The mass of a moving object",
+      "The speed of light in a vacuum",
+      "The time between two events"
+    ],
+    "answer": "The speed of light in a vacuum",
+    "explanation": "Einstein's second postulate. Lengths and time intervals depend on the observer's frame.",
+    "source": "Einstein, 'On the Electrodynamics of Moving Bodies' (1905)",
+    "url": "https://en.wikipedia.org/wiki/Special_relativity"
+  },
+  {
+    "id": "phys-0044",
+    "field": "Physics",
+    "subfield": "Astrophysics",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What is a light-year a unit of?",
+    "choices": [
+      "Time",
+      "Distance",
+      "Brightness",
+      "Speed"
+    ],
+    "answer": "Distance",
+    "explanation": "It is the distance light travels in one Julian year, about 9.46 × 10¹⁵ m.",
+    "source": "IAU Style Manual",
+    "url": "https://en.wikipedia.org/wiki/Light-year"
+  },
+  {
+    "id": "phys-0045",
+    "field": "Physics",
+    "subfield": "Nuclear physics",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What is the half-life of a radioactive isotope?",
+    "choices": [
+      "The time for its radiation to become half as energetic",
+      "Half the time a nucleus can survive",
+      "Half the age of the isotope",
+      "The time for half of a sample's nuclei to decay"
+    ],
+    "answer": "The time for half of a sample's nuclei to decay",
+    "explanation": "Decay is random, so the number remaining falls exponentially: after n half-lives, (1/2)ⁿ remains. Carbon-14's half-life is about 5,730 years.",
+    "source": "Krane, Introductory Nuclear Physics, ch. 6",
+    "url": "https://en.wikipedia.org/wiki/Half-life"
+  },
+  {
+    "id": "phys-0046",
+    "field": "Physics",
+    "subfield": "Thermodynamics",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "At sea level, at what temperature does pure water boil in Fahrenheit?",
+    "choices": [
+      "180 °F",
+      "273 °F",
+      "212 °F",
+      "100 °F"
+    ],
+    "answer": "212 °F",
+    "explanation": "100 °C is 212 °F. The Fahrenheit scale puts 180 degrees between freezing (32 °F) and boiling.",
+    "source": "NIST, temperature scales",
+    "url": "https://en.wikipedia.org/wiki/Fahrenheit"
+  },
+  {
+    "id": "phys-0047",
+    "field": "Physics",
+    "subfield": "Electromagnetism",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Which particle carries a negative electric charge?",
+    "choices": [
+      "Photon",
+      "Electron",
+      "Neutron",
+      "Proton"
+    ],
+    "answer": "Electron",
+    "explanation": "The electron carries −e. The proton carries +e, while the neutron and photon are neutral.",
+    "source": "Griffiths, Introduction to Elementary Particles, ch. 1",
+    "url": "https://en.wikipedia.org/wiki/Electron"
+  },
+  {
+    "id": "phys-0048",
+    "field": "Physics",
+    "subfield": "Classical mechanics",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "In the absence of air resistance, how do a feather and a hammer fall when dropped together?",
+    "choices": [
+      "They hit the ground at the same time",
+      "The hammer lands first",
+      "The feather lands first",
+      "The feather floats"
+    ],
+    "answer": "They hit the ground at the same time",
+    "explanation": "All bodies fall with the same acceleration in a vacuum. Apollo 15 astronaut David Scott demonstrated it on the Moon in 1971.",
+    "source": "NASA, Apollo 15 Lunar Surface Journal",
+    "url": "https://en.wikipedia.org/wiki/Equivalence_principle"
+  },
+  {
+    "id": "phys-0049",
+    "field": "Physics",
+    "subfield": "Electromagnetism",
+    "tier": 1,
+    "format": "numeric",
+    "prompt": "What is the speed of light in a vacuum, in km/s? Give the nearest thousand.",
+    "answer": "300000",
+    "toleranceAbs": 1000,
+    "unit": "km/s",
+    "explanation": "It is exactly 299,792.458 km/s, a defined value since 1983 when the metre was redefined in terms of it.",
+    "source": "BIPM, The International System of Units (2019)",
+    "url": "https://en.wikipedia.org/wiki/Speed_of_light"
+  },
+  {
+    "id": "phys-0050",
+    "field": "Physics",
+    "subfield": "Classical mechanics",
+    "tier": 1,
+    "format": "numeric",
+    "prompt": "A car travels 150 km in 2 hours. What is its average speed in km/h?",
+    "answer": "75",
+    "toleranceAbs": 0,
+    "unit": "km/h",
+    "explanation": "Average speed is total distance over total time: 150 / 2 = 75 km/h.",
+    "source": "Halliday, Resnick and Walker, Fundamentals of Physics, ch. 2",
+    "url": "https://en.wikipedia.org/wiki/Speed"
+  },
+  {
+    "id": "phys-0051",
+    "field": "Physics",
+    "subfield": "Electromagnetism",
+    "tier": 1,
+    "format": "free_text",
+    "prompt": "What is the SI unit of electrical resistance?",
+    "answer": "Ohm",
+    "accepted": [
+      "ohm",
+      "ohms"
+    ],
+    "explanation": "Named after Georg Ohm and written Ω, one ohm passes one ampere under one volt.",
+    "source": "BIPM, The International System of Units (2019)",
+    "url": "https://en.wikipedia.org/wiki/Ohm"
+  },
+  {
+    "id": "phys-0052",
+    "field": "Physics",
+    "subfield": "Astrophysics",
+    "tier": 1,
+    "format": "free_text",
+    "prompt": "What is the name of the galaxy that contains our Solar System?",
+    "answer": "Milky Way",
+    "accepted": [
+      "Milky Way",
+      "the Milky Way",
+      "Milky Way galaxy"
+    ],
+    "explanation": "It is a barred spiral about 100,000 light-years across; the Sun orbits about 26,000 light-years from its centre.",
+    "source": "Carroll and Ostlie, An Introduction to Modern Astrophysics, ch. 24",
+    "url": "https://en.wikipedia.org/wiki/Milky_Way"
+  },
+  {
+    "id": "phys-0053",
+    "field": "Physics",
+    "subfield": "Astrophysics",
+    "tier": 1,
+    "format": "ordering",
+    "prompt": "Put these planets in order of distance from the Sun, nearest first.",
+    "answer": "Mercury → Venus → Mars → Jupiter → Neptune",
+    "items": [
+      "Mercury",
+      "Venus",
+      "Mars",
+      "Jupiter",
+      "Neptune"
+    ],
+    "explanation": "Mercury 0.39 AU, Venus 0.72, (Earth 1.0), Mars 1.52, Jupiter 5.2 and Neptune about 30 AU.",
+    "source": "NASA Planetary Fact Sheet",
+    "url": "https://en.wikipedia.org/wiki/Solar_System"
+  },
+  {
+    "id": "phys-0054",
+    "field": "Physics",
+    "subfield": "Classical mechanics",
+    "tier": 1,
+    "format": "ordering",
+    "prompt": "Put these in order of the gravitational acceleration at their surface, weakest first.",
+    "answer": "Moon → Mars → Earth → Jupiter",
+    "items": [
+      "Moon",
+      "Mars",
+      "Earth",
+      "Jupiter"
+    ],
+    "explanation": "Surface gravity is about 1.62 m/s² on the Moon, 3.7 on Mars, 9.8 on Earth and about 24.8 at Jupiter's cloud tops.",
+    "source": "NASA Planetary Fact Sheet",
+    "url": "https://en.wikipedia.org/wiki/Surface_gravity"
+  },
+  {
+    "id": "phys-0055",
+    "field": "Physics",
+    "subfield": "Classical mechanics",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "Which conservation law follows from a system's invariance under rotations, according to Noether's theorem?",
+    "choices": [
+      "Linear momentum",
+      "Electric charge",
+      "Angular momentum",
+      "Energy"
+    ],
+    "answer": "Angular momentum",
+    "explanation": "Noether (1918) tied each continuous symmetry to a conserved quantity: time translation gives energy, space translation gives momentum and rotation gives angular momentum.",
+    "source": "Taylor, Classical Mechanics, ch. 7",
+    "url": "https://en.wikipedia.org/wiki/Noether's_theorem"
+  },
+  {
+    "id": "phys-0056",
+    "field": "Physics",
+    "subfield": "Classical mechanics",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "Why does a spinning ice skater speed up when she pulls in her arms?",
+    "choices": [
+      "Her kinetic energy is conserved",
+      "Friction with the ice falls",
+      "Her arms push against the air",
+      "Her moment of inertia drops while angular momentum is conserved"
+    ],
+    "answer": "Her moment of inertia drops while angular momentum is conserved",
+    "explanation": "L = Iω is constant, so smaller I means larger ω. Her kinetic energy actually rises, supplied by the work her muscles do pulling inward.",
+    "source": "Taylor, Classical Mechanics, ch. 10",
+    "url": "https://en.wikipedia.org/wiki/Angular_momentum"
+  },
+  {
+    "id": "phys-0057",
+    "field": "Physics",
+    "subfield": "Electromagnetism",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What does Gauss's law for magnetism, ∇·B = 0, imply?",
+    "choices": [
+      "There are no magnetic monopoles",
+      "Magnetic field lines must be straight",
+      "Currents produce no magnetic field",
+      "Magnetic fields cannot change in time"
+    ],
+    "answer": "There are no magnetic monopoles",
+    "explanation": "The net magnetic flux through any closed surface is zero, so field lines have no sources or sinks. No isolated magnetic charge has ever been observed.",
+    "source": "Griffiths, Introduction to Electrodynamics, ch. 5",
+    "url": "https://en.wikipedia.org/wiki/Gauss's_law_for_magnetism"
+  },
+  {
+    "id": "phys-0058",
+    "field": "Physics",
+    "subfield": "Electromagnetism",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "Why is the inside of a closed metal box shielded from external static electric fields?",
+    "choices": [
+      "Metal absorbs all electric field energy",
+      "Air inside the box blocks the field",
+      "The box becomes magnetized",
+      "Charges on the conductor rearrange to cancel the field inside"
+    ],
+    "answer": "Charges on the conductor rearrange to cancel the field inside",
+    "explanation": "This is a Faraday cage. In electrostatic equilibrium the field inside a conductor is zero, and surface charges arrange to cancel the external field in the cavity.",
+    "source": "Griffiths, Introduction to Electrodynamics, ch. 2",
+    "url": "https://en.wikipedia.org/wiki/Faraday_cage"
+  },
+  {
+    "id": "phys-0059",
+    "field": "Physics",
+    "subfield": "Quantum",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What is quantum tunnelling?",
+    "choices": [
+      "Electrons moving through superconducting wires",
+      "Light bending around obstacles",
+      "A particle crossing a potential barrier higher than its energy",
+      "A particle splitting in two"
+    ],
+    "answer": "A particle crossing a potential barrier higher than its energy",
+    "explanation": "The wavefunction decays inside the barrier but is not zero beyond it, so there is a finite probability of transmission. It explains alpha decay and underlies the scanning tunnelling microscope.",
+    "source": "Griffiths, Introduction to Quantum Mechanics, §2.5",
+    "url": "https://en.wikipedia.org/wiki/Quantum_tunnelling"
+  },
+  {
+    "id": "phys-0060",
+    "field": "Physics",
+    "subfield": "Quantum",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "In the double-slit experiment with single electrons, what happens when you detect which slit each electron goes through?",
+    "choices": [
+      "The interference pattern disappears",
+      "The pattern becomes brighter",
+      "The electrons stop arriving",
+      "The pattern doubles in spacing"
+    ],
+    "answer": "The interference pattern disappears",
+    "explanation": "Which-path information destroys the coherence between the two paths, leaving two overlapping single-slit patterns. Tonomura's 1989 experiment built the pattern up one electron at a time.",
+    "source": "Feynman, The Feynman Lectures on Physics, vol. III, ch. 1",
+    "url": "https://en.wikipedia.org/wiki/Double-slit_experiment"
+  },
+  {
+    "id": "phys-0061",
+    "field": "Physics",
+    "subfield": "Quantum",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What does the Schrödinger equation describe?",
+    "choices": [
+      "The speed of light in different media",
+      "The decay of radioactive nuclei only",
+      "The orbit of planets",
+      "How a quantum system's wavefunction evolves in time"
+    ],
+    "answer": "How a quantum system's wavefunction evolves in time",
+    "explanation": "iħ ∂ψ/∂t = Ĥψ. Schrödinger published it in 1926; its solutions give energy levels such as those of the hydrogen atom.",
+    "source": "Griffiths, Introduction to Quantum Mechanics, ch. 1",
+    "url": "https://en.wikipedia.org/wiki/Schrödinger_equation"
+  },
+  {
+    "id": "phys-0062",
+    "field": "Physics",
+    "subfield": "Thermodynamics",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What is the third law of thermodynamics?",
+    "choices": [
+      "Heat cannot flow from cold to hot unaided",
+      "Two systems in equilibrium with a third are in equilibrium with each other",
+      "Energy cannot be created or destroyed",
+      "A system's entropy approaches a minimum constant as temperature approaches absolute zero"
+    ],
+    "answer": "A system's entropy approaches a minimum constant as temperature approaches absolute zero",
+    "explanation": "Nernst's heat theorem (1906). A consequence is that absolute zero cannot be reached in a finite number of steps. The last option is the zeroth law.",
+    "source": "Schroeder, An Introduction to Thermal Physics, ch. 3",
+    "url": "https://en.wikipedia.org/wiki/Third_law_of_thermodynamics"
+  },
+  {
+    "id": "phys-0063",
+    "field": "Physics",
+    "subfield": "Thermodynamics",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What does the ideal gas law PV = nRT neglect?",
+    "choices": [
+      "The temperature of the gas",
+      "The volume of the molecules and the forces between them",
+      "The pressure on the container",
+      "The number of moles"
+    ],
+    "answer": "The volume of the molecules and the forces between them",
+    "explanation": "Real gases deviate at high pressure and low temperature. The van der Waals equation adds corrections for molecular volume (b) and attraction (a).",
+    "source": "Schroeder, An Introduction to Thermal Physics, ch. 5",
+    "url": "https://en.wikipedia.org/wiki/Van_der_Waals_equation"
+  },
+  {
+    "id": "phys-0064",
+    "field": "Physics",
+    "subfield": "Relativity",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What does E = mc² say?",
+    "choices": [
+      "Energy grows with the square of speed",
+      "Mass and rest energy are equivalent",
+      "Light has mass",
+      "Mass increases with height"
+    ],
+    "answer": "Mass and rest energy are equivalent",
+    "explanation": "A body at rest has energy mc². In nuclear fission or fusion, a small loss of rest mass appears as kinetic energy.",
+    "source": "Einstein, 'Does the Inertia of a Body Depend upon Its Energy Content?' (1905)",
+    "url": "https://en.wikipedia.org/wiki/Mass–energy_equivalence"
+  },
+  {
+    "id": "phys-0065",
+    "field": "Physics",
+    "subfield": "Relativity",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "In the twin paradox, why does the travelling twin end up younger?",
+    "choices": [
+      "Gravity on the spaceship slows her ageing",
+      "Only she changes inertial frames, so the situation is not symmetric",
+      "Both twins end up the same age",
+      "Her spaceship's clock is faulty"
+    ],
+    "answer": "Only she changes inertial frames, so the situation is not symmetric",
+    "explanation": "The stay-at-home twin remains in one inertial frame. The traveller turns around, so her path through spacetime is shorter in proper time.",
+    "source": "Taylor and Wheeler, Spacetime Physics, ch. 4",
+    "url": "https://en.wikipedia.org/wiki/Twin_paradox"
+  },
+  {
+    "id": "phys-0066",
+    "field": "Physics",
+    "subfield": "Particle physics",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "Which particle was discovered at CERN's Large Hadron Collider in 2012?",
+    "choices": [
+      "The top quark",
+      "The Higgs boson",
+      "The W boson",
+      "The neutrino"
+    ],
+    "answer": "The Higgs boson",
+    "explanation": "ATLAS and CMS announced a boson of about 125 GeV on 4 July 2012. The top quark was found at Fermilab in 1995 and the W at CERN in 1983.",
+    "source": "ATLAS and CMS, Physics Letters B 716 (2012)",
+    "url": "https://en.wikipedia.org/wiki/Higgs_boson"
+  },
+  {
+    "id": "phys-0067",
+    "field": "Physics",
+    "subfield": "Particle physics",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What are the six flavours of quark?",
+    "choices": [
+      "Electron, muon, tau and their neutrinos",
+      "Red, green, blue, cyan, magenta, yellow",
+      "Up, down, left, right, front, back",
+      "Up, down, strange, charm, bottom, top"
+    ],
+    "answer": "Up, down, strange, charm, bottom, top",
+    "explanation": "They come in three generations: (u, d), (s, c), (b, t). Red, green and blue are colour charges, and the electron, muon and tau with their neutrinos are leptons.",
+    "source": "Griffiths, Introduction to Elementary Particles, ch. 1",
+    "url": "https://en.wikipedia.org/wiki/Quark"
+  },
+  {
+    "id": "phys-0068",
+    "field": "Physics",
+    "subfield": "Astrophysics",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What is the Chandrasekhar limit?",
+    "choices": [
+      "The maximum mass of a white dwarf, about 1.4 solar masses",
+      "The maximum size of a planet",
+      "The distance at which a moon is torn apart by tides",
+      "The minimum mass of a star that can fuse hydrogen"
+    ],
+    "answer": "The maximum mass of a white dwarf, about 1.4 solar masses",
+    "explanation": "Above about 1.4 M☉, electron degeneracy pressure cannot support the star. The tidal break-up distance is the Roche limit.",
+    "source": "Carroll and Ostlie, An Introduction to Modern Astrophysics, ch. 16",
+    "url": "https://en.wikipedia.org/wiki/Chandrasekhar_limit"
+  },
+  {
+    "id": "phys-0069",
+    "field": "Physics",
+    "subfield": "Astrophysics",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What does Hubble's law describe?",
+    "choices": [
+      "The brightness of Cepheid variables",
+      "Galaxies receding with speeds proportional to their distance",
+      "Stars becoming redder as they age",
+      "Planets orbiting faster near their star"
+    ],
+    "answer": "Galaxies receding with speeds proportional to their distance",
+    "explanation": "v = H₀d. Lemaître (1927) and Hubble (1929) found it; it is evidence for an expanding universe. The Cepheid relation is Leavitt's law.",
+    "source": "Hubble, PNAS 15 (1929)",
+    "url": "https://en.wikipedia.org/wiki/Hubble's_law"
+  },
+  {
+    "id": "phys-0070",
+    "field": "Physics",
+    "subfield": "Condensed matter",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What distinguishes a semiconductor from a metal in band theory?",
+    "choices": [
+      "It only conducts when magnetized",
+      "Its conduction band is always full",
+      "It has no electrons",
+      "A small band gap between filled valence and empty conduction bands"
+    ],
+    "answer": "A small band gap between filled valence and empty conduction bands",
+    "explanation": "In a metal, a band is partly filled. In a semiconductor such as silicon (gap about 1.1 eV), thermal energy or doping puts carriers in the conduction band, so conductivity rises with temperature.",
+    "source": "Kittel, Introduction to Solid State Physics, ch. 8",
+    "url": "https://en.wikipedia.org/wiki/Band_gap"
+  },
+  {
+    "id": "phys-0071",
+    "field": "Physics",
+    "subfield": "Optics",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "Why is the sky blue?",
+    "choices": [
+      "Sunlight is mostly blue",
+      "Air molecules scatter short wavelengths much more strongly (Rayleigh scattering)",
+      "Ozone absorbs red light",
+      "The oceans reflect blue onto the sky"
+    ],
+    "answer": "Air molecules scatter short wavelengths much more strongly (Rayleigh scattering)",
+    "explanation": "Rayleigh scattering goes as 1/λ⁴, so blue is scattered about five times more than red. Our eyes' sensitivity explains why we see blue, not violet.",
+    "source": "Bohren and Huffman, Absorption and Scattering of Light by Small Particles",
+    "url": "https://en.wikipedia.org/wiki/Rayleigh_scattering"
+  },
+  {
+    "id": "phys-0072",
+    "field": "Physics",
+    "subfield": "Optics",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What is total internal reflection?",
+    "choices": [
+      "Light passing straight through glass",
+      "Light reflecting off a mirror perfectly",
+      "Light absorbed entirely by a surface",
+      "All light reflects at a boundary when it hits a less dense medium beyond the critical angle"
+    ],
+    "answer": "All light reflects at a boundary when it hits a less dense medium beyond the critical angle",
+    "explanation": "Going from higher to lower refractive index, past the critical angle no refracted ray exists. It keeps light inside optical fibres.",
+    "source": "Hecht, Optics, ch. 4",
+    "url": "https://en.wikipedia.org/wiki/Total_internal_reflection"
+  },
+  {
+    "id": "phys-0073",
+    "field": "Physics",
+    "subfield": "Fluid dynamics",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What does Bernoulli's principle say about a fluid flowing along a streamline?",
+    "choices": [
+      "Viscosity is constant",
+      "Where speed increases, pressure decreases",
+      "Faster flow means higher pressure",
+      "Pressure is the same everywhere"
+    ],
+    "answer": "Where speed increases, pressure decreases",
+    "explanation": "For steady, incompressible, inviscid flow, P + ½ρv² + ρgh is constant. It explains Venturi meters; wing lift is more fully explained with circulation and the flow turning.",
+    "source": "Batchelor, An Introduction to Fluid Dynamics, ch. 3",
+    "url": "https://en.wikipedia.org/wiki/Bernoulli's_principle"
+  },
+  {
+    "id": "phys-0074",
+    "field": "Physics",
+    "subfield": "Nuclear physics",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "In beta-minus decay, what happens inside the nucleus?",
+    "choices": [
+      "A proton becomes a neutron, emitting a positron",
+      "The nucleus emits a helium nucleus",
+      "A neutron becomes a proton, emitting an electron and an antineutrino",
+      "The nucleus emits a gamma ray only"
+    ],
+    "answer": "A neutron becomes a proton, emitting an electron and an antineutrino",
+    "explanation": "The atomic number rises by one while the mass number stays the same. Pauli proposed the neutrino in 1930 to save energy conservation in the continuous beta spectrum.",
+    "source": "Krane, Introductory Nuclear Physics, ch. 9",
+    "url": "https://en.wikipedia.org/wiki/Beta_decay"
+  },
+  {
+    "id": "phys-0075",
+    "field": "Physics",
+    "subfield": "Thermodynamics",
+    "tier": 2,
+    "format": "numeric",
+    "prompt": "What is the boiling point of liquid nitrogen at atmospheric pressure, in kelvin, to the nearest whole number?",
+    "answer": "77",
+    "toleranceAbs": 1,
+    "unit": "K",
+    "explanation": "It boils at about 77.4 K (−195.8 °C), which makes it a cheap coolant for high-temperature superconductors (above 77 K).",
+    "source": "CRC Handbook of Chemistry and Physics",
+    "url": "https://en.wikipedia.org/wiki/Liquid_nitrogen"
+  },
+  {
+    "id": "phys-0076",
+    "field": "Physics",
+    "subfield": "Electromagnetism",
+    "tier": 2,
+    "format": "numeric",
+    "prompt": "A 60 W bulb runs on 120 V. What current does it draw, in amperes?",
+    "answer": "0.5",
+    "toleranceAbs": 0.01,
+    "unit": "A",
+    "explanation": "P = VI, so I = 60 / 120 = 0.5 A.",
+    "source": "Halliday, Resnick and Walker, Fundamentals of Physics, ch. 26",
+    "url": "https://en.wikipedia.org/wiki/Electric_power"
+  },
+  {
+    "id": "phys-0077",
+    "field": "Physics",
+    "subfield": "Quantum",
+    "tier": 2,
+    "format": "free_text",
+    "prompt": "What name is given to particles with integer spin, such as photons?",
+    "answer": "Bosons",
+    "accepted": [
+      "boson",
+      "bosons"
+    ],
+    "explanation": "Bosons obey Bose–Einstein statistics and may share states; particles with half-integer spin are fermions.",
+    "source": "Griffiths, Introduction to Quantum Mechanics, ch. 5",
+    "url": "https://en.wikipedia.org/wiki/Boson"
+  },
+  {
+    "id": "phys-0078",
+    "field": "Physics",
+    "subfield": "Relativity",
+    "tier": 2,
+    "format": "ordering",
+    "prompt": "Put these discoveries in order, earliest first.",
+    "answer": "Michelson–Morley experiment → Special relativity → General relativity → Eddington's eclipse expedition",
+    "items": [
+      "Michelson–Morley experiment",
+      "Special relativity",
+      "General relativity",
+      "Eddington's eclipse expedition"
+    ],
+    "explanation": "Michelson–Morley was 1887, special relativity 1905, general relativity November 1915, and the eclipse observation confirming light-bending 1919.",
+    "source": "Pais, Subtle Is the Lord",
+    "url": "https://en.wikipedia.org/wiki/History_of_special_relativity"
+  },
+  {
+    "id": "phys-0079",
+    "field": "Physics",
+    "subfield": "Quantum",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "What is the Lamb shift?",
+    "choices": [
+      "A small splitting between the 2S½ and 2P½ levels of hydrogen caused by vacuum fluctuations",
+      "The splitting of levels by an electric field",
+      "The shift of spectral lines in a magnetic field",
+      "The gravitational redshift of atomic clocks"
+    ],
+    "answer": "A small splitting between the 2S½ and 2P½ levels of hydrogen caused by vacuum fluctuations",
+    "explanation": "Dirac theory predicted the two levels to be equal. Lamb and Retherford measured about 1,058 MHz in 1947, and its explanation drove the development of QED. Magnetic and electric splittings are the Zeeman and Stark effects.",
+    "source": "Lamb and Retherford, Physical Review 72 (1947)",
+    "url": "https://en.wikipedia.org/wiki/Lamb_shift"
+  },
+  {
+    "id": "phys-0080",
+    "field": "Physics",
+    "subfield": "Quantum",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "What does the Kochen–Specker theorem rule out?",
+    "choices": [
+      "The conservation of energy in measurement",
+      "Non-contextual hidden-variable theories assigning definite values to all observables",
+      "All hidden-variable theories, including Bohmian mechanics",
+      "Quantum entanglement"
+    ],
+    "answer": "Non-contextual hidden-variable theories assigning definite values to all observables",
+    "explanation": "Values cannot be assigned independently of which compatible observables are measured alongside. Contextual theories such as Bohmian mechanics survive.",
+    "source": "Kochen and Specker, Journal of Mathematics and Mechanics 17 (1967)",
+    "url": "https://en.wikipedia.org/wiki/Kochen–Specker_theorem"
+  },
+  {
+    "id": "phys-0081",
+    "field": "Physics",
+    "subfield": "Condensed matter",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "In the integer quantum Hall effect, the Hall conductance is quantized in units of what?",
+    "choices": [
+      "e²/h",
+      "h/e",
+      "e/h²",
+      "ħ/e²"
+    ],
+    "answer": "e²/h",
+    "explanation": "Von Klitzing (1980) found σ = ν e²/h with ν an integer, to precision so high that h/e² became a resistance standard. The plateaus' robustness has a topological explanation (TKNN invariant).",
+    "source": "von Klitzing, Dorda and Pepper, Physical Review Letters 45 (1980)",
+    "url": "https://en.wikipedia.org/wiki/Quantum_Hall_effect"
+  },
+  {
+    "id": "phys-0082",
+    "field": "Physics",
+    "subfield": "Condensed matter",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "What is the Meissner effect?",
+    "choices": [
+      "Electrons pair up in a magnet",
+      "Magnetic domains align at low temperature",
+      "Resistance drops in a strong magnetic field",
+      "A superconductor expels magnetic field from its interior"
+    ],
+    "answer": "A superconductor expels magnetic field from its interior",
+    "explanation": "It distinguishes superconductivity from mere perfect conductivity: field is expelled even if applied before cooling. Meissner and Ochsenfeld observed it in 1933.",
+    "source": "Kittel, Introduction to Solid State Physics, ch. 10",
+    "url": "https://en.wikipedia.org/wiki/Meissner_effect"
+  },
+  {
+    "id": "phys-0083",
+    "field": "Physics",
+    "subfield": "Particle physics",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "Why can't free quarks be observed?",
+    "choices": [
+      "Quarks are massless",
+      "Quarks decay too quickly",
+      "Colour confinement: the strong force does not weaken with distance, so pulling quarks apart makes new quark pairs",
+      "Detectors cannot see fractional charge"
+    ],
+    "answer": "Colour confinement: the strong force does not weaken with distance, so pulling quarks apart makes new quark pairs",
+    "explanation": "Energy in the flux tube between quarks rises with separation until it creates a quark–antiquark pair, yielding hadrons. Asymptotic freedom is the opposite regime at short distances.",
+    "source": "Griffiths, Introduction to Elementary Particles, ch. 2",
+    "url": "https://en.wikipedia.org/wiki/Color_confinement"
+  },
+  {
+    "id": "phys-0084",
+    "field": "Physics",
+    "subfield": "Particle physics",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "What does CPT symmetry imply about a particle and its antiparticle?",
+    "choices": [
+      "They have exactly the same mass and lifetime",
+      "They differ in mass by the fine-structure constant",
+      "They have the same charge",
+      "They always annihilate into two photons"
+    ],
+    "answer": "They have exactly the same mass and lifetime",
+    "explanation": "Any Lorentz-invariant local quantum field theory is CPT symmetric (Lüders–Pauli). Tests compare, for example, the masses of K⁰ and anti-K⁰.",
+    "source": "Griffiths, Introduction to Elementary Particles, ch. 4",
+    "url": "https://en.wikipedia.org/wiki/CPT_symmetry"
+  },
+  {
+    "id": "phys-0085",
+    "field": "Physics",
+    "subfield": "Relativity",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "What is the Schwarzschild radius of a body of mass M?",
+    "choices": [
+      "2GM/c²",
+      "c²/(2GM)",
+      "GM/c²",
+      "GM/(2c²)"
+    ],
+    "answer": "2GM/c²",
+    "explanation": "Within it, the escape velocity exceeds light. For the Sun it is about 3 km; for Earth about 9 mm.",
+    "source": "Carroll, Spacetime and Geometry, ch. 5",
+    "url": "https://en.wikipedia.org/wiki/Schwarzschild_radius"
+  },
+  {
+    "id": "phys-0086",
+    "field": "Physics",
+    "subfield": "Relativity",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "Which classical test of general relativity explained an anomaly of about 43 arcseconds per century?",
+    "choices": [
+      "The perihelion precession of Mercury",
+      "The gravitational redshift",
+      "The Shapiro time delay",
+      "The bending of starlight by the Sun"
+    ],
+    "answer": "The perihelion precession of Mercury",
+    "explanation": "Newtonian perturbations left 43″/century unexplained; Einstein's 1915 calculation matched it. Light bending was confirmed in 1919 and redshift by Pound and Rebka in 1959.",
+    "source": "Einstein, Sitzungsberichte der Preussischen Akademie (1915)",
+    "url": "https://en.wikipedia.org/wiki/Tests_of_general_relativity"
+  },
+  {
+    "id": "phys-0087",
+    "field": "Physics",
+    "subfield": "Astrophysics",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "What is the Tolman–Oppenheimer–Volkoff limit?",
+    "choices": [
+      "The maximum luminosity of a quasar",
+      "The upper mass limit of a white dwarf",
+      "The upper mass limit of a neutron star",
+      "The minimum mass of a black hole formed from a galaxy"
+    ],
+    "answer": "The upper mass limit of a neutron star",
+    "explanation": "Above about 2–3 solar masses, neutron degeneracy and nuclear forces cannot prevent collapse to a black hole. The exact value depends on the uncertain equation of state.",
+    "source": "Carroll and Ostlie, An Introduction to Modern Astrophysics, ch. 16",
+    "url": "https://en.wikipedia.org/wiki/Tolman–Oppenheimer–Volkoff_limit"
+  },
+  {
+    "id": "phys-0088",
+    "field": "Physics",
+    "subfield": "Thermodynamics",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "What resolved the paradox of Maxwell's demon, according to Landauer and Bennett?",
+    "choices": [
+      "Molecules move too fast to sort",
+      "Erasing the demon's memory costs at least kT ln 2 of entropy per bit",
+      "Quantum uncertainty prevents measurement",
+      "The demon cannot see molecules"
+    ],
+    "answer": "Erasing the demon's memory costs at least kT ln 2 of entropy per bit",
+    "explanation": "Bennett (1982) argued that measurement can be reversible but resetting memory cannot; Landauer's principle bounds the cost, preserving the second law.",
+    "source": "Bennett, International Journal of Theoretical Physics 21 (1982)",
+    "url": "https://en.wikipedia.org/wiki/Maxwell's_demon"
+  },
+  {
+    "id": "phys-0089",
+    "field": "Physics",
+    "subfield": "Fluid dynamics",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "What does the Reynolds number compare?",
+    "choices": [
+      "Inertial forces to viscous forces",
+      "Pressure to density",
+      "Flow speed to the speed of sound",
+      "Gravity to surface tension"
+    ],
+    "answer": "Inertial forces to viscous forces",
+    "explanation": "Re = ρvL/μ. Low values mean laminar flow, high values turbulence. Speed over sound speed is the Mach number.",
+    "source": "Batchelor, An Introduction to Fluid Dynamics, ch. 4",
+    "url": "https://en.wikipedia.org/wiki/Reynolds_number"
+  },
+  {
+    "id": "phys-0090",
+    "field": "Physics",
+    "subfield": "Nuclear physics",
+    "tier": 3,
+    "format": "numeric",
+    "prompt": "Iron-56 has one of the highest binding energies per nucleon. To the nearest 0.1 MeV, what is it?",
+    "answer": "8.8",
+    "toleranceAbs": 0.1,
+    "unit": "MeV",
+    "explanation": "About 8.79 MeV per nucleon (nickel-62 is marginally higher). Fusion releases energy below iron and fission above it.",
+    "source": "Krane, Introductory Nuclear Physics, ch. 3",
+    "url": "https://en.wikipedia.org/wiki/Nuclear_binding_energy"
+  },
+  {
+    "id": "phys-0091",
+    "field": "Physics",
+    "subfield": "Quantum",
+    "tier": 3,
+    "format": "free_text",
+    "prompt": "What name is given to the state of matter in which many bosons occupy the lowest quantum state, first made in 1995 from rubidium atoms?",
+    "answer": "Bose–Einstein condensate",
+    "accepted": [
+      "Bose–Einstein condensate",
+      "Bose-Einstein condensate",
+      "BEC"
+    ],
+    "explanation": "Cornell and Wieman made one at JILA with rubidium-87, and Ketterle with sodium at MIT; they shared the 2001 Nobel Prize.",
+    "source": "Anderson et al., Science 269 (1995)",
+    "url": "https://en.wikipedia.org/wiki/Bose–Einstein_condensate"
   }
 ]

@@ -631,5 +631,1083 @@
     "tags": [
       "drainage"
     ]
+  },
+  {
+    "id": "geog-0031",
+    "field": "Geography",
+    "subfield": "Political geography",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What is the capital of Australia?",
+    "choices": [
+      "Perth",
+      "Melbourne",
+      "Canberra",
+      "Sydney"
+    ],
+    "answer": "Canberra",
+    "explanation": "Canberra was purpose-built as a compromise between rivals Sydney and Melbourne; Parliament moved there in 1927.",
+    "source": "CIA World Factbook",
+    "url": "https://en.wikipedia.org/wiki/Canberra"
+  },
+  {
+    "id": "geog-0032",
+    "field": "Geography",
+    "subfield": "Political geography",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What is the capital of Canada?",
+    "choices": [
+      "Toronto",
+      "Ottawa",
+      "Montreal",
+      "Vancouver"
+    ],
+    "answer": "Ottawa",
+    "explanation": "Queen Victoria chose Ottawa in 1857, partly as a compromise between English and French Canada.",
+    "source": "CIA World Factbook",
+    "url": "https://en.wikipedia.org/wiki/Ottawa"
+  },
+  {
+    "id": "geog-0033",
+    "field": "Geography",
+    "subfield": "Political geography",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Which country has the largest population in the world, according to UN estimates since 2023?",
+    "choices": [
+      "India",
+      "United States",
+      "China",
+      "Indonesia"
+    ],
+    "answer": "India",
+    "explanation": "UN figures show India overtaking China in 2023, each with over 1.4 billion people.",
+    "source": "UN World Population Prospects 2024",
+    "url": "https://en.wikipedia.org/wiki/List_of_countries_by_population_(United_Nations)"
+  },
+  {
+    "id": "geog-0034",
+    "field": "Geography",
+    "subfield": "Rivers and mountains",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Which river flows through Baghdad?",
+    "choices": [
+      "Tigris",
+      "Euphrates",
+      "Jordan",
+      "Nile"
+    ],
+    "answer": "Tigris",
+    "explanation": "The Tigris runs through Baghdad and Mosul; the Euphrates flows to the west, and they join to form the Shatt al-Arab.",
+    "source": "National Geographic Atlas of the World",
+    "url": "https://en.wikipedia.org/wiki/Tigris"
+  },
+  {
+    "id": "geog-0035",
+    "field": "Geography",
+    "subfield": "Rivers and mountains",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What is the highest mountain in Africa?",
+    "choices": [
+      "Ras Dashen",
+      "Mount Kenya",
+      "Kilimanjaro",
+      "Mount Stanley"
+    ],
+    "answer": "Kilimanjaro",
+    "explanation": "Kibo's summit, Uhuru Peak, is 5,895 m. Kilimanjaro is a dormant stratovolcano in Tanzania.",
+    "source": "National Geographic Atlas of the World",
+    "url": "https://en.wikipedia.org/wiki/Mount_Kilimanjaro"
+  },
+  {
+    "id": "geog-0036",
+    "field": "Geography",
+    "subfield": "Physical geography",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Which is the largest ocean?",
+    "choices": [
+      "Indian",
+      "Pacific",
+      "Atlantic",
+      "Southern"
+    ],
+    "answer": "Pacific",
+    "explanation": "The Pacific covers about 165 million km², more than all land combined.",
+    "source": "National Geographic Atlas of the World",
+    "url": "https://en.wikipedia.org/wiki/Pacific_Ocean"
+  },
+  {
+    "id": "geog-0037",
+    "field": "Geography",
+    "subfield": "Physical geography",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What is the largest island in the world (not counting Australia)?",
+    "choices": [
+      "Madagascar",
+      "New Guinea",
+      "Borneo",
+      "Greenland"
+    ],
+    "answer": "Greenland",
+    "explanation": "Greenland is about 2.17 million km². New Guinea is second, Borneo third.",
+    "source": "CIA World Factbook",
+    "url": "https://en.wikipedia.org/wiki/Greenland"
+  },
+  {
+    "id": "geog-0038",
+    "field": "Geography",
+    "subfield": "Political geography",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Which country is both in Europe and Asia, with its largest city straddling the Bosphorus?",
+    "choices": [
+      "Turkey",
+      "Georgia",
+      "Russia",
+      "Kazakhstan"
+    ],
+    "answer": "Turkey",
+    "explanation": "Istanbul spans the strait. Russia and Kazakhstan also span both continents but their largest cities do not straddle a boundary strait.",
+    "source": "CIA World Factbook",
+    "url": "https://en.wikipedia.org/wiki/Istanbul"
+  },
+  {
+    "id": "geog-0039",
+    "field": "Geography",
+    "subfield": "Rivers and mountains",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Which mountain range separates Europe from Asia in Russia?",
+    "choices": [
+      "The Caucasus",
+      "The Altai",
+      "The Urals",
+      "The Carpathians"
+    ],
+    "answer": "The Urals",
+    "explanation": "The Urals run about 2,500 km north–south. The Caucasus is sometimes used as the boundary further south.",
+    "source": "National Geographic Atlas of the World",
+    "url": "https://en.wikipedia.org/wiki/Ural_Mountains"
+  },
+  {
+    "id": "geog-0040",
+    "field": "Geography",
+    "subfield": "Physical geography",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What is the name of the line at 0° longitude?",
+    "choices": [
+      "The International Date Line",
+      "The Tropic of Cancer",
+      "The equator",
+      "The prime meridian"
+    ],
+    "answer": "The prime meridian",
+    "explanation": "The 1884 International Meridian Conference chose the Greenwich meridian. The equator is 0° latitude.",
+    "source": "International Meridian Conference (1884)",
+    "url": "https://en.wikipedia.org/wiki/Prime_meridian"
+  },
+  {
+    "id": "geog-0041",
+    "field": "Geography",
+    "subfield": "Political geography",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Which South American country has two capitals, La Paz and Sucre?",
+    "choices": [
+      "Bolivia",
+      "Paraguay",
+      "Peru",
+      "Ecuador"
+    ],
+    "answer": "Bolivia",
+    "explanation": "Sucre is the constitutional capital and seat of the judiciary; La Paz is the seat of government.",
+    "source": "CIA World Factbook",
+    "url": "https://en.wikipedia.org/wiki/Bolivia"
+  },
+  {
+    "id": "geog-0042",
+    "field": "Geography",
+    "subfield": "Physical geography",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What is the world's largest coral reef system?",
+    "choices": [
+      "The Great Barrier Reef",
+      "The New Caledonia Barrier Reef",
+      "The Belize Barrier Reef",
+      "The Red Sea reefs"
+    ],
+    "answer": "The Great Barrier Reef",
+    "explanation": "Off Queensland, Australia, it stretches about 2,300 km and consists of nearly 3,000 individual reefs.",
+    "source": "UNESCO World Heritage List",
+    "url": "https://en.wikipedia.org/wiki/Great_Barrier_Reef"
+  },
+  {
+    "id": "geog-0043",
+    "field": "Geography",
+    "subfield": "Political geography",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Which is the smallest country in the world by area?",
+    "choices": [
+      "San Marino",
+      "Liechtenstein",
+      "Monaco",
+      "Vatican City"
+    ],
+    "answer": "Vatican City",
+    "explanation": "About 0.44 km², an enclave of Rome. Monaco is about 2 km².",
+    "source": "CIA World Factbook",
+    "url": "https://en.wikipedia.org/wiki/Vatican_City"
+  },
+  {
+    "id": "geog-0044",
+    "field": "Geography",
+    "subfield": "Rivers and mountains",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Into which body of water does the Mississippi River flow?",
+    "choices": [
+      "Hudson Bay",
+      "Pacific Ocean",
+      "Gulf of Mexico",
+      "Atlantic Ocean directly"
+    ],
+    "answer": "Gulf of Mexico",
+    "explanation": "It reaches the Gulf through a bird's-foot delta below New Orleans.",
+    "source": "National Geographic Atlas of the World",
+    "url": "https://en.wikipedia.org/wiki/Mississippi_River"
+  },
+  {
+    "id": "geog-0045",
+    "field": "Geography",
+    "subfield": "Physical geography",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What is the main cause of ocean tides?",
+    "choices": [
+      "Underwater earthquakes",
+      "Earth's rotation alone",
+      "The Moon's gravitational pull, with a smaller contribution from the Sun",
+      "Wind blowing over the ocean"
+    ],
+    "answer": "The Moon's gravitational pull, with a smaller contribution from the Sun",
+    "explanation": "Differences in the Moon's pull across Earth raise two bulges. Spring tides come when Sun and Moon align.",
+    "source": "Strahler, Introducing Physical Geography, ch. 16",
+    "url": "https://en.wikipedia.org/wiki/Tide"
+  },
+  {
+    "id": "geog-0046",
+    "field": "Geography",
+    "subfield": "Political geography",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Which African country was formerly called Abyssinia?",
+    "choices": [
+      "Ethiopia",
+      "Sudan",
+      "Eritrea",
+      "Somalia"
+    ],
+    "answer": "Ethiopia",
+    "explanation": "Abyssinia was the name widely used in Europe until the mid-20th century.",
+    "source": "CIA World Factbook",
+    "url": "https://en.wikipedia.org/wiki/Ethiopia"
+  },
+  {
+    "id": "geog-0047",
+    "field": "Geography",
+    "subfield": "Physical geography",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Which desert covers much of Mongolia and northern China?",
+    "choices": [
+      "Taklamakan",
+      "Gobi",
+      "Thar",
+      "Karakum"
+    ],
+    "answer": "Gobi",
+    "explanation": "The Gobi is a cold desert; dinosaur eggs were found there in the 1920s. The Taklamakan is in Xinjiang.",
+    "source": "National Geographic Atlas of the World",
+    "url": "https://en.wikipedia.org/wiki/Gobi_Desert"
+  },
+  {
+    "id": "geog-0048",
+    "field": "Geography",
+    "subfield": "Political geography",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What is the capital of Turkey?",
+    "choices": [
+      "Ankara",
+      "Bursa",
+      "Izmir",
+      "Istanbul"
+    ],
+    "answer": "Ankara",
+    "explanation": "Atatürk made Ankara the capital in 1923.",
+    "source": "CIA World Factbook",
+    "url": "https://en.wikipedia.org/wiki/Ankara"
+  },
+  {
+    "id": "geog-0049",
+    "field": "Geography",
+    "subfield": "Physical geography",
+    "tier": 1,
+    "format": "numeric",
+    "prompt": "How many continents are there in the most common English-language convention?",
+    "answer": "7",
+    "toleranceAbs": 0,
+    "explanation": "Africa, Antarctica, Asia, Australia (Oceania), Europe, North America and South America. Other conventions merge the Americas or Europe and Asia.",
+    "source": "National Geographic Atlas of the World",
+    "url": "https://en.wikipedia.org/wiki/Continent"
+  },
+  {
+    "id": "geog-0050",
+    "field": "Geography",
+    "subfield": "Political geography",
+    "tier": 1,
+    "format": "numeric",
+    "prompt": "How many member states does the United Nations have?",
+    "answer": "193",
+    "toleranceAbs": 0,
+    "explanation": "South Sudan became the 193rd in 2011. The Holy See and Palestine are observer states.",
+    "source": "United Nations, Member States",
+    "url": "https://en.wikipedia.org/wiki/Member_states_of_the_United_Nations"
+  },
+  {
+    "id": "geog-0051",
+    "field": "Geography",
+    "subfield": "Rivers and mountains",
+    "tier": 1,
+    "format": "free_text",
+    "prompt": "Which river flows through Paris?",
+    "answer": "Seine",
+    "accepted": [
+      "Seine",
+      "the Seine",
+      "River Seine"
+    ],
+    "explanation": "The Seine runs about 777 km to the English Channel at Le Havre.",
+    "source": "National Geographic Atlas of the World",
+    "url": "https://en.wikipedia.org/wiki/Seine"
+  },
+  {
+    "id": "geog-0052",
+    "field": "Geography",
+    "subfield": "Political geography",
+    "tier": 1,
+    "format": "free_text",
+    "prompt": "What is the capital of Egypt?",
+    "answer": "Cairo",
+    "accepted": [
+      "Cairo"
+    ],
+    "explanation": "Cairo, founded by the Fatimids in 969, sits on the Nile just south of the delta.",
+    "source": "CIA World Factbook",
+    "url": "https://en.wikipedia.org/wiki/Cairo"
+  },
+  {
+    "id": "geog-0053",
+    "field": "Geography",
+    "subfield": "Rivers and mountains",
+    "tier": 1,
+    "format": "ordering",
+    "prompt": "Put these rivers in order of length, longest first.",
+    "answer": "Nile → Amazon → Yangtze → Mississippi → Danube",
+    "items": [
+      "Nile",
+      "Amazon",
+      "Yangtze",
+      "Mississippi",
+      "Danube"
+    ],
+    "explanation": "Common figures: Nile about 6,650 km, Amazon about 6,400 km (some measurements make it longer), Yangtze 6,300 km, Mississippi 3,730 km and Danube 2,850 km.",
+    "source": "National Geographic Atlas of the World",
+    "url": "https://en.wikipedia.org/wiki/List_of_river_systems_by_length"
+  },
+  {
+    "id": "geog-0054",
+    "field": "Geography",
+    "subfield": "Political geography",
+    "tier": 1,
+    "format": "ordering",
+    "prompt": "Put these cities in order from west to east.",
+    "answer": "Lisbon → Madrid → Rome → Athens → Istanbul",
+    "items": [
+      "Lisbon",
+      "Madrid",
+      "Rome",
+      "Athens",
+      "Istanbul"
+    ],
+    "explanation": "Approximate longitudes: Lisbon 9.1°W, Madrid 3.7°W, Rome 12.5°E, Athens 23.7°E and Istanbul 29.0°E.",
+    "source": "National Geographic Atlas of the World",
+    "url": "https://en.wikipedia.org/wiki/Longitude"
+  },
+  {
+    "id": "geog-0055",
+    "field": "Geography",
+    "subfield": "Physical geography",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What is a rain shadow?",
+    "choices": [
+      "A cloud shadow during rain",
+      "The area under a thunderstorm",
+      "A dry area on the leeward side of a mountain range",
+      "Fog in a valley"
+    ],
+    "answer": "A dry area on the leeward side of a mountain range",
+    "explanation": "Moist air rises and cools on the windward side, drops rain, then descends warm and dry. The Atacama and the Tibetan Plateau are partly rain shadows.",
+    "source": "Strahler, Introducing Physical Geography, ch. 6",
+    "url": "https://en.wikipedia.org/wiki/Rain_shadow"
+  },
+  {
+    "id": "geog-0056",
+    "field": "Geography",
+    "subfield": "Physical geography",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What is a karst landscape?",
+    "choices": [
+      "A sandy coastal plain",
+      "Terrain formed by the dissolution of soluble rock such as limestone, with caves and sinkholes",
+      "A landscape carved by glaciers",
+      "A landscape of volcanic basalt"
+    ],
+    "answer": "Terrain formed by the dissolution of soluble rock such as limestone, with caves and sinkholes",
+    "explanation": "Named after the Kras plateau in Slovenia. Guilin in China and the Yucatán's cenotes are famous examples.",
+    "source": "Strahler, Introducing Physical Geography, ch. 14",
+    "url": "https://en.wikipedia.org/wiki/Karst"
+  },
+  {
+    "id": "geog-0057",
+    "field": "Geography",
+    "subfield": "Physical geography",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What are the Köppen climate classification's main groups based on?",
+    "choices": [
+      "Altitude and latitude only",
+      "Soil type",
+      "Population density",
+      "Temperature and precipitation patterns, linked to vegetation"
+    ],
+    "answer": "Temperature and precipitation patterns, linked to vegetation",
+    "explanation": "Wladimir Köppen's groups are A (tropical), B (dry), C (temperate), D (continental) and E (polar).",
+    "source": "Kottek et al., Meteorologische Zeitschrift 15 (2006)",
+    "url": "https://en.wikipedia.org/wiki/Köppen_climate_classification"
+  },
+  {
+    "id": "geog-0058",
+    "field": "Geography",
+    "subfield": "Physical geography",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What is the Coriolis effect's influence on winds in the Northern Hemisphere?",
+    "choices": [
+      "It deflects moving air to the left",
+      "It has no effect",
+      "It deflects moving air to the right",
+      "It speeds air up toward the equator"
+    ],
+    "answer": "It deflects moving air to the right",
+    "explanation": "Because of Earth's rotation, moving air appears deflected right in the north and left in the south; hence hurricanes spin anticlockwise in the north.",
+    "source": "Strahler, Introducing Physical Geography, ch. 5",
+    "url": "https://en.wikipedia.org/wiki/Coriolis_force"
+  },
+  {
+    "id": "geog-0059",
+    "field": "Geography",
+    "subfield": "Physical geography",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What is a lahar?",
+    "choices": [
+      "A crater lake",
+      "A volcanic gas cloud",
+      "A lava tube",
+      "A volcanic mudflow of debris and water"
+    ],
+    "answer": "A volcanic mudflow of debris and water",
+    "explanation": "Lahars from Nevado del Ruiz buried Armero, Colombia, in 1985, killing over 20,000 people.",
+    "source": "USGS Volcano Hazards Program",
+    "url": "https://en.wikipedia.org/wiki/Lahar"
+  },
+  {
+    "id": "geog-0060",
+    "field": "Geography",
+    "subfield": "Political geography",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "Which country has the most time zones, counting overseas territories?",
+    "choices": [
+      "United States",
+      "France",
+      "United Kingdom",
+      "Russia"
+    ],
+    "answer": "France",
+    "explanation": "Its overseas territories give France 12 (13 including Antarctica). Russia has 11 contiguous zones.",
+    "source": "CIA World Factbook",
+    "url": "https://en.wikipedia.org/wiki/Time_in_France"
+  },
+  {
+    "id": "geog-0061",
+    "field": "Geography",
+    "subfield": "Political geography",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "Kaliningrad, a Russian exclave, lies between which two countries?",
+    "choices": [
+      "Poland and Lithuania",
+      "Finland and Estonia",
+      "Latvia and Estonia",
+      "Belarus and Ukraine"
+    ],
+    "answer": "Poland and Lithuania",
+    "explanation": "Formerly Königsberg in East Prussia, it was annexed by the USSR in 1945.",
+    "source": "CIA World Factbook",
+    "url": "https://en.wikipedia.org/wiki/Kaliningrad_Oblast"
+  },
+  {
+    "id": "geog-0062",
+    "field": "Geography",
+    "subfield": "Political geography",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "Which country's capital is Naypyidaw, purpose-built in the 2000s?",
+    "choices": [
+      "Myanmar",
+      "Thailand",
+      "Laos",
+      "Cambodia"
+    ],
+    "answer": "Myanmar",
+    "explanation": "The government moved from Yangon in 2005–06.",
+    "source": "CIA World Factbook",
+    "url": "https://en.wikipedia.org/wiki/Naypyidaw"
+  },
+  {
+    "id": "geog-0063",
+    "field": "Geography",
+    "subfield": "Political geography",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What is Lesotho geographically notable for?",
+    "choices": [
+      "It has no rivers",
+      "It is the lowest country in Africa",
+      "It straddles the equator",
+      "It is entirely surrounded by South Africa"
+    ],
+    "answer": "It is entirely surrounded by South Africa",
+    "explanation": "An enclave, like San Marino and the Vatican within Italy. Its lowest point, about 1,400 m, is the highest low point of any country.",
+    "source": "CIA World Factbook",
+    "url": "https://en.wikipedia.org/wiki/Lesotho"
+  },
+  {
+    "id": "geog-0064",
+    "field": "Geography",
+    "subfield": "Rivers and mountains",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "Which river forms much of the border between the United States and Mexico?",
+    "choices": [
+      "Gila",
+      "Colorado",
+      "Rio Grande",
+      "Pecos"
+    ],
+    "answer": "Rio Grande",
+    "explanation": "Known in Mexico as the Río Bravo del Norte, it forms the Texas–Mexico border.",
+    "source": "National Geographic Atlas of the World",
+    "url": "https://en.wikipedia.org/wiki/Rio_Grande"
+  },
+  {
+    "id": "geog-0065",
+    "field": "Geography",
+    "subfield": "Rivers and mountains",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What is Aconcagua notable for?",
+    "choices": [
+      "It is the highest mountain in North America",
+      "It is the highest mountain outside Asia",
+      "It is the world's highest active volcano",
+      "It is the source of the Amazon"
+    ],
+    "answer": "It is the highest mountain outside Asia",
+    "explanation": "At 6,961 m in Argentina, it is the highest in the Western and Southern Hemispheres. Ojos del Salado is the highest volcano.",
+    "source": "National Geographic Atlas of the World",
+    "url": "https://en.wikipedia.org/wiki/Aconcagua"
+  },
+  {
+    "id": "geog-0066",
+    "field": "Geography",
+    "subfield": "Rivers and mountains",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "Which river flows through more countries than any other?",
+    "choices": [
+      "Niger",
+      "Rhine",
+      "Nile",
+      "Danube"
+    ],
+    "answer": "Danube",
+    "explanation": "The Danube flows through or along ten countries, from Germany to Ukraine, and its basin touches more.",
+    "source": "International Commission for the Protection of the Danube River",
+    "url": "https://en.wikipedia.org/wiki/Danube"
+  },
+  {
+    "id": "geog-0067",
+    "field": "Geography",
+    "subfield": "Rivers and mountains",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "Which lake is the deepest in the world?",
+    "choices": [
+      "Lake Tanganyika",
+      "Caspian Sea",
+      "Lake Superior",
+      "Lake Baikal"
+    ],
+    "answer": "Lake Baikal",
+    "explanation": "Baikal in Siberia reaches about 1,642 m and holds about a fifth of the world's unfrozen surface fresh water.",
+    "source": "National Geographic Atlas of the World",
+    "url": "https://en.wikipedia.org/wiki/Lake_Baikal"
+  },
+  {
+    "id": "geog-0068",
+    "field": "Geography",
+    "subfield": "Historical borders",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "Which treaty in 1713 gave Gibraltar to Britain?",
+    "choices": [
+      "Treaty of Versailles",
+      "Treaty of Ryswick",
+      "Treaty of Paris",
+      "Treaty of Utrecht"
+    ],
+    "answer": "Treaty of Utrecht",
+    "explanation": "It ended the War of the Spanish Succession. Spain still claims Gibraltar.",
+    "source": "Treaty of Utrecht (1713), Article X",
+    "url": "https://en.wikipedia.org/wiki/Treaty_of_Utrecht"
+  },
+  {
+    "id": "geog-0069",
+    "field": "Geography",
+    "subfield": "Historical borders",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What was the Durand Line?",
+    "choices": [
+      "The border between India and China",
+      "The 1893 boundary between British India and Afghanistan, now the Afghanistan–Pakistan border",
+      "The ceasefire line in Kashmir",
+      "The partition line of Bengal"
+    ],
+    "answer": "The 1893 boundary between British India and Afghanistan, now the Afghanistan–Pakistan border",
+    "explanation": "Drawn by Sir Mortimer Durand; Afghanistan has never formally recognized it.",
+    "source": "Omrani, Asian Affairs 40 (2009)",
+    "url": "https://en.wikipedia.org/wiki/Durand_Line"
+  },
+  {
+    "id": "geog-0070",
+    "field": "Geography",
+    "subfield": "Historical borders",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "Which US purchase in 1867 added about 1.5 million km² of territory?",
+    "choices": [
+      "Florida from Spain",
+      "The Gadsden Purchase from Mexico",
+      "Alaska from Russia",
+      "Louisiana from France"
+    ],
+    "answer": "Alaska from Russia",
+    "explanation": "Secretary of State Seward paid $7.2 million, mocked as 'Seward's Folly'. Louisiana was 1803.",
+    "source": "US Department of State, Office of the Historian",
+    "url": "https://en.wikipedia.org/wiki/Alaska_Purchase"
+  },
+  {
+    "id": "geog-0071",
+    "field": "Geography",
+    "subfield": "Human geography",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What is a primate city?",
+    "choices": [
+      "The oldest city in a country",
+      "A capital that is not the largest city",
+      "A city far larger and more important than any other in its country",
+      "A city with many zoos"
+    ],
+    "answer": "A city far larger and more important than any other in its country",
+    "explanation": "Mark Jefferson coined it in 1939. Bangkok and Paris are classic examples.",
+    "source": "Jefferson, Geographical Review 29 (1939)",
+    "url": "https://en.wikipedia.org/wiki/Primate_city"
+  },
+  {
+    "id": "geog-0072",
+    "field": "Geography",
+    "subfield": "Human geography",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What does the demographic transition model describe?",
+    "choices": [
+      "A shift from high birth and death rates to low ones as countries develop",
+      "The ageing of a single population",
+      "Migration from cities to countryside",
+      "Population growth on islands"
+    ],
+    "answer": "A shift from high birth and death rates to low ones as countries develop",
+    "explanation": "Death rates fall first, causing rapid growth, before birth rates follow.",
+    "source": "Thompson, American Journal of Sociology 34 (1929)",
+    "url": "https://en.wikipedia.org/wiki/Demographic_transition"
+  },
+  {
+    "id": "geog-0073",
+    "field": "Geography",
+    "subfield": "Physical geography",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What is permafrost?",
+    "choices": [
+      "Snow that never melts",
+      "Ground that remains at or below 0 °C for at least two consecutive years",
+      "Sea ice in the Arctic",
+      "Frozen lakes"
+    ],
+    "answer": "Ground that remains at or below 0 °C for at least two consecutive years",
+    "explanation": "It underlies about a quarter of the Northern Hemisphere's land. Thawing releases stored carbon.",
+    "source": "IPCC Special Report on the Ocean and Cryosphere (2019)",
+    "url": "https://en.wikipedia.org/wiki/Permafrost"
+  },
+  {
+    "id": "geog-0074",
+    "field": "Geography",
+    "subfield": "Physical geography",
+    "tier": 2,
+    "format": "numeric",
+    "prompt": "How far below sea level, to the nearest 10 m, is the shore of the Dead Sea, Earth's lowest land elevation?",
+    "answer": "430",
+    "toleranceAbs": 15,
+    "unit": "m",
+    "explanation": "About −430 m and falling roughly a metre a year as the Jordan's water is diverted.",
+    "source": "National Geographic Atlas of the World",
+    "url": "https://en.wikipedia.org/wiki/Dead_Sea"
+  },
+  {
+    "id": "geog-0075",
+    "field": "Geography",
+    "subfield": "Rivers and mountains",
+    "tier": 2,
+    "format": "free_text",
+    "prompt": "What is the name of the world's highest waterfall, in Venezuela?",
+    "answer": "Angel Falls",
+    "accepted": [
+      "Angel Falls",
+      "Salto Ángel",
+      "Kerepakupai Merú"
+    ],
+    "explanation": "It drops 979 m from Auyán-tepui. It is named after aviator Jimmie Angel, who flew over it in 1933.",
+    "source": "National Geographic Atlas of the World",
+    "url": "https://en.wikipedia.org/wiki/Angel_Falls"
+  },
+  {
+    "id": "geog-0076",
+    "field": "Geography",
+    "subfield": "Physical geography",
+    "tier": 2,
+    "format": "ordering",
+    "prompt": "Put these deserts in order of area, largest first.",
+    "answer": "Antarctic → Sahara → Arabian → Gobi → Kalahari",
+    "items": [
+      "Antarctic",
+      "Sahara",
+      "Arabian",
+      "Gobi",
+      "Kalahari"
+    ],
+    "explanation": "Antarctica (a polar desert) about 14 million km², Sahara 9.2 million, Arabian 2.3 million, Gobi 1.3 million and Kalahari about 0.9 million.",
+    "source": "National Geographic Atlas of the World",
+    "url": "https://en.wikipedia.org/wiki/List_of_deserts_by_area"
+  },
+  {
+    "id": "geog-0077",
+    "field": "Geography",
+    "subfield": "Physical geography",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "What is the 'thermohaline circulation'?",
+    "choices": [
+      "Wind-driven surface currents",
+      "The circulation of magma in the mantle",
+      "The daily heating cycle of land",
+      "A global ocean circulation driven by differences in temperature and salinity"
+    ],
+    "answer": "A global ocean circulation driven by differences in temperature and salinity",
+    "explanation": "Cold, salty water sinks in the North Atlantic and around Antarctica, forming deep currents, sometimes called the 'global conveyor belt'.",
+    "source": "Rahmstorf, Nature 419 (2002)",
+    "url": "https://en.wikipedia.org/wiki/Thermohaline_circulation"
+  },
+  {
+    "id": "geog-0078",
+    "field": "Geography",
+    "subfield": "Physical geography",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "What is a 'mid-ocean ridge'?",
+    "choices": [
+      "An underwater mountain system where new oceanic crust forms at divergent plate boundaries",
+      "A sandbar in the middle of an ocean",
+      "A deep trench where plates converge",
+      "A chain of islands formed by a hotspot"
+    ],
+    "answer": "An underwater mountain system where new oceanic crust forms at divergent plate boundaries",
+    "explanation": "The Mid-Atlantic Ridge surfaces in Iceland. Magnetic striping on either side helped confirm seafloor spreading in the 1960s.",
+    "source": "Vine and Matthews, Nature 199 (1963)",
+    "url": "https://en.wikipedia.org/wiki/Mid-ocean_ridge"
+  },
+  {
+    "id": "geog-0079",
+    "field": "Geography",
+    "subfield": "Physical geography",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "What is the Intertropical Convergence Zone (ITCZ)?",
+    "choices": [
+      "The boundary between polar and temperate air",
+      "A zone of ocean upwelling off Peru",
+      "A low-pressure belt near the equator where the trade winds meet",
+      "A zone of high pressure at 30° latitude"
+    ],
+    "answer": "A low-pressure belt near the equator where the trade winds meet",
+    "explanation": "Its seasonal migration drives the wet and dry seasons of the tropics. Sailors called it the doldrums.",
+    "source": "Strahler, Introducing Physical Geography, ch. 5",
+    "url": "https://en.wikipedia.org/wiki/Intertropical_Convergence_Zone"
+  },
+  {
+    "id": "geog-0080",
+    "field": "Geography",
+    "subfield": "Political geography",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "Which country has a land border with France in South America?",
+    "choices": [
+      "Argentina",
+      "Brazil and Suriname",
+      "Guyana and Venezuela",
+      "Colombia"
+    ],
+    "answer": "Brazil and Suriname",
+    "explanation": "French Guiana, an overseas region of France, borders Brazil and Suriname. The France–Brazil border is France's longest land border.",
+    "source": "CIA World Factbook",
+    "url": "https://en.wikipedia.org/wiki/French_Guiana"
+  },
+  {
+    "id": "geog-0081",
+    "field": "Geography",
+    "subfield": "Political geography",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "What is Bir Tawil?",
+    "choices": [
+      "An Israeli settlement",
+      "A disputed island in the Persian Gulf",
+      "A tract between Egypt and Sudan claimed by neither country",
+      "A Libyan oasis"
+    ],
+    "answer": "A tract between Egypt and Sudan claimed by neither country",
+    "explanation": "Different boundary lines of 1899 and 1902 mean each country claims the Hala'ib Triangle instead, leaving Bir Tawil terra nullius.",
+    "source": "Bir Tawil, Encyclopaedia Britannica",
+    "url": "https://en.wikipedia.org/wiki/Bir_Tawil"
+  },
+  {
+    "id": "geog-0082",
+    "field": "Geography",
+    "subfield": "Political geography",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "Which two countries are separated by the Diomede Islands, only about 4 km apart?",
+    "choices": [
+      "Norway and Russia",
+      "Japan and Russia",
+      "Canada and Denmark",
+      "Russia and the United States"
+    ],
+    "answer": "Russia and the United States",
+    "explanation": "Big Diomede is Russian and Little Diomede American; the International Date Line runs between them.",
+    "source": "CIA World Factbook",
+    "url": "https://en.wikipedia.org/wiki/Diomede_Islands"
+  },
+  {
+    "id": "geog-0083",
+    "field": "Geography",
+    "subfield": "Historical borders",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "Which treaty of 1920 dismembered the Kingdom of Hungary, leaving about a third of Hungarians outside its borders?",
+    "choices": [
+      "Treaty of Trianon",
+      "Treaty of Saint-Germain",
+      "Treaty of Sèvres",
+      "Treaty of Neuilly"
+    ],
+    "answer": "Treaty of Trianon",
+    "explanation": "Hungary lost about two-thirds of its territory. Saint-Germain dealt with Austria, Sèvres with the Ottomans and Neuilly with Bulgaria.",
+    "source": "Macmillan, Paris 1919",
+    "url": "https://en.wikipedia.org/wiki/Treaty_of_Trianon"
+  },
+  {
+    "id": "geog-0084",
+    "field": "Geography",
+    "subfield": "Historical borders",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "What was the Sykes–Picot Agreement of 1916?",
+    "choices": [
+      "A secret Anglo-French plan to divide Ottoman Arab lands into spheres of influence",
+      "A border settlement between Iran and Iraq",
+      "A treaty creating Israel",
+      "The partition of Africa between Britain and Germany"
+    ],
+    "answer": "A secret Anglo-French plan to divide Ottoman Arab lands into spheres of influence",
+    "explanation": "Russia assented. It was published by the Bolsheviks in 1917 and remains a symbol of colonial borders in the region.",
+    "source": "Barr, A Line in the Sand",
+    "url": "https://en.wikipedia.org/wiki/Sykes–Picot_Agreement"
+  },
+  {
+    "id": "geog-0085",
+    "field": "Geography",
+    "subfield": "Rivers and mountains",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "What is unusual about the Casiquiare canal in Venezuela?",
+    "choices": [
+      "It is a natural river linking the Orinoco and Amazon basins",
+      "It flows only during floods",
+      "It is the world's longest artificial canal",
+      "It flows uphill"
+    ],
+    "answer": "It is a natural river linking the Orinoco and Amazon basins",
+    "explanation": "It is the largest natural river bifurcation: part of the upper Orinoco drains through it into the Rio Negro. Humboldt mapped it in 1800.",
+    "source": "Humboldt, Personal Narrative",
+    "url": "https://en.wikipedia.org/wiki/Casiquiare_canal"
+  },
+  {
+    "id": "geog-0086",
+    "field": "Geography",
+    "subfield": "Human geography",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "What does Christaller's central place theory explain?",
+    "choices": [
+      "The number, size and spacing of settlements that serve as market centres",
+      "The concentric zones of urban land use",
+      "Migration from rural to urban areas",
+      "The growth of cities around ports"
+    ],
+    "answer": "The number, size and spacing of settlements that serve as market centres",
+    "explanation": "Walter Christaller (1933) predicted hexagonal market areas nested in a hierarchy, based on southern Germany. Concentric zones are Burgess's model.",
+    "source": "Christaller, Die zentralen Orte in Süddeutschland (1933)",
+    "url": "https://en.wikipedia.org/wiki/Central_place_theory"
+  },
+  {
+    "id": "geog-0087",
+    "field": "Geography",
+    "subfield": "Physical geography",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "What is the Mohorovičić discontinuity?",
+    "choices": [
+      "The boundary between Earth's crust and mantle",
+      "The base of the stratosphere",
+      "The top of the asthenosphere",
+      "The boundary between the outer and inner core"
+    ],
+    "answer": "The boundary between Earth's crust and mantle",
+    "explanation": "Andrija Mohorovičić found in 1909 that seismic waves speed up below it. It lies about 5–10 km under oceans and 30–50 km under continents.",
+    "source": "Lowrie, Fundamentals of Geophysics",
+    "url": "https://en.wikipedia.org/wiki/Mohorovičić_discontinuity"
+  },
+  {
+    "id": "geog-0088",
+    "field": "Geography",
+    "subfield": "Rivers and mountains",
+    "tier": 3,
+    "format": "numeric",
+    "prompt": "What is the height of K2, the second-highest mountain, to the nearest 10 metres?",
+    "answer": "8610",
+    "toleranceAbs": 10,
+    "unit": "m",
+    "explanation": "K2 is 8,611 m on the Pakistan–China border. It was first climbed in 1954 by Compagnoni and Lacedelli.",
+    "source": "National Geographic Atlas of the World",
+    "url": "https://en.wikipedia.org/wiki/K2"
+  },
+  {
+    "id": "geog-0089",
+    "field": "Geography",
+    "subfield": "Physical geography",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What is an oxbow lake?",
+    "choices": [
+      "A lake formed by a landslide",
+      "A lake dammed by a glacier",
+      "A U-shaped lake formed when a river meander is cut off",
+      "A lake in a volcanic crater"
+    ],
+    "answer": "A U-shaped lake formed when a river meander is cut off",
+    "explanation": "Erosion on the outside of bends narrows the meander's neck until floods cut through it, leaving the old loop behind.",
+    "source": "Strahler, Introducing Physical Geography, ch. 16",
+    "url": "https://en.wikipedia.org/wiki/Oxbow_lake"
+  },
+  {
+    "id": "geog-0090",
+    "field": "Geography",
+    "subfield": "Political geography",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "Which country's territory includes the Svalbard archipelago, where the 1920 treaty lets signatories carry out economic activity?",
+    "choices": [
+      "Denmark",
+      "Norway",
+      "Russia",
+      "Iceland"
+    ],
+    "answer": "Norway",
+    "explanation": "The Svalbard Treaty gave Norway sovereignty but equal economic rights to signatories, which is why Russia runs a coal town at Barentsburg.",
+    "source": "Svalbard Treaty (1920)",
+    "url": "https://en.wikipedia.org/wiki/Svalbard_Treaty"
+  },
+  {
+    "id": "geog-0091",
+    "field": "Geography",
+    "subfield": "Human geography",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "What does the 'Lewis model' of development economics, used in population geography, describe?",
+    "choices": [
+      "Surplus rural labour moving into a growing modern industrial sector",
+      "Rural depopulation caused by drought",
+      "The spread of disease along trade routes",
+      "Cities growing in concentric rings"
+    ],
+    "answer": "Surplus rural labour moving into a growing modern industrial sector",
+    "explanation": "W. Arthur Lewis (1954) argued that a modern sector can expand without raising wages while it draws on surplus agricultural labour, until the 'Lewis turning point'.",
+    "source": "Lewis, The Manchester School 22 (1954)",
+    "url": "https://en.wikipedia.org/wiki/Dual-sector_model"
   }
 ]

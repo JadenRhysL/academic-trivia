@@ -58,4 +58,4 @@ Milestone 4 (modes and install): Subject deep dive (a field or subfield, difficu
 (3 minutes, multiple choice only, each miss costs 5 seconds), Daily challenge (the same 5 questions for the
 day, one per field, tiers 1,1,2,2,3, with history in Stats), a phone layout down to 360 px, and an installable
 app that works offline (service worker via vite-plugin-pwa; it needs an https host, the artifact viewer blocks it).
-330 questions, 30 per field (tiers 12/12/6, 24 multiple choice). Ids continue at -0031.
+1,000 questions: 91 per field (90 in chemistry and biology), tiers 40/40/20, about 80% multiple choice.

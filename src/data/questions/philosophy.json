@@ -635,5 +635,1079 @@
       "frege",
       "meaning"
     ]
+  },
+  {
+    "id": "phil-0031",
+    "field": "Philosophy",
+    "subfield": "Ancient",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Who was Plato's most famous student?",
+    "choices": [
+      "Socrates",
+      "Aristotle",
+      "Epicurus",
+      "Zeno of Citium"
+    ],
+    "answer": "Aristotle",
+    "explanation": "Aristotle studied at the Academy for about twenty years before founding the Lyceum. Socrates was Plato's teacher.",
+    "source": "Copleston, A History of Philosophy, vol. 1",
+    "url": "https://en.wikipedia.org/wiki/Aristotle"
+  },
+  {
+    "id": "phil-0032",
+    "field": "Philosophy",
+    "subfield": "Ancient",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What is the Socratic method?",
+    "choices": [
+      "Writing long systematic treatises",
+      "Probing beliefs through questions to expose contradictions",
+      "Meditating in silence",
+      "Proving theorems from axioms"
+    ],
+    "answer": "Probing beliefs through questions to expose contradictions",
+    "explanation": "In Plato's early dialogues Socrates asks for definitions (of piety, courage) and refutes them by cross-examination, the elenchus.",
+    "source": "Vlastos, Socrates: Ironist and Moral Philosopher",
+    "url": "https://en.wikipedia.org/wiki/Socratic_method"
+  },
+  {
+    "id": "phil-0033",
+    "field": "Philosophy",
+    "subfield": "Early modern",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Which philosopher wrote 'Cogito, ergo sum' ('I think, therefore I am')?",
+    "choices": [
+      "René Descartes",
+      "Baruch Spinoza",
+      "Immanuel Kant",
+      "John Locke"
+    ],
+    "answer": "René Descartes",
+    "explanation": "The Latin phrasing appears in the Principles of Philosophy (1644); the Discourse on Method (1637) has the French 'je pense, donc je suis'.",
+    "source": "Descartes, Discourse on Method (1637)",
+    "url": "https://en.wikipedia.org/wiki/Cogito,_ergo_sum"
+  },
+  {
+    "id": "phil-0034",
+    "field": "Philosophy",
+    "subfield": "Early modern",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What did John Locke mean by calling the mind at birth a 'tabula rasa'?",
+    "choices": [
+      "A blank slate, with all ideas coming from experience",
+      "A mind that cannot learn",
+      "A mind full of innate ideas",
+      "A divine spark"
+    ],
+    "answer": "A blank slate, with all ideas coming from experience",
+    "explanation": "In the Essay Concerning Human Understanding (1689) Locke attacked innate ideas, a founding move of British empiricism.",
+    "source": "Locke, An Essay Concerning Human Understanding (1689)",
+    "url": "https://en.wikipedia.org/wiki/Tabula_rasa"
+  },
+  {
+    "id": "phil-0035",
+    "field": "Philosophy",
+    "subfield": "Ethics",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Which ethical theory judges actions by their adherence to duties or rules, regardless of consequences?",
+    "choices": [
+      "Egoism",
+      "Utilitarianism",
+      "Virtue ethics",
+      "Deontology"
+    ],
+    "answer": "Deontology",
+    "explanation": "Kant is the classic deontologist. Utilitarianism judges by consequences and virtue ethics by character.",
+    "source": "Stanford Encyclopedia of Philosophy, 'Deontological Ethics'",
+    "url": "https://en.wikipedia.org/wiki/Deontology"
+  },
+  {
+    "id": "phil-0036",
+    "field": "Philosophy",
+    "subfield": "Ethics",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Who is the founder of modern utilitarianism, who wrote of 'the greatest happiness of the greatest number'?",
+    "choices": [
+      "Jeremy Bentham",
+      "Thomas Hobbes",
+      "John Stuart Mill",
+      "Henry Sidgwick"
+    ],
+    "answer": "Jeremy Bentham",
+    "explanation": "Bentham's Introduction to the Principles of Morals and Legislation (1789) set out the felicific calculus. Mill refined the theory.",
+    "source": "Bentham, An Introduction to the Principles of Morals and Legislation (1789)",
+    "url": "https://en.wikipedia.org/wiki/Jeremy_Bentham"
+  },
+  {
+    "id": "phil-0037",
+    "field": "Philosophy",
+    "subfield": "Political philosophy",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Who wrote The Prince (1532)?",
+    "choices": [
+      "Thomas More",
+      "Jean-Jacques Rousseau",
+      "Thomas Hobbes",
+      "Niccolò Machiavelli"
+    ],
+    "answer": "Niccolò Machiavelli",
+    "explanation": "Written in 1513 and published after his death, it advises rulers to be feared rather than loved if they cannot be both.",
+    "source": "Machiavelli, The Prince",
+    "url": "https://en.wikipedia.org/wiki/The_Prince"
+  },
+  {
+    "id": "phil-0038",
+    "field": "Philosophy",
+    "subfield": "Political philosophy",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Which philosopher wrote The Social Contract, opening 'Man is born free, and everywhere he is in chains'?",
+    "choices": [
+      "Jean-Jacques Rousseau",
+      "Voltaire",
+      "Thomas Hobbes",
+      "John Locke"
+    ],
+    "answer": "Jean-Jacques Rousseau",
+    "explanation": "Published in 1762, it grounds legitimacy in the 'general will'.",
+    "source": "Rousseau, The Social Contract (1762)",
+    "url": "https://en.wikipedia.org/wiki/The_Social_Contract"
+  },
+  {
+    "id": "phil-0039",
+    "field": "Philosophy",
+    "subfield": "Logic",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What is a syllogism?",
+    "choices": [
+      "An argument drawing a conclusion from two premises",
+      "A definition",
+      "A rhetorical question",
+      "A contradiction"
+    ],
+    "answer": "An argument drawing a conclusion from two premises",
+    "explanation": "Aristotle's Prior Analytics classified them: 'All men are mortal; Socrates is a man; so Socrates is mortal.'",
+    "source": "Aristotle, Prior Analytics",
+    "url": "https://en.wikipedia.org/wiki/Syllogism"
+  },
+  {
+    "id": "phil-0040",
+    "field": "Philosophy",
+    "subfield": "Logic",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What is an ad hominem fallacy?",
+    "choices": [
+      "Attacking the person making an argument instead of the argument",
+      "Misrepresenting an opponent's view",
+      "Appealing to popularity",
+      "Assuming what you are trying to prove"
+    ],
+    "answer": "Attacking the person making an argument instead of the argument",
+    "explanation": "Begging the question assumes the conclusion; a straw man misrepresents the opposing view.",
+    "source": "Walton, Ad Hominem Arguments",
+    "url": "https://en.wikipedia.org/wiki/Ad_hominem"
+  },
+  {
+    "id": "phil-0041",
+    "field": "Philosophy",
+    "subfield": "Metaphysics",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What is the mind–body problem?",
+    "choices": [
+      "How mental states relate to physical states of the body",
+      "Whether minds are immortal",
+      "Whether bodies exist",
+      "How to measure intelligence"
+    ],
+    "answer": "How mental states relate to physical states of the body",
+    "explanation": "Descartes' dualism made the problem sharp: how could an unextended mind move an extended body?",
+    "source": "Stanford Encyclopedia of Philosophy, 'Dualism'",
+    "url": "https://en.wikipedia.org/wiki/Mind–body_problem"
+  },
+  {
+    "id": "phil-0042",
+    "field": "Philosophy",
+    "subfield": "Modern",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Which philosopher is associated with the phrase 'existence precedes essence'?",
+    "choices": [
+      "Jean-Paul Sartre",
+      "Søren Kierkegaard",
+      "Martin Heidegger",
+      "Albert Camus"
+    ],
+    "answer": "Jean-Paul Sartre",
+    "explanation": "Sartre's 1945 lecture 'Existentialism Is a Humanism': humans first exist, then define themselves through choices.",
+    "source": "Sartre, Existentialism Is a Humanism (1946)",
+    "url": "https://en.wikipedia.org/wiki/Existence_precedes_essence"
+  },
+  {
+    "id": "phil-0043",
+    "field": "Philosophy",
+    "subfield": "Modern",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Which essay by Albert Camus ends 'One must imagine Sisyphus happy'?",
+    "choices": [
+      "The Rebel",
+      "The Stranger",
+      "The Myth of Sisyphus",
+      "The Plague"
+    ],
+    "answer": "The Myth of Sisyphus",
+    "explanation": "Published 1942, it treats the absurd: life lacks inherent meaning, yet we can revolt by living fully.",
+    "source": "Camus, The Myth of Sisyphus (1942)",
+    "url": "https://en.wikipedia.org/wiki/The_Myth_of_Sisyphus"
+  },
+  {
+    "id": "phil-0044",
+    "field": "Philosophy",
+    "subfield": "Epistemology",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What is skepticism in epistemology?",
+    "choices": [
+      "The view that senses never deceive",
+      "The view that knowledge, or certain kinds of it, is impossible or doubtful",
+      "The study of logical fallacies",
+      "The view that all knowledge comes from reason"
+    ],
+    "answer": "The view that knowledge, or certain kinds of it, is impossible or doubtful",
+    "explanation": "Pyrrho and Sextus Empiricus advocated suspending judgment; Descartes used doubt methodically to reach certainty.",
+    "source": "Stanford Encyclopedia of Philosophy, 'Skepticism'",
+    "url": "https://en.wikipedia.org/wiki/Philosophical_skepticism"
+  },
+  {
+    "id": "phil-0045",
+    "field": "Philosophy",
+    "subfield": "Philosophy of mind",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What is the Turing test meant to assess?",
+    "choices": [
+      "How fast a computer runs",
+      "Whether a machine's conversation is indistinguishable from a human's",
+      "Whether a machine can solve any math problem",
+      "Whether animals are conscious"
+    ],
+    "answer": "Whether a machine's conversation is indistinguishable from a human's",
+    "explanation": "Turing proposed the 'imitation game' in 'Computing Machinery and Intelligence' (1950), in place of the vague question 'Can machines think?'.",
+    "source": "Turing, Mind 59 (1950)",
+    "url": "https://en.wikipedia.org/wiki/Turing_test"
+  },
+  {
+    "id": "phil-0046",
+    "field": "Philosophy",
+    "subfield": "Ancient",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What did the Stoics hold to be the only true good?",
+    "choices": [
+      "Pleasure",
+      "Fame",
+      "Wealth",
+      "Virtue"
+    ],
+    "answer": "Virtue",
+    "explanation": "Health and wealth were 'preferred indifferents'. Zeno of Citium founded the school around 300 BCE; Epictetus and Marcus Aurelius were later Stoics.",
+    "source": "Stanford Encyclopedia of Philosophy, 'Stoicism'",
+    "url": "https://en.wikipedia.org/wiki/Stoicism"
+  },
+  {
+    "id": "phil-0047",
+    "field": "Philosophy",
+    "subfield": "Philosophy of science",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Which philosopher argued that scientific theories must be falsifiable?",
+    "choices": [
+      "Thomas Kuhn",
+      "Karl Popper",
+      "Rudolf Carnap",
+      "Francis Bacon"
+    ],
+    "answer": "Karl Popper",
+    "explanation": "In The Logic of Scientific Discovery (1934/1959), falsifiability marks the line between science and pseudoscience.",
+    "source": "Popper, The Logic of Scientific Discovery",
+    "url": "https://en.wikipedia.org/wiki/Falsifiability"
+  },
+  {
+    "id": "phil-0048",
+    "field": "Philosophy",
+    "subfield": "Metaphysics",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What does 'determinism' claim?",
+    "choices": [
+      "Every event is necessitated by prior events and the laws of nature",
+      "The future is completely random",
+      "Humans always act freely",
+      "God decides every action directly"
+    ],
+    "answer": "Every event is necessitated by prior events and the laws of nature",
+    "explanation": "Laplace imagined a demon who knowing all positions and forces could predict everything. Compatibilists argue free will survives determinism.",
+    "source": "Stanford Encyclopedia of Philosophy, 'Causal Determinism'",
+    "url": "https://en.wikipedia.org/wiki/Determinism"
+  },
+  {
+    "id": "phil-0049",
+    "field": "Philosophy",
+    "subfield": "Ancient",
+    "tier": 1,
+    "format": "numeric",
+    "prompt": "In what year was Socrates executed (BCE)?",
+    "answer": "399",
+    "toleranceAbs": 0,
+    "unit": "BCE",
+    "explanation": "An Athenian jury convicted him of impiety and corrupting the youth; he drank hemlock. Plato's Apology, Crito and Phaedo depict the events.",
+    "source": "Plato, Apology and Phaedo",
+    "url": "https://en.wikipedia.org/wiki/Trial_of_Socrates"
+  },
+  {
+    "id": "phil-0050",
+    "field": "Philosophy",
+    "subfield": "Early modern",
+    "tier": 1,
+    "format": "numeric",
+    "prompt": "In what year did Thomas Hobbes publish Leviathan?",
+    "answer": "1651",
+    "toleranceAbs": 0,
+    "explanation": "It appeared in London two years after the execution of Charles I.",
+    "source": "Hobbes, Leviathan (1651)",
+    "url": "https://en.wikipedia.org/wiki/Leviathan_(Hobbes_book)"
+  },
+  {
+    "id": "phil-0051",
+    "field": "Philosophy",
+    "subfield": "Ethics",
+    "tier": 1,
+    "format": "free_text",
+    "prompt": "Which ancient Greek word, often translated 'happiness' or 'flourishing', names the highest human good in Aristotle's ethics?",
+    "answer": "Eudaimonia",
+    "accepted": [
+      "eudaimonia",
+      "eudaemonia",
+      "eudaimonía"
+    ],
+    "explanation": "For Aristotle it is activity of the soul in accordance with virtue over a complete life (Nicomachean Ethics I.7).",
+    "source": "Aristotle, Nicomachean Ethics",
+    "url": "https://en.wikipedia.org/wiki/Eudaimonia"
+  },
+  {
+    "id": "phil-0052",
+    "field": "Philosophy",
+    "subfield": "Logic",
+    "tier": 1,
+    "format": "free_text",
+    "prompt": "What is the name of the principle, attributed to William of Ockham, that one should not multiply entities beyond necessity?",
+    "answer": "Ockham's razor",
+    "accepted": [
+      "Ockham's razor",
+      "Occam's razor",
+      "razor"
+    ],
+    "explanation": "The famous phrasing 'entia non sunt multiplicanda praeter necessitatem' comes from later writers, but Ockham used similar principles of parsimony.",
+    "source": "Stanford Encyclopedia of Philosophy, 'William of Ockham'",
+    "url": "https://en.wikipedia.org/wiki/Occam's_razor"
+  },
+  {
+    "id": "phil-0053",
+    "field": "Philosophy",
+    "subfield": "History of philosophy",
+    "tier": 1,
+    "format": "ordering",
+    "prompt": "Put these thinkers in order of when they were born, earliest first.",
+    "answer": "Confucius → Socrates → Augustine → Thomas Aquinas → Immanuel Kant",
+    "items": [
+      "Confucius",
+      "Socrates",
+      "Augustine",
+      "Thomas Aquinas",
+      "Immanuel Kant"
+    ],
+    "explanation": "Confucius 551 BCE, Socrates c. 470 BCE, Augustine 354, Aquinas 1225 and Kant 1724.",
+    "source": "Copleston, A History of Philosophy",
+    "url": "https://en.wikipedia.org/wiki/List_of_philosophers"
+  },
+  {
+    "id": "phil-0054",
+    "field": "Philosophy",
+    "subfield": "History of philosophy",
+    "tier": 1,
+    "format": "ordering",
+    "prompt": "Put these schools in order of founding, earliest first.",
+    "answer": "Plato's Academy → Aristotle's Lyceum → Epicurus's Garden → Vienna Circle",
+    "items": [
+      "Plato's Academy",
+      "Aristotle's Lyceum",
+      "Epicurus's Garden",
+      "Vienna Circle"
+    ],
+    "explanation": "Academy c. 387 BCE, Lyceum 335 BCE, Garden c. 306 BCE, Vienna Circle in the 1920s.",
+    "source": "Copleston, A History of Philosophy",
+    "url": "https://en.wikipedia.org/wiki/Platonic_Academy"
+  },
+  {
+    "id": "phil-0055",
+    "field": "Philosophy",
+    "subfield": "Epistemology",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What does reliabilism claim makes a belief justified?",
+    "choices": [
+      "Being supported by reasons the believer can access",
+      "Being infallible",
+      "Cohering with one's other beliefs",
+      "Being produced by a reliable belief-forming process"
+    ],
+    "answer": "Being produced by a reliable belief-forming process",
+    "explanation": "Alvin Goldman's 1979 'What Is Justified Belief?' is the classic statement, an externalist alternative to evidentialism.",
+    "source": "Goldman, in Justification and Knowledge (1979)",
+    "url": "https://en.wikipedia.org/wiki/Reliabilism"
+  },
+  {
+    "id": "phil-0056",
+    "field": "Philosophy",
+    "subfield": "Epistemology",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What is foundationalism in epistemology?",
+    "choices": [
+      "The view that knowledge requires certainty",
+      "The view that justification is a web of mutual support",
+      "The view that justified beliefs rest on basic beliefs not justified by others",
+      "The view that no beliefs are justified"
+    ],
+    "answer": "The view that justified beliefs rest on basic beliefs not justified by others",
+    "explanation": "It answers the regress problem. Coherentism instead lets beliefs justify one another in a web.",
+    "source": "Stanford Encyclopedia of Philosophy, 'Foundationalist Theories of Epistemic Justification'",
+    "url": "https://en.wikipedia.org/wiki/Foundationalism"
+  },
+  {
+    "id": "phil-0057",
+    "field": "Philosophy",
+    "subfield": "Epistemology",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What is Molyneux's problem?",
+    "choices": [
+      "Whether a man born blind who gains sight could tell a cube from a sphere by sight alone",
+      "Whether we can know other minds",
+      "Whether induction is justified",
+      "Whether colour is in objects or in the mind"
+    ],
+    "answer": "Whether a man born blind who gains sight could tell a cube from a sphere by sight alone",
+    "explanation": "William Molyneux posed it to Locke in 1688. Locke and Berkeley said no. A 2011 study of newly sighted patients suggested not immediately.",
+    "source": "Locke, Essay, II.ix.8",
+    "url": "https://en.wikipedia.org/wiki/Molyneux's_problem"
+  },
+  {
+    "id": "phil-0058",
+    "field": "Philosophy",
+    "subfield": "Metaphysics",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What is the Ship of Theseus puzzle about?",
+    "choices": [
+      "Whether ships have souls",
+      "How to measure a moving object",
+      "Whether an object whose parts are all replaced remains the same object",
+      "Whether Theseus existed"
+    ],
+    "answer": "Whether an object whose parts are all replaced remains the same object",
+    "explanation": "Plutarch reported it; Hobbes added the twist of rebuilding the original planks into a second ship.",
+    "source": "Plutarch, Life of Theseus",
+    "url": "https://en.wikipedia.org/wiki/Ship_of_Theseus"
+  },
+  {
+    "id": "phil-0059",
+    "field": "Philosophy",
+    "subfield": "Metaphysics",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What does Berkeley's slogan 'esse est percipi' mean?",
+    "choices": [
+      "Being precedes perception",
+      "To be is to be perceived",
+      "To be is to act",
+      "Everything perceived is material"
+    ],
+    "answer": "To be is to be perceived",
+    "explanation": "Berkeley's idealism denies mind-independent matter; objects persist unperceived because God perceives them.",
+    "source": "Berkeley, A Treatise Concerning the Principles of Human Knowledge (1710)",
+    "url": "https://en.wikipedia.org/wiki/George_Berkeley"
+  },
+  {
+    "id": "phil-0060",
+    "field": "Philosophy",
+    "subfield": "Metaphysics",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What is the problem of universals about?",
+    "choices": [
+      "Whether properties shared by many things, such as redness, exist and in what way",
+      "Whether there are universal moral laws",
+      "Whether logic applies everywhere",
+      "Whether the universe is infinite"
+    ],
+    "answer": "Whether properties shared by many things, such as redness, exist and in what way",
+    "explanation": "Realists (Plato) say universals exist; nominalists (Ockham) say only particulars do; conceptualists say they are mental.",
+    "source": "Stanford Encyclopedia of Philosophy, 'Properties'",
+    "url": "https://en.wikipedia.org/wiki/Problem_of_universals"
+  },
+  {
+    "id": "phil-0061",
+    "field": "Philosophy",
+    "subfield": "Philosophy of mind",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What is functionalism in philosophy of mind?",
+    "choices": [
+      "Mental states are identical to brain states of a particular kind",
+      "The mind is a non-physical substance",
+      "Mental states are defined by their causal roles, not their physical makeup",
+      "Only behaviour exists"
+    ],
+    "answer": "Mental states are defined by their causal roles, not their physical makeup",
+    "explanation": "Putnam developed it in the 1960s partly from the multiple-realizability argument against type identity theory.",
+    "source": "Stanford Encyclopedia of Philosophy, 'Functionalism'",
+    "url": "https://en.wikipedia.org/wiki/Functionalism_(philosophy_of_mind)"
+  },
+  {
+    "id": "phil-0062",
+    "field": "Philosophy",
+    "subfield": "Philosophy of mind",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What does Frank Jackson's 'Mary's room' thought experiment target?",
+    "choices": [
+      "Free will: Mary chooses to leave",
+      "Physicalism: Mary knows all physical facts about colour yet seems to learn something on seeing red",
+      "Behaviourism: Mary behaves differently in colour",
+      "Dualism: Mary cannot exist without a body"
+    ],
+    "answer": "Physicalism: Mary knows all physical facts about colour yet seems to learn something on seeing red",
+    "explanation": "Published 1982 ('Epiphenomenal Qualia'), the knowledge argument. Jackson later rejected its conclusion.",
+    "source": "Jackson, Philosophical Quarterly 32 (1982)",
+    "url": "https://en.wikipedia.org/wiki/Knowledge_argument"
+  },
+  {
+    "id": "phil-0063",
+    "field": "Philosophy",
+    "subfield": "Philosophy of mind",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "In what essay did Thomas Nagel argue that an organism is conscious if there is 'something it is like' to be it?",
+    "choices": [
+      "Computing Machinery and Intelligence",
+      "What Is It Like to Be a Bat?",
+      "The Mind–Body Problem",
+      "Minds, Brains, and Programs"
+    ],
+    "answer": "What Is It Like to Be a Bat?",
+    "explanation": "Published in 1974, it argues that subjective character escapes objective physical description.",
+    "source": "Nagel, Philosophical Review 83 (1974)",
+    "url": "https://en.wikipedia.org/wiki/What_Is_It_Like_to_Be_a_Bat%3F"
+  },
+  {
+    "id": "phil-0064",
+    "field": "Philosophy",
+    "subfield": "Philosophy of language",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What is J. L. Austin best known for introducing?",
+    "choices": [
+      "Truth-conditional semantics",
+      "Speech act theory, including performative utterances",
+      "The verification principle",
+      "The picture theory of meaning"
+    ],
+    "answer": "Speech act theory, including performative utterances",
+    "explanation": "In How to Do Things with Words (1962), utterances like 'I promise' perform acts rather than describe. The picture theory is early Wittgenstein's.",
+    "source": "Austin, How to Do Things with Words (1962)",
+    "url": "https://en.wikipedia.org/wiki/Speech_act"
+  },
+  {
+    "id": "phil-0065",
+    "field": "Philosophy",
+    "subfield": "Philosophy of language",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What did Russell's theory of descriptions aim to explain?",
+    "choices": [
+      "How children learn words",
+      "Why proper names have senses",
+      "How sentences like 'The present King of France is bald' are meaningful though nothing answers to the description",
+      "How metaphors work"
+    ],
+    "answer": "How sentences like 'The present King of France is bald' are meaningful though nothing answers to the description",
+    "explanation": "In 'On Denoting' (1905), Russell analyses 'the F is G' as a quantified claim: there is exactly one F, and it is G. The sentence comes out false.",
+    "source": "Russell, Mind 14 (1905)",
+    "url": "https://en.wikipedia.org/wiki/Theory_of_descriptions"
+  },
+  {
+    "id": "phil-0066",
+    "field": "Philosophy",
+    "subfield": "Philosophy of language",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What is Grice's notion of conversational implicature?",
+    "choices": [
+      "The literal truth conditions of a sentence",
+      "The grammar of a language",
+      "What a speaker communicates beyond the literal meaning, inferred from cooperative norms",
+      "A logical entailment"
+    ],
+    "answer": "What a speaker communicates beyond the literal meaning, inferred from cooperative norms",
+    "explanation": "'Some students passed' implicates 'not all', via the maxim of quantity, but does not entail it.",
+    "source": "Grice, 'Logic and Conversation' (1975)",
+    "url": "https://en.wikipedia.org/wiki/Implicature"
+  },
+  {
+    "id": "phil-0067",
+    "field": "Philosophy",
+    "subfield": "Ethics",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What is moral luck, as discussed by Williams and Nagel?",
+    "choices": [
+      "The idea that good people are luckier",
+      "Gambling as unethical",
+      "Luck as a moral virtue",
+      "Moral judgement depending on factors beyond the agent's control"
+    ],
+    "answer": "Moral judgement depending on factors beyond the agent's control",
+    "explanation": "Two equally careless drivers, one of whom hits a child, are judged very differently. Both wrote essays titled 'Moral Luck' in 1976.",
+    "source": "Williams and Nagel, Proceedings of the Aristotelian Society, supp. vol. 50 (1976)",
+    "url": "https://en.wikipedia.org/wiki/Moral_luck"
+  },
+  {
+    "id": "phil-0068",
+    "field": "Philosophy",
+    "subfield": "Ethics",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "In Mill's Utilitarianism, what distinguishes him from Bentham on pleasure?",
+    "choices": [
+      "Some pleasures are higher in quality than others",
+      "Only bodily pleasures count",
+      "All pleasures are equal in kind",
+      "Pleasure is not relevant to morality"
+    ],
+    "answer": "Some pleasures are higher in quality than others",
+    "explanation": "'It is better to be a human being dissatisfied than a pig satisfied; better to be Socrates dissatisfied than a fool satisfied.'",
+    "source": "Mill, Utilitarianism (1863), ch. 2",
+    "url": "https://en.wikipedia.org/wiki/Higher_and_lower_pleasures"
+  },
+  {
+    "id": "phil-0069",
+    "field": "Philosophy",
+    "subfield": "Ethics",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "Which philosopher's Animal Liberation (1975) argued against 'speciesism'?",
+    "choices": [
+      "Martha Nussbaum",
+      "Peter Singer",
+      "Tom Regan",
+      "Bernard Williams"
+    ],
+    "answer": "Peter Singer",
+    "explanation": "Singer, a utilitarian, argued the capacity to suffer is the relevant criterion for moral consideration. Regan argued from animal rights instead.",
+    "source": "Singer, Animal Liberation (1975)",
+    "url": "https://en.wikipedia.org/wiki/Animal_Liberation_(book)"
+  },
+  {
+    "id": "phil-0070",
+    "field": "Philosophy",
+    "subfield": "Political philosophy",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What was Robert Nozick's main argument in Anarchy, State, and Utopia (1974)?",
+    "choices": [
+      "Wealth should be distributed equally",
+      "A strong welfare state is required by justice",
+      "Only a minimal state limited to protection and contracts is justified",
+      "All states are illegitimate"
+    ],
+    "answer": "Only a minimal state limited to protection and contracts is justified",
+    "explanation": "His 'Wilt Chamberlain' example argues that patterned distributions require continual interference with liberty. It was a reply to Rawls.",
+    "source": "Nozick, Anarchy, State, and Utopia (1974)",
+    "url": "https://en.wikipedia.org/wiki/Anarchy,_State,_and_Utopia"
+  },
+  {
+    "id": "phil-0071",
+    "field": "Philosophy",
+    "subfield": "Political philosophy",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What is Isaiah Berlin's distinction between negative and positive liberty?",
+    "choices": [
+      "Freedom for the rich versus the poor",
+      "Freedom from interference versus freedom to be one's own master",
+      "Freedom within states versus between them",
+      "Freedom of speech versus of religion"
+    ],
+    "answer": "Freedom from interference versus freedom to be one's own master",
+    "explanation": "Berlin's 1958 lecture 'Two Concepts of Liberty' warned that positive liberty can be twisted to justify coercion.",
+    "source": "Berlin, Two Concepts of Liberty (1958)",
+    "url": "https://en.wikipedia.org/wiki/Two_Concepts_of_Liberty"
+  },
+  {
+    "id": "phil-0072",
+    "field": "Philosophy",
+    "subfield": "Philosophy of science",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What did Thomas Kuhn call the periods when science works within an accepted framework?",
+    "choices": [
+      "Revolutionary science",
+      "Pseudoscience",
+      "Normal science",
+      "Falsification"
+    ],
+    "answer": "Normal science",
+    "explanation": "In The Structure of Scientific Revolutions (1962), normal science solves puzzles within a paradigm until anomalies trigger a crisis and paradigm shift.",
+    "source": "Kuhn, The Structure of Scientific Revolutions (1962)",
+    "url": "https://en.wikipedia.org/wiki/Normal_science"
+  },
+  {
+    "id": "phil-0073",
+    "field": "Philosophy",
+    "subfield": "Philosophy of science",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What is Hempel's raven paradox?",
+    "choices": [
+      "Induction never confirms anything",
+      "Colours are not real properties",
+      "Ravens cannot be classified",
+      "A non-black non-raven seems to confirm 'all ravens are black', by logical equivalence"
+    ],
+    "answer": "A non-black non-raven seems to confirm 'all ravens are black', by logical equivalence",
+    "explanation": "'All ravens are black' is equivalent to 'all non-black things are non-ravens', so a green apple seems to confirm it.",
+    "source": "Hempel, Mind 54 (1945)",
+    "url": "https://en.wikipedia.org/wiki/Raven_paradox"
+  },
+  {
+    "id": "phil-0074",
+    "field": "Philosophy",
+    "subfield": "Modern",
+    "tier": 2,
+    "format": "numeric",
+    "prompt": "In what year did Wittgenstein's Tractatus Logico-Philosophicus first appear in English?",
+    "answer": "1922",
+    "toleranceAbs": 0,
+    "explanation": "It first appeared in German in 1921 in Ostwald's Annalen der Naturphilosophie; the English edition, with Russell's introduction, followed in 1922.",
+    "source": "Wittgenstein, Tractatus (1922)",
+    "url": "https://en.wikipedia.org/wiki/Tractatus_Logico-Philosophicus"
+  },
+  {
+    "id": "phil-0075",
+    "field": "Philosophy",
+    "subfield": "Ancient",
+    "tier": 2,
+    "format": "free_text",
+    "prompt": "What Greek word did Pyrrhonian skeptics use for the suspension of judgment?",
+    "answer": "Epoché",
+    "accepted": [
+      "epoche",
+      "epoché",
+      "epokhe"
+    ],
+    "explanation": "Suspension leads to ataraxia, tranquillity. Husserl later borrowed the term for bracketing the natural attitude in phenomenology.",
+    "source": "Sextus Empiricus, Outlines of Pyrrhonism",
+    "url": "https://en.wikipedia.org/wiki/Epoché"
+  },
+  {
+    "id": "phil-0076",
+    "field": "Philosophy",
+    "subfield": "Logic",
+    "tier": 2,
+    "format": "free_text",
+    "prompt": "What is the name of the rule of inference: from 'if P then Q' and 'P', infer 'Q'?",
+    "answer": "Modus ponens",
+    "accepted": [
+      "modus ponens",
+      "modus ponendo ponens"
+    ],
+    "explanation": "Its partner modus tollens infers not-P from 'if P then Q' and not-Q. Affirming the consequent is the corresponding fallacy.",
+    "source": "Copi, Introduction to Logic",
+    "url": "https://en.wikipedia.org/wiki/Modus_ponens"
+  },
+  {
+    "id": "phil-0077",
+    "field": "Philosophy",
+    "subfield": "Early modern",
+    "tier": 2,
+    "format": "ordering",
+    "prompt": "Put these early modern works in order of publication, earliest first.",
+    "answer": "Bacon, Novum Organum → Descartes, Meditations → Spinoza, Ethics → Berkeley, Principles of Human Knowledge → Rousseau, Emile",
+    "items": [
+      "Bacon, Novum Organum",
+      "Descartes, Meditations",
+      "Spinoza, Ethics",
+      "Berkeley, Principles of Human Knowledge",
+      "Rousseau, Emile"
+    ],
+    "explanation": "Novum Organum 1620, Meditations 1641, Ethics 1677 (posthumously), Principles 1710 and Emile 1762.",
+    "source": "Copleston, A History of Philosophy",
+    "url": "https://en.wikipedia.org/wiki/17th-century_philosophy"
+  },
+  {
+    "id": "phil-0078",
+    "field": "Philosophy",
+    "subfield": "Metaphysics",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "What is David Lewis's modal realism?",
+    "choices": [
+      "Every possible world exists as concretely as ours, and 'actual' is indexical",
+      "Possible worlds are mental constructions",
+      "Only the actual world exists",
+      "Possible worlds are abstract sets of propositions"
+    ],
+    "answer": "Every possible world exists as concretely as ours, and 'actual' is indexical",
+    "explanation": "Defended in On the Plurality of Worlds (1986). Lewis took the 'incredulous stare' as the main objection.",
+    "source": "Lewis, On the Plurality of Worlds (1986)",
+    "url": "https://en.wikipedia.org/wiki/Modal_realism"
+  },
+  {
+    "id": "phil-0079",
+    "field": "Philosophy",
+    "subfield": "Metaphysics",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "What is the 'grounding' relation in recent metaphysics?",
+    "choices": [
+      "A causal relation between physical events",
+      "A non-causal relation of metaphysical dependence, as when facts about a whole hold in virtue of facts about its parts",
+      "The relation between a word and its referent",
+      "A logical entailment between sentences"
+    ],
+    "answer": "A non-causal relation of metaphysical dependence, as when facts about a whole hold in virtue of facts about its parts",
+    "explanation": "Developed by Kit Fine, Gideon Rosen and Jonathan Schaffer, among others, from around 2001.",
+    "source": "Stanford Encyclopedia of Philosophy, 'Metaphysical Grounding'",
+    "url": "https://en.wikipedia.org/wiki/Grounding_(metaphysics)"
+  },
+  {
+    "id": "phil-0080",
+    "field": "Philosophy",
+    "subfield": "Epistemology",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "What is the lottery paradox, due to Henry Kyburg?",
+    "choices": [
+      "Buying lottery tickets is irrational",
+      "Rational belief that each ticket will lose seems to conflict with knowing one ticket will win",
+      "Probabilities cannot be known",
+      "Luck cannot be quantified"
+    ],
+    "answer": "Rational belief that each ticket will lose seems to conflict with knowing one ticket will win",
+    "explanation": "High probability seems to justify belief, yet closure under conjunction would then yield a belief contradicting what we know (1961).",
+    "source": "Kyburg, Probability and the Logic of Rational Belief (1961)",
+    "url": "https://en.wikipedia.org/wiki/Lottery_paradox"
+  },
+  {
+    "id": "phil-0081",
+    "field": "Philosophy",
+    "subfield": "Epistemology",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "What does Timothy Williamson's 'knowledge-first' epistemology claim?",
+    "choices": [
+      "Belief is prior to knowledge",
+      "Knowledge is a basic mental state not analysable into belief plus further conditions",
+      "Knowledge requires certainty",
+      "Knowledge is merely justified true belief"
+    ],
+    "answer": "Knowledge is a basic mental state not analysable into belief plus further conditions",
+    "explanation": "In Knowledge and Its Limits (2000), Williamson also identifies one's evidence with what one knows (E = K).",
+    "source": "Williamson, Knowledge and Its Limits (2000)",
+    "url": "https://en.wikipedia.org/wiki/Knowledge_and_Its_Limits"
+  },
+  {
+    "id": "phil-0082",
+    "field": "Philosophy",
+    "subfield": "Philosophy of mind",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "What is the 'explanatory gap', a term coined by Joseph Levine?",
+    "choices": [
+      "The apparent failure of physical facts to explain why particular experiences feel as they do",
+      "The gap between neurons",
+      "Gaps in Darwin's theory",
+      "The lack of evidence for evolution of the mind"
+    ],
+    "answer": "The apparent failure of physical facts to explain why particular experiences feel as they do",
+    "explanation": "Levine (1983) argued that even if pain is C-fibre firing, we cannot see why it should feel like that, unlike 'water is H₂O'.",
+    "source": "Levine, Pacific Philosophical Quarterly 64 (1983)",
+    "url": "https://en.wikipedia.org/wiki/Explanatory_gap"
+  },
+  {
+    "id": "phil-0083",
+    "field": "Philosophy",
+    "subfield": "Philosophy of mind",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "What does Putnam's Twin Earth thought experiment show, he argued?",
+    "choices": [
+      "Language is innate",
+      "Meanings 'ain't in the head': reference depends on the environment",
+      "Minds can exist without bodies",
+      "Water is not H₂O"
+    ],
+    "answer": "Meanings 'ain't in the head': reference depends on the environment",
+    "explanation": "Oscar and Twin-Oscar are molecule-for-molecule duplicates, but 'water' refers to H₂O for one and XYZ for the other. ('The Meaning of \"Meaning\"', 1975).",
+    "source": "Putnam, Minnesota Studies in the Philosophy of Science 7 (1975)",
+    "url": "https://en.wikipedia.org/wiki/Twin_Earth_thought_experiment"
+  },
+  {
+    "id": "phil-0084",
+    "field": "Philosophy",
+    "subfield": "Philosophy of language",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "What did Kripke's 'Wittgenstein on Rules and Private Language' (1982) argue?",
+    "choices": [
+      "No fact about a speaker's past use fixes that by 'plus' they meant addition rather than 'quus'",
+      "Rules are innate",
+      "Names have no meaning",
+      "Private languages are possible"
+    ],
+    "answer": "No fact about a speaker's past use fixes that by 'plus' they meant addition rather than 'quus'",
+    "explanation": "The skeptical paradox: any finite past usage fits infinitely many rules. Kripke offers a 'skeptical solution' grounded in community assent.",
+    "source": "Kripke, Wittgenstein on Rules and Private Language (1982)",
+    "url": "https://en.wikipedia.org/wiki/Kripkenstein"
+  },
+  {
+    "id": "phil-0085",
+    "field": "Philosophy",
+    "subfield": "Logic",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "Which result showed that the truth predicate for a sufficiently strong language cannot be defined within that language?",
+    "choices": [
+      "Church's theorem",
+      "Tarski's undefinability theorem",
+      "Gödel's completeness theorem",
+      "Löb's theorem"
+    ],
+    "answer": "Tarski's undefinability theorem",
+    "explanation": "Tarski (1933/1936): arithmetical truth is not arithmetically definable. His solution distinguishes object language from metalanguage.",
+    "source": "Tarski, 'The Concept of Truth in Formalized Languages' (1933)",
+    "url": "https://en.wikipedia.org/wiki/Tarski's_undefinability_theorem"
+  },
+  {
+    "id": "phil-0086",
+    "field": "Philosophy",
+    "subfield": "Ethics",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "What does Parfit call the conclusion that a huge population of lives barely worth living could be better than a smaller flourishing one?",
+    "choices": [
+      "The asymmetry",
+      "The repugnant conclusion",
+      "The mere addition paradox",
+      "The non-identity problem"
+    ],
+    "answer": "The repugnant conclusion",
+    "explanation": "It follows from total utilitarianism (Reasons and Persons, 1984). Mere addition is one argument that leads to it.",
+    "source": "Parfit, Reasons and Persons (1984), Part IV",
+    "url": "https://en.wikipedia.org/wiki/Mere_addition_paradox"
+  },
+  {
+    "id": "phil-0087",
+    "field": "Philosophy",
+    "subfield": "Ethics",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "What is the 'non-identity problem'?",
+    "choices": [
+      "Identity over time is impossible",
+      "Choices that cause different people to exist seem not to harm those people, even if their lives are worse",
+      "Two people can never be identical",
+      "Moral obligations cannot apply to groups"
+    ],
+    "answer": "Choices that cause different people to exist seem not to harm those people, even if their lives are worse",
+    "explanation": "If a policy leads to a different set of people being born, none of them is worse off than they would have been, since they would not have existed. Parfit discussed it at length.",
+    "source": "Parfit, Reasons and Persons (1984), ch. 16",
+    "url": "https://en.wikipedia.org/wiki/Non-identity_problem"
+  },
+  {
+    "id": "phil-0088",
+    "field": "Philosophy",
+    "subfield": "Political philosophy",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "What is G. A. Cohen's main charge against Rawls's difference principle in Rescuing Justice and Equality?",
+    "choices": [
+      "It relies on utilitarian reasoning",
+      "It is too egalitarian",
+      "It ignores the worst off",
+      "It wrongly permits inequality-generating incentives that the talented could forgo"
+    ],
+    "answer": "It wrongly permits inequality-generating incentives that the talented could forgo",
+    "explanation": "Cohen argued that in a just society the talented would not demand incentives; Rawls's restriction of justice to the 'basic structure' lets them off.",
+    "source": "Cohen, Rescuing Justice and Equality (2008)",
+    "url": "https://en.wikipedia.org/wiki/G._A._Cohen"
+  },
+  {
+    "id": "phil-0089",
+    "field": "Philosophy",
+    "subfield": "Modern",
+    "tier": 3,
+    "format": "numeric",
+    "prompt": "In what year did Heidegger publish Being and Time?",
+    "answer": "1927",
+    "toleranceAbs": 0,
+    "explanation": "Sein und Zeit appeared in Husserl's Jahrbuch; it was left unfinished, the planned second half never written.",
+    "source": "Heidegger, Being and Time (1927)",
+    "url": "https://en.wikipedia.org/wiki/Being_and_Time"
+  },
+  {
+    "id": "phil-0090",
+    "field": "Philosophy",
+    "subfield": "Ancient",
+    "tier": 3,
+    "format": "free_text",
+    "prompt": "Which Greek term did Aristotle use for practical wisdom, the intellectual virtue needed for acting well?",
+    "answer": "Phronesis",
+    "accepted": [
+      "phronesis",
+      "phrónēsis"
+    ],
+    "explanation": "In Nicomachean Ethics VI, phronesis is distinct from sophia (theoretical wisdom) and techne (craft).",
+    "source": "Aristotle, Nicomachean Ethics VI",
+    "url": "https://en.wikipedia.org/wiki/Phronesis"
+  },
+  {
+    "id": "phil-0091",
+    "field": "Philosophy",
+    "subfield": "Philosophy of religion",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What is the logical problem of evil?",
+    "choices": [
+      "The claim that evil does not exist",
+      "The claim that an omnipotent, omniscient, wholly good God is inconsistent with the existence of evil",
+      "The question of why people choose evil",
+      "The claim that good requires evil to be meaningful"
+    ],
+    "answer": "The claim that an omnipotent, omniscient, wholly good God is inconsistent with the existence of evil",
+    "explanation": "J. L. Mackie pressed it in 'Evil and Omnipotence' (1955). Alvin Plantinga's free will defence argues the set is consistent, and most philosophers now discuss the evidential version instead.",
+    "source": "Mackie, Mind 64 (1955)",
+    "url": "https://en.wikipedia.org/wiki/Problem_of_evil"
   }
 ]

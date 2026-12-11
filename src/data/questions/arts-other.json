@@ -624,5 +624,1079 @@
       "morphosyntax",
       "typology"
     ]
+  },
+  {
+    "id": "arts-0031",
+    "field": "Arts and other fields",
+    "subfield": "Music theory",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "How many lines are in a standard musical staff?",
+    "choices": [
+      "3",
+      "6",
+      "5",
+      "4"
+    ],
+    "answer": "5",
+    "explanation": "Five lines and four spaces. Gregorian chant used a four-line staff.",
+    "source": "Kostka and Payne, Tonal Harmony",
+    "url": "https://en.wikipedia.org/wiki/Staff_(music)"
+  },
+  {
+    "id": "arts-0032",
+    "field": "Arts and other fields",
+    "subfield": "Music theory",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What does 'forte' mean in music?",
+    "choices": [
+      "Loud",
+      "Soft",
+      "Slow",
+      "Fast"
+    ],
+    "answer": "Loud",
+    "explanation": "Piano means soft; the piano's full name, pianoforte, reflects that it could play both.",
+    "source": "Grove Music Online",
+    "url": "https://en.wikipedia.org/wiki/Dynamics_(music)"
+  },
+  {
+    "id": "arts-0033",
+    "field": "Arts and other fields",
+    "subfield": "Music theory",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Which note is a perfect fifth above C?",
+    "choices": [
+      "F",
+      "G",
+      "A",
+      "E"
+    ],
+    "answer": "G",
+    "explanation": "C–D–E–F–G spans five letter names and seven semitones. F is a perfect fourth above C.",
+    "source": "Kostka and Payne, Tonal Harmony",
+    "url": "https://en.wikipedia.org/wiki/Perfect_fifth"
+  },
+  {
+    "id": "arts-0034",
+    "field": "Arts and other fields",
+    "subfield": "Art history",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Who painted the Mona Lisa?",
+    "choices": [
+      "Michelangelo",
+      "Leonardo da Vinci",
+      "Titian",
+      "Raphael"
+    ],
+    "answer": "Leonardo da Vinci",
+    "explanation": "Begun around 1503; it has hung in the Louvre since the French Revolution and was stolen in 1911.",
+    "source": "Gardner's Art Through the Ages",
+    "url": "https://en.wikipedia.org/wiki/Mona_Lisa"
+  },
+  {
+    "id": "arts-0035",
+    "field": "Arts and other fields",
+    "subfield": "Art history",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Who painted The Starry Night (1889)?",
+    "choices": [
+      "Paul Gauguin",
+      "Edvard Munch",
+      "Claude Monet",
+      "Vincent van Gogh"
+    ],
+    "answer": "Vincent van Gogh",
+    "explanation": "Painted from his asylum room at Saint-Rémy-de-Provence. It is in MoMA, New York.",
+    "source": "Gardner's Art Through the Ages",
+    "url": "https://en.wikipedia.org/wiki/The_Starry_Night"
+  },
+  {
+    "id": "arts-0036",
+    "field": "Arts and other fields",
+    "subfield": "Art history",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Which art movement is Claude Monet's Impression, Sunrise credited with naming?",
+    "choices": [
+      "Impressionism",
+      "Cubism",
+      "Expressionism",
+      "Fauvism"
+    ],
+    "answer": "Impressionism",
+    "explanation": "Critic Louis Leroy mocked the title in 1874, and the painters adopted the label.",
+    "source": "Gardner's Art Through the Ages",
+    "url": "https://en.wikipedia.org/wiki/Impression,_Sunrise"
+  },
+  {
+    "id": "arts-0037",
+    "field": "Arts and other fields",
+    "subfield": "Art history",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Which artist co-founded Cubism with Georges Braque?",
+    "choices": [
+      "Salvador Dalí",
+      "Pablo Picasso",
+      "Marc Chagall",
+      "Henri Matisse"
+    ],
+    "answer": "Pablo Picasso",
+    "explanation": "Picasso's Les Demoiselles d'Avignon (1907) is a forerunner. Matisse led the Fauves.",
+    "source": "Gardner's Art Through the Ages",
+    "url": "https://en.wikipedia.org/wiki/Cubism"
+  },
+  {
+    "id": "arts-0038",
+    "field": "Arts and other fields",
+    "subfield": "Economics",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What is inflation?",
+    "choices": [
+      "A fall in interest rates",
+      "A general rise in the price level",
+      "A rise in unemployment",
+      "Growth in GDP"
+    ],
+    "answer": "A general rise in the price level",
+    "explanation": "Usually measured by a consumer price index. A general fall in prices is deflation.",
+    "source": "Mankiw, Principles of Economics, ch. 24",
+    "url": "https://en.wikipedia.org/wiki/Inflation"
+  },
+  {
+    "id": "arts-0039",
+    "field": "Arts and other fields",
+    "subfield": "Economics",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What does the law of demand state?",
+    "choices": [
+      "Higher prices increase demand",
+      "Demand is fixed",
+      "Other things equal, quantity demanded falls as price rises",
+      "Supply always equals demand"
+    ],
+    "answer": "Other things equal, quantity demanded falls as price rises",
+    "explanation": "Demand curves slope downward. Giffen goods are a rare theoretical exception.",
+    "source": "Mankiw, Principles of Economics, ch. 4",
+    "url": "https://en.wikipedia.org/wiki/Law_of_demand"
+  },
+  {
+    "id": "arts-0040",
+    "field": "Arts and other fields",
+    "subfield": "Economics",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Who wrote The Wealth of Nations (1776)?",
+    "choices": [
+      "David Ricardo",
+      "John Maynard Keynes",
+      "Karl Marx",
+      "Adam Smith"
+    ],
+    "answer": "Adam Smith",
+    "explanation": "It discusses the division of labour (the pin factory) and the 'invisible hand'.",
+    "source": "Smith, The Wealth of Nations (1776)",
+    "url": "https://en.wikipedia.org/wiki/The_Wealth_of_Nations"
+  },
+  {
+    "id": "arts-0041",
+    "field": "Arts and other fields",
+    "subfield": "Economics",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What is a monopoly?",
+    "choices": [
+      "A market with many small sellers",
+      "A government tax",
+      "A market with a single buyer",
+      "A market with a single seller"
+    ],
+    "answer": "A market with a single seller",
+    "explanation": "A single buyer is a monopsony; a few sellers is an oligopoly.",
+    "source": "Mankiw, Principles of Economics, ch. 15",
+    "url": "https://en.wikipedia.org/wiki/Monopoly"
+  },
+  {
+    "id": "arts-0042",
+    "field": "Arts and other fields",
+    "subfield": "Linguistics",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Which language family includes English, Hindi and Russian?",
+    "choices": [
+      "Afro-Asiatic",
+      "Uralic",
+      "Sino-Tibetan",
+      "Indo-European"
+    ],
+    "answer": "Indo-European",
+    "explanation": "William Jones noted in 1786 that Sanskrit, Greek and Latin share a common source.",
+    "source": "Fromkin, Rodman and Hyams, An Introduction to Language",
+    "url": "https://en.wikipedia.org/wiki/Indo-European_languages"
+  },
+  {
+    "id": "arts-0043",
+    "field": "Arts and other fields",
+    "subfield": "Linguistics",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What is phonology the study of?",
+    "choices": [
+      "Language history",
+      "Word meanings",
+      "The sound systems of languages",
+      "Sentence structure"
+    ],
+    "answer": "The sound systems of languages",
+    "explanation": "Phonetics studies speech sounds physically; phonology studies how languages organize them into contrasting units (phonemes).",
+    "source": "Fromkin, Rodman and Hyams, An Introduction to Language",
+    "url": "https://en.wikipedia.org/wiki/Phonology"
+  },
+  {
+    "id": "arts-0044",
+    "field": "Arts and other fields",
+    "subfield": "Linguistics",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Which language has the most native speakers?",
+    "choices": [
+      "Hindi",
+      "Mandarin Chinese",
+      "English",
+      "Spanish"
+    ],
+    "answer": "Mandarin Chinese",
+    "explanation": "Around 940 million native speakers; English has more total speakers when second-language users are counted.",
+    "source": "Ethnologue (2024)",
+    "url": "https://en.wikipedia.org/wiki/List_of_languages_by_number_of_native_speakers"
+  },
+  {
+    "id": "arts-0045",
+    "field": "Arts and other fields",
+    "subfield": "Architecture",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Which architectural style features pointed arches, ribbed vaults and flying buttresses?",
+    "choices": [
+      "Romanesque",
+      "Neoclassical",
+      "Baroque",
+      "Gothic"
+    ],
+    "answer": "Gothic",
+    "explanation": "It began at Saint-Denis around 1140. Romanesque uses round arches and thick walls.",
+    "source": "Gardner's Art Through the Ages",
+    "url": "https://en.wikipedia.org/wiki/Gothic_architecture"
+  },
+  {
+    "id": "arts-0046",
+    "field": "Arts and other fields",
+    "subfield": "Architecture",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Who designed the Sagrada Família in Barcelona?",
+    "choices": [
+      "Frank Gehry",
+      "Santiago Calatrava",
+      "Antoni Gaudí",
+      "Le Corbusier"
+    ],
+    "answer": "Antoni Gaudí",
+    "explanation": "Gaudí worked on it from 1883 until his death in 1926; it is still unfinished.",
+    "source": "Gardner's Art Through the Ages",
+    "url": "https://en.wikipedia.org/wiki/Sagrada_Família"
+  },
+  {
+    "id": "arts-0047",
+    "field": "Arts and other fields",
+    "subfield": "Music history",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Which composer wrote The Four Seasons?",
+    "choices": [
+      "Antonio Vivaldi",
+      "Johann Sebastian Bach",
+      "Arcangelo Corelli",
+      "George Frideric Handel"
+    ],
+    "answer": "Antonio Vivaldi",
+    "explanation": "Four violin concertos published in 1725, each with an accompanying sonnet.",
+    "source": "Grove Music Online",
+    "url": "https://en.wikipedia.org/wiki/The_Four_Seasons_(Vivaldi)"
+  },
+  {
+    "id": "arts-0048",
+    "field": "Arts and other fields",
+    "subfield": "Music history",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Which composer became deaf but continued to compose, including his Ninth Symphony?",
+    "choices": [
+      "Ludwig van Beethoven",
+      "Franz Schubert",
+      "Wolfgang Amadeus Mozart",
+      "Joseph Haydn"
+    ],
+    "answer": "Ludwig van Beethoven",
+    "explanation": "The Ninth (1824) ends with Schiller's 'Ode to Joy'. He was almost entirely deaf by then.",
+    "source": "Grove Music Online",
+    "url": "https://en.wikipedia.org/wiki/Ludwig_van_Beethoven"
+  },
+  {
+    "id": "arts-0049",
+    "field": "Arts and other fields",
+    "subfield": "Music theory",
+    "tier": 1,
+    "format": "numeric",
+    "prompt": "How many semitones are in an octave?",
+    "answer": "12",
+    "toleranceAbs": 0,
+    "explanation": "Twelve-tone equal temperament divides the octave into 12 equal semitones, each a frequency ratio of 2^(1/12).",
+    "source": "Kostka and Payne, Tonal Harmony",
+    "url": "https://en.wikipedia.org/wiki/Semitone"
+  },
+  {
+    "id": "arts-0050",
+    "field": "Arts and other fields",
+    "subfield": "Music theory",
+    "tier": 1,
+    "format": "numeric",
+    "prompt": "How many sharps are in the key signature of D major?",
+    "answer": "2",
+    "toleranceAbs": 0,
+    "explanation": "F♯ and C♯. Each step around the circle of fifths adds one sharp: G has one, D two, A three.",
+    "source": "Kostka and Payne, Tonal Harmony",
+    "url": "https://en.wikipedia.org/wiki/D_major"
+  },
+  {
+    "id": "arts-0051",
+    "field": "Arts and other fields",
+    "subfield": "Art history",
+    "tier": 1,
+    "format": "free_text",
+    "prompt": "Which Dutch painter created Girl with a Pearl Earring?",
+    "answer": "Johannes Vermeer",
+    "accepted": [
+      "Vermeer",
+      "Johannes Vermeer",
+      "Jan Vermeer"
+    ],
+    "explanation": "Painted around 1665 in Delft; it is a tronie, a study of a face rather than a portrait.",
+    "source": "Gardner's Art Through the Ages",
+    "url": "https://en.wikipedia.org/wiki/Girl_with_a_Pearl_Earring"
+  },
+  {
+    "id": "arts-0052",
+    "field": "Arts and other fields",
+    "subfield": "Music history",
+    "tier": 1,
+    "format": "free_text",
+    "prompt": "Which composer wrote The Rite of Spring, whose 1913 Paris premiere caused a near-riot?",
+    "answer": "Igor Stravinsky",
+    "accepted": [
+      "Stravinsky",
+      "Igor Stravinsky"
+    ],
+    "explanation": "Choreographed by Nijinsky for Diaghilev's Ballets Russes.",
+    "source": "Grove Music Online",
+    "url": "https://en.wikipedia.org/wiki/The_Rite_of_Spring"
+  },
+  {
+    "id": "arts-0053",
+    "field": "Arts and other fields",
+    "subfield": "Music history",
+    "tier": 1,
+    "format": "ordering",
+    "prompt": "Put these composers in order of birth, earliest first.",
+    "answer": "Monteverdi → Bach → Mozart → Brahms → Debussy",
+    "items": [
+      "Monteverdi",
+      "Bach",
+      "Mozart",
+      "Brahms",
+      "Debussy"
+    ],
+    "explanation": "Monteverdi 1567, Bach 1685, Mozart 1756, Brahms 1833 and Debussy 1862.",
+    "source": "Grove Music Online",
+    "url": "https://en.wikipedia.org/wiki/List_of_classical_music_composers_by_era"
+  },
+  {
+    "id": "arts-0054",
+    "field": "Arts and other fields",
+    "subfield": "Art history",
+    "tier": 1,
+    "format": "ordering",
+    "prompt": "Put these artworks in order of creation, earliest first.",
+    "answer": "Lascaux cave paintings → Parthenon frieze → Bayeux Tapestry → Botticelli's Birth of Venus → Picasso's Guernica",
+    "items": [
+      "Lascaux cave paintings",
+      "Parthenon frieze",
+      "Bayeux Tapestry",
+      "Botticelli's Birth of Venus",
+      "Picasso's Guernica"
+    ],
+    "explanation": "Lascaux c. 17,000 BCE, the frieze c. 440 BCE, the Bayeux Tapestry 1070s, Birth of Venus c. 1485 and Guernica 1937.",
+    "source": "Gardner's Art Through the Ages",
+    "url": "https://en.wikipedia.org/wiki/Art_history"
+  },
+  {
+    "id": "arts-0055",
+    "field": "Arts and other fields",
+    "subfield": "Music theory",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What is a Neapolitan chord?",
+    "choices": [
+      "A major chord built on the lowered second scale degree, usually in first inversion",
+      "A chord built on the leading tone",
+      "A dominant seventh with a raised fifth",
+      "A minor chord on the fourth degree"
+    ],
+    "answer": "A major chord built on the lowered second scale degree, usually in first inversion",
+    "explanation": "In C minor, D♭–F–A♭. It usually precedes the dominant. Its name comes from 18th-century Neapolitan opera composers.",
+    "source": "Kostka and Payne, Tonal Harmony, ch. 20",
+    "url": "https://en.wikipedia.org/wiki/Neapolitan_chord"
+  },
+  {
+    "id": "arts-0056",
+    "field": "Arts and other fields",
+    "subfield": "Music theory",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "Which mode has the pattern of the white keys from D to D?",
+    "choices": [
+      "Mixolydian",
+      "Dorian",
+      "Phrygian",
+      "Lydian"
+    ],
+    "answer": "Dorian",
+    "explanation": "Dorian is minor with a raised sixth. E to E is Phrygian, F to F Lydian and G to G Mixolydian.",
+    "source": "Kostka and Payne, Tonal Harmony",
+    "url": "https://en.wikipedia.org/wiki/Dorian_mode"
+  },
+  {
+    "id": "arts-0057",
+    "field": "Arts and other fields",
+    "subfield": "Music theory",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What is a fugue's opening theme called?",
+    "choices": [
+      "The episode",
+      "The countersubject",
+      "The subject",
+      "The stretto"
+    ],
+    "answer": "The subject",
+    "explanation": "Later voices enter with the answer, a transposed subject. Stretto overlaps entries.",
+    "source": "Mann, The Study of Fugue",
+    "url": "https://en.wikipedia.org/wiki/Fugue"
+  },
+  {
+    "id": "arts-0058",
+    "field": "Arts and other fields",
+    "subfield": "Music theory",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What is a 'deceptive cadence'?",
+    "choices": [
+      "Dominant resolving to the submediant (V–vi) instead of the tonic",
+      "Dominant to tonic",
+      "Subdominant to tonic",
+      "Tonic to dominant"
+    ],
+    "answer": "Dominant resolving to the submediant (V–vi) instead of the tonic",
+    "explanation": "It sets up the expected resolution and defers it. IV–I is a plagal ('Amen') cadence; ending on V is a half cadence.",
+    "source": "Kostka and Payne, Tonal Harmony, ch. 10",
+    "url": "https://en.wikipedia.org/wiki/Cadence"
+  },
+  {
+    "id": "arts-0059",
+    "field": "Arts and other fields",
+    "subfield": "Music history",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "Which composer developed the twelve-tone technique?",
+    "choices": [
+      "Igor Stravinsky",
+      "Anton Webern",
+      "Alban Berg",
+      "Arnold Schoenberg"
+    ],
+    "answer": "Arnold Schoenberg",
+    "explanation": "Schoenberg formulated it around 1921–23. Berg and Webern, his students, used it in their own ways.",
+    "source": "Grove Music Online",
+    "url": "https://en.wikipedia.org/wiki/Twelve-tone_technique"
+  },
+  {
+    "id": "arts-0060",
+    "field": "Arts and other fields",
+    "subfield": "Music history",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "Which opera cycle by Wagner comprises four operas, from Das Rheingold to Götterdämmerung?",
+    "choices": [
+      "Die Meistersinger",
+      "Tristan und Isolde",
+      "Der Ring des Nibelungen",
+      "Parsifal"
+    ],
+    "answer": "Der Ring des Nibelungen",
+    "explanation": "First performed complete at Bayreuth in 1876. Wagner built the Festspielhaus for it.",
+    "source": "Grove Music Online",
+    "url": "https://en.wikipedia.org/wiki/Der_Ring_des_Nibelungen"
+  },
+  {
+    "id": "arts-0061",
+    "field": "Arts and other fields",
+    "subfield": "Art history",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What is chiaroscuro?",
+    "choices": [
+      "Strong contrasts of light and dark to model form",
+      "Painting with egg-based paint",
+      "Painting on wet plaster",
+      "Use of tiny dots of colour"
+    ],
+    "answer": "Strong contrasts of light and dark to model form",
+    "explanation": "Caravaggio's extreme version is called tenebrism. Wet plaster is fresco; dots are pointillism; egg paint is tempera.",
+    "source": "Gardner's Art Through the Ages",
+    "url": "https://en.wikipedia.org/wiki/Chiaroscuro"
+  },
+  {
+    "id": "arts-0062",
+    "field": "Arts and other fields",
+    "subfield": "Art history",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "Which artist submitted a urinal titled Fountain to an exhibition in 1917?",
+    "choices": [
+      "Marcel Duchamp",
+      "Kurt Schwitters",
+      "Man Ray",
+      "Francis Picabia"
+    ],
+    "answer": "Marcel Duchamp",
+    "explanation": "Signed 'R. Mutt', it became the most famous 'readymade' and a turning point for conceptual art.",
+    "source": "Gardner's Art Through the Ages",
+    "url": "https://en.wikipedia.org/wiki/Fountain_(Duchamp)"
+  },
+  {
+    "id": "arts-0063",
+    "field": "Arts and other fields",
+    "subfield": "Art history",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "Which Renaissance painting shows philosophers including Plato and Aristotle at its centre?",
+    "choices": [
+      "The Last Supper",
+      "The Creation of Adam",
+      "The School of Athens",
+      "The Marriage of the Virgin"
+    ],
+    "answer": "The School of Athens",
+    "explanation": "Raphael painted it for the Vatican's Stanza della Segnatura c. 1509–11. Plato points up and Aristotle gestures outward.",
+    "source": "Gardner's Art Through the Ages",
+    "url": "https://en.wikipedia.org/wiki/The_School_of_Athens"
+  },
+  {
+    "id": "arts-0064",
+    "field": "Arts and other fields",
+    "subfield": "Art history",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What is ukiyo-e?",
+    "choices": [
+      "Indian miniature painting",
+      "Chinese ink landscape painting",
+      "Korean celadon pottery",
+      "Japanese woodblock prints and paintings of the 'floating world'"
+    ],
+    "answer": "Japanese woodblock prints and paintings of the 'floating world'",
+    "explanation": "Hokusai's Great Wave and Hiroshige's views are famous. They influenced Impressionists through japonisme.",
+    "source": "Gardner's Art Through the Ages",
+    "url": "https://en.wikipedia.org/wiki/Ukiyo-e"
+  },
+  {
+    "id": "arts-0065",
+    "field": "Arts and other fields",
+    "subfield": "Architecture",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "Which Roman building has the largest unreinforced concrete dome in the world?",
+    "choices": [
+      "Hagia Sophia",
+      "The Colosseum",
+      "The Pantheon",
+      "The Basilica of Maxentius"
+    ],
+    "answer": "The Pantheon",
+    "explanation": "Built under Hadrian around 125 CE, its dome spans about 43 m and has an open oculus.",
+    "source": "Gardner's Art Through the Ages",
+    "url": "https://en.wikipedia.org/wiki/Pantheon,_Rome"
+  },
+  {
+    "id": "arts-0066",
+    "field": "Arts and other fields",
+    "subfield": "Architecture",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What did Le Corbusier list as his 'Five Points of Architecture'?",
+    "choices": [
+      "Symmetry, proportion, order, harmony and decoration",
+      "Light, air, mass, volume and colour",
+      "Column, arch, dome, vault and buttress",
+      "Pilotis, free plan, free façade, horizontal windows and roof garden"
+    ],
+    "answer": "Pilotis, free plan, free façade, horizontal windows and roof garden",
+    "explanation": "Villa Savoye (1931) embodies all five.",
+    "source": "Le Corbusier, Towards a New Architecture",
+    "url": "https://en.wikipedia.org/wiki/Le_Corbusier"
+  },
+  {
+    "id": "arts-0067",
+    "field": "Arts and other fields",
+    "subfield": "Economics",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What is price elasticity of demand?",
+    "choices": [
+      "The slope of the supply curve",
+      "The total revenue of a firm",
+      "The difference between price and cost",
+      "The percentage change in quantity demanded divided by the percentage change in price"
+    ],
+    "answer": "The percentage change in quantity demanded divided by the percentage change in price",
+    "explanation": "Elastic demand (above 1 in absolute value) means total revenue falls when price rises.",
+    "source": "Mankiw, Principles of Economics, ch. 5",
+    "url": "https://en.wikipedia.org/wiki/Price_elasticity_of_demand"
+  },
+  {
+    "id": "arts-0068",
+    "field": "Arts and other fields",
+    "subfield": "Economics",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What does the Phillips curve originally describe?",
+    "choices": [
+      "Income inequality",
+      "The link between money supply and GDP",
+      "An inverse relationship between unemployment and inflation (or wage growth)",
+      "A relationship between tax rates and revenue"
+    ],
+    "answer": "An inverse relationship between unemployment and inflation (or wage growth)",
+    "explanation": "A. W. Phillips (1958) used UK data. Friedman and Phelps argued it vanishes in the long run (the natural rate). Tax rates and revenue is the Laffer curve.",
+    "source": "Phillips, Economica 25 (1958)",
+    "url": "https://en.wikipedia.org/wiki/Phillips_curve"
+  },
+  {
+    "id": "arts-0069",
+    "field": "Arts and other fields",
+    "subfield": "Economics",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What is a Nash equilibrium?",
+    "choices": [
+      "A set of strategies where no player can gain by changing their own strategy alone",
+      "An outcome maximizing total welfare",
+      "A strategy that always wins",
+      "A market where supply equals demand"
+    ],
+    "answer": "A set of strategies where no player can gain by changing their own strategy alone",
+    "explanation": "In the prisoner's dilemma both defect, though mutual cooperation is better for both.",
+    "source": "Nash, PNAS 36 (1950)",
+    "url": "https://en.wikipedia.org/wiki/Nash_equilibrium"
+  },
+  {
+    "id": "arts-0070",
+    "field": "Arts and other fields",
+    "subfield": "Economics",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What is comparative advantage, as described by Ricardo?",
+    "choices": [
+      "Producing a good at a lower opportunity cost than another producer",
+      "Having lower wages",
+      "Having natural resources others lack",
+      "Producing more of a good with the same resources"
+    ],
+    "answer": "Producing a good at a lower opportunity cost than another producer",
+    "explanation": "Ricardo's 1817 example of England and Portugal trading cloth and wine shows trade benefits both even if one is better at everything.",
+    "source": "Ricardo, On the Principles of Political Economy and Taxation (1817)",
+    "url": "https://en.wikipedia.org/wiki/Comparative_advantage"
+  },
+  {
+    "id": "arts-0071",
+    "field": "Arts and other fields",
+    "subfield": "Linguistics",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What is a creole?",
+    "choices": [
+      "A sign language",
+      "A dialect of French only",
+      "A dead language",
+      "A stable, native language that developed from a pidgin"
+    ],
+    "answer": "A stable, native language that developed from a pidgin",
+    "explanation": "Pidgins have no native speakers; creoles do. Haitian Creole and Tok Pisin (now creolized) are examples.",
+    "source": "Fromkin, Rodman and Hyams, An Introduction to Language",
+    "url": "https://en.wikipedia.org/wiki/Creole_language"
+  },
+  {
+    "id": "arts-0072",
+    "field": "Arts and other fields",
+    "subfield": "Linguistics",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What is the International Phonetic Alphabet used for?",
+    "choices": [
+      "Spelling English words",
+      "Translating between languages",
+      "Representing the sounds of any spoken language with one symbol per sound",
+      "Writing Latin"
+    ],
+    "answer": "Representing the sounds of any spoken language with one symbol per sound",
+    "explanation": "Created by the International Phonetic Association in 1888.",
+    "source": "Handbook of the International Phonetic Association (1999)",
+    "url": "https://en.wikipedia.org/wiki/International_Phonetic_Alphabet"
+  },
+  {
+    "id": "arts-0073",
+    "field": "Arts and other fields",
+    "subfield": "Linguistics",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What does Zipf's law say about word frequencies?",
+    "choices": [
+      "Longer words are more frequent",
+      "All words occur equally often",
+      "Frequency doubles with each rank",
+      "A word's frequency is roughly inversely proportional to its rank"
+    ],
+    "answer": "A word's frequency is roughly inversely proportional to its rank",
+    "explanation": "The second most common word appears about half as often as the first, and so on. 'The' tops English counts.",
+    "source": "Zipf, Human Behavior and the Principle of Least Effort (1949)",
+    "url": "https://en.wikipedia.org/wiki/Zipf's_law"
+  },
+  {
+    "id": "arts-0074",
+    "field": "Arts and other fields",
+    "subfield": "Economics",
+    "tier": 2,
+    "format": "numeric",
+    "prompt": "If the price of a good rises 10% and quantity demanded falls 20%, what is the absolute value of its price elasticity of demand?",
+    "answer": "2",
+    "toleranceAbs": 0.01,
+    "explanation": "Elasticity is 20% / 10% = 2 in absolute value, so demand is elastic.",
+    "source": "Mankiw, Principles of Economics, ch. 5",
+    "url": "https://en.wikipedia.org/wiki/Price_elasticity_of_demand"
+  },
+  {
+    "id": "arts-0075",
+    "field": "Arts and other fields",
+    "subfield": "Linguistics",
+    "tier": 2,
+    "format": "free_text",
+    "prompt": "What is the term for the smallest unit of sound that distinguishes meaning in a language?",
+    "answer": "Phoneme",
+    "accepted": [
+      "phoneme",
+      "phonemes"
+    ],
+    "explanation": "/p/ and /b/ are distinct phonemes in English (pat vs bat). Allophones are variants of one phoneme.",
+    "source": "Fromkin, Rodman and Hyams, An Introduction to Language",
+    "url": "https://en.wikipedia.org/wiki/Phoneme"
+  },
+  {
+    "id": "arts-0076",
+    "field": "Arts and other fields",
+    "subfield": "Music theory",
+    "tier": 2,
+    "format": "ordering",
+    "prompt": "Put these note values in order, longest first.",
+    "answer": "Whole note (semibreve) → Half note (minim) → Quarter note (crotchet) → Eighth note (quaver) → Sixteenth note (semiquaver)",
+    "items": [
+      "Whole note (semibreve)",
+      "Half note (minim)",
+      "Quarter note (crotchet)",
+      "Eighth note (quaver)",
+      "Sixteenth note (semiquaver)"
+    ],
+    "explanation": "Each is half the length of the one before.",
+    "source": "Kostka and Payne, Tonal Harmony",
+    "url": "https://en.wikipedia.org/wiki/Note_value"
+  },
+  {
+    "id": "arts-0077",
+    "field": "Arts and other fields",
+    "subfield": "Music theory",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "What is an Italian augmented sixth chord in C minor?",
+    "choices": [
+      "A♭–C–E♭–F♯",
+      "D♭–F–A♭",
+      "A♭–C–D–F♯",
+      "A♭–C–F♯"
+    ],
+    "answer": "A♭–C–F♯",
+    "explanation": "Built on ♭6 with ♯4, it resolves outward to the dominant octave G. The French adds D, and the German adds E♭. D♭–F–A♭ is the Neapolitan.",
+    "source": "Kostka and Payne, Tonal Harmony, ch. 21",
+    "url": "https://en.wikipedia.org/wiki/Augmented_sixth_chord"
+  },
+  {
+    "id": "arts-0078",
+    "field": "Arts and other fields",
+    "subfield": "Music theory",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "What is the 'Pythagorean comma'?",
+    "choices": [
+      "The difference between a major and minor third",
+      "The small gap between twelve pure fifths and seven octaves",
+      "The ratio of an octave",
+      "A pause in Greek music"
+    ],
+    "answer": "The small gap between twelve pure fifths and seven octaves",
+    "explanation": "(3/2)¹² / 2⁷ ≈ 1.01364, about 23.5 cents. Equal temperament spreads it over all twelve fifths.",
+    "source": "Barbour, Tuning and Temperament",
+    "url": "https://en.wikipedia.org/wiki/Pythagorean_comma"
+  },
+  {
+    "id": "arts-0079",
+    "field": "Arts and other fields",
+    "subfield": "Music history",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "Which medieval theorist is credited with solmization syllables (ut, re, mi…) and staff notation advances?",
+    "choices": [
+      "Hildegard of Bingen",
+      "Boethius",
+      "Guido of Arezzo",
+      "Philippe de Vitry"
+    ],
+    "answer": "Guido of Arezzo",
+    "explanation": "He took the syllables from the hymn 'Ut queant laxis' around 1025. De Vitry's Ars nova treatise came three centuries later.",
+    "source": "Grove Music Online",
+    "url": "https://en.wikipedia.org/wiki/Guido_of_Arezzo"
+  },
+  {
+    "id": "arts-0080",
+    "field": "Arts and other fields",
+    "subfield": "Art history",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "Which art historian wrote Studies in Iconology (1939), defining levels of iconographic analysis?",
+    "choices": [
+      "Heinrich Wölfflin",
+      "Aby Warburg",
+      "Ernst Gombrich",
+      "Erwin Panofsky"
+    ],
+    "answer": "Erwin Panofsky",
+    "explanation": "Panofsky distinguished pre-iconographic description, iconographic analysis and iconological interpretation. Wölfflin set up formal pairs like linear vs painterly.",
+    "source": "Panofsky, Studies in Iconology (1939)",
+    "url": "https://en.wikipedia.org/wiki/Erwin_Panofsky"
+  },
+  {
+    "id": "arts-0081",
+    "field": "Arts and other fields",
+    "subfield": "Art history",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "What is the Ghent Altarpiece's central lower panel called?",
+    "choices": [
+      "The Descent from the Cross",
+      "The Adoration of the Mystic Lamb",
+      "The Garden of Earthly Delights",
+      "The Arnolfini Portrait"
+    ],
+    "answer": "The Adoration of the Mystic Lamb",
+    "explanation": "By Hubert and Jan van Eyck, completed in 1432. It is the most frequently stolen artwork; one panel, the Just Judges, has been missing since 1934.",
+    "source": "Gardner's Art Through the Ages",
+    "url": "https://en.wikipedia.org/wiki/Ghent_Altarpiece"
+  },
+  {
+    "id": "arts-0082",
+    "field": "Arts and other fields",
+    "subfield": "Economics",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "What does Arrow's impossibility theorem show?",
+    "choices": [
+      "Markets never reach equilibrium",
+      "Public goods cannot be provided",
+      "Inflation and unemployment cannot both fall",
+      "No rank-order voting rule for three or more options satisfies a small set of fairness conditions"
+    ],
+    "answer": "No rank-order voting rule for three or more options satisfies a small set of fairness conditions",
+    "explanation": "With unrestricted domain, Pareto efficiency and independence of irrelevant alternatives, only dictatorship remains (Arrow, 1951).",
+    "source": "Arrow, Social Choice and Individual Values (1951)",
+    "url": "https://en.wikipedia.org/wiki/Arrow's_impossibility_theorem"
+  },
+  {
+    "id": "arts-0083",
+    "field": "Arts and other fields",
+    "subfield": "Economics",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "What does the Modigliani–Miller theorem say, in its basic form?",
+    "choices": [
+      "In perfect markets, a firm's value does not depend on its capital structure",
+      "Firms should never pay dividends",
+      "Interest rates determine all investment",
+      "Debt is always cheaper than equity"
+    ],
+    "answer": "In perfect markets, a firm's value does not depend on its capital structure",
+    "explanation": "Proposed in 1958, it fails with taxes, bankruptcy costs and asymmetric information, which is why capital structure matters in practice.",
+    "source": "Modigliani and Miller, American Economic Review 48 (1958)",
+    "url": "https://en.wikipedia.org/wiki/Modigliani–Miller_theorem"
+  },
+  {
+    "id": "arts-0084",
+    "field": "Arts and other fields",
+    "subfield": "Economics",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "What does the Stolper–Samuelson theorem predict?",
+    "choices": [
+      "Tariffs raise everyone's income",
+      "A rise in a good's relative price raises the real return to the factor used intensively in producing it and lowers the other",
+      "Trade always equalizes wages",
+      "Countries export goods using their scarce factors"
+    ],
+    "answer": "A rise in a good's relative price raises the real return to the factor used intensively in producing it and lowers the other",
+    "explanation": "Derived in 1941 within the Heckscher–Ohlin model; it implies trade can hurt owners of a country's scarce factor.",
+    "source": "Stolper and Samuelson, Review of Economic Studies 9 (1941)",
+    "url": "https://en.wikipedia.org/wiki/Stolper–Samuelson_theorem"
+  },
+  {
+    "id": "arts-0085",
+    "field": "Arts and other fields",
+    "subfield": "Linguistics",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "What is Verner's law?",
+    "choices": [
+      "An explanation of exceptions to Grimm's law by the position of the original Indo-European accent",
+      "A rule for the Great Vowel Shift",
+      "A sound law of Sanskrit",
+      "A law of vowel harmony in Finnish"
+    ],
+    "answer": "An explanation of exceptions to Grimm's law by the position of the original Indo-European accent",
+    "explanation": "Karl Verner (1875) showed that Proto-Germanic voiceless fricatives became voiced when the accent did not immediately precede them, as in father vs brother.",
+    "source": "Verner, Zeitschrift für vergleichende Sprachforschung 23 (1877)",
+    "url": "https://en.wikipedia.org/wiki/Verner's_law"
+  },
+  {
+    "id": "arts-0086",
+    "field": "Arts and other fields",
+    "subfield": "Linguistics",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "What did the decipherment of Linear B by Michael Ventris (1952) show?",
+    "choices": [
+      "It wrote Etruscan",
+      "It wrote the language of the Minoans, unrelated to Greek",
+      "It wrote an early form of Greek",
+      "It wrote a Semitic language"
+    ],
+    "answer": "It wrote an early form of Greek",
+    "explanation": "Ventris, an architect, worked with John Chadwick. Linear A, used by the Minoans, is still undeciphered.",
+    "source": "Chadwick, The Decipherment of Linear B",
+    "url": "https://en.wikipedia.org/wiki/Linear_B"
+  },
+  {
+    "id": "arts-0087",
+    "field": "Arts and other fields",
+    "subfield": "Architecture",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "Which Renaissance architect designed the dome of Florence Cathedral without traditional centring?",
+    "choices": [
+      "Donato Bramante",
+      "Michelozzo",
+      "Leon Battista Alberti",
+      "Filippo Brunelleschi"
+    ],
+    "answer": "Filippo Brunelleschi",
+    "explanation": "Built 1420–36 using herringbone brickwork and a double shell. Brunelleschi also demonstrated linear perspective.",
+    "source": "King, Brunelleschi's Dome",
+    "url": "https://en.wikipedia.org/wiki/Florence_Cathedral"
+  },
+  {
+    "id": "arts-0088",
+    "field": "Arts and other fields",
+    "subfield": "Music theory",
+    "tier": 3,
+    "format": "numeric",
+    "prompt": "In twelve-tone equal temperament, how many cents is a perfect fifth?",
+    "answer": "700",
+    "toleranceAbs": 0,
+    "explanation": "Each semitone is 100 cents and a fifth is seven semitones. A pure 3:2 fifth is about 701.96 cents.",
+    "source": "Barbour, Tuning and Temperament",
+    "url": "https://en.wikipedia.org/wiki/Cent_(music)"
+  },
+  {
+    "id": "arts-0089",
+    "field": "Arts and other fields",
+    "subfield": "Linguistics",
+    "tier": 3,
+    "format": "free_text",
+    "prompt": "What name is given to the change in English pronunciation of long vowels between about 1400 and 1700?",
+    "answer": "Great Vowel Shift",
+    "accepted": [
+      "Great Vowel Shift",
+      "the Great Vowel Shift"
+    ],
+    "explanation": "Otto Jespersen named it. It explains why English spelling, fixed earlier, matches other languages' vowel values so poorly.",
+    "source": "Jespersen, A Modern English Grammar, vol. 1",
+    "url": "https://en.wikipedia.org/wiki/Great_Vowel_Shift"
+  },
+  {
+    "id": "arts-0090",
+    "field": "Arts and other fields",
+    "subfield": "Economics",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What is a public good, in the economic sense?",
+    "choices": [
+      "A good everyone wants",
+      "A good with no price",
+      "A good that is non-rival and non-excludable",
+      "Any good the government provides"
+    ],
+    "answer": "A good that is non-rival and non-excludable",
+    "explanation": "National defence and lighthouses are standard examples. Because no one can be excluded, markets tend to underprovide them (the free-rider problem).",
+    "source": "Samuelson, Review of Economics and Statistics 36 (1954)",
+    "url": "https://en.wikipedia.org/wiki/Public_good_(economics)"
+  },
+  {
+    "id": "arts-0091",
+    "field": "Arts and other fields",
+    "subfield": "Music history",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "Which form, perfected by Haydn, is a multi-movement work for two violins, viola and cello?",
+    "choices": [
+      "The string quartet",
+      "The trio sonata",
+      "The divertimento for winds",
+      "The concerto grosso"
+    ],
+    "answer": "The string quartet",
+    "explanation": "Haydn wrote about 68 quartets and is called the 'father of the string quartet'. Goethe compared the form to four rational people conversing.",
+    "source": "Grove Music Online",
+    "url": "https://en.wikipedia.org/wiki/String_quartet"
   }
 ]
