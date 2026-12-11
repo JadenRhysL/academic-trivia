@@ -5,6 +5,24 @@ import { matchesFreeText, parseNumber } from './check.ts';
 const FORMATS = ['multiple_choice', 'free_text', 'ordering', 'numeric'];
 const REQUIRED = ['id', 'field', 'subfield', 'prompt', 'answer', 'explanation', 'source'] as const;
 
+/** Length tell: the answer is over 15% and over 5 characters longer than the longest wrong choice. */
+export function answerStandsOut(answer: string, choices: string[]): boolean {
+  const longestWrong = Math.max(...choices.filter((c) => c !== answer).map((c) => c.length));
+  return answer.length > longestWrong * 1.15 && answer.length - longestWrong > 5;
+}
+
+/** Bank-wide limit on how often the answer is the single longest choice (chance alone gives 25%). */
+export const MAX_LONGEST_ANSWER_SHARE = 0.35;
+
+/** Share of multiple-choice questions whose answer is strictly longer than every wrong choice. */
+export function longestAnswerShare(records: unknown[]): number {
+  const mc = records.filter((r: any) => r?.format === 'multiple_choice' && Array.isArray(r.choices));
+  if (!mc.length) return 0;
+  const longest = mc.filter((r: any) =>
+    r.choices.filter((c: string) => c !== r.answer).every((c: string) => c.length < r.answer.length));
+  return longest.length / mc.length;
+}
+
 /** Returns a list of problems, each prefixed with the question id or position. Empty = valid. */
 export function validateQuestions(records: unknown, file = 'bank', seen = new Set<string>()): string[] {
   const errs: string[] = [];
@@ -27,6 +45,8 @@ export function validateQuestions(records: unknown, file = 'bank', seen = new Se
         else {
           if (!r.choices.includes(r.answer)) bad('"answer" is not one of the choices');
           if (new Set(r.choices).size !== 4) bad('choices must be different');
+          else if (answerStandsOut(r.answer, r.choices))
+            bad('the correct choice is much longer than every other choice, which gives it away');
         }
         break;
       case 'free_text':

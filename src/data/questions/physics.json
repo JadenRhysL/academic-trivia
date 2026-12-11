@@ -51,10 +51,10 @@
     "format": "multiple_choice",
     "prompt": "The Stern–Gerlach experiment (1922) is most directly evidence for which property?",
     "choices": [
-      "Quantized spatial orientation of angular momentum",
-      "The wave nature of electrons",
-      "Quantized photon energy",
-      "The Pauli exclusion principle"
+      "Quantized photon energy in the photoelectric effect",
+      "The wave nature of electrons passing through a slit",
+      "The Pauli exclusion principle for paired electrons",
+      "Quantized spatial orientation of angular momentum"
     ],
     "answer": "Quantized spatial orientation of angular momentum",
     "explanation": "A beam of silver atoms passing through an inhomogeneous magnetic field split into two discrete spots instead of a continuous smear, showing that the component of angular momentum along the field takes only discrete values.",
@@ -94,9 +94,9 @@
     "prompt": "In the Aharonov–Bohm effect, an electron's phase is shifted even though it travels only where the magnetic field is zero. What causes the shift?",
     "choices": [
       "The magnetic vector potential, through the enclosed flux",
-      "The electric field along the path",
-      "Precession of the electron's spin",
-      "The Lorentz force at the edge of the solenoid"
+      "The Lorentz force from leakage at the solenoid's edge",
+      "The electric field along the electron's path outside",
+      "Precession of the electron's spin in the fringe field"
     ],
     "answer": "The magnetic vector potential, through the enclosed flux",
     "explanation": "The phase picks up (q/ħ)∮A·dl, which equals the magnetic flux enclosed by the two paths. The effect shows that potentials, not just fields, have physical consequences in quantum mechanics.",
@@ -202,12 +202,12 @@
     "format": "multiple_choice",
     "prompt": "Classical theory predicted that free electrons should add a large amount to a metal's heat capacity, yet at room temperature they add very little. Why?",
     "choices": [
-      "The Pauli exclusion principle lets only electrons near the Fermi level absorb thermal energy",
-      "Electrons are too light to store much heat",
-      "At room temperature the electrons are bound to the ions",
-      "Electron spins cancel out their kinetic energy"
+      "At room temperature nearly all the electrons are bound to the ions",
+      "Pauli exclusion lets only electrons near the Fermi level absorb heat",
+      "Electron spins pair up and cancel out their kinetic energy",
+      "Electrons are too light to store a significant amount of heat"
     ],
-    "answer": "The Pauli exclusion principle lets only electrons near the Fermi level absorb thermal energy",
+    "answer": "Pauli exclusion lets only electrons near the Fermi level absorb heat",
     "explanation": "Electrons fill states up to the Fermi energy, which is far above kT at room temperature. An electron deep in the 'Fermi sea' has no empty state within reach, so only a fraction of about kT/E_F can be excited, giving a small heat capacity proportional to T.",
     "source": "Ashcroft and Mermin, Solid State Physics, ch. 2",
     "url": "https://en.wikipedia.org/wiki/Free_electron_model",
@@ -370,10 +370,10 @@
     "format": "multiple_choice",
     "prompt": "What does the Heisenberg uncertainty principle say about a particle's position and momentum?",
     "choices": [
-      "The product of their uncertainties cannot be smaller than ħ/2",
+      "Neither can be measured more precisely than the Planck length",
+      "Their sum is conserved in every isolated measurement",
       "Measuring one always shifts the other by exactly ħ",
-      "Neither can ever be measured precisely",
-      "Their sum is conserved"
+      "The product of their uncertainties cannot be smaller than ħ/2"
     ],
     "answer": "The product of their uncertainties cannot be smaller than ħ/2",
     "explanation": "Δx · Δp ≥ ħ/2 follows from the fact that the position and momentum operators do not commute. Either one can be measured precisely; it is their joint spread in a quantum state that is bounded.",
@@ -411,10 +411,10 @@
     "format": "multiple_choice",
     "prompt": "What sets the Eddington luminosity, the maximum luminosity of a star or accreting object?",
     "choices": [
+      "The surface temperature and radius of the object alone",
+      "The rate of hydrogen fusion in the stellar core",
       "Radiation pressure on its matter balancing gravity",
-      "Neutron degeneracy pressure",
-      "The rate of hydrogen fusion in the core",
-      "The surface temperature alone"
+      "Neutron degeneracy pressure balancing gravity"
     ],
     "answer": "Radiation pressure on its matter balancing gravity",
     "explanation": "Above this luminosity, radiation pushing on electrons through Thomson scattering outweighs gravity and drives material off. It scales with mass: about 3.2 × 10⁴ solar luminosities per solar mass for ionized hydrogen.",
@@ -433,10 +433,10 @@
     "format": "multiple_choice",
     "prompt": "For small swings, the period of a simple pendulum is proportional to which quantity?",
     "choices": [
-      "√(L/g), independent of the bob's mass",
-      "L/g",
       "√(m/g), where m is the bob's mass",
-      "√(L·m)"
+      "L/g, the length divided by gravity",
+      "√(L·m), the length times the mass",
+      "√(L/g), independent of the bob's mass"
     ],
     "answer": "√(L/g), independent of the bob's mass",
     "explanation": "T = 2π√(L/g) for small angles. Mass cancels because both gravity's pull and the bob's inertia scale with it, which is why Galileo found pendulums keep time regardless of weight.",
@@ -578,12 +578,12 @@
     "format": "multiple_choice",
     "prompt": "What does Boltzmann's formula S = k ln W relate?",
     "choices": [
-      "Entropy to the number of microstates consistent with a macrostate",
-      "Energy to temperature",
-      "Pressure to volume",
-      "Heat to work"
+      "Heat absorbed to work done in a cycle",
+      "Average kinetic energy to absolute temperature",
+      "Entropy to the number of microstates of a macrostate",
+      "Pressure to volume at constant temperature"
     ],
-    "answer": "Entropy to the number of microstates consistent with a macrostate",
+    "answer": "Entropy to the number of microstates of a macrostate",
     "explanation": "It links thermodynamic entropy to counting: a macrostate that many microscopic arrangements can produce has high entropy. The formula is carved on Boltzmann's tombstone in Vienna.",
     "source": "Schroeder, An Introduction to Thermal Physics, ch. 2",
     "url": "https://en.wikipedia.org/wiki/Boltzmann%27s_entropy_formula",
@@ -599,12 +599,12 @@
     "format": "multiple_choice",
     "prompt": "How does BCS theory explain conventional superconductivity?",
     "choices": [
-      "Electrons form Cooper pairs bound by an attraction carried by lattice vibrations (phonons)",
       "Electrons stop interacting with the lattice entirely at low temperature",
-      "Magnetic fields align all electron spins",
-      "Nuclei condense into a superfluid"
+      "Electrons form Cooper pairs bound by a phonon-mediated attraction",
+      "Strong internal magnetic fields align all the electron spins",
+      "Atomic nuclei condense into a frictionless superfluid state"
     ],
-    "answer": "Electrons form Cooper pairs bound by an attraction carried by lattice vibrations (phonons)",
+    "answer": "Electrons form Cooper pairs bound by a phonon-mediated attraction",
     "explanation": "Bardeen, Cooper and Schrieffer (1957) showed that a weak phonon-mediated attraction pairs electrons near the Fermi surface, opening an energy gap so current flows without scattering. They shared the 1972 Nobel Prize.",
     "source": "Tinkham, Introduction to Superconductivity, ch. 3",
     "url": "https://en.wikipedia.org/wiki/BCS_theory",
@@ -620,10 +620,10 @@
     "format": "multiple_choice",
     "prompt": "Why does the weak interaction have such a short range?",
     "choices": [
-      "Its carrier bosons, the W and Z, are very massive",
-      "Its carriers are confined like quarks",
-      "It acts only on neutrinos",
-      "Its carrier is massless but decays quickly"
+      "It acts only on neutrinos, which barely interact",
+      "Its carriers are confined inside hadrons like quarks",
+      "Its carrier is massless but decays almost instantly",
+      "Its carrier bosons, the W and Z, are very massive"
     ],
     "answer": "Its carrier bosons, the W and Z, are very massive",
     "explanation": "A force carried by a particle of mass m has a range of about ħ/(mc). With masses of about 80 and 91 GeV, the W and Z reach only about 10⁻¹⁸ m. Confinement is what limits the strong force.",
@@ -678,9 +678,9 @@
     "prompt": "Ohm's law relates which three quantities?",
     "choices": [
       "Voltage, current and resistance",
-      "Force, charge and field",
-      "Power, energy and time",
-      "Charge, mass and time"
+      "Charge, capacitance and voltage",
+      "Force, charge and electric field",
+      "Power, energy and elapsed time"
     ],
     "answer": "Voltage, current and resistance",
     "explanation": "V = IR. It holds for ohmic conductors like metals at constant temperature but not for diodes or gas discharges.",
@@ -695,10 +695,10 @@
     "format": "multiple_choice",
     "prompt": "Why does a straw look bent where it enters a glass of water?",
     "choices": [
-      "The straw really bends under water pressure",
-      "Light reflects off the surface of the water",
-      "Water magnifies everything inside it",
-      "Light refracts as it crosses between water and air"
+      "Light reflects off the curved surface of the water",
+      "Light refracts as it crosses between water and air",
+      "Water magnifies everything submerged in it evenly",
+      "The straw really bends slightly under water pressure"
     ],
     "answer": "Light refracts as it crosses between water and air",
     "explanation": "Light changes speed and direction at the boundary, so rays from the submerged part reach the eye from a shifted direction. Snell's law gives the angles.",
@@ -839,12 +839,12 @@
     "format": "multiple_choice",
     "prompt": "Why does an object float?",
     "choices": [
-      "Air trapped inside always lifts it",
-      "Water pressure is lower underneath it",
-      "The buoyant force, equal to the weight of displaced fluid, balances its weight",
-      "Surface tension holds it up"
+      "Air trapped inside the object always lifts it, whatever it is made of",
+      "Water pressure is lower underneath the object than above it",
+      "The buoyant force, equal to the weight of fluid displaced, balances its weight",
+      "Surface tension at the waterline holds the object up"
     ],
-    "answer": "The buoyant force, equal to the weight of displaced fluid, balances its weight",
+    "answer": "The buoyant force, equal to the weight of fluid displaced, balances its weight",
     "explanation": "Archimedes' principle: the upward force equals the weight of fluid displaced. A steel ship floats because its hull displaces a large volume of water.",
     "source": "Halliday, Resnick and Walker, Fundamentals of Physics, ch. 14",
     "url": "https://en.wikipedia.org/wiki/Archimedes'_principle"
@@ -947,10 +947,10 @@
     "format": "multiple_choice",
     "prompt": "In the absence of air resistance, how do a feather and a hammer fall when dropped together?",
     "choices": [
+      "The feather drifts down at a constant slow speed",
+      "The hammer lands well before the feather",
       "They hit the ground at the same time",
-      "The hammer lands first",
-      "The feather lands first",
-      "The feather floats"
+      "The feather lands first, being more streamlined"
     ],
     "answer": "They hit the ground at the same time",
     "explanation": "All bodies fall with the same acceleration in a vacuum. Apollo 15 astronaut David Scott demonstrated it on the Moon in 1971.",
@@ -1081,9 +1081,9 @@
     "format": "multiple_choice",
     "prompt": "Why does a spinning ice skater speed up when she pulls in her arms?",
     "choices": [
-      "Her kinetic energy is conserved",
-      "Friction with the ice falls",
-      "Her arms push against the air",
+      "Friction between her skates and the ice falls as she pulls in",
+      "Her arms push against the air, which pushes her body round faster",
+      "Her kinetic energy is conserved, so a smaller radius means faster spin",
       "Her moment of inertia drops while angular momentum is conserved"
     ],
     "answer": "Her moment of inertia drops while angular momentum is conserved",
@@ -1117,10 +1117,10 @@
     "format": "multiple_choice",
     "prompt": "Why is the inside of a closed metal box shielded from external static electric fields?",
     "choices": [
-      "Metal absorbs all electric field energy",
-      "Air inside the box blocks the field",
-      "The box becomes magnetized",
-      "Charges on the conductor rearrange to cancel the field inside"
+      "The air inside the box is polarized and blocks the external field",
+      "Charges on the conductor rearrange to cancel the field inside",
+      "The box becomes magnetized and deflects the field around it",
+      "The metal absorbs the energy of any electric field that reaches it"
     ],
     "answer": "Charges on the conductor rearrange to cancel the field inside",
     "explanation": "This is a Faraday cage. In electrostatic equilibrium the field inside a conductor is zero, and surface charges arrange to cancel the external field in the cavity.",
@@ -1135,10 +1135,10 @@
     "format": "multiple_choice",
     "prompt": "What is quantum tunnelling?",
     "choices": [
-      "Electrons moving through superconducting wires",
-      "Light bending around obstacles",
+      "A particle splitting in two when it strikes a barrier",
+      "Electrons flowing without resistance through a superconducting wire",
       "A particle crossing a potential barrier higher than its energy",
-      "A particle splitting in two"
+      "Light bending around the edges of an obstacle in its path"
     ],
     "answer": "A particle crossing a potential barrier higher than its energy",
     "explanation": "The wavefunction decays inside the barrier but is not zero beyond it, so there is a finite probability of transmission. It explains alpha decay and underlies the scanning tunnelling microscope.",
@@ -1154,9 +1154,9 @@
     "prompt": "In the double-slit experiment with single electrons, what happens when you detect which slit each electron goes through?",
     "choices": [
       "The interference pattern disappears",
-      "The pattern becomes brighter",
-      "The electrons stop arriving",
-      "The pattern doubles in spacing"
+      "The fringe spacing doubles in width",
+      "The fringes become brighter and sharper",
+      "The electrons stop arriving at the screen"
     ],
     "answer": "The interference pattern disappears",
     "explanation": "Which-path information destroys the coherence between the two paths, leaving two overlapping single-slit patterns. Tonomura's 1989 experiment built the pattern up one electron at a time.",
@@ -1171,10 +1171,10 @@
     "format": "multiple_choice",
     "prompt": "What does the Schrödinger equation describe?",
     "choices": [
-      "The speed of light in different media",
-      "The decay of radioactive nuclei only",
-      "The orbit of planets",
-      "How a quantum system's wavefunction evolves in time"
+      "How unstable nuclei decay into lighter ones",
+      "How planets move in elliptical orbits",
+      "How a quantum system's wavefunction evolves in time",
+      "How the speed of light changes in different media"
     ],
     "answer": "How a quantum system's wavefunction evolves in time",
     "explanation": "iħ ∂ψ/∂t = Ĥψ. Schrödinger published it in 1926; its solutions give energy levels such as those of the hydrogen atom.",
@@ -1189,9 +1189,9 @@
     "format": "multiple_choice",
     "prompt": "What is the third law of thermodynamics?",
     "choices": [
-      "Heat cannot flow from cold to hot unaided",
-      "Two systems in equilibrium with a third are in equilibrium with each other",
-      "Energy cannot be created or destroyed",
+      "Two systems each in thermal equilibrium with a third are in equilibrium with each other",
+      "Energy cannot be created or destroyed, only converted from one form to another",
+      "Heat cannot flow spontaneously from a colder body to a hotter one without work",
       "A system's entropy approaches a minimum constant as temperature approaches absolute zero"
     ],
     "answer": "A system's entropy approaches a minimum constant as temperature approaches absolute zero",
@@ -1207,10 +1207,10 @@
     "format": "multiple_choice",
     "prompt": "What does the ideal gas law PV = nRT neglect?",
     "choices": [
-      "The temperature of the gas",
       "The volume of the molecules and the forces between them",
-      "The pressure on the container",
-      "The number of moles"
+      "Any effect of the gas's temperature on its pressure",
+      "The pressure the gas exerts on the walls of its container",
+      "The number of moles of gas present in the container"
     ],
     "answer": "The volume of the molecules and the forces between them",
     "explanation": "Real gases deviate at high pressure and low temperature. The van der Waals equation adds corrections for molecular volume (b) and attraction (a).",
@@ -1243,10 +1243,10 @@
     "format": "multiple_choice",
     "prompt": "In the twin paradox, why does the travelling twin end up younger?",
     "choices": [
-      "Gravity on the spaceship slows her ageing",
+      "Gravity on board the spaceship slows her biological ageing",
       "Only she changes inertial frames, so the situation is not symmetric",
-      "Both twins end up the same age",
-      "Her spaceship's clock is faulty"
+      "Her spaceship's clocks run slow because of mechanical stress",
+      "Both twins end up the same age once the trip is complete"
     ],
     "answer": "Only she changes inertial frames, so the situation is not symmetric",
     "explanation": "The stay-at-home twin remains in one inertial frame. The traveller turns around, so her path through spacetime is shorter in proper time.",
@@ -1297,10 +1297,10 @@
     "format": "multiple_choice",
     "prompt": "What is the Chandrasekhar limit?",
     "choices": [
+      "The distance at which a moon is torn apart by its planet's tides",
       "The maximum mass of a white dwarf, about 1.4 solar masses",
-      "The maximum size of a planet",
-      "The distance at which a moon is torn apart by tides",
-      "The minimum mass of a star that can fuse hydrogen"
+      "The minimum mass of a star that can sustain hydrogen fusion",
+      "The maximum mass of a planet before it begins fusing deuterium"
     ],
     "answer": "The maximum mass of a white dwarf, about 1.4 solar masses",
     "explanation": "Above about 1.4 M☉, electron degeneracy pressure cannot support the star. The tidal break-up distance is the Roche limit.",
@@ -1315,10 +1315,10 @@
     "format": "multiple_choice",
     "prompt": "What does Hubble's law describe?",
     "choices": [
-      "The brightness of Cepheid variables",
+      "Planets orbiting faster the closer they are to their star",
+      "Stars becoming redder and cooler as they age",
       "Galaxies receding with speeds proportional to their distance",
-      "Stars becoming redder as they age",
-      "Planets orbiting faster near their star"
+      "Cepheid variables' periods rising with their brightness"
     ],
     "answer": "Galaxies receding with speeds proportional to their distance",
     "explanation": "v = H₀d. Lemaître (1927) and Hubble (1929) found it; it is evidence for an expanding universe. The Cepheid relation is Leavitt's law.",
@@ -1333,12 +1333,12 @@
     "format": "multiple_choice",
     "prompt": "What distinguishes a semiconductor from a metal in band theory?",
     "choices": [
-      "It only conducts when magnetized",
-      "Its conduction band is always full",
-      "It has no electrons",
-      "A small band gap between filled valence and empty conduction bands"
+      "It has no free electrons until it is heated above a set point",
+      "A small band gap between full valence and empty conduction bands",
+      "It conducts only when placed in a strong magnetic field",
+      "Its conduction band is always completely full of electrons"
     ],
-    "answer": "A small band gap between filled valence and empty conduction bands",
+    "answer": "A small band gap between full valence and empty conduction bands",
     "explanation": "In a metal, a band is partly filled. In a semiconductor such as silicon (gap about 1.1 eV), thermal energy or doping puts carriers in the conduction band, so conductivity rises with temperature.",
     "source": "Kittel, Introduction to Solid State Physics, ch. 8",
     "url": "https://en.wikipedia.org/wiki/Band_gap"
@@ -1351,12 +1351,12 @@
     "format": "multiple_choice",
     "prompt": "Why is the sky blue?",
     "choices": [
-      "Sunlight is mostly blue",
-      "Air molecules scatter short wavelengths much more strongly (Rayleigh scattering)",
-      "Ozone absorbs red light",
-      "The oceans reflect blue onto the sky"
+      "Sunlight is mostly blue light before it enters the atmosphere",
+      "Air molecules scatter short wavelengths much more strongly",
+      "Ozone in the upper atmosphere absorbs most of the red light",
+      "The oceans reflect their blue colour up onto the sky"
     ],
-    "answer": "Air molecules scatter short wavelengths much more strongly (Rayleigh scattering)",
+    "answer": "Air molecules scatter short wavelengths much more strongly",
     "explanation": "Rayleigh scattering goes as 1/λ⁴, so blue is scattered about five times more than red. Our eyes' sensitivity explains why we see blue, not violet.",
     "source": "Bohren and Huffman, Absorption and Scattering of Light by Small Particles",
     "url": "https://en.wikipedia.org/wiki/Rayleigh_scattering"
@@ -1369,12 +1369,12 @@
     "format": "multiple_choice",
     "prompt": "What is total internal reflection?",
     "choices": [
-      "Light passing straight through glass",
-      "Light reflecting off a mirror perfectly",
-      "Light absorbed entirely by a surface",
-      "All light reflects at a boundary when it hits a less dense medium beyond the critical angle"
+      "Light reflecting perfectly off a silvered mirror at any angle of incidence",
+      "Complete reflection at a boundary with a less dense medium, past the critical angle",
+      "Light being absorbed entirely by a dark surface, so none is reflected",
+      "Light passing straight through glass with no change of direction at all"
     ],
-    "answer": "All light reflects at a boundary when it hits a less dense medium beyond the critical angle",
+    "answer": "Complete reflection at a boundary with a less dense medium, past the critical angle",
     "explanation": "Going from higher to lower refractive index, past the critical angle no refracted ray exists. It keeps light inside optical fibres.",
     "source": "Hecht, Optics, ch. 4",
     "url": "https://en.wikipedia.org/wiki/Total_internal_reflection"
@@ -1387,10 +1387,10 @@
     "format": "multiple_choice",
     "prompt": "What does Bernoulli's principle say about a fluid flowing along a streamline?",
     "choices": [
-      "Viscosity is constant",
+      "Pressure stays the same everywhere along it",
+      "Where speed increases, pressure increases too",
       "Where speed increases, pressure decreases",
-      "Faster flow means higher pressure",
-      "Pressure is the same everywhere"
+      "Viscosity stays constant along a streamline"
     ],
     "answer": "Where speed increases, pressure decreases",
     "explanation": "For steady, incompressible, inviscid flow, P + ½ρv² + ρgh is constant. It explains Venturi meters; wing lift is more fully explained with circulation and the flow turning.",
@@ -1405,10 +1405,10 @@
     "format": "multiple_choice",
     "prompt": "In beta-minus decay, what happens inside the nucleus?",
     "choices": [
-      "A proton becomes a neutron, emitting a positron",
-      "The nucleus emits a helium nucleus",
       "A neutron becomes a proton, emitting an electron and an antineutrino",
-      "The nucleus emits a gamma ray only"
+      "A proton becomes a neutron, emitting a positron and a neutrino",
+      "The nucleus emits a helium-4 nucleus, lowering its mass number by four",
+      "The nucleus emits only a gamma ray, dropping to a lower energy state"
     ],
     "answer": "A neutron becomes a proton, emitting an electron and an antineutrino",
     "explanation": "The atomic number rises by one while the mass number stays the same. Pauli proposed the neutrino in 1930 to save energy conservation in the continuous beta spectrum.",
@@ -1485,12 +1485,12 @@
     "format": "multiple_choice",
     "prompt": "What is the Lamb shift?",
     "choices": [
-      "A small splitting between the 2S½ and 2P½ levels of hydrogen caused by vacuum fluctuations",
-      "The splitting of levels by an electric field",
-      "The shift of spectral lines in a magnetic field",
-      "The gravitational redshift of atomic clocks"
+      "The gravitational redshift of atomic clocks at different altitudes on Earth",
+      "The splitting of atomic energy levels when an external electric field is applied",
+      "A small splitting of hydrogen's 2S½ and 2P½ levels due to vacuum fluctuations",
+      "The shift and splitting of spectral lines when atoms sit in a magnetic field"
     ],
-    "answer": "A small splitting between the 2S½ and 2P½ levels of hydrogen caused by vacuum fluctuations",
+    "answer": "A small splitting of hydrogen's 2S½ and 2P½ levels due to vacuum fluctuations",
     "explanation": "Dirac theory predicted the two levels to be equal. Lamb and Retherford measured about 1,058 MHz in 1947, and its explanation drove the development of QED. Magnetic and electric splittings are the Zeeman and Stark effects.",
     "source": "Lamb and Retherford, Physical Review 72 (1947)",
     "url": "https://en.wikipedia.org/wiki/Lamb_shift"
@@ -1503,12 +1503,12 @@
     "format": "multiple_choice",
     "prompt": "What does the Kochen–Specker theorem rule out?",
     "choices": [
-      "The conservation of energy in measurement",
-      "Non-contextual hidden-variable theories assigning definite values to all observables",
-      "All hidden-variable theories, including Bohmian mechanics",
-      "Quantum entanglement"
+      "All hidden-variable theories, including de Broglie–Bohm mechanics",
+      "Conservation of energy in individual quantum measurements on one system",
+      "Entanglement between particles separated by arbitrarily large distances",
+      "Non-contextual hidden variables assigning values to all observables"
     ],
-    "answer": "Non-contextual hidden-variable theories assigning definite values to all observables",
+    "answer": "Non-contextual hidden variables assigning values to all observables",
     "explanation": "Values cannot be assigned independently of which compatible observables are measured alongside. Contextual theories such as Bohmian mechanics survive.",
     "source": "Kochen and Specker, Journal of Mathematics and Mechanics 17 (1967)",
     "url": "https://en.wikipedia.org/wiki/Kochen–Specker_theorem"
@@ -1539,10 +1539,10 @@
     "format": "multiple_choice",
     "prompt": "What is the Meissner effect?",
     "choices": [
-      "Electrons pair up in a magnet",
-      "Magnetic domains align at low temperature",
-      "Resistance drops in a strong magnetic field",
-      "A superconductor expels magnetic field from its interior"
+      "Electrons pair up when a metal is strongly magnetized",
+      "A superconductor expels magnetic field from its interior",
+      "Magnetic domains align spontaneously at low temperature",
+      "Electrical resistance drops in a strong magnetic field"
     ],
     "answer": "A superconductor expels magnetic field from its interior",
     "explanation": "It distinguishes superconductivity from mere perfect conductivity: field is expelled even if applied before cooling. Meissner and Ochsenfeld observed it in 1933.",
@@ -1557,12 +1557,12 @@
     "format": "multiple_choice",
     "prompt": "Why can't free quarks be observed?",
     "choices": [
-      "Quarks are massless",
-      "Quarks decay too quickly",
-      "Colour confinement: the strong force does not weaken with distance, so pulling quarks apart makes new quark pairs",
-      "Detectors cannot see fractional charge"
+      "Quarks are massless, so they always travel at the speed of light",
+      "Colour confinement: separating quarks creates new quark–antiquark pairs",
+      "Detectors cannot register particles with fractional electric charge",
+      "Quarks decay into leptons too quickly to leave tracks in detectors"
     ],
-    "answer": "Colour confinement: the strong force does not weaken with distance, so pulling quarks apart makes new quark pairs",
+    "answer": "Colour confinement: separating quarks creates new quark–antiquark pairs",
     "explanation": "Energy in the flux tube between quarks rises with separation until it creates a quark–antiquark pair, yielding hadrons. Asymptotic freedom is the opposite regime at short distances.",
     "source": "Griffiths, Introduction to Elementary Particles, ch. 2",
     "url": "https://en.wikipedia.org/wiki/Color_confinement"
@@ -1647,10 +1647,10 @@
     "format": "multiple_choice",
     "prompt": "What resolved the paradox of Maxwell's demon, according to Landauer and Bennett?",
     "choices": [
-      "Molecules move too fast to sort",
       "Erasing the demon's memory costs at least kT ln 2 of entropy per bit",
-      "Quantum uncertainty prevents measurement",
-      "The demon cannot see molecules"
+      "Molecules move too fast for any demon to sort them reliably",
+      "Quantum uncertainty prevents the demon measuring molecular speeds",
+      "The demon cannot see molecules without heating the gas with light"
     ],
     "answer": "Erasing the demon's memory costs at least kT ln 2 of entropy per bit",
     "explanation": "Bennett (1982) argued that measurement can be reversible but resetting memory cannot; Landauer's principle bounds the cost, preserving the second law.",

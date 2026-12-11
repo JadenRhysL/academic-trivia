@@ -7,10 +7,10 @@
     "format": "multiple_choice",
     "prompt": "At the Battle of Actium in 31 BCE, Octavian's fleet defeated whom?",
     "choices": [
+      "Lepidus and his African legions",
       "Mark Antony and Cleopatra",
-      "Brutus and Cassius",
-      "Sextus Pompey",
-      "Pompey and the Senate"
+      "Brutus and Cassius at Philippi",
+      "Sextus Pompey off Sicily"
     ],
     "answer": "Mark Antony and Cleopatra",
     "explanation": "Agrippa commanded Octavian's fleet off western Greece. The defeat of Antony and Cleopatra left Octavian sole master of the Roman world; he became Augustus in 27 BCE. Brutus and Cassius fell at Philippi in 42 BCE.",
@@ -49,10 +49,10 @@
     "format": "multiple_choice",
     "prompt": "The Investiture Controversy, which brought Emperor Henry IV to Canossa in 1077, was a dispute over what?",
     "choices": [
+      "How to calculate the date of Easter",
       "Who had the right to appoint bishops and abbots",
-      "Whether the pope could crown the emperor",
-      "Clerical celibacy",
-      "The date of Easter"
+      "Whether the pope alone could crown the emperor",
+      "Whether priests must remain celibate"
     ],
     "answer": "Who had the right to appoint bishops and abbots",
     "explanation": "Pope Gregory VII challenged the emperor's practice of investing bishops with ring and staff. The Concordat of Worms (1122) settled it: the Church chose and spiritually invested bishops, while the emperor kept a role in temporal investiture.",
@@ -200,10 +200,10 @@
     "format": "multiple_choice",
     "prompt": "Who first proposed, in the 3rd century BCE, that the Earth orbits the Sun?",
     "choices": [
+      "Ptolemy of Alexandria",
       "Aristarchus of Samos",
-      "Ptolemy",
-      "Eratosthenes",
-      "Hipparchus"
+      "Eratosthenes of Cyrene",
+      "Hipparchus of Nicaea"
     ],
     "answer": "Aristarchus of Samos",
     "explanation": "Aristarchus's heliocentric model is known through Archimedes' The Sand Reckoner. Ptolemy's geocentric system prevailed for 1,400 years; Eratosthenes measured Earth's circumference and Hipparchus discovered precession.",
@@ -347,10 +347,10 @@
     "format": "multiple_choice",
     "prompt": "The Glorious Revolution of 1688 replaced James II with whom?",
     "choices": [
-      "William III and Mary II",
-      "Charles II",
-      "Oliver Cromwell",
-      "George I"
+      "Charles II, from exile",
+      "George I of Hanover",
+      "Oliver Cromwell, as Lord Protector",
+      "William III and Mary II"
     ],
     "answer": "William III and Mary II",
     "explanation": "William of Orange landed with a Dutch army, James fled to France, and Parliament offered the crown jointly to William and his wife Mary, James's daughter. The Bill of Rights of 1689 set limits on royal power.",
@@ -450,10 +450,10 @@
     "format": "multiple_choice",
     "prompt": "Which people built the city of Tenochtitlan?",
     "choices": [
+      "The Olmec of the Gulf coast",
       "The Aztecs (Mexica)",
-      "The Maya",
-      "The Inca",
-      "The Olmec"
+      "The Maya of Yucatán",
+      "The Inca of Cuzco"
     ],
     "answer": "The Aztecs (Mexica)",
     "explanation": "Founded around 1325 on an island in Lake Texcoco, it may have held 200,000 people when Cortés arrived in 1519. Mexico City stands on its site.",
@@ -507,10 +507,10 @@
     "format": "multiple_choice",
     "prompt": "What was the main purpose of the Congress of Vienna (1814–15)?",
     "choices": [
+      "To end the Thirty Years' War and settle religion in the Empire",
       "To redraw Europe's borders after the Napoleonic Wars",
-      "To end the Thirty Years' War",
-      "To divide Africa among European powers",
-      "To found the League of Nations"
+      "To divide Africa among the European colonial powers",
+      "To found the League of Nations and outlaw aggressive war"
     ],
     "answer": "To redraw Europe's borders after the Napoleonic Wars",
     "explanation": "Led by Metternich, Castlereagh, Talleyrand, Alexander I and Hardenberg, it sought a balance of power that largely kept the peace among the great powers until the Crimean War. Africa was divided at Berlin in 1884–85.",
@@ -727,10 +727,10 @@
     "format": "multiple_choice",
     "prompt": "What was the Black Death?",
     "choices": [
-      "A war between England and France",
-      "A pandemic of bubonic plague in the mid-14th century",
-      "A famine in Ireland",
-      "A volcanic eruption in Italy"
+      "A long war between England and France over the throne",
+      "A volcanic eruption that darkened skies across Italy",
+      "A famine in Ireland caused by repeated crop failure",
+      "A pandemic of bubonic plague in the mid-14th century"
     ],
     "answer": "A pandemic of bubonic plague in the mid-14th century",
     "explanation": "It killed perhaps a third to a half of Europe's population between 1347 and 1351. The bacterium was Yersinia pestis.",
@@ -817,10 +817,10 @@
     "format": "multiple_choice",
     "prompt": "Which event triggered the start of the First World War?",
     "choices": [
-      "The sinking of the Lusitania",
-      "Germany's invasion of Poland",
-      "The assassination of Archduke Franz Ferdinand in Sarajevo",
-      "The Russian Revolution"
+      "The Russian Revolution and the fall of the tsar's regime",
+      "The sinking of the liner Lusitania by a German submarine",
+      "Germany's invasion of Poland across the western border",
+      "The assassination of Archduke Franz Ferdinand in Sarajevo"
     ],
     "answer": "The assassination of Archduke Franz Ferdinand in Sarajevo",
     "explanation": "Gavrilo Princip shot him on 28 June 1914; Austria-Hungary declared war on Serbia a month later. Poland's invasion began the Second World War.",
@@ -871,12 +871,12 @@
     "format": "multiple_choice",
     "prompt": "What was the Cold War?",
     "choices": [
-      "A war fought in Antarctica",
-      "A trade dispute in Europe",
-      "A 19th-century conflict in Russia",
-      "A geopolitical rivalry between the US and USSR without direct war between them"
+      "A long trade dispute in Europe over tariffs and currency controls",
+      "A series of wars fought by rival powers over claims in Antarctica",
+      "A 19th-century conflict between Russia and Britain in Central Asia",
+      "A rivalry between the US and USSR without direct war between them"
     ],
-    "answer": "A geopolitical rivalry between the US and USSR without direct war between them",
+    "answer": "A rivalry between the US and USSR without direct war between them",
     "explanation": "Lasting from about 1947 to 1991, it was marked by an arms race, proxy wars and the space race.",
     "source": "Gaddis, The Cold War",
     "url": "https://en.wikipedia.org/wiki/Cold_War"
@@ -1111,10 +1111,10 @@
     "format": "multiple_choice",
     "prompt": "What were the Gracchi brothers best known for in the Roman Republic?",
     "choices": [
-      "Writing the Twelve Tables",
-      "Conquering Gaul",
-      "Founding the Senate",
-      "Land reform for the poor that ended in their violent deaths"
+      "Founding the Senate after the expulsion of the kings",
+      "Land reform for the poor that ended in their violent deaths",
+      "Conquering Gaul and writing an account of the campaigns",
+      "Writing the Twelve Tables, Rome's first written law code"
     ],
     "answer": "Land reform for the poor that ended in their violent deaths",
     "explanation": "Tiberius (133 BCE) and Gaius (121 BCE) Gracchus were tribunes killed by senatorial opponents, an early sign of the Republic's breakdown.",
@@ -1147,12 +1147,12 @@
     "format": "multiple_choice",
     "prompt": "What triggered the Great Schism of 1054?",
     "choices": [
-      "The fall of Jerusalem",
-      "Mutual excommunications between the papal legate and the Patriarch of Constantinople",
-      "The Protestant Reformation",
-      "The sack of Rome by Vandals"
+      "The fall of Jerusalem to the Seljuk Turks and the call for a crusade",
+      "The Protestant Reformation's rejection of papal authority",
+      "Mutual excommunications between the papal legate and the Patriarch",
+      "The sack of Rome by the Vandals and the end of the Western Empire"
     ],
-    "answer": "Mutual excommunications between the papal legate and the Patriarch of Constantinople",
+    "answer": "Mutual excommunications between the papal legate and the Patriarch",
     "explanation": "Cardinal Humbert and Patriarch Michael Cerularius excommunicated each other over authority and practice, including the filioque.",
     "source": "Chadwick, East and West",
     "url": "https://en.wikipedia.org/wiki/East–West_Schism"
@@ -1219,10 +1219,10 @@
     "format": "multiple_choice",
     "prompt": "Which battle in 1588 marked the defeat of Philip II's invasion fleet against England?",
     "choices": [
-      "The Spanish Armada at Gravelines",
-      "Lepanto",
-      "Trafalgar",
-      "The Downs"
+      "The Battle of the Downs off Kent",
+      "The Battle of Trafalgar off Cádiz",
+      "The Battle of Lepanto off Greece",
+      "The Spanish Armada at Gravelines"
     ],
     "answer": "The Spanish Armada at Gravelines",
     "explanation": "Fireships broke the Armada's formation off Calais, and storms wrecked many ships on the voyage home around Scotland and Ireland.",
@@ -1237,12 +1237,12 @@
     "format": "multiple_choice",
     "prompt": "What was the Columbian exchange?",
     "choices": [
-      "Columbus's payment from Spain",
-      "A trade route across the Pacific",
-      "The transfer of crops, animals, people and diseases between the Old and New Worlds after 1492",
-      "A treaty dividing the Americas"
+      "A trade route across the Pacific between Manila and Acapulco",
+      "The transfer of crops, animals and diseases between the hemispheres after 1492",
+      "The payment Columbus received from the Spanish crown for his voyages",
+      "A treaty dividing the Americas between Spain and Portugal"
     ],
-    "answer": "The transfer of crops, animals, people and diseases between the Old and New Worlds after 1492",
+    "answer": "The transfer of crops, animals and diseases between the hemispheres after 1492",
     "explanation": "Alfred Crosby coined it in 1972. Potatoes and maize went east; horses, wheat and smallpox went west.",
     "source": "Crosby, The Columbian Exchange (1972)",
     "url": "https://en.wikipedia.org/wiki/Columbian_exchange"
@@ -1255,10 +1255,10 @@
     "format": "multiple_choice",
     "prompt": "Which Ottoman sultan besieged Vienna in 1529?",
     "choices": [
+      "Selim I, the Grim",
+      "Mehmed II, the Conqueror",
       "Suleiman the Magnificent",
-      "Murad IV",
-      "Selim I",
-      "Mehmed II"
+      "Murad IV, the reformer"
     ],
     "answer": "Suleiman the Magnificent",
     "explanation": "Suleiman's siege failed as winter approached. The second siege, in 1683, was broken by Jan III Sobieski.",
@@ -1273,10 +1273,10 @@
     "format": "multiple_choice",
     "prompt": "What was the Tokugawa shogunate's policy of sakoku?",
     "choices": [
-      "Converting Japan to Christianity",
-      "Severely restricting foreign contact and trade",
-      "Opening Japan to Western trade",
-      "Invading Korea"
+      "Opening Japan's ports to Western merchants",
+      "Converting Japan to Christianity by decree",
+      "Invading Korea to reach Ming China",
+      "Severely restricting foreign contact and trade"
     ],
     "answer": "Severely restricting foreign contact and trade",
     "explanation": "From the 1630s, trade was limited mostly to the Dutch and Chinese at Nagasaki, until Perry's arrival in 1853.",
@@ -1291,10 +1291,10 @@
     "format": "multiple_choice",
     "prompt": "In the English Civil War, what was the New Model Army?",
     "choices": [
-      "A Scottish invasion force",
-      "The royalist cavalry",
-      "Parliament's professional army, led by Fairfax and Cromwell",
-      "Charles II's exile guard"
+      "The guard that protected Charles II during his exile abroad",
+      "A Scottish Covenanter army that invaded England in 1644",
+      "The royalist cavalry commanded by Prince Rupert of the Rhine",
+      "Parliament's professional army, led by Fairfax and Cromwell"
     ],
     "answer": "Parliament's professional army, led by Fairfax and Cromwell",
     "explanation": "Formed in 1645, it won at Naseby that year. Its leaders later purged Parliament and tried Charles I.",
@@ -1327,10 +1327,10 @@
     "format": "multiple_choice",
     "prompt": "What was the main cause of the Irish Great Famine of 1845–52?",
     "choices": [
-      "A cholera epidemic",
-      "War with England",
-      "Potato blight combined with British policy and land structure",
-      "A volcanic winter"
+      "A volcanic winter that ruined harvests across northern Europe",
+      "War with England following the failed Young Ireland rising of 1848",
+      "A cholera epidemic carried back to Ireland by returning emigrants",
+      "Potato blight combined with British policy and land structure"
     ],
     "answer": "Potato blight combined with British policy and land structure",
     "explanation": "Phytophthora infestans destroyed the staple crop; exports continued and relief was inadequate. About a million died and a million emigrated.",
@@ -1467,12 +1467,12 @@
     "format": "multiple_choice",
     "prompt": "What was the 'Late Bronze Age collapse' of around 1200–1150 BCE?",
     "choices": [
-      "The breakdown of several eastern Mediterranean palace societies, including the Hittite Empire and Mycenaean Greece",
-      "The end of the Old Kingdom of Egypt",
-      "The fall of the Roman Republic",
-      "The conquest of Persia by Alexander"
+      "The end of Egypt's Old Kingdom amid drought, famine and provincial unrest",
+      "The fall of the Roman Republic during a century of civil wars and dictatorships",
+      "The conquest of the Persian Empire by Alexander of Macedon and his successors",
+      "The breakdown of several eastern Mediterranean palace states, including the Hittites"
     ],
-    "answer": "The breakdown of several eastern Mediterranean palace societies, including the Hittite Empire and Mycenaean Greece",
+    "answer": "The breakdown of several eastern Mediterranean palace states, including the Hittites",
     "explanation": "Causes debated include drought, earthquakes, systems collapse and the 'Sea Peoples'. Egypt survived but weakened.",
     "source": "Cline, 1177 B.C.: The Year Civilization Collapsed",
     "url": "https://en.wikipedia.org/wiki/Late_Bronze_Age_collapse"
@@ -1503,12 +1503,12 @@
     "format": "multiple_choice",
     "prompt": "What was the Investiture Controversy's resolution in the Concordat of Worms (1122)?",
     "choices": [
-      "The pope surrendered all control over bishops",
-      "The emperor appointed the pope",
-      "The emperor gave up investing bishops with ring and staff but could be present at elections and grant regalia",
-      "Bishops became elected by the people"
+      "Bishops were to be elected by the clergy and people of each diocese, without the emperor",
+      "The emperor gave up investing bishops with ring and staff but kept a role in elections",
+      "The pope gave up all control over the appointment of bishops within the Empire",
+      "The emperor gained the right to approve or appoint each new pope after his election"
     ],
-    "answer": "The emperor gave up investing bishops with ring and staff but could be present at elections and grant regalia",
+    "answer": "The emperor gave up investing bishops with ring and staff but kept a role in elections",
     "explanation": "Henry V and Calixtus II separated spiritual from temporal investiture.",
     "source": "Tellenbach, The Church in Western Europe",
     "url": "https://en.wikipedia.org/wiki/Concordat_of_Worms"
@@ -1557,10 +1557,10 @@
     "format": "multiple_choice",
     "prompt": "What was the 'General Crisis' of the 17th century, in the historiography of Hobsbawm and Trevor-Roper?",
     "choices": [
-      "The bankruptcy of the Spanish crown in 1557",
-      "The crisis of the papacy at Avignon",
+      "The great plague of London and the fire that followed it",
       "A wave of revolts, wars and economic contraction across much of the world",
-      "The plague of London in 1665"
+      "The crisis of the papacy during its long residence at Avignon",
+      "The repeated bankruptcies of the Spanish crown under Philip II and Philip III"
     ],
     "answer": "A wave of revolts, wars and economic contraction across much of the world",
     "explanation": "Geoffrey Parker later linked it to the Little Ice Age in Global Crisis (2013).",
@@ -1593,10 +1593,10 @@
     "format": "multiple_choice",
     "prompt": "What was the Schlieffen Plan's basic strategy?",
     "choices": [
-      "Blockade Britain with submarines",
-      "Defend the Rhine and attack Russia first",
+      "Strike France through Switzerland and Italy, avoiding the forts",
       "Defeat France quickly through Belgium before turning on Russia",
-      "Invade Italy through the Alps"
+      "Hold the Rhine defensively and attack Russia with most of the army",
+      "Starve Britain into surrender with unrestricted submarine warfare"
     ],
     "answer": "Defeat France quickly through Belgium before turning on Russia",
     "explanation": "Germany expected Russia to mobilize slowly. Its execution in 1914 stalled at the Marne.",
@@ -1647,10 +1647,10 @@
     "format": "multiple_choice",
     "prompt": "Which 1543 work besides Vesalius's Fabrica is often taken to mark the beginning of the Scientific Revolution?",
     "choices": [
-      "Galileo, Sidereus Nuncius",
-      "Kepler, Astronomia nova",
       "Copernicus, De revolutionibus orbium coelestium",
-      "Bacon, Novum Organum"
+      "Galileo, Sidereus Nuncius (The Starry Messenger)",
+      "Bacon, Novum Organum (The New Instrument)",
+      "Kepler, Astronomia nova (The New Astronomy)"
     ],
     "answer": "Copernicus, De revolutionibus orbium coelestium",
     "explanation": "Copernicus's heliocentric work appeared as he died. Kepler's Astronomia nova is 1609 and Sidereus Nuncius 1610.",

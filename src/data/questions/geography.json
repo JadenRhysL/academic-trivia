@@ -7,10 +7,10 @@
     "format": "multiple_choice",
     "prompt": "What mainly makes the Atacama Desert one of the driest places on Earth?",
     "choices": [
-      "The cold Humboldt Current and the Andes' rain shadow",
-      "Its high altitude alone",
-      "Its great distance from any ocean",
-      "Prevailing westerly winds off the Pacific"
+      "Its high altitude, which keeps the air too thin for rain",
+      "Its great distance from any ocean, deep in the continent",
+      "Prevailing westerly winds that blow dry air off the Pacific",
+      "The cold Humboldt Current and the Andes' rain shadow"
     ],
     "answer": "The cold Humboldt Current and the Andes' rain shadow",
     "explanation": "The cold offshore current cools the air above it, creating a stable inversion that blocks rain clouds, while the Andes block moisture from the Amazon side. A subtropical high adds sinking dry air. The desert lies right on the Pacific coast.",
@@ -116,9 +116,9 @@
     "prompt": "Where is the deepest known point in Earth's oceans?",
     "choices": [
       "The Challenger Deep, in the Mariana Trench",
-      "The Puerto Rico Trench",
-      "The Tonga Trench",
-      "The Java Trench"
+      "The Horizon Deep, in the Tonga Trench",
+      "The Sunda Deep, in the Java Trench",
+      "The Milwaukee Deep, in the Puerto Rico Trench"
     ],
     "answer": "The Challenger Deep, in the Mariana Trench",
     "explanation": "The Challenger Deep, southwest of Guam, is about 10,900 metres deep. The Tonga Trench's Horizon Deep is the second deepest, and the Puerto Rico Trench is the deepest point in the Atlantic.",
@@ -136,10 +136,10 @@
     "format": "multiple_choice",
     "prompt": "What causes Earth's seasons?",
     "choices": [
-      "The tilt of Earth's axis relative to its orbit",
-      "Changes in Earth's distance from the Sun",
-      "Changes in the Sun's output",
-      "Ocean currents moving warm water around"
+      "Changes in Earth's distance from the Sun over a year",
+      "Changes in the Sun's energy output over a year",
+      "Ocean currents carrying warm water toward the poles",
+      "The tilt of Earth's axis relative to its orbit"
     ],
     "answer": "The tilt of Earth's axis relative to its orbit",
     "explanation": "Earth's 23.4° tilt changes how directly sunlight strikes each hemisphere and how long days are. Distance is not the cause: Earth is closest to the Sun in early January, during the northern winter.",
@@ -202,10 +202,10 @@
     "format": "multiple_choice",
     "prompt": "What are the 'Roaring Forties'?",
     "choices": [
-      "Strong westerly winds between about 40° and 50° south",
       "Hurricanes that form between 40° and 50° north",
-      "Monsoon winds over the Indian Ocean",
-      "Trade winds near the equator"
+      "Monsoon winds blowing over the northern Indian Ocean",
+      "Steady trade winds blowing toward the equator",
+      "Strong westerly winds between about 40° and 50° south"
     ],
     "answer": "Strong westerly winds between about 40° and 50° south",
     "explanation": "In the Southern Hemisphere little land interrupts the westerlies, so they blow hard and steadily. Sailing ships used them to run fast from the Cape of Good Hope to Australia.",
@@ -282,12 +282,12 @@
     "format": "multiple_choice",
     "prompt": "What is a tombolo?",
     "choices": [
-      "A sand or shingle bar connecting an island to the mainland",
-      "A volcanic plug left after erosion",
-      "A steep river gorge cut into limestone",
-      "A lake left by a melting block of glacial ice"
+      "A volcanic plug left standing after the cone has eroded",
+      "A steep, narrow river gorge cut into limestone",
+      "A sand or shingle bar joining an island to the mainland",
+      "A lake left by a buried block of melting glacial ice"
     ],
-    "answer": "A sand or shingle bar connecting an island to the mainland",
+    "answer": "A sand or shingle bar joining an island to the mainland",
     "explanation": "Waves bending around an island deposit sediment in its shelter until a bar joins it to the shore. St Ninian's Isle in Shetland and Chesil Beach, which ties the Isle of Portland to the mainland, are examples. A melt-block lake is a kettle.",
     "source": "Bird, Coastal Geomorphology: An Introduction",
     "url": "https://en.wikipedia.org/wiki/Tombolo",
@@ -391,12 +391,12 @@
     "format": "multiple_choice",
     "prompt": "What is a fjord?",
     "choices": [
-      "A long, deep inlet carved by a glacier and later flooded by the sea",
-      "A river delta that empties into a lake",
-      "A sand spit across a bay",
-      "A volcanic crater lake"
+      "A river delta that spreads out where a river enters a lake",
+      "A long, deep inlet carved by a glacier and flooded by the sea",
+      "A lake that fills the crater of an extinct volcano",
+      "A long spit of sand that grows across the mouth of a bay"
     ],
-    "answer": "A long, deep inlet carved by a glacier and later flooded by the sea",
+    "answer": "A long, deep inlet carved by a glacier and flooded by the sea",
     "explanation": "Glaciers cut U-shaped valleys below sea level, and the sea filled them as the ice retreated. Fjords are often deeper inland than at the mouth, where a submerged sill marks the glacier's end moraine.",
     "source": "Encyclopaedia Britannica, 'Fjord'",
     "url": "https://en.wikipedia.org/wiki/Fjord",
@@ -413,9 +413,9 @@
     "prompt": "Where does the Okavango River end?",
     "choices": [
       "In an inland delta in Botswana's Kalahari",
-      "In the Indian Ocean, via the Zambezi",
-      "In the Atlantic Ocean",
-      "In Lake Victoria"
+      "In the Atlantic Ocean, through Namibia",
+      "In Lake Victoria, the source of the White Nile",
+      "In the Indian Ocean, after joining the Zambezi"
     ],
     "answer": "In an inland delta in Botswana's Kalahari",
     "explanation": "The Okavango rises in Angola and spreads into a vast inland delta, where nearly all its water evaporates or is transpired. It never reaches the sea. The delta is a UNESCO World Heritage Site.",
@@ -514,12 +514,12 @@
     "format": "multiple_choice",
     "prompt": "What is the Pacific Ring of Fire?",
     "choices": [
-      "A horseshoe-shaped belt of volcanoes and earthquakes around the Pacific, along subduction zones",
-      "A ring of coral atolls in the central Pacific",
-      "A zone of wildfires around the Pacific coast",
-      "Hot ocean currents encircling the Pacific"
+      "A belt of frequent wildfires along the dry Pacific coastlines",
+      "A horseshoe-shaped belt of volcanoes and earthquakes around the Pacific",
+      "A ring of coral atolls built on sinking volcanoes in the central Pacific",
+      "A loop of warm ocean currents that circles the Pacific basin"
     ],
-    "answer": "A horseshoe-shaped belt of volcanoes and earthquakes around the Pacific, along subduction zones",
+    "answer": "A horseshoe-shaped belt of volcanoes and earthquakes around the Pacific",
     "explanation": "About 75% of the world's active volcanoes and 90% of its earthquakes lie along it, where oceanic plates sink beneath others, from the Andes through Alaska and Japan to New Zealand.",
     "source": "USGS, 'Ring of Fire'",
     "url": "https://en.wikipedia.org/wiki/Ring_of_Fire",
@@ -598,12 +598,12 @@
     "format": "multiple_choice",
     "prompt": "What is the Wallace Line?",
     "choices": [
-      "A boundary between Asian and Australasian fauna, running between Bali and Lombok",
-      "The border between Indonesia and Papua New Guinea",
-      "The line of maximum Pacific typhoon tracks",
-      "The edge of the continental shelf off Australia"
+      "The edge of the continental shelf off northern Australia",
+      "A boundary between Asian and Australasian fauna, between Bali and Lombok",
+      "The colonial border between Dutch New Guinea and Papua New Guinea",
+      "The line marking the northern limit of Pacific typhoon tracks"
     ],
-    "answer": "A boundary between Asian and Australasian fauna, running between Bali and Lombok",
+    "answer": "A boundary between Asian and Australasian fauna, between Bali and Lombok",
     "explanation": "Alfred Russel Wallace noticed in 1859 that deep water there kept animals apart even in Ice Age low sea levels: tigers and woodpeckers to the west, marsupials and cockatoos to the east.",
     "source": "Wallace, The Malay Archipelago (1869)",
     "url": "https://en.wikipedia.org/wiki/Wallace_Line",
@@ -892,12 +892,12 @@
     "format": "multiple_choice",
     "prompt": "What is the main cause of ocean tides?",
     "choices": [
-      "Underwater earthquakes",
-      "Earth's rotation alone",
-      "The Moon's gravitational pull, with a smaller contribution from the Sun",
-      "Wind blowing over the ocean"
+      "The Moon's gravity, with a smaller contribution from the Sun",
+      "Earth's rotation alone, which sloshes the oceans back and forth",
+      "Underwater earthquakes that displace large volumes of water",
+      "Wind blowing steadily over the open ocean in one direction"
     ],
-    "answer": "The Moon's gravitational pull, with a smaller contribution from the Sun",
+    "answer": "The Moon's gravity, with a smaller contribution from the Sun",
     "explanation": "Differences in the Moon's pull across Earth raise two bulges. Spring tides come when Sun and Moon align.",
     "source": "Strahler, Introducing Physical Geography, ch. 16",
     "url": "https://en.wikipedia.org/wiki/Tide"
@@ -1060,10 +1060,10 @@
     "format": "multiple_choice",
     "prompt": "What is a rain shadow?",
     "choices": [
-      "A cloud shadow during rain",
-      "The area under a thunderstorm",
+      "A valley where fog collects on calm, cold nights",
       "A dry area on the leeward side of a mountain range",
-      "Fog in a valley"
+      "The zone of heavy rain under a thunderstorm's core",
+      "A cool area shaded by clouds during the rainy season"
     ],
     "answer": "A dry area on the leeward side of a mountain range",
     "explanation": "Moist air rises and cools on the windward side, drops rain, then descends warm and dry. The Atacama and the Tibetan Plateau are partly rain shadows.",
@@ -1078,12 +1078,12 @@
     "format": "multiple_choice",
     "prompt": "What is a karst landscape?",
     "choices": [
-      "A sandy coastal plain",
-      "Terrain formed by the dissolution of soluble rock such as limestone, with caves and sinkholes",
-      "A landscape carved by glaciers",
-      "A landscape of volcanic basalt"
+      "A landscape of valleys and ridges carved by retreating glaciers",
+      "A plateau built of layer upon layer of volcanic basalt flows",
+      "A low sandy coastal plain built up by waves and longshore drift",
+      "Terrain formed by dissolving soluble rock, with caves and sinkholes"
     ],
-    "answer": "Terrain formed by the dissolution of soluble rock such as limestone, with caves and sinkholes",
+    "answer": "Terrain formed by dissolving soluble rock, with caves and sinkholes",
     "explanation": "Named after the Kras plateau in Slovenia. Guilin in China and the Yucatán's cenotes are famous examples.",
     "source": "Strahler, Introducing Physical Geography, ch. 14",
     "url": "https://en.wikipedia.org/wiki/Karst"
@@ -1096,10 +1096,10 @@
     "format": "multiple_choice",
     "prompt": "What are the Köppen climate classification's main groups based on?",
     "choices": [
-      "Altitude and latitude only",
-      "Soil type",
-      "Population density",
-      "Temperature and precipitation patterns, linked to vegetation"
+      "The soil types and underlying rock of each region",
+      "Temperature and precipitation patterns, linked to vegetation",
+      "Population density and land use in each region",
+      "Altitude and latitude only, ignoring rainfall entirely"
     ],
     "answer": "Temperature and precipitation patterns, linked to vegetation",
     "explanation": "Wladimir Köppen's groups are A (tropical), B (dry), C (temperate), D (continental) and E (polar).",
@@ -1132,10 +1132,10 @@
     "format": "multiple_choice",
     "prompt": "What is a lahar?",
     "choices": [
-      "A crater lake",
-      "A volcanic gas cloud",
-      "A lava tube",
-      "A volcanic mudflow of debris and water"
+      "A tunnel left by flowing lava",
+      "A lake that fills a volcanic crater",
+      "A volcanic mudflow of debris and water",
+      "A cloud of hot gas and ash from a vent"
     ],
     "answer": "A volcanic mudflow of debris and water",
     "explanation": "Lahars from Nevado del Ruiz buried Armero, Colombia, in 1985, killing over 20,000 people.",
@@ -1204,10 +1204,10 @@
     "format": "multiple_choice",
     "prompt": "What is Lesotho geographically notable for?",
     "choices": [
-      "It has no rivers",
-      "It is the lowest country in Africa",
-      "It straddles the equator",
-      "It is entirely surrounded by South Africa"
+      "It is entirely surrounded by South Africa",
+      "It is the lowest-lying country in Africa",
+      "It straddles both the equator and a rift valley",
+      "It has no permanent rivers or lakes at all"
     ],
     "answer": "It is entirely surrounded by South Africa",
     "explanation": "An enclave, like San Marino and the Vatican within Italy. Its lowest point, about 1,400 m, is the highest low point of any country.",
@@ -1312,12 +1312,12 @@
     "format": "multiple_choice",
     "prompt": "What was the Durand Line?",
     "choices": [
-      "The border between India and China",
-      "The 1893 boundary between British India and Afghanistan, now the Afghanistan–Pakistan border",
-      "The ceasefire line in Kashmir",
-      "The partition line of Bengal"
+      "The 1949 ceasefire line dividing Kashmir",
+      "The 1905 partition line dividing Bengal",
+      "The 1914 line between British India and Tibet",
+      "The 1893 line between British India and Afghanistan"
     ],
-    "answer": "The 1893 boundary between British India and Afghanistan, now the Afghanistan–Pakistan border",
+    "answer": "The 1893 line between British India and Afghanistan",
     "explanation": "Drawn by Sir Mortimer Durand; Afghanistan has never formally recognized it.",
     "source": "Omrani, Asian Affairs 40 (2009)",
     "url": "https://en.wikipedia.org/wiki/Durand_Line"
@@ -1348,10 +1348,10 @@
     "format": "multiple_choice",
     "prompt": "What is a primate city?",
     "choices": [
-      "The oldest city in a country",
-      "A capital that is not the largest city",
-      "A city far larger and more important than any other in its country",
-      "A city with many zoos"
+      "The oldest continuously inhabited city in a country",
+      "A capital city that is not the country's largest city",
+      "A city that ranks first in a national quality-of-life index",
+      "A city far larger and more important than any other in its country"
     ],
     "answer": "A city far larger and more important than any other in its country",
     "explanation": "Mark Jefferson coined it in 1939. Bangkok and Paris are classic examples.",
@@ -1366,10 +1366,10 @@
     "format": "multiple_choice",
     "prompt": "What does the demographic transition model describe?",
     "choices": [
+      "The steady ageing of a single population as life expectancy rises",
       "A shift from high birth and death rates to low ones as countries develop",
-      "The ageing of a single population",
-      "Migration from cities to countryside",
-      "Population growth on islands"
+      "The rapid growth of populations on small and isolated islands",
+      "Migration from cities back to the countryside in wealthy countries"
     ],
     "answer": "A shift from high birth and death rates to low ones as countries develop",
     "explanation": "Death rates fall first, causing rapid growth, before birth rates follow.",
@@ -1384,12 +1384,12 @@
     "format": "multiple_choice",
     "prompt": "What is permafrost?",
     "choices": [
-      "Snow that never melts",
-      "Ground that remains at or below 0 °C for at least two consecutive years",
-      "Sea ice in the Arctic",
-      "Frozen lakes"
+      "Sea ice in the Arctic Ocean that survives the summer melt",
+      "Lakes that remain frozen to the bottom through the year",
+      "Snow that never melts, building up into glaciers over time",
+      "Ground that stays at or below 0 °C for at least two years running"
     ],
-    "answer": "Ground that remains at or below 0 °C for at least two consecutive years",
+    "answer": "Ground that stays at or below 0 °C for at least two years running",
     "explanation": "It underlies about a quarter of the Northern Hemisphere's land. Thawing releases stored carbon.",
     "source": "IPCC Special Report on the Ocean and Cryosphere (2019)",
     "url": "https://en.wikipedia.org/wiki/Permafrost"
@@ -1452,12 +1452,12 @@
     "format": "multiple_choice",
     "prompt": "What is the 'thermohaline circulation'?",
     "choices": [
-      "Wind-driven surface currents",
-      "The circulation of magma in the mantle",
-      "The daily heating cycle of land",
-      "A global ocean circulation driven by differences in temperature and salinity"
+      "The slow convection of magma within Earth's mantle",
+      "Surface ocean currents driven mainly by the prevailing winds",
+      "A global ocean circulation driven by temperature and salinity",
+      "The daily cycle of land heating by day and cooling by night"
     ],
-    "answer": "A global ocean circulation driven by differences in temperature and salinity",
+    "answer": "A global ocean circulation driven by temperature and salinity",
     "explanation": "Cold, salty water sinks in the North Atlantic and around Antarctica, forming deep currents, sometimes called the 'global conveyor belt'.",
     "source": "Rahmstorf, Nature 419 (2002)",
     "url": "https://en.wikipedia.org/wiki/Thermohaline_circulation"
@@ -1470,12 +1470,12 @@
     "format": "multiple_choice",
     "prompt": "What is a 'mid-ocean ridge'?",
     "choices": [
-      "An underwater mountain system where new oceanic crust forms at divergent plate boundaries",
-      "A sandbar in the middle of an ocean",
-      "A deep trench where plates converge",
-      "A chain of islands formed by a hotspot"
+      "A deep trench where one plate sinks beneath another",
+      "A long sandbar built by currents in the middle of an ocean basin",
+      "An undersea mountain chain where new crust forms as plates move apart",
+      "A chain of volcanic islands formed as a plate moves over a hotspot"
     ],
-    "answer": "An underwater mountain system where new oceanic crust forms at divergent plate boundaries",
+    "answer": "An undersea mountain chain where new crust forms as plates move apart",
     "explanation": "The Mid-Atlantic Ridge surfaces in Iceland. Magnetic striping on either side helped confirm seafloor spreading in the 1960s.",
     "source": "Vine and Matthews, Nature 199 (1963)",
     "url": "https://en.wikipedia.org/wiki/Mid-ocean_ridge"
@@ -1488,10 +1488,10 @@
     "format": "multiple_choice",
     "prompt": "What is the Intertropical Convergence Zone (ITCZ)?",
     "choices": [
-      "The boundary between polar and temperate air",
-      "A zone of ocean upwelling off Peru",
       "A low-pressure belt near the equator where the trade winds meet",
-      "A zone of high pressure at 30° latitude"
+      "The boundary between cold polar air and warmer temperate air",
+      "A belt of high pressure and descending air near 30° latitude",
+      "A zone of cold, nutrient-rich ocean upwelling off Peru"
     ],
     "answer": "A low-pressure belt near the equator where the trade winds meet",
     "explanation": "Its seasonal migration drives the wet and dry seasons of the tropics. Sailors called it the doldrums.",
@@ -1524,10 +1524,10 @@
     "format": "multiple_choice",
     "prompt": "What is Bir Tawil?",
     "choices": [
-      "An Israeli settlement",
-      "A disputed island in the Persian Gulf",
+      "A disputed island in the Persian Gulf held by Iran since 1971",
+      "An Israeli settlement in the occupied West Bank near Hebron",
       "A tract between Egypt and Sudan claimed by neither country",
-      "A Libyan oasis"
+      "A Libyan oasis on the old caravan route south to Lake Chad"
     ],
     "answer": "A tract between Egypt and Sudan claimed by neither country",
     "explanation": "Different boundary lines of 1899 and 1902 mean each country claims the Hala'ib Triangle instead, leaving Bir Tawil terra nullius.",
@@ -1542,10 +1542,10 @@
     "format": "multiple_choice",
     "prompt": "Which two countries are separated by the Diomede Islands, only about 4 km apart?",
     "choices": [
-      "Norway and Russia",
-      "Japan and Russia",
-      "Canada and Denmark",
-      "Russia and the United States"
+      "Russia and the United States",
+      "Canada and Denmark in Nares Strait",
+      "Norway and Russia in the Barents Sea",
+      "Japan and Russia in the Kuril chain"
     ],
     "answer": "Russia and the United States",
     "explanation": "Big Diomede is Russian and Little Diomede American; the International Date Line runs between them.",
@@ -1578,12 +1578,12 @@
     "format": "multiple_choice",
     "prompt": "What was the Sykes–Picot Agreement of 1916?",
     "choices": [
-      "A secret Anglo-French plan to divide Ottoman Arab lands into spheres of influence",
-      "A border settlement between Iran and Iraq",
-      "A treaty creating Israel",
-      "The partition of Africa between Britain and Germany"
+      "A British declaration supporting a Jewish home in Palestine",
+      "A partition of East Africa between Britain and Germany",
+      "A border settlement between Iran and Iraq on the Shatt al-Arab",
+      "A secret Anglo-French plan dividing Ottoman Arab lands"
     ],
-    "answer": "A secret Anglo-French plan to divide Ottoman Arab lands into spheres of influence",
+    "answer": "A secret Anglo-French plan dividing Ottoman Arab lands",
     "explanation": "Russia assented. It was published by the Bolsheviks in 1917 and remains a symbol of colonial borders in the region.",
     "source": "Barr, A Line in the Sand",
     "url": "https://en.wikipedia.org/wiki/Sykes–Picot_Agreement"
@@ -1597,9 +1597,9 @@
     "prompt": "What is unusual about the Casiquiare canal in Venezuela?",
     "choices": [
       "It is a natural river linking the Orinoco and Amazon basins",
-      "It flows only during floods",
-      "It is the world's longest artificial canal",
-      "It flows uphill"
+      "It flows only during floods, linking two separate lakes",
+      "It is the world's longest artificial canal, dug by hand",
+      "It flows uphill for part of its course because of tides"
     ],
     "answer": "It is a natural river linking the Orinoco and Amazon basins",
     "explanation": "It is the largest natural river bifurcation: part of the upper Orinoco drains through it into the Rio Negro. Humboldt mapped it in 1800.",
@@ -1614,12 +1614,12 @@
     "format": "multiple_choice",
     "prompt": "What does Christaller's central place theory explain?",
     "choices": [
-      "The number, size and spacing of settlements that serve as market centres",
-      "The concentric zones of urban land use",
-      "Migration from rural to urban areas",
-      "The growth of cities around ports"
+      "The growth of large cities around natural harbours and ports",
+      "The concentric rings of land use spreading out from a city's centre",
+      "The flow of migrants from rural areas to cities as wages rise",
+      "The number, size and spacing of settlements serving as market centres"
     ],
-    "answer": "The number, size and spacing of settlements that serve as market centres",
+    "answer": "The number, size and spacing of settlements serving as market centres",
     "explanation": "Walter Christaller (1933) predicted hexagonal market areas nested in a hierarchy, based on southern Germany. Concentric zones are Burgess's model.",
     "source": "Christaller, Die zentralen Orte in Süddeutschland (1933)",
     "url": "https://en.wikipedia.org/wiki/Central_place_theory"
@@ -1664,10 +1664,10 @@
     "format": "multiple_choice",
     "prompt": "What is an oxbow lake?",
     "choices": [
-      "A lake formed by a landslide",
-      "A lake dammed by a glacier",
       "A U-shaped lake formed when a river meander is cut off",
-      "A lake in a volcanic crater"
+      "A round lake filling an extinct volcanic crater",
+      "A lake dammed by a glacier or its moraine",
+      "A lake formed behind a dam made by a landslide"
     ],
     "answer": "A U-shaped lake formed when a river meander is cut off",
     "explanation": "Erosion on the outside of bends narrows the meander's neck until floods cut through it, leaving the old loop behind.",
@@ -1700,10 +1700,10 @@
     "format": "multiple_choice",
     "prompt": "What does the 'Lewis model' of development economics, used in population geography, describe?",
     "choices": [
+      "Rural depopulation caused by repeated drought and crop failure",
+      "The spread of epidemic disease along long-distance trade routes",
       "Surplus rural labour moving into a growing modern industrial sector",
-      "Rural depopulation caused by drought",
-      "The spread of disease along trade routes",
-      "Cities growing in concentric rings"
+      "Cities growing outward in concentric rings of different land use"
     ],
     "answer": "Surplus rural labour moving into a growing modern industrial sector",
     "explanation": "W. Arthur Lewis (1954) argued that a modern sector can expand without raising wages while it draws on surplus agricultural labour, until the 'Lewis turning point'.",

@@ -50,10 +50,10 @@
     "format": "multiple_choice",
     "prompt": "In oxidative phosphorylation, what directly drives ATP synthase?",
     "choices": [
+      "A sodium gradient across the outer mitochondrial membrane",
       "A proton gradient across the inner mitochondrial membrane",
-      "Direct electron transfer from NADH",
-      "Substrate-level phosphorylation in the matrix",
-      "A sodium gradient across the outer membrane"
+      "Direct electron transfer from NADH to the enzyme's active site",
+      "Substrate-level phosphorylation by enzymes in the matrix"
     ],
     "answer": "A proton gradient across the inner mitochondrial membrane",
     "explanation": "The electron transport chain pumps protons into the intermembrane space. Their flow back through ATP synthase turns its rotor and drives ATP synthesis, as Mitchell's chemiosmotic theory proposed.",
@@ -93,12 +93,12 @@
     "format": "multiple_choice",
     "prompt": "Why is the Diels–Alder reaction thermally allowed while the [2+2] cycloaddition of two simple alkenes is thermally forbidden?",
     "choices": [
-      "It is a 6-electron suprafacial process, symmetry-allowed under the Woodward–Hoffmann rules",
-      "Dienes are much more nucleophilic than alkenes",
-      "It proceeds through a stabilized radical intermediate",
-      "Its six-membered product has less ring strain"
+      "Its six-membered ring product has much less strain than a cyclobutane",
+      "It proceeds through a stabilized diradical intermediate in a stepwise path",
+      "Dienes are far more nucleophilic than simple alkenes at any temperature",
+      "It is a 6-electron suprafacial process allowed by orbital symmetry"
     ],
-    "answer": "It is a 6-electron suprafacial process, symmetry-allowed under the Woodward–Hoffmann rules",
+    "answer": "It is a 6-electron suprafacial process allowed by orbital symmetry",
     "explanation": "A [4s+2s] cycloaddition has 4n+2 electrons and an aromatic transition state, so it is thermally allowed. A [2s+2s] process has 4n electrons and is thermally forbidden, though allowed photochemically. Product strain affects thermodynamics, not orbital symmetry.",
     "source": "Woodward and Hoffmann, The Conservation of Orbital Symmetry (1970)",
     "url": "https://en.wikipedia.org/wiki/Woodward%E2%80%93Hoffmann_rules",
@@ -157,9 +157,9 @@
     "prompt": "Why does water boil at a much higher temperature than hydrogen sulfide, a heavier molecule?",
     "choices": [
       "Water molecules form strong hydrogen bonds with one another",
-      "Water has a larger molecular mass",
-      "Water molecules are non-polar",
-      "Water is held together by ionic bonds"
+      "Water is held together in the liquid by ionic bonds between ions",
+      "Water molecules are non-polar, so they pack together more tightly",
+      "Water has a larger molar mass and so stronger dispersion forces"
     ],
     "answer": "Water molecules form strong hydrogen bonds with one another",
     "explanation": "Oxygen's high electronegativity lets each water molecule hydrogen-bond to its neighbours. Sulfur is less electronegative, so H₂S, though heavier, boils at about −60 °C.",
@@ -263,9 +263,9 @@
     "prompt": "How does a competitive inhibitor change an enzyme's Michaelis–Menten parameters?",
     "choices": [
       "It raises the apparent Km and leaves Vmax unchanged",
-      "It lowers Vmax and leaves Km unchanged",
-      "It lowers both Km and Vmax",
-      "It raises both Km and Vmax"
+      "It raises both the apparent Km and Vmax in proportion",
+      "It lowers both the apparent Km and Vmax by the same factor",
+      "It lowers Vmax and leaves the apparent Km unchanged"
     ],
     "answer": "It raises the apparent Km and leaves Vmax unchanged",
     "explanation": "A competitive inhibitor competes with substrate for the active site, so more substrate is needed to reach half-maximal rate. Enough substrate outcompetes it entirely, so Vmax is unchanged. A pure non-competitive inhibitor lowers Vmax instead.",
@@ -362,12 +362,12 @@
     "format": "multiple_choice",
     "prompt": "Why is benzene unusually stable?",
     "choices": [
-      "Its 6 π electrons are delocalized around a planar ring, making it aromatic",
-      "Its carbon–carbon bonds alternate between single and double",
-      "It has no hydrogen atoms that can react",
-      "Its ring is highly strained, which locks it in place"
+      "Its 6 π electrons are delocalized around a planar ring",
+      "Its ring is strained in a way that locks the structure",
+      "Its hydrogens are shielded and cannot be substituted",
+      "Its carbon–carbon bonds alternate between single and double"
     ],
-    "answer": "Its 6 π electrons are delocalized around a planar ring, making it aromatic",
+    "answer": "Its 6 π electrons are delocalized around a planar ring",
     "explanation": "A cyclic, planar, conjugated ring with 4n + 2 π electrons (Hückel's rule) is aromatic. Benzene's six C–C bonds are all the same length, and its resonance energy is about 150 kJ/mol.",
     "source": "Clayden et al., Organic Chemistry, ch. 7",
     "url": "https://en.wikipedia.org/wiki/Aromaticity",
@@ -398,12 +398,12 @@
     "format": "multiple_choice",
     "prompt": "What does Crick's wobble hypothesis explain?",
     "choices": [
-      "How one tRNA can read several codons through non-standard pairing at the codon's third base",
-      "Why DNA polymerase sometimes inserts the wrong base",
-      "How ribosomes shift reading frame",
-      "Why some codons code for two amino acids"
+      "How one tRNA can read several codons via loose pairing at the third base",
+      "Why some codons can specify two different amino acids in different cells",
+      "How ribosomes occasionally shift reading frame on slippery sequences",
+      "Why DNA polymerase sometimes inserts the wrong base during replication"
     ],
-    "answer": "How one tRNA can read several codons through non-standard pairing at the codon's third base",
+    "answer": "How one tRNA can read several codons via loose pairing at the third base",
     "explanation": "The first anticodon base, often inosine, can pair loosely with the third codon base, as G with U. Cells therefore need fewer than 61 tRNAs, and synonymous codons mostly differ in the third position.",
     "source": "Crick, Journal of Molecular Biology 19 (1966)",
     "url": "https://en.wikipedia.org/wiki/Wobble_base_pair",
@@ -419,10 +419,10 @@
     "format": "multiple_choice",
     "prompt": "What is the main job of the Calvin cycle in photosynthesis?",
     "choices": [
+      "Making ATP from a proton gradient in the thylakoid",
       "Fixing CO₂ into sugar using ATP and NADPH",
-      "Splitting water to release oxygen",
-      "Absorbing light with chlorophyll",
-      "Making ATP from a proton gradient"
+      "Splitting water to release oxygen gas",
+      "Absorbing light energy with chlorophyll a"
     ],
     "answer": "Fixing CO₂ into sugar using ATP and NADPH",
     "explanation": "In the stroma, the enzyme RuBisCO attaches CO₂ to ribulose bisphosphate, and ATP and NADPH from the light reactions reduce the products to sugar. Water splitting and light absorption are part of the light reactions.",
@@ -440,10 +440,10 @@
     "format": "multiple_choice",
     "prompt": "Which bonds hold the two strands of a DNA double helix together?",
     "choices": [
+      "Disulfide bridges between sugar groups",
       "Hydrogen bonds between paired bases",
-      "Phosphodiester bonds",
-      "Ionic bonds between phosphates",
-      "Peptide bonds"
+      "Phosphodiester bonds between the strands",
+      "Ionic bonds between opposing phosphates"
     ],
     "answer": "Hydrogen bonds between paired bases",
     "explanation": "A–T pairs share two hydrogen bonds and G–C pairs three. Phosphodiester bonds form each strand's backbone; base stacking also stabilizes the helix.",
@@ -523,10 +523,10 @@
     "format": "multiple_choice",
     "prompt": "What is convergent evolution?",
     "choices": [
+      "Similar traits inherited from a shared common ancestor",
       "Unrelated lineages independently evolving similar traits",
-      "Two species merging into one",
-      "A species splitting into two",
-      "Traits inherited from a common ancestor"
+      "One ancestral species splitting into two daughter species",
+      "Two separate species merging into a single hybrid lineage"
     ],
     "answer": "Unrelated lineages independently evolving similar traits",
     "explanation": "Wings in bats, birds and insects, or camera eyes in vertebrates and octopuses, arose separately under similar pressures. Traits shared by descent from a common ancestor are homologous instead.",
@@ -587,12 +587,12 @@
     "format": "multiple_choice",
     "prompt": "What is genomic imprinting?",
     "choices": [
-      "Expression of a gene that depends on which parent it was inherited from",
-      "Permanent mutation caused by radiation",
-      "Copying of DNA into RNA",
-      "Transfer of genes between bacteria"
+      "A permanent mutation in germ cells caused by radiation or chemicals",
+      "The copying of a DNA sequence into a complementary RNA molecule",
+      "Expression of a gene that depends on which parent it came from",
+      "The transfer of genes between unrelated bacteria by plasmids"
     ],
-    "answer": "Expression of a gene that depends on which parent it was inherited from",
+    "answer": "Expression of a gene that depends on which parent it came from",
     "explanation": "Imprinted genes are silenced, largely by DNA methylation, on either the maternal or the paternal copy. IGF2, for example, is normally expressed only from the father's copy; imprinting errors cause Prader–Willi and Angelman syndromes.",
     "source": "Alberts et al., Molecular Biology of the Cell, ch. 7",
     "url": "https://en.wikipedia.org/wiki/Genomic_imprinting",
@@ -608,12 +608,12 @@
     "format": "multiple_choice",
     "prompt": "What does Hammond's postulate say about a reaction's transition state?",
     "choices": [
-      "It resembles whichever species, reactant or product, is closer to it in energy",
-      "It always resembles the reactants",
-      "It is always halfway between reactants and products",
-      "It has the same energy as the products"
+      "It always has the same energy as the products of the step",
+      "It always lies exactly halfway between reactants and products",
+      "It resembles whichever of reactant or product is closer in energy",
+      "It always resembles the reactants more closely than the products"
     ],
-    "answer": "It resembles whichever species, reactant or product, is closer to it in energy",
+    "answer": "It resembles whichever of reactant or product is closer in energy",
     "explanation": "So an exothermic step has an early, reactant-like transition state and an endothermic step a late, product-like one. That is why carbocation stability predicts SN1 rates.",
     "source": "Hammond, Journal of the American Chemical Society 77 (1955)",
     "url": "https://en.wikipedia.org/wiki/Hammond%27s_postulate",
@@ -647,12 +647,12 @@
     "format": "multiple_choice",
     "prompt": "What is a codon?",
     "choices": [
-      "A sequence of three nucleotides that specifies an amino acid or a stop",
-      "A single amino acid",
-      "A gene's promoter region",
-      "A section of a chromosome's end"
+      "Three nucleotides that specify an amino acid or a stop",
+      "The promoter region where transcription of a gene begins",
+      "A single amino acid within a growing polypeptide chain",
+      "The repetitive sequence that protects a chromosome's end"
     ],
-    "answer": "A sequence of three nucleotides that specifies an amino acid or a stop",
+    "answer": "Three nucleotides that specify an amino acid or a stop",
     "explanation": "The 64 codons encode 20 amino acids plus three stop signals. AUG codes for methionine and usually starts translation.",
     "source": "Alberts et al., Molecular Biology of the Cell, ch. 6",
     "url": "https://en.wikipedia.org/wiki/Genetic_code"
@@ -737,12 +737,12 @@
     "format": "multiple_choice",
     "prompt": "What is a keystone species?",
     "choices": [
-      "A species found nowhere else",
-      "The most numerous species in an ecosystem",
-      "A species with an effect on its ecosystem far larger than its abundance suggests",
-      "The first species to colonize bare ground"
+      "A species with an effect far larger than its abundance suggests",
+      "A species found nowhere else in the world but one ecosystem",
+      "The most numerous species in an ecosystem by total biomass",
+      "The first species to colonize bare ground after a disturbance"
     ],
-    "answer": "A species with an effect on its ecosystem far larger than its abundance suggests",
+    "answer": "A species with an effect far larger than its abundance suggests",
     "explanation": "Robert Paine coined the term after removing the sea star Pisaster from tide pools in 1966: mussels took over and diversity collapsed.",
     "source": "Paine, American Naturalist 103 (1969)",
     "url": "https://en.wikipedia.org/wiki/Keystone_species"
@@ -827,12 +827,12 @@
     "format": "multiple_choice",
     "prompt": "What is an isomer?",
     "choices": [
-      "An atom with a different number of neutrons",
-      "A molecule with an unpaired electron",
-      "A positively charged ion",
-      "A compound with the same molecular formula as another but a different structure"
+      "A compound with the same molecular formula as another but different structure",
+      "A molecule with an unpaired electron that makes it highly reactive",
+      "An atom of an element with a different number of neutrons in its nucleus",
+      "A positively charged ion formed when an atom loses one or more electrons"
     ],
-    "answer": "A compound with the same molecular formula as another but a different structure",
+    "answer": "A compound with the same molecular formula as another but different structure",
     "explanation": "Ethanol and dimethyl ether are both C₂H₆O. Atoms with different neutron numbers are isotopes.",
     "source": "Clayden, Greeves and Warren, Organic Chemistry, ch. 2",
     "url": "https://en.wikipedia.org/wiki/Isomer"
@@ -881,10 +881,10 @@
     "format": "multiple_choice",
     "prompt": "What does a catalyst do to a reaction?",
     "choices": [
-      "Shifts the equilibrium toward products",
+      "Raises the temperature of the mixture to speed it up",
+      "Shifts the equilibrium position toward the products",
       "Lowers its activation energy without being consumed",
-      "Increases the energy released",
-      "Raises the temperature"
+      "Increases the total energy released by the reaction"
     ],
     "answer": "Lowers its activation energy without being consumed",
     "explanation": "It provides a lower-energy pathway, speeding forward and reverse reactions equally, so equilibrium position is unchanged.",
@@ -917,10 +917,10 @@
     "format": "multiple_choice",
     "prompt": "What is genetic drift?",
     "choices": [
-      "Random change in allele frequencies, strongest in small populations",
-      "Movement of genes between populations",
-      "Mutation of a gene over time",
-      "Change driven by natural selection"
+      "Movement of alleles between populations through migration",
+      "Change in allele frequencies driven by differences in fitness",
+      "Gradual mutation of a gene's sequence over many generations",
+      "Random change in allele frequencies, strongest in small populations"
     ],
     "answer": "Random change in allele frequencies, strongest in small populations",
     "explanation": "Drift is sampling error between generations. Gene flow is movement between populations.",
@@ -1049,9 +1049,9 @@
     "format": "multiple_choice",
     "prompt": "What does Markovnikov's rule predict for HBr adding to propene?",
     "choices": [
-      "No reaction occurs",
-      "Both carbons get a bromine",
-      "Br adds to the terminal carbon, giving 1-bromopropane",
+      "Both carbons gain a bromine, giving 1,2-dibromopropane and hydrogen",
+      "No reaction occurs without a peroxide initiator and ultraviolet light",
+      "Br adds to the terminal carbon, giving 1-bromopropane as major product",
       "H adds to the carbon with more hydrogens, giving 2-bromopropane"
     ],
     "answer": "H adds to the carbon with more hydrogens, giving 2-bromopropane",
@@ -1103,12 +1103,12 @@
     "format": "multiple_choice",
     "prompt": "What does the Michaelis constant Km represent?",
     "choices": [
-      "The number of active sites",
-      "The enzyme's molecular weight",
-      "The maximum reaction rate",
-      "The substrate concentration at which the reaction runs at half its maximum rate"
+      "The enzyme's molecular weight divided by its number of subunits",
+      "The maximum rate reached when the enzyme is fully saturated",
+      "The number of active sites on each molecule of the enzyme",
+      "The substrate concentration at which the rate is half its maximum"
     ],
-    "answer": "The substrate concentration at which the reaction runs at half its maximum rate",
+    "answer": "The substrate concentration at which the rate is half its maximum",
     "explanation": "A lower Km often (not always) indicates tighter substrate binding. Vmax is the rate at saturation.",
     "source": "Berg, Tymoczko and Stryer, Biochemistry, ch. 8",
     "url": "https://en.wikipedia.org/wiki/Michaelis–Menten_kinetics"
@@ -1157,10 +1157,10 @@
     "format": "multiple_choice",
     "prompt": "What does the Hardy–Weinberg principle predict, absent evolutionary forces?",
     "choices": [
-      "Recessive alleles disappear",
       "Allele and genotype frequencies stay constant across generations",
-      "Dominant alleles become more common over time",
-      "Mutation rates stay constant"
+      "Mutation rates stay constant from one generation to the next",
+      "Recessive alleles gradually disappear from the population",
+      "Dominant alleles become more common with every generation"
     ],
     "answer": "Allele and genotype frequencies stay constant across generations",
     "explanation": "With random mating, no selection, mutation, migration or drift, genotype frequencies settle at p², 2pq, q² after one generation and stay there.",
@@ -1175,12 +1175,12 @@
     "format": "multiple_choice",
     "prompt": "What is a frameshift mutation?",
     "choices": [
-      "A single base swapped for another",
-      "An insertion or deletion of nucleotides not a multiple of three, shifting the reading frame",
-      "A gene being duplicated",
-      "Two chromosomes exchanging arms"
+      "An insertion or deletion not a multiple of three, shifting the frame",
+      "Two non-homologous chromosomes exchanging segments of their arms",
+      "A single base swapped for another, changing one amino acid or none",
+      "A whole gene being duplicated, leaving a spare copy free to evolve"
     ],
-    "answer": "An insertion or deletion of nucleotides not a multiple of three, shifting the reading frame",
+    "answer": "An insertion or deletion not a multiple of three, shifting the frame",
     "explanation": "Every codon downstream is misread, usually producing a premature stop. A single base change is a point substitution.",
     "source": "Griffiths et al., Introduction to Genetic Analysis, ch. 16",
     "url": "https://en.wikipedia.org/wiki/Frameshift_mutation"
@@ -1193,10 +1193,10 @@
     "format": "multiple_choice",
     "prompt": "What does the CRISPR-Cas9 system use to find its target DNA?",
     "choices": [
-      "Random cutting followed by repair",
-      "A zinc-finger domain",
-      "A guide RNA complementary to the target, next to a PAM motif",
-      "A protein that reads DNA sequence directly"
+      "Random double-strand cutting followed by selection of the right repair",
+      "A zinc-finger domain engineered to recognize three bases at a time",
+      "A protein domain that reads the target sequence directly, as TALENs do",
+      "A guide RNA complementary to the target, next to a PAM motif"
     ],
     "answer": "A guide RNA complementary to the target, next to a PAM motif",
     "explanation": "Cas9 checks for a PAM (NGG for Streptococcus pyogenes Cas9) then pairs the guide RNA with DNA. Doudna and Charpentier won the 2020 Nobel Prize in Chemistry.",
@@ -1211,12 +1211,12 @@
     "format": "multiple_choice",
     "prompt": "What is the Red Queen hypothesis?",
     "choices": [
-      "Species must keep evolving just to keep pace with co-evolving rivals and parasites",
-      "The first species in a niche always wins",
-      "Sexual selection favors brightly coloured males",
-      "Species evolve faster when isolated on islands"
+      "The first species to occupy a niche always excludes later arrivals",
+      "Species evolve faster when they are isolated on small islands",
+      "Sexual selection favours brightly coloured males in most species",
+      "Species must keep evolving just to keep pace with co-evolving enemies"
     ],
-    "answer": "Species must keep evolving just to keep pace with co-evolving rivals and parasites",
+    "answer": "Species must keep evolving just to keep pace with co-evolving enemies",
     "explanation": "Leigh Van Valen (1973) named it after Lewis Carroll's queen, who must run to stay in place. It is also proposed to explain the maintenance of sex.",
     "source": "Van Valen, Evolutionary Theory 1 (1973)",
     "url": "https://en.wikipedia.org/wiki/Red_Queen_hypothesis"
@@ -1229,12 +1229,12 @@
     "format": "multiple_choice",
     "prompt": "What is punctuated equilibrium?",
     "choices": [
-      "Constant, slow change in every lineage",
-      "Extinction of all species at regular intervals",
-      "Long periods of morphological stasis broken by rapid bursts of change at speciation",
-      "Equal birth and death rates in a population"
+      "Extinction of most species at regular intervals of about 26 million years",
+      "A steady state in which birth and death rates in a population are equal",
+      "Long periods of stasis broken by rapid bursts of change at speciation",
+      "Constant, slow and gradual change in every lineage through time"
     ],
-    "answer": "Long periods of morphological stasis broken by rapid bursts of change at speciation",
+    "answer": "Long periods of stasis broken by rapid bursts of change at speciation",
     "explanation": "Proposed by Niles Eldredge and Stephen Jay Gould in 1972 to explain patterns in the fossil record, as opposed to phyletic gradualism.",
     "source": "Eldredge and Gould, in Models in Paleobiology (1972)",
     "url": "https://en.wikipedia.org/wiki/Punctuated_equilibrium"
@@ -1265,12 +1265,12 @@
     "format": "multiple_choice",
     "prompt": "What does the competitive exclusion principle state?",
     "choices": [
-      "Invasive species always win",
-      "Predators always exclude prey",
-      "Species with more offspring exclude others",
-      "Two species competing for exactly the same limiting resource cannot coexist indefinitely"
+      "Invasive species always outcompete native species in their new range",
+      "Species that produce more offspring always exclude those with fewer",
+      "Two species competing for the same limiting resource cannot coexist",
+      "Predators always drive their prey to local extinction in time"
     ],
-    "answer": "Two species competing for exactly the same limiting resource cannot coexist indefinitely",
+    "answer": "Two species competing for the same limiting resource cannot coexist",
     "explanation": "Gause's principle, from his Paramecium experiments (1934). Coexistence requires niche differentiation.",
     "source": "Gause, The Struggle for Existence (1934)",
     "url": "https://en.wikipedia.org/wiki/Competitive_exclusion_principle"
@@ -1283,10 +1283,10 @@
     "format": "multiple_choice",
     "prompt": "What does a negative Gibbs free energy change (ΔG < 0) indicate?",
     "choices": [
-      "The reaction is at equilibrium",
-      "The reaction is fast",
-      "The reaction absorbs heat",
-      "The reaction is spontaneous at constant temperature and pressure"
+      "The reaction is spontaneous at constant temperature and pressure",
+      "The reaction proceeds quickly once the reactants are mixed",
+      "The reaction absorbs heat from its surroundings as it proceeds",
+      "The reaction is at equilibrium and will not proceed either way"
     ],
     "answer": "The reaction is spontaneous at constant temperature and pressure",
     "explanation": "ΔG = ΔH − TΔS. Spontaneous does not mean fast: diamond turning to graphite has ΔG < 0 but is immeasurably slow.",
@@ -1337,10 +1337,10 @@
     "format": "multiple_choice",
     "prompt": "What makes a ligand 'chelating'?",
     "choices": [
-      "It carries a positive charge",
-      "It only binds noble metals",
-      "It forms a covalent bond to carbon",
-      "It binds a single metal ion through two or more donor atoms"
+      "It forms a direct covalent bond between the metal and carbon",
+      "It binds a single metal ion through two or more donor atoms",
+      "It carries a positive charge that balances the metal's charge",
+      "It binds only to noble metals such as gold and platinum"
     ],
     "answer": "It binds a single metal ion through two or more donor atoms",
     "explanation": "EDTA binds through six donor atoms. The chelate effect is mostly entropic: one chelate displaces several monodentate ligands.",
@@ -1486,12 +1486,12 @@
     "format": "multiple_choice",
     "prompt": "What does Baldwin's rules predict for ring closures?",
     "choices": [
-      "Which ring-forming reactions are favoured based on ring size and the geometry of the attack",
-      "Which enantiomer forms in a Diels–Alder reaction",
-      "The stability of carbocations",
-      "The acidity of alcohols"
+      "Which ring closures are favoured given ring size and angle of attack",
+      "Which enantiomer forms when a Diels–Alder reaction is catalysed",
+      "The relative acidity of alcohols, phenols and carboxylic acids",
+      "The relative stability of primary, secondary and tertiary carbocations"
     ],
-    "answer": "Which ring-forming reactions are favoured based on ring size and the geometry of the attack",
+    "answer": "Which ring closures are favoured given ring size and angle of attack",
     "explanation": "Jack Baldwin (1976) classified closures as exo/endo and tet/trig/dig; for example, 5-exo-trig is favoured and 5-endo-trig disfavoured.",
     "source": "Baldwin, Journal of the Chemical Society, Chemical Communications (1976)",
     "url": "https://en.wikipedia.org/wiki/Baldwin's_rules"
@@ -1504,12 +1504,12 @@
     "format": "multiple_choice",
     "prompt": "Why does trans-decalin not undergo ring flipping, while cis-decalin does?",
     "choices": [
-      "Cis-decalin has no ring strain",
-      "Trans-decalin is planar",
-      "The trans ring fusion would need both junction bonds to become axial, which is impossible",
-      "Trans-decalin has a double bond"
+      "Flipping would make both bonds at the trans ring fusion axial, which cannot span a ring",
+      "Trans-decalin is held completely planar by the fusion of its two rings",
+      "Cis-decalin has no ring strain at all, while trans-decalin is strained throughout",
+      "Trans-decalin has a double bond at the ring fusion that prevents rotation"
     ],
-    "answer": "The trans ring fusion would need both junction bonds to become axial, which is impossible",
+    "answer": "Flipping would make both bonds at the trans ring fusion axial, which cannot span a ring",
     "explanation": "In trans-decalin the bonds to the second ring are both equatorial; flipping would make them axial, too far apart to span a ring.",
     "source": "Clayden, Greeves and Warren, Organic Chemistry, ch. 18",
     "url": "https://en.wikipedia.org/wiki/Decalin"
@@ -1523,9 +1523,9 @@
     "prompt": "What is the Lyon hypothesis?",
     "choices": [
       "One X chromosome is randomly inactivated in each cell of female mammals",
-      "Mitochondria are inherited only from the mother",
-      "Y chromosomes are progressively shrinking",
-      "Genes on the same chromosome are inherited together"
+      "Mitochondria are inherited only from the mother in nearly all mammals",
+      "The Y chromosome is progressively shrinking and will eventually vanish",
+      "Genes lying close together on one chromosome tend to be inherited together"
     ],
     "answer": "One X chromosome is randomly inactivated in each cell of female mammals",
     "explanation": "Mary Lyon proposed it in 1961, explaining calico cats' mosaic coats. The inactive X condenses into a Barr body, silenced by the XIST RNA.",
@@ -1540,10 +1540,10 @@
     "format": "multiple_choice",
     "prompt": "What phenomenon causes Huntington's disease to appear earlier and more severely in successive generations?",
     "choices": [
-      "Mitochondrial heteroplasmy",
+      "Incomplete dominance of the mutant allele",
       "Anticipation from CAG-repeat expansion",
-      "Genomic imprinting",
-      "Incomplete dominance"
+      "Genomic imprinting of the paternal allele",
+      "Mitochondrial heteroplasmy in the egg"
     ],
     "answer": "Anticipation from CAG-repeat expansion",
     "explanation": "Repeats of more than about 36 CAGs cause disease and tend to expand, especially through the paternal line.",
@@ -1558,10 +1558,10 @@
     "format": "multiple_choice",
     "prompt": "What does Fisher's fundamental theorem of natural selection state?",
     "choices": [
-      "Fitness always increases in small populations",
-      "The fittest genotype always becomes fixed",
-      "Neutral mutations accumulate at the mutation rate",
-      "The rate of increase in mean fitness equals the additive genetic variance in fitness"
+      "The rate of increase in mean fitness equals the additive genetic variance in fitness",
+      "Mean fitness always increases faster in small populations than in large ones",
+      "Neutral mutations accumulate in a population at exactly the mutation rate",
+      "The genotype with the highest fitness always becomes fixed in the population"
     ],
     "answer": "The rate of increase in mean fitness equals the additive genetic variance in fitness",
     "explanation": "Fisher (1930) stated it obscurely; Price (1972) clarified that it refers only to the partial change due to selection, holding the environment fixed.",
@@ -1576,10 +1576,10 @@
     "format": "multiple_choice",
     "prompt": "What did Kimura's neutral theory claim about molecular evolution?",
     "choices": [
-      "Mutations never become fixed",
+      "Most fixed mutations are selectively neutral and fixed by drift",
+      "Molecular change is always adaptive, even when silent",
       "Natural selection drives most changes at the DNA level",
-      "Molecular change is always adaptive",
-      "Most fixed mutations are selectively neutral and fixed by drift"
+      "Mutations almost never become fixed in large populations"
     ],
     "answer": "Most fixed mutations are selectively neutral and fixed by drift",
     "explanation": "Kimura (1968) argued that the substitution rate of neutral alleles equals the mutation rate, explaining the molecular clock's regularity.",
@@ -1594,10 +1594,10 @@
     "format": "multiple_choice",
     "prompt": "Why are octahedral copper(II) complexes usually elongated along one axis?",
     "choices": [
-      "The lanthanide contraction",
-      "A trans influence",
-      "Steric repulsion of large ligands",
-      "Jahn–Teller distortion of the degenerate d⁹ configuration"
+      "A trans influence from strongly σ-donating ligands",
+      "Jahn–Teller distortion of the degenerate d⁹ configuration",
+      "The lanthanide contraction shortening the axial bonds",
+      "Steric repulsion between large ligands in the equatorial plane"
     ],
     "answer": "Jahn–Teller distortion of the degenerate d⁹ configuration",
     "explanation": "An uneven occupation of the eg orbitals is unstable; distortion lifts the degeneracy and lowers the energy.",
@@ -1612,10 +1612,10 @@
     "format": "multiple_choice",
     "prompt": "What does the Eyring equation relate a reaction's rate constant to?",
     "choices": [
+      "The heat capacity of the products at constant pressure",
+      "Only the frequency of molecular collisions in the gas",
       "The equilibrium constant of the overall reaction",
-      "Only the collision frequency",
-      "The Gibbs energy of activation of the transition state",
-      "The heat capacity of the products"
+      "The Gibbs energy of activation of the transition state"
     ],
     "answer": "The Gibbs energy of activation of the transition state",
     "explanation": "k = (k_BT/h) e^(−ΔG‡/RT), from transition state theory (Eyring, Evans and Polanyi, 1935).",
@@ -1630,12 +1630,12 @@
     "format": "multiple_choice",
     "prompt": "What does the theory of island biogeography predict sets the number of species on an island?",
     "choices": [
-      "The island's age alone",
-      "Its latitude alone",
-      "A balance between immigration and extinction, depending on island size and isolation",
-      "The number of predators present"
+      "A balance of immigration and extinction, set by size and isolation",
+      "Its latitude alone, since tropical islands always hold more species",
+      "The number of predators present, which limits how many prey can persist",
+      "The island's geological age alone, since older islands collect more species"
     ],
-    "answer": "A balance between immigration and extinction, depending on island size and isolation",
+    "answer": "A balance of immigration and extinction, set by size and isolation",
     "explanation": "MacArthur and Wilson (1967): larger islands have lower extinction, nearer islands higher immigration. Simberloff and Wilson tested it by fumigating mangrove islets.",
     "source": "MacArthur and Wilson, The Theory of Island Biogeography (1967)",
     "url": "https://en.wikipedia.org/wiki/Insular_biogeography"

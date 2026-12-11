@@ -177,9 +177,9 @@
     "prompt": "What makes a function 'pure'?",
     "choices": [
       "Its result depends only on its arguments and it has no side effects",
-      "It is written without loops",
-      "It never calls another function",
-      "It is compiled rather than interpreted"
+      "It never calls another function or reads any global constant",
+      "It is compiled ahead of time rather than interpreted at run time",
+      "It is written without loops, using only recursion and expressions"
     ],
     "answer": "Its result depends only on its arguments and it has no side effects",
     "explanation": "A pure function always gives the same output for the same input and does not change state or perform I/O. That makes it referentially transparent: a call can be replaced by its value, which helps reasoning, caching and parallelism.",
@@ -259,12 +259,12 @@
     "format": "multiple_choice",
     "prompt": "Why do databases on disk use B-trees rather than binary search trees for indexes?",
     "choices": [
-      "High fan-out keeps the tree shallow, so a lookup reads few disk blocks",
-      "B-trees never need rebalancing",
-      "B-trees keep keys unsorted for faster inserts",
-      "B-trees use less memory per key than any binary tree"
+      "High fan-out keeps the tree shallow, so lookups read few disk blocks",
+      "B-trees store each key in fewer bytes than any binary tree can",
+      "B-trees never need rebalancing, so inserts never move existing keys",
+      "B-trees keep keys unsorted within nodes, which makes inserts faster"
     ],
-    "answer": "High fan-out keeps the tree shallow, so a lookup reads few disk blocks",
+    "answer": "High fan-out keeps the tree shallow, so lookups read few disk blocks",
     "explanation": "Each B-tree node fills a disk page with hundreds of keys, so even billions of keys need only a few levels and a few block reads. A binary tree would need about 30 levels for a billion keys. B-trees do rebalance, by splitting and merging nodes.",
     "source": "Comer, 'The Ubiquitous B-Tree', ACM Computing Surveys 11 (1979)",
     "url": "https://en.wikipedia.org/wiki/B-tree",
@@ -297,9 +297,9 @@
     "prompt": "What does the Curry–Howard correspondence relate?",
     "choices": [
       "Propositions to types, and proofs to programs",
-      "Turing machines to the lambda calculus",
-      "Regular expressions to finite automata",
-      "Recursion to iteration"
+      "Regular expressions to finite-state automata",
+      "Recursive definitions to loops with a stack",
+      "Turing machines to terms of the lambda calculus"
     ],
     "answer": "Propositions to types, and proofs to programs",
     "explanation": "Under Curry–Howard, a type is a logical proposition and a program of that type is a proof of it: function types are implications and product types are conjunctions. Proof assistants such as Coq and Lean are built on it.",
@@ -382,10 +382,10 @@
     "format": "multiple_choice",
     "prompt": "What does a CPU's translation lookaside buffer (TLB) cache?",
     "choices": [
+      "Pending writes waiting to be flushed to disk",
       "Recent virtual-to-physical page translations",
-      "Recently used instructions",
-      "Pending writes to disk",
-      "Branch prediction history"
+      "Recently executed instructions and their decoded forms",
+      "Branch history used for speculative execution"
     ],
     "answer": "Recent virtual-to-physical page translations",
     "explanation": "Without a TLB, every memory access would need extra memory reads to walk the page table. On a TLB hit the translation is immediate, which is why context switches that flush it are costly.",
@@ -425,9 +425,9 @@
     "prompt": "Which element does a stack's pop operation remove?",
     "choices": [
       "The most recently pushed",
-      "The first one pushed",
-      "The smallest",
-      "A random one"
+      "The smallest element stored",
+      "A randomly chosen element",
+      "The first one that was pushed"
     ],
     "answer": "The most recently pushed",
     "explanation": "A stack is last-in, first-out (LIFO), like a pile of plates. A queue is first-in, first-out; a priority queue removes the smallest or largest.",
@@ -502,12 +502,12 @@
     "format": "multiple_choice",
     "prompt": "What is a race condition?",
     "choices": [
-      "A bug where the result depends on the unpredictable timing of concurrent operations",
-      "A loop that never terminates",
-      "Two programs competing for the fastest benchmark",
-      "A deadlock between exactly two threads"
+      "A loop whose exit condition can never become true at run time",
+      "A bug where the result depends on the timing of concurrent operations",
+      "A deadlock in which exactly two threads wait on each other's locks",
+      "Two programs competing for the same CPU during a benchmark run"
     ],
-    "answer": "A bug where the result depends on the unpredictable timing of concurrent operations",
+    "answer": "A bug where the result depends on the timing of concurrent operations",
     "explanation": "For example, two threads that each read a counter, add one and write it back can lose an update. Locks, atomic operations or message passing prevent it.",
     "source": "Silberschatz, Galvin and Gagne, Operating System Concepts, ch. 6",
     "url": "https://en.wikipedia.org/wiki/Race_condition",
@@ -523,12 +523,12 @@
     "format": "multiple_choice",
     "prompt": "What is a closure?",
     "choices": [
-      "A function together with the variables of the scope where it was defined",
-      "A function that never returns",
-      "A class with no public methods",
-      "The final block of a try statement"
+      "The final block of a try statement, which runs whether or not it fails",
+      "A function bundled with the variables of the scope where it was defined",
+      "A class with no public methods, used only through its constructor",
+      "A function that never returns because it always throws an exception"
     ],
-    "answer": "A function together with the variables of the scope where it was defined",
+    "answer": "A function bundled with the variables of the scope where it was defined",
     "explanation": "A closure keeps access to its enclosing scope's variables after that scope has returned, which is how a function like makeCounter() can return functions that each keep their own count.",
     "source": "Abelson and Sussman, Structure and Interpretation of Computer Programs, §3.2",
     "url": "https://en.wikipedia.org/wiki/Closure_(computer_programming)",
@@ -564,10 +564,10 @@
     "format": "multiple_choice",
     "prompt": "Which two properties make a problem suitable for dynamic programming?",
     "choices": [
+      "Sorted input and unique keys for every element",
       "Overlapping subproblems and optimal substructure",
-      "Sorted input and unique keys",
-      "A greedy choice and no cycles",
-      "Random access and constant memory"
+      "A greedy choice property and an acyclic structure",
+      "Random-access storage and constant memory use"
     ],
     "answer": "Overlapping subproblems and optimal substructure",
     "explanation": "Optimal solutions build from optimal solutions to subproblems, and the same subproblems recur, so storing their answers avoids recomputation. Naive recursive Fibonacci takes exponential time; with memoization it is linear.",
@@ -585,12 +585,12 @@
     "format": "multiple_choice",
     "prompt": "What does the PCP theorem say about NP?",
     "choices": [
-      "Every NP statement has a proof that can be checked with high confidence by reading only a constant number of its bits",
-      "NP problems can be solved in polynomial time with randomness",
-      "Every NP problem has a polynomial-size circuit",
-      "P equals NP for problems with short proofs"
+      "Every NP proof can be checked with high confidence from a constant number of its bits",
+      "Every problem in NP has a family of polynomial-size Boolean circuits",
+      "P equals NP for every problem whose certificates are only logarithmic in length",
+      "Every problem in NP can be solved in polynomial time by a randomized algorithm"
     ],
-    "answer": "Every NP statement has a proof that can be checked with high confidence by reading only a constant number of its bits",
+    "answer": "Every NP proof can be checked with high confidence from a constant number of its bits",
     "explanation": "NP = PCP(log n, 1): a verifier using logarithmic randomness and a constant number of queries suffices. It implies that approximating many NP-hard problems, such as MAX-3SAT beyond a fixed ratio, is itself NP-hard.",
     "source": "Arora and Barak, Computational Complexity: A Modern Approach, ch. 11",
     "url": "https://en.wikipedia.org/wiki/PCP_theorem",
@@ -682,10 +682,10 @@
     "format": "multiple_choice",
     "prompt": "What is the main job of DNS?",
     "choices": [
-      "Routing packets between networks",
+      "Assigning IP addresses to devices as they join",
+      "Routing packets between autonomous networks",
       "Translating domain names into IP addresses",
-      "Assigning IP addresses to devices",
-      "Encrypting web traffic"
+      "Encrypting web traffic between browser and server"
     ],
     "answer": "Translating domain names into IP addresses",
     "explanation": "The Domain Name System is a distributed, hierarchical database. Assigning addresses is DHCP's job and encryption is TLS's.",
@@ -791,9 +791,9 @@
     "prompt": "What kind of cipher is the Caesar cipher?",
     "choices": [
       "A substitution cipher shifting each letter by a fixed amount",
-      "A one-time pad",
-      "A transposition cipher rearranging letters",
-      "A public-key cipher"
+      "A public-key cipher with separate keys for each direction",
+      "A one-time pad using a random key as long as the message",
+      "A transposition cipher that rearranges the order of letters"
     ],
     "answer": "A substitution cipher shifting each letter by a fixed amount",
     "explanation": "Suetonius says Caesar used a shift of three. With only 25 non-trivial keys it falls to brute force or frequency analysis.",
@@ -827,9 +827,9 @@
     "prompt": "What is recursion?",
     "choices": [
       "A function calling itself, directly or indirectly",
-      "Code that runs in parallel",
-      "A variable that cannot change",
-      "A loop that runs a fixed number of times"
+      "A variable whose value cannot change once set",
+      "A loop that runs a fixed number of times",
+      "Code split into threads that run in parallel"
     ],
     "answer": "A function calling itself, directly or indirectly",
     "explanation": "Each call should move toward a base case. Factorial: n! = n·(n−1)!, with 0! = 1.",
@@ -844,12 +844,12 @@
     "format": "multiple_choice",
     "prompt": "What is overfitting?",
     "choices": [
-      "A model fitting training data so closely that it generalizes poorly to new data",
-      "Training a model for too little time",
-      "A model too simple to learn the data",
-      "Using too little memory"
+      "A model too simple to capture the real patterns in the data",
+      "Stopping training too early, before the loss has finished decreasing",
+      "Running out of memory because the dataset is too large to load",
+      "A model fitting training data so closely that it generalizes poorly"
     ],
-    "answer": "A model fitting training data so closely that it generalizes poorly to new data",
+    "answer": "A model fitting training data so closely that it generalizes poorly",
     "explanation": "The model learns noise. Regularization, more data, early stopping or cross-validation help. Too simple a model underfits.",
     "source": "Goodfellow, Bengio and Courville, Deep Learning, ch. 5",
     "url": "https://en.wikipedia.org/wiki/Overfitting"
@@ -862,10 +862,10 @@
     "format": "multiple_choice",
     "prompt": "What does an operating system's scheduler decide?",
     "choices": [
-      "Which files are deleted",
-      "Which programs a user may install",
-      "Which process or thread runs on a CPU next",
-      "How fast the CPU clock ticks"
+      "How fast the CPU clock should run under load",
+      "Which programs a user is permitted to install",
+      "Which files are deleted when the disk fills up",
+      "Which process or thread runs on a CPU next"
     ],
     "answer": "Which process or thread runs on a CPU next",
     "explanation": "Policies include round-robin, priority and Linux's Completely Fair Scheduler.",
@@ -880,9 +880,9 @@
     "format": "multiple_choice",
     "prompt": "What was ENIAC?",
     "choices": [
-      "A programming language",
-      "The first transistor",
-      "The first personal computer",
+      "An early high-level programming language developed at IBM in the 1950s",
+      "The first mass-market personal computer, sold as a kit in 1975",
+      "The first transistor, demonstrated at Bell Labs in December 1947",
       "An early general-purpose electronic digital computer, completed in 1945"
     ],
     "answer": "An early general-purpose electronic digital computer, completed in 1945",
@@ -916,10 +916,10 @@
     "format": "multiple_choice",
     "prompt": "In a relational database, what is a primary key?",
     "choices": [
-      "A password for the database",
       "A column or set of columns that uniquely identifies each row",
-      "The first column of every table",
-      "A key that links to another table"
+      "A password that grants administrator access to the database",
+      "The first column of every table, which must be an integer",
+      "A column that refers to a row in another table"
     ],
     "answer": "A column or set of columns that uniquely identifies each row",
     "explanation": "It must be unique and not null. A key referring to another table's primary key is a foreign key.",
@@ -934,10 +934,10 @@
     "format": "multiple_choice",
     "prompt": "What is supervised learning?",
     "choices": [
+      "Learning by trial and error from rewards and penalties",
+      "Learning from rules written by hand by domain experts",
       "Learning from examples labelled with the correct outputs",
-      "Learning by trial and error with rewards",
-      "Learning rules written by hand",
-      "Learning without any labels"
+      "Learning structure from data without any labels at all"
     ],
     "answer": "Learning from examples labelled with the correct outputs",
     "explanation": "Classification and regression are supervised. Clustering is unsupervised; learning from rewards is reinforcement learning.",
@@ -1138,10 +1138,10 @@
     "format": "multiple_choice",
     "prompt": "What does Rice's theorem say?",
     "choices": [
-      "P is contained in NP",
-      "Every computable function is primitive recursive",
       "Every non-trivial semantic property of programs is undecidable",
-      "Every regular language is context-free"
+      "Every regular language is also context-free, but not conversely",
+      "Every problem in P is also in NP, but not conversely",
+      "Every computable function is also primitive recursive"
     ],
     "answer": "Every non-trivial semantic property of programs is undecidable",
     "explanation": "Whether a program computes a total function, or ever outputs 42, cannot be decided in general. Syntactic properties can be.",
@@ -1156,12 +1156,12 @@
     "format": "multiple_choice",
     "prompt": "What is thrashing in a virtual memory system?",
     "choices": [
-      "The CPU overheats",
-      "The system spends most of its time paging data in and out instead of doing useful work",
-      "Disk sectors becoming corrupted",
-      "Two processes deadlocking"
+      "The system spends most of its time paging instead of doing useful work",
+      "The CPU overheats and throttles its clock speed under heavy load",
+      "Two processes deadlock while waiting for each other's memory pages",
+      "Disk sectors become corrupted by too many repeated writes"
     ],
-    "answer": "The system spends most of its time paging data in and out instead of doing useful work",
+    "answer": "The system spends most of its time paging instead of doing useful work",
     "explanation": "It happens when the working sets of running processes exceed physical memory. Reducing the number of processes fixes it.",
     "source": "Silberschatz, Galvin and Gagne, Operating System Concepts, ch. 10",
     "url": "https://en.wikipedia.org/wiki/Thrashing_(computer_science)"
@@ -1175,9 +1175,9 @@
     "prompt": "Which four conditions (Coffman conditions) must all hold for a deadlock?",
     "choices": [
       "Mutual exclusion, hold and wait, no preemption, circular wait",
-      "Starvation, livelock, priority inversion, race",
-      "Atomicity, consistency, isolation, durability",
-      "Paging, swapping, caching, buffering"
+      "Starvation, livelock, priority inversion and a data race",
+      "Atomicity, consistency, isolation and durability",
+      "Paging, swapping, caching and buffering of shared data"
     ],
     "answer": "Mutual exclusion, hold and wait, no preemption, circular wait",
     "explanation": "Breaking any one prevents deadlock. ACID describes database transactions.",
@@ -1192,10 +1192,10 @@
     "format": "multiple_choice",
     "prompt": "What is a cache's 'write-back' policy?",
     "choices": [
-      "Writes go to the cache only and reach memory when the line is evicted",
-      "Writes are discarded",
-      "Every write goes to memory immediately",
-      "Writes skip the cache entirely"
+      "Writes are buffered in the CPU and discarded if the line is reread",
+      "Every write goes to both cache and main memory at the same time",
+      "Writes skip the cache entirely and go straight to main memory",
+      "Writes go to the cache only and reach memory when the line is evicted"
     ],
     "answer": "Writes go to the cache only and reach memory when the line is evicted",
     "explanation": "It saves bandwidth but needs a dirty bit. Writing to memory every time is write-through.",
@@ -1228,10 +1228,10 @@
     "format": "multiple_choice",
     "prompt": "What distinguishes UDP from TCP?",
     "choices": [
+      "UDP encrypts all traffic, while TCP sends it in plain text",
       "UDP is connectionless and does not guarantee delivery or order",
-      "UDP only works on local networks",
-      "UDP encrypts all traffic",
-      "UDP is slower because of handshakes"
+      "UDP only works within a local network and cannot be routed",
+      "UDP is slower because it needs a handshake for every packet"
     ],
     "answer": "UDP is connectionless and does not guarantee delivery or order",
     "explanation": "UDP has no handshake, retransmission or congestion control, which suits DNS lookups, games and video calls.",
@@ -1247,9 +1247,9 @@
     "prompt": "What does the I in ACID stand for, and what does it mean?",
     "choices": [
       "Isolation: concurrent transactions behave as if run one at a time",
-      "Indexing: tables are indexed",
-      "Integrity: data is always valid",
-      "Immutability: data cannot change"
+      "Indexing: every table has an index on its primary key column",
+      "Immutability: committed data can never be changed afterwards",
+      "Integrity: data always satisfies every declared constraint"
     ],
     "answer": "Isolation: concurrent transactions behave as if run one at a time",
     "explanation": "ACID is atomicity, consistency, isolation and durability. Isolation levels range from read uncommitted to serializable.",
@@ -1264,10 +1264,10 @@
     "format": "multiple_choice",
     "prompt": "What is the goal of database normalization?",
     "choices": [
+      "Encrypting sensitive columns at rest and in transit",
       "Reducing redundancy to avoid update anomalies",
-      "Encrypting sensitive columns",
-      "Storing data in a single table",
-      "Making queries always faster"
+      "Storing all related data together in one wide table",
+      "Making every query faster by adding indexes"
     ],
     "answer": "Reducing redundancy to avoid update anomalies",
     "explanation": "Codd introduced normal forms from 1970 on. Denormalizing is sometimes done for read performance.",
@@ -1282,9 +1282,9 @@
     "format": "multiple_choice",
     "prompt": "What is tail-call optimization?",
     "choices": [
-      "Inlining every function",
-      "Removing unused code at the end of a program",
-      "Caching function results",
+      "Removing unreachable code that appears after a function's return",
+      "Caching a function's results so repeated calls return immediately",
+      "Inlining every small function at its call sites to avoid call overhead",
       "Reusing the current stack frame when a function's last action is a call"
     ],
     "answer": "Reusing the current stack frame when a function's last action is a call",
@@ -1300,10 +1300,10 @@
     "format": "multiple_choice",
     "prompt": "What does garbage collection by reference counting fail to reclaim on its own?",
     "choices": [
-      "Large objects",
-      "Objects on the stack",
+      "Immutable strings shared between threads",
       "Cyclic structures that refer to each other",
-      "Strings"
+      "Very large objects allocated outside the heap",
+      "Objects allocated on the call stack"
     ],
     "answer": "Cyclic structures that refer to each other",
     "explanation": "Two objects pointing at each other never reach zero count. CPython adds a cycle detector; tracing collectors avoid the problem.",
@@ -1318,10 +1318,10 @@
     "format": "multiple_choice",
     "prompt": "What is Hindley–Milner type inference known for?",
     "choices": [
-      "Checking types only at run time",
-      "Supporting dependent types",
-      "Requiring explicit types on every variable",
-      "Inferring the most general types of programs without annotations"
+      "Checking types only at run time, when values are actually used",
+      "Inferring the most general types of programs without annotations",
+      "Supporting dependent types whose definitions mention values",
+      "Requiring explicit type annotations on every variable and function"
     ],
     "answer": "Inferring the most general types of programs without annotations",
     "explanation": "Used in ML and Haskell, algorithm W finds principal types for let-polymorphism.",
@@ -1336,12 +1336,12 @@
     "format": "multiple_choice",
     "prompt": "What is the main weakness of ECB mode for block ciphers?",
     "choices": [
-      "It needs a different key for every block",
-      "It cannot be decrypted",
-      "Identical plaintext blocks produce identical ciphertext blocks, leaking patterns",
-      "It is too slow"
+      "It needs a fresh key for every block, which is impractical",
+      "Ciphertext cannot be decrypted without the original plaintext",
+      "Identical plaintext blocks give identical ciphertext blocks",
+      "It is too slow because blocks must be processed in sequence"
     ],
-    "answer": "Identical plaintext blocks produce identical ciphertext blocks, leaking patterns",
+    "answer": "Identical plaintext blocks give identical ciphertext blocks",
     "explanation": "The 'ECB penguin' image shows the outline surviving encryption. CBC, CTR and GCM use an IV or nonce to avoid this.",
     "source": "Katz and Lindell, Introduction to Modern Cryptography, ch. 3",
     "url": "https://en.wikipedia.org/wiki/Block_cipher_mode_of_operation"
@@ -1372,10 +1372,10 @@
     "format": "multiple_choice",
     "prompt": "What problem do LSTMs address in recurrent neural networks?",
     "choices": [
-      "Lack of labelled data",
-      "Slow matrix multiplication",
-      "Overfitting on small datasets",
-      "Vanishing gradients over long sequences"
+      "Slow matrix multiplication on CPUs",
+      "Vanishing gradients over long sequences",
+      "Overfitting when training sets are small",
+      "Lack of labelled data for supervised training"
     ],
     "answer": "Vanishing gradients over long sequences",
     "explanation": "Hochreiter and Schmidhuber (1997) used gated memory cells that let gradients flow over many steps.",
@@ -1484,12 +1484,12 @@
     "format": "multiple_choice",
     "prompt": "What is the inverse Ackermann function α(n) known for bounding?",
     "choices": [
-      "The depth of recursion in merge sort",
-      "The height of a red–black tree",
-      "The amortized cost of union–find with union by rank and path compression",
-      "The number of comparisons in quicksort"
+      "The height of a red–black tree holding n keys",
+      "The depth of recursion in merge sort on n elements",
+      "The expected number of comparisons in randomized quicksort",
+      "The amortized cost of union–find with rank and path compression"
     ],
-    "answer": "The amortized cost of union–find with union by rank and path compression",
+    "answer": "The amortized cost of union–find with rank and path compression",
     "explanation": "Tarjan (1975) proved O(α(n)) per operation; α(n) ≤ 4 for any n that could ever arise.",
     "source": "Tarjan, Journal of the ACM 22 (1975)",
     "url": "https://en.wikipedia.org/wiki/Disjoint-set_data_structure"
@@ -1502,12 +1502,12 @@
     "format": "multiple_choice",
     "prompt": "What did Ladner's theorem show?",
     "choices": [
-      "Graph isomorphism is NP-complete",
-      "Every NP problem is NP-complete",
-      "If P ≠ NP, there are problems in NP that are neither in P nor NP-complete",
-      "P = NP"
+      "Graph isomorphism is NP-complete under polynomial reductions",
+      "Every problem in NP is NP-complete unless it is in P",
+      "If P ≠ NP, some NP problems are neither in P nor NP-complete",
+      "P = NP for problems that have sparse sets of instances"
     ],
-    "answer": "If P ≠ NP, there are problems in NP that are neither in P nor NP-complete",
+    "answer": "If P ≠ NP, some NP problems are neither in P nor NP-complete",
     "explanation": "Ladner (1975) built such NP-intermediate problems by diagonalization. Factoring and graph isomorphism are natural candidates.",
     "source": "Ladner, Journal of the ACM 22 (1975)",
     "url": "https://en.wikipedia.org/wiki/NP-intermediate"
@@ -1538,10 +1538,10 @@
     "format": "multiple_choice",
     "prompt": "Which problem underlies the security of most lattice-based post-quantum schemes, such as ML-KEM (Kyber)?",
     "choices": [
+      "Integer factorization of large semiprimes",
+      "Subset sum over the integers with large weights",
       "Learning with errors (LWE) and its module variants",
-      "Integer factorization",
-      "Discrete logarithm on elliptic curves",
-      "Subset sum over the integers"
+      "The discrete logarithm problem on elliptic curves"
     ],
     "answer": "Learning with errors (LWE) and its module variants",
     "explanation": "Regev introduced LWE in 2005 with a reduction from worst-case lattice problems. NIST standardized ML-KEM as FIPS 203 in 2024. Shor's algorithm breaks factoring and discrete logs.",
@@ -1556,10 +1556,10 @@
     "format": "multiple_choice",
     "prompt": "What property does a zero-knowledge proof have?",
     "choices": [
-      "The proof reveals the witness in encrypted form",
-      "The proof is always non-interactive",
+      "The proof reveals the secret witness, but only in encrypted form",
+      "The proof is always non-interactive and can be checked by anyone",
       "The verifier learns nothing beyond the truth of the statement",
-      "The prover learns the verifier's secret"
+      "The prover learns the verifier's secret random challenges in advance"
     ],
     "answer": "The verifier learns nothing beyond the truth of the statement",
     "explanation": "Goldwasser, Micali and Rackoff (1985) defined it via a simulator that can produce transcripts without the witness.",
@@ -1574,12 +1574,12 @@
     "format": "multiple_choice",
     "prompt": "What does the FLP impossibility result state?",
     "choices": [
-      "Two-phase commit always blocks",
-      "No deterministic consensus protocol is guaranteed to terminate in an asynchronous system with even one crash failure",
-      "Consensus needs 3f + 1 nodes",
-      "Distributed clocks cannot be synchronized"
+      "Consensus needs at least 3f + 1 nodes to tolerate f arbitrary (Byzantine) faults",
+      "No deterministic protocol always reaches consensus asynchronously if one process may crash",
+      "Clocks in a distributed system can never be synchronized to within a known bound",
+      "Two-phase commit always blocks if the coordinator crashes during the protocol"
     ],
-    "answer": "No deterministic consensus protocol is guaranteed to terminate in an asynchronous system with even one crash failure",
+    "answer": "No deterministic protocol always reaches consensus asynchronously if one process may crash",
     "explanation": "Fischer, Lynch and Paterson (1985). Real protocols escape via randomization, timeouts or partial synchrony.",
     "source": "Fischer, Lynch and Paterson, Journal of the ACM 32 (1985)",
     "url": "https://en.wikipedia.org/wiki/Consensus_(computer_science)"
@@ -1592,10 +1592,10 @@
     "format": "multiple_choice",
     "prompt": "What are Lamport clocks used for?",
     "choices": [
-      "Scheduling real-time tasks",
-      "Synchronizing wall-clock time to UTC",
-      "Ordering events consistently with causality in a distributed system",
-      "Measuring CPU cycles"
+      "Scheduling real-time tasks so every deadline is met on time",
+      "Synchronizing each machine's wall-clock time to UTC over a network",
+      "Measuring the number of CPU cycles a program takes to run",
+      "Ordering events consistently with causality in a distributed system"
     ],
     "answer": "Ordering events consistently with causality in a distributed system",
     "explanation": "If a happened before b then C(a) < C(b), though not conversely. Vector clocks capture causality exactly.",
@@ -1610,10 +1610,10 @@
     "format": "multiple_choice",
     "prompt": "In type theory, what does parametricity give you 'for free', as Wadler put it?",
     "choices": [
-      "Automatic garbage collection",
-      "Faster compiled code",
-      "Type inference without annotations",
-      "Theorems about a polymorphic function derived from its type alone"
+      "Faster compiled code by specializing generic functions at each type",
+      "Automatic garbage collection for programs that use generic types",
+      "Theorems about a polymorphic function derived from its type alone",
+      "Type inference for programs written without any annotations"
     ],
     "answer": "Theorems about a polymorphic function derived from its type alone",
     "explanation": "For example, any function of type ∀a. [a] → [a] commutes with map. Reynolds introduced parametricity in 1983.",
@@ -1628,12 +1628,12 @@
     "format": "multiple_choice",
     "prompt": "What is the main idea of the transformer's self-attention?",
     "choices": [
-      "Tokens are processed strictly one at a time in order",
-      "Each token's representation is a weighted sum of all tokens' values, with weights from query–key similarity",
-      "Words are replaced by their dictionary definitions",
-      "Each token is processed only with its immediate neighbours"
+      "Each token's new representation is a weighted mix of all tokens, weighted by query–key similarity",
+      "Each word is replaced by a fixed embedding looked up from a dictionary of definitions",
+      "Each token is combined only with its immediate neighbours through a sliding window",
+      "Tokens are processed strictly one at a time, each updating a single hidden state"
     ],
-    "answer": "Each token's representation is a weighted sum of all tokens' values, with weights from query–key similarity",
+    "answer": "Each token's new representation is a weighted mix of all tokens, weighted by query–key similarity",
     "explanation": "Introduced in 'Attention Is All You Need' (2017). Scaled dot-product attention is softmax(QKᵀ/√d)V.",
     "source": "Vaswani et al., NeurIPS (2017)",
     "url": "https://en.wikipedia.org/wiki/Transformer_(deep_learning_architecture)"
@@ -1646,12 +1646,12 @@
     "format": "multiple_choice",
     "prompt": "What problem does TCP's slow start address?",
     "choices": [
-      "Probing available bandwidth without flooding the network at the start of a connection",
-      "Choosing a port number",
-      "Encrypting the handshake",
-      "Detecting corrupted packets"
+      "Probing available bandwidth without flooding the network at the start",
+      "Choosing a free port number when a connection is first opened",
+      "Encrypting the handshake so that connections cannot be hijacked",
+      "Detecting and discarding corrupted packets before acknowledging them"
     ],
-    "answer": "Probing available bandwidth without flooding the network at the start of a connection",
+    "answer": "Probing available bandwidth without flooding the network at the start",
     "explanation": "The congestion window starts small and doubles each round trip until loss or a threshold, as Van Jacobson proposed after the 1986 congestion collapses.",
     "source": "Jacobson, SIGCOMM (1988)",
     "url": "https://en.wikipedia.org/wiki/TCP_congestion_control"

@@ -94,10 +94,10 @@
     "format": "multiple_choice",
     "prompt": "Dostoevsky's Notes from Underground (1864) is in large part a polemic against which novel?",
     "choices": [
+      "Goncharov's A Common Story",
+      "Pisemsky's A Thousand Souls",
       "Chernyshevsky's What Is to Be Done?",
-      "Turgenev's Fathers and Sons",
-      "Goncharov's Oblomov",
-      "Gogol's Dead Souls"
+      "Turgenev's Fathers and Children"
     ],
     "answer": "Chernyshevsky's What Is to Be Done?",
     "explanation": "Chernyshevsky's 1863 novel championed rational egoism and the utopian 'Crystal Palace'. The Underground Man mocks both, insisting people will act against their own interest just to assert free will.",
@@ -137,10 +137,10 @@
     "format": "multiple_choice",
     "prompt": "Which novel is usually called the first Gothic novel?",
     "choices": [
+      "Melmoth the Wanderer",
+      "Frankenstein; or, The Modern Prometheus",
       "The Castle of Otranto",
-      "Frankenstein",
-      "Dracula",
-      "The Monk"
+      "The Mysteries of Udolpho"
     ],
     "answer": "The Castle of Otranto",
     "explanation": "Horace Walpole's 1764 novel, with its haunted castle, supernatural events and persecuted heroine, set the genre's conventions. The Monk (1796), Frankenstein (1818) and Dracula (1897) came later.",
@@ -243,10 +243,10 @@
     "format": "multiple_choice",
     "prompt": "Borges' story 'The Library of Babel' imagines a universe made of what?",
     "choices": [
+      "A labyrinth of mirrors in which every reflection is a world",
+      "A single infinite book whose pages can never be found twice",
       "A vast library holding every possible book of a fixed format",
-      "A single book whose pages never end",
-      "A labyrinth of mirrors",
-      "A city in which every language is spoken"
+      "A city of towers in which every language ever spoken is heard"
     ],
     "answer": "A vast library holding every possible book of a fixed format",
     "explanation": "Its hexagonal galleries hold every possible 410-page book in a 25-symbol alphabet, so the library contains every truth and every falsehood, almost all of it gibberish. The endless book is a different Borges story, 'The Book of Sand'.",
@@ -446,10 +446,10 @@
     "format": "multiple_choice",
     "prompt": "What is a Bildungsroman?",
     "choices": [
+      "A novel told entirely through letters between the characters",
       "A novel about a protagonist's growth from youth to maturity",
-      "A novel told in letters",
-      "A story within a story",
-      "A historical novel set in Germany"
+      "A historical novel set during the wars of German unification",
+      "A story framed within another story told by a narrator"
     ],
     "answer": "A novel about a protagonist's growth from youth to maturity",
     "explanation": "Goethe's Wilhelm Meister's Apprenticeship is the model; Great Expectations, Jane Eyre and A Portrait of the Artist as a Young Man are famous examples. A novel in letters is epistolary.",
@@ -509,12 +509,12 @@
     "format": "multiple_choice",
     "prompt": "What is the frame story of Boccaccio's Decameron?",
     "choices": [
-      "Ten young people fleeing the plague in Florence tell 100 stories over ten days",
-      "Pilgrims tell stories on the road to Canterbury",
-      "A queen tells stories each night to delay her execution",
-      "Shipwrecked sailors tell stories while awaiting rescue"
+      "Pilgrims tell stories on the road from London to Canterbury",
+      "Ten young people fleeing the plague in Florence tell 100 stories",
+      "A queen tells stories each night to delay her own execution",
+      "Shipwrecked sailors tell stories on an island awaiting rescue"
     ],
-    "answer": "Ten young people fleeing the plague in Florence tell 100 stories over ten days",
+    "answer": "Ten young people fleeing the plague in Florence tell 100 stories",
     "explanation": "Written around 1349–53, after the Black Death of 1348, it influenced Chaucer's Canterbury Tales. The queen who tells stories to survive is Scheherazade in the Thousand and One Nights.",
     "source": "Boccaccio, Decameron",
     "url": "https://en.wikipedia.org/wiki/The_Decameron",
@@ -596,12 +596,12 @@
     "format": "multiple_choice",
     "prompt": "What does 'defamiliarization' (ostranenie) mean in Russian Formalism?",
     "choices": [
-      "Art presents familiar things as strange so that they are perceived freshly",
-      "Writers should avoid all foreign words",
-      "A story's events should be told in chronological order",
-      "Characters should be unlike the reader"
+      "Writers should purge their language of all foreign borrowed words",
+      "A story's events should always be told in chronological order",
+      "Art makes familiar things strange so that we perceive them afresh",
+      "Characters should be made as unlike the reader as possible"
     ],
-    "answer": "Art presents familiar things as strange so that they are perceived freshly",
+    "answer": "Art makes familiar things strange so that we perceive them afresh",
     "explanation": "Viktor Shklovsky argued in 'Art as Technique' (1917) that habit makes perception automatic, and art exists 'to make the stone stony'. He cited Tolstoy describing an opera or flogging as if seen for the first time.",
     "source": "Shklovsky, 'Art as Technique' (1917)",
     "url": "https://en.wikipedia.org/wiki/Defamiliarization",
@@ -784,10 +784,10 @@
     "format": "multiple_choice",
     "prompt": "What is a haiku in its traditional Japanese form?",
     "choices": [
-      "A poem with no fixed form",
-      "A poem of 17 morae in three phrases of 5, 7 and 5",
-      "A long narrative poem",
-      "A 14-line love poem"
+      "A poem of 31 morae in five lines of 5, 7, 5, 7 and 7",
+      "A long narrative poem linking verses by several poets",
+      "A 14-line love poem modelled on Chinese court verse",
+      "A poem of 17 morae in three phrases of 5, 7 and 5"
     ],
     "answer": "A poem of 17 morae in three phrases of 5, 7 and 5",
     "explanation": "Bashō is its most celebrated master. Traditional haiku include a seasonal word (kigo).",
@@ -838,10 +838,10 @@
     "format": "multiple_choice",
     "prompt": "Who wrote The Little Prince?",
     "choices": [
-      "Victor Hugo",
-      "Albert Camus",
-      "Jules Verne",
-      "Antoine de Saint-Exupéry"
+      "Marguerite Yourcenar",
+      "Jean-Paul Sartre",
+      "Antoine de Saint-Exupéry",
+      "Romain Gary"
     ],
     "answer": "Antoine de Saint-Exupéry",
     "explanation": "An aviator, Saint-Exupéry published it in 1943 in New York and vanished on a reconnaissance flight in 1944.",
@@ -892,12 +892,12 @@
     "format": "multiple_choice",
     "prompt": "What is magical realism?",
     "choices": [
-      "Stories about magicians",
-      "Realistic fiction with no symbolism",
-      "Fiction in which fantastic events are told in a matter-of-fact, realistic manner",
-      "Fantasy set in imaginary worlds"
+      "Stories about magicians and conjurers told from the audience's view",
+      "Fantasy set in invented worlds with their own maps and histories",
+      "Fiction in which fantastic events are told in a matter-of-fact way",
+      "Strictly realistic fiction that avoids all symbolism and allegory"
     ],
-    "answer": "Fiction in which fantastic events are told in a matter-of-fact, realistic manner",
+    "answer": "Fiction in which fantastic events are told in a matter-of-fact way",
     "explanation": "Associated with Latin American writers like García Márquez, though the term comes from German art criticism (Franz Roh, 1925).",
     "source": "Abrams, A Glossary of Literary Terms",
     "url": "https://en.wikipedia.org/wiki/Magic_realism"
@@ -1043,10 +1043,10 @@
     "format": "multiple_choice",
     "prompt": "What is enjambment?",
     "choices": [
-      "Repetition of initial consonants",
-      "A rhyme within a single line",
-      "A pause in the middle of a line",
-      "A sentence running over a line break without a pause"
+      "The repetition of initial consonants in nearby words",
+      "A rhyme placed within a single line of verse",
+      "A sentence running over a line break without a pause",
+      "A strong pause in the middle of a line of verse"
     ],
     "answer": "A sentence running over a line break without a pause",
     "explanation": "A mid-line pause is a caesura; repeated initial consonants are alliteration.",
@@ -1133,10 +1133,10 @@
     "format": "multiple_choice",
     "prompt": "In Woolf's Mrs Dalloway, what is Clarissa Dalloway preparing for during the day?",
     "choices": [
-      "Her daughter's wedding",
+      "Her daughter Elizabeth's wedding",
       "A party she is hosting that evening",
-      "A trip to the country",
-      "Her husband's election"
+      "A long-planned trip to the country",
+      "Her husband's election to Parliament"
     ],
     "answer": "A party she is hosting that evening",
     "explanation": "The day in June 1923 runs in parallel with that of the shell-shocked veteran Septimus Warren Smith.",
@@ -1151,8 +1151,8 @@
     "format": "multiple_choice",
     "prompt": "In Melville's 'Bartleby, the Scrivener', what does Bartleby keep saying?",
     "choices": [
-      "'It is finished'",
       "'Call me Ishmael'",
+      "'It is finished, and I am done'",
       "'I would prefer not to'",
       "'Nevermore'"
     ],
@@ -1295,12 +1295,12 @@
     "format": "multiple_choice",
     "prompt": "What was the nouveau roman?",
     "choices": [
-      "A Victorian serial novel",
-      "A 1950s–60s French movement rejecting traditional plot and character, led by Robbe-Grillet",
-      "A medieval romance",
-      "A Romantic historical novel"
+      "A Romantic historical novel in the manner of Walter Scott",
+      "A medieval verse romance of courtly love and chivalric adventure",
+      "A 1950s–60s French movement rejecting conventional plot and character",
+      "A Victorian form of novel published in monthly serial instalments"
     ],
-    "answer": "A 1950s–60s French movement rejecting traditional plot and character, led by Robbe-Grillet",
+    "answer": "A 1950s–60s French movement rejecting conventional plot and character",
     "explanation": "Alain Robbe-Grillet, Nathalie Sarraute and Michel Butor led it.",
     "source": "Robbe-Grillet, For a New Novel (1963)",
     "url": "https://en.wikipedia.org/wiki/Nouveau_roman"
@@ -1331,10 +1331,10 @@
     "format": "multiple_choice",
     "prompt": "What is the 'stream of consciousness' technique?",
     "choices": [
-      "A narrator addressing the reader directly",
-      "Depicting the continuous flow of a character's thoughts and feelings",
-      "A story told through letters",
-      "Rapid alternation between viewpoints"
+      "A narrator who repeatedly breaks off to address the reader directly",
+      "Rapid alternation between the viewpoints of many characters",
+      "A story told entirely through letters, diaries and documents",
+      "Depicting the continuous flow of a character's thoughts and feelings"
     ],
     "answer": "Depicting the continuous flow of a character's thoughts and feelings",
     "explanation": "William James coined the phrase in psychology (1890). Joyce, Woolf and Faulkner are its great practitioners.",
@@ -1349,10 +1349,10 @@
     "format": "multiple_choice",
     "prompt": "What is an epistolary novel?",
     "choices": [
-      "A novel about saints",
-      "A novel with multiple endings",
-      "A novel written as letters or documents",
-      "A novel in verse"
+      "A novel recounting the lives of saints",
+      "A novel with several alternative endings",
+      "A novel written entirely in verse",
+      "A novel written as letters or documents"
     ],
     "answer": "A novel written as letters or documents",
     "explanation": "Richardson's Pamela and Clarissa, Laclos's Les Liaisons dangereuses, and Stoker's Dracula all use the form.",
@@ -1432,10 +1432,10 @@
     "format": "multiple_choice",
     "prompt": "Which Hellenistic poet wrote the Argonautica, the epic of Jason and the Golden Fleece?",
     "choices": [
-      "Callimachus",
-      "Lycophron",
+      "Lycophron of Chalcis",
       "Apollonius of Rhodes",
-      "Theocritus"
+      "Theocritus of Syracuse",
+      "Callimachus of Cyrene"
     ],
     "answer": "Apollonius of Rhodes",
     "explanation": "Apollonius was a librarian at Alexandria in the 3rd century BCE; ancient gossip says he quarrelled with Callimachus over long epic.",
@@ -1450,12 +1450,12 @@
     "format": "multiple_choice",
     "prompt": "What is the 'Homeric question'?",
     "choices": [
-      "Whether Homer was blind",
-      "Which city Homer was born in, as a matter of law",
-      "Whether Troy was real",
-      "The scholarly debate over who composed the Iliad and Odyssey and how"
+      "The dispute among Greek cities over which was Homer's birthplace",
+      "The ancient debate over whether Homer was blind, as tradition claimed",
+      "The scholarly debate over who composed the Iliad and Odyssey, and how",
+      "The archaeological debate over whether Troy was a real city"
     ],
-    "answer": "The scholarly debate over who composed the Iliad and Odyssey and how",
+    "answer": "The scholarly debate over who composed the Iliad and Odyssey, and how",
     "explanation": "F. A. Wolf's Prolegomena (1795) launched the modern debate; Milman Parry's 1920s fieldwork showed the poems' oral-formulaic composition.",
     "source": "Wolf, Prolegomena ad Homerum (1795)",
     "url": "https://en.wikipedia.org/wiki/Homeric_Question"
@@ -1468,12 +1468,12 @@
     "format": "multiple_choice",
     "prompt": "What is a ghazal?",
     "choices": [
-      "A Japanese poem of 31 syllables",
-      "A lyric form of rhyming couplets with a refrain, prominent in Persian and Urdu poetry",
-      "An Arabic epic poem",
-      "A French medieval ballad"
+      "An Arabic heroic epic recited by professional storytellers in cafés",
+      "A Japanese court poem of 31 syllables arranged in five short lines",
+      "Rhyming couplets with a refrain, prominent in Persian and Urdu poetry",
+      "A French medieval ballad form with three stanzas and a closing envoi"
     ],
-    "answer": "A lyric form of rhyming couplets with a refrain, prominent in Persian and Urdu poetry",
+    "answer": "Rhyming couplets with a refrain, prominent in Persian and Urdu poetry",
     "explanation": "Hafez and Ghalib are its masters. Each couplet ends with the radif (refrain), and the poet's name often appears in the last couplet.",
     "source": "Schimmel, A Two-Colored Brocade",
     "url": "https://en.wikipedia.org/wiki/Ghazal"
@@ -1486,9 +1486,9 @@
     "format": "multiple_choice",
     "prompt": "Which medieval poem in Middle English alliterative verse tells of a green knight's beheading game?",
     "choices": [
-      "The Pearl",
-      "Piers Plowman",
-      "Le Morte d'Arthur",
+      "Pearl, by the same anonymous poet",
+      "Piers Plowman, by William Langland",
+      "Le Morte d'Arthur, by Thomas Malory",
       "Sir Gawain and the Green Knight"
     ],
     "answer": "Sir Gawain and the Green Knight",
@@ -1504,12 +1504,12 @@
     "format": "multiple_choice",
     "prompt": "What is 'the anxiety of influence', in Harold Bloom's theory?",
     "choices": [
-      "Readers fear being influenced by books",
-      "Strong poets create by misreading powerful precursors to clear imaginative space",
-      "Writers avoid reading others",
-      "Critics are influenced by politics"
+      "Critics are unconsciously swayed by their own politics",
+      "Readers fear being changed by the books they read",
+      "Strong poets create by misreading powerful precursors",
+      "Writers avoid reading others to protect their originality"
     ],
-    "answer": "Strong poets create by misreading powerful precursors to clear imaginative space",
+    "answer": "Strong poets create by misreading powerful precursors",
     "explanation": "Bloom (1973) described six 'revisionary ratios', such as clinamen and tessera.",
     "source": "Bloom, The Anxiety of Influence (1973)",
     "url": "https://en.wikipedia.org/wiki/The_Anxiety_of_Influence"
@@ -1612,12 +1612,12 @@
     "format": "multiple_choice",
     "prompt": "What is 'sprung rhythm', associated with Gerard Manley Hopkins?",
     "choices": [
-      "Unrhymed free verse",
-      "A Welsh rhyme scheme",
-      "A meter counting only stressed syllables per foot, with variable unstressed ones",
-      "Iambic pentameter with feminine endings"
+      "Iambic pentameter with frequent extra unstressed final syllables",
+      "A meter counting only stressed syllables, with unstressed ones varying",
+      "A Welsh scheme of internal rhyme and consonant repetition",
+      "Unrhymed free verse with no regular count of syllables or stresses"
     ],
-    "answer": "A meter counting only stressed syllables per foot, with variable unstressed ones",
+    "answer": "A meter counting only stressed syllables, with unstressed ones varying",
     "explanation": "Hopkins named it in his preface. 'The Windhover' is a famous example. He also borrowed Welsh cynghanedd sound patterns.",
     "source": "Hopkins, Poems (1918), Author's Preface",
     "url": "https://en.wikipedia.org/wiki/Sprung_rhythm"

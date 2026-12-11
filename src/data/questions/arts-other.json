@@ -49,10 +49,10 @@
     "format": "multiple_choice",
     "prompt": "Grimm's law describes a systematic shift in which sounds from Proto-Indo-European to Proto-Germanic?",
     "choices": [
-      "Stop consonants, as in *p > f",
-      "Long vowels",
-      "Nasal consonants",
-      "Word stress"
+      "Long vowels, as in *ā > ō",
+      "Nasal consonants, as in *m > n",
+      "Word stress, moving to the first syllable",
+      "Stop consonants, as in *p > f"
     ],
     "answer": "Stop consonants, as in *p > f",
     "explanation": "Voiceless stops became fricatives (*p > f, compare Latin pater, English father), voiced stops became voiceless, and voiced aspirates lost their aspiration. Verner's law later explained its exceptions.",
@@ -92,12 +92,12 @@
     "format": "multiple_choice",
     "prompt": "What is the core claim of the Lucas critique of macroeconometric models?",
     "choices": [
-      "Estimated relationships shift when policy changes, because people's expectations and decision rules adjust",
-      "Money supply measures stop being reliable once targeted",
-      "Sticky prices make policy effects temporary",
-      "Revisions to official data make forecasts unreliable"
+      "Revisions to official data make forecasts from such models unreliable",
+      "Sticky prices make the real effects of monetary policy only temporary",
+      "Money supply measures stop being reliable once the central bank targets them",
+      "Estimated relationships shift when policy changes, because expectations adjust"
     ],
-    "answer": "Estimated relationships shift when policy changes, because people's expectations and decision rules adjust",
+    "answer": "Estimated relationships shift when policy changes, because expectations adjust",
     "explanation": "Lucas (1976) argued that a model's parameters reflect behavior under the old policy, so using them to predict a new policy is invalid. The fix is to model deep parameters such as preferences and technology. The second option is Goodhart's law.",
     "source": "Lucas, 'Econometric Policy Evaluation: A Critique' (1976)",
     "url": "https://en.wikipedia.org/wiki/Lucas_critique",
@@ -114,10 +114,10 @@
     "format": "multiple_choice",
     "prompt": "What are the three main sections of sonata form?",
     "choices": [
-      "Exposition, development, recapitulation",
-      "Introduction, theme, variations",
+      "Introduction, theme and variations, finale",
       "Prelude, fugue, coda",
-      "Verse, chorus, bridge"
+      "Statement, episode, return",
+      "Exposition, development, recapitulation"
     ],
     "answer": "Exposition, development, recapitulation",
     "explanation": "The exposition presents two key areas, usually tonic then dominant; the development explores and modulates; the recapitulation restates both themes in the tonic. An introduction and coda are optional additions.",
@@ -136,10 +136,10 @@
     "format": "multiple_choice",
     "prompt": "Which technique, developed in Renaissance Florence, uses a vanishing point to create depth on a flat surface?",
     "choices": [
-      "Linear perspective",
-      "Sfumato",
-      "Chiaroscuro",
-      "Impasto"
+      "Atmospheric perspective",
+      "Chiaroscuro modelling",
+      "Sfumato blending",
+      "Linear perspective"
     ],
     "answer": "Linear perspective",
     "explanation": "Brunelleschi demonstrated linear perspective around 1415 and Alberti codified it in On Painting (1435). Sfumato is soft blending of tones, chiaroscuro strong light-dark contrast, and impasto thickly applied paint.",
@@ -157,12 +157,12 @@
     "format": "multiple_choice",
     "prompt": "What does the law of diminishing marginal utility say?",
     "choices": [
-      "Each additional unit of a good adds less satisfaction than the one before",
-      "Total satisfaction falls as you consume more",
-      "Prices fall as supply rises",
-      "Each extra worker adds less output"
+      "Each extra worker hired adds less output than the one before",
+      "Each extra unit of a good adds less satisfaction than the one before",
+      "Total satisfaction falls steadily as you consume more of any good",
+      "Prices fall as supply rises, so each unit is worth less to buyers"
     ],
-    "answer": "Each additional unit of a good adds less satisfaction than the one before",
+    "answer": "Each extra unit of a good adds less satisfaction than the one before",
     "explanation": "The third slice of pizza adds less enjoyment than the first, though total enjoyment can still rise. The claim about extra workers is the related law of diminishing returns in production.",
     "source": "Mankiw, Principles of Economics, ch. 21",
     "url": "https://en.wikipedia.org/wiki/Marginal_utility",
@@ -200,10 +200,10 @@
     "format": "multiple_choice",
     "prompt": "In linguistics, what is a minimal pair?",
     "choices": [
-      "Two words that differ in only one sound, such as 'pat' and 'bat'",
-      "Two words with the same meaning",
-      "A word and its shortest possible root",
-      "Two languages that share most of their vocabulary"
+      "Two words with the same meaning but different origins, like 'begin' and 'commence'",
+      "Two languages that share most of their vocabulary but differ in grammar",
+      "A word paired with its shortest possible root, such as 'unhappiness' and 'happy'",
+      "Two words that differ in only one sound, such as 'pat' and 'bat'"
     ],
     "answer": "Two words that differ in only one sound, such as 'pat' and 'bat'",
     "explanation": "Minimal pairs show that two sounds are separate phonemes in a language. English 'light' and 'right' show that /l/ and /r/ contrast, while in Japanese they do not.",
@@ -221,12 +221,12 @@
     "format": "multiple_choice",
     "prompt": "What does the Coase theorem claim?",
     "choices": [
-      "With clear property rights and low transaction costs, bargaining reaches an efficient outcome whatever the initial allocation",
-      "Monopolies always produce less than the efficient quantity",
-      "Bad money drives out good",
-      "Externalities always require a government tax"
+      "With clear property rights and low transaction costs, bargaining is efficient",
+      "Bad money drives good money out of circulation when both are legal tender",
+      "Monopolies always produce less than the efficient quantity of output",
+      "Externalities can only be corrected by a government tax equal to the harm"
     ],
-    "answer": "With clear property rights and low transaction costs, bargaining reaches an efficient outcome whatever the initial allocation",
+    "answer": "With clear property rights and low transaction costs, bargaining is efficient",
     "explanation": "If a factory's smoke harms a laundry, whoever holds the right, the two can bargain to the efficient amount of smoke; the right affects only who pays. Coase's real point was that transaction costs are rarely low. 'Bad money drives out good' is Gresham's law.",
     "source": "Coase, 'The Problem of Social Cost', Journal of Law and Economics 3 (1960)",
     "url": "https://en.wikipedia.org/wiki/Coase_theorem",
@@ -343,12 +343,12 @@
     "format": "multiple_choice",
     "prompt": "What does gross domestic product (GDP) measure?",
     "choices": [
-      "The market value of all final goods and services produced within a country in a period",
-      "The total wealth held by a country's residents",
-      "A country's exports minus its imports",
-      "The income earned by a country's citizens anywhere in the world"
+      "The market value of all final goods and services produced in a country",
+      "The value of a country's exports minus the value of its imports in a year",
+      "The total wealth, including property and savings, held by a country's residents",
+      "The income earned by a country's citizens anywhere in the world in a year"
     ],
-    "answer": "The market value of all final goods and services produced within a country in a period",
+    "answer": "The market value of all final goods and services produced in a country",
     "explanation": "GDP counts final output to avoid double-counting intermediate goods, and counts production inside the borders regardless of who owns it. Income of citizens wherever earned is GNI (formerly GNP); wealth is a stock, not a flow.",
     "source": "Mankiw, Principles of Economics, ch. 23",
     "url": "https://en.wikipedia.org/wiki/Gross_domestic_product",
@@ -407,12 +407,12 @@
     "format": "multiple_choice",
     "prompt": "What does the Ricardian equivalence proposition claim?",
     "choices": [
-      "A debt-financed tax cut leaves consumption unchanged, because people save to pay the future taxes",
+      "A debt-financed tax cut leaves consumption unchanged, as people save for future taxes",
       "Trade benefits both countries even when one is better at producing everything",
-      "Rising rents absorb all gains from agricultural growth",
-      "Money is neutral in the long run"
+      "Changes in the money supply have no effect on real output in the long run",
+      "Rising land rents absorb all the gains from growth in agricultural output"
     ],
-    "answer": "A debt-financed tax cut leaves consumption unchanged, because people save to pay the future taxes",
+    "answer": "A debt-financed tax cut leaves consumption unchanged, as people save for future taxes",
     "explanation": "Robert Barro formalized it in 1974, naming it after Ricardo, who raised the idea but doubted it held in practice. It requires strong assumptions such as forward-looking households and no borrowing limits. The second option is Ricardo's comparative advantage.",
     "source": "Barro, 'Are Government Bonds Net Wealth?', Journal of Political Economy 82 (1974)",
     "url": "https://en.wikipedia.org/wiki/Ricardian_equivalence",
@@ -449,12 +449,12 @@
     "format": "multiple_choice",
     "prompt": "What is opportunity cost?",
     "choices": [
-      "The value of the best alternative given up when making a choice",
-      "The price paid in money",
-      "The cost of starting a business",
-      "Costs that cannot be recovered"
+      "The fixed cost of starting a business before any sales",
+      "Past costs that cannot be recovered whatever you do next",
+      "The money price paid for a good at the moment of purchase",
+      "The value of the best alternative given up by a choice"
     ],
-    "answer": "The value of the best alternative given up when making a choice",
+    "answer": "The value of the best alternative given up by a choice",
     "explanation": "The cost of going to college includes the wages you could have earned instead. Costs that cannot be recovered are sunk costs, which should not affect forward-looking decisions.",
     "source": "Mankiw, Principles of Economics, ch. 1",
     "url": "https://en.wikipedia.org/wiki/Opportunity_cost",
@@ -510,10 +510,10 @@
     "format": "multiple_choice",
     "prompt": "What is a morpheme?",
     "choices": [
-      "The smallest unit of language that carries meaning",
-      "The smallest unit of sound",
-      "A word borrowed from another language",
-      "A rule for sentence structure"
+      "A word borrowed whole from another language",
+      "The smallest unit of sound that distinguishes words",
+      "A rule describing how sentences are structured",
+      "The smallest unit of language that carries meaning"
     ],
     "answer": "The smallest unit of language that carries meaning",
     "explanation": "'Unhappiness' has three: un-, happy and -ness. The smallest unit of sound that distinguishes words is a phoneme.",
@@ -589,10 +589,10 @@
     "format": "multiple_choice",
     "prompt": "What is the 'Tristan chord'?",
     "choices": [
+      "The radiant D♭ major chord that closes Wagner's Götterdämmerung",
+      "A chord of stacked fourths at the heart of Scriabin's Prometheus",
       "The unresolved chord F–B–D♯–G♯ that opens Wagner's Tristan und Isolde",
-      "The final major chord of Wagner's Ring cycle",
-      "A chord built from stacked perfect fourths in Scriabin",
-      "The opening chord of Stravinsky's The Rite of Spring"
+      "The polytonal chord that opens Stravinsky's The Rite of Spring"
     ],
     "answer": "The unresolved chord F–B–D♯–G♯ that opens Wagner's Tristan und Isolde",
     "explanation": "Sounding like a half-diminished seventh, it moves to a dominant seventh without resolving, and the delayed resolution runs through the opera. Analysts still argue over how to label it.",
@@ -759,10 +759,10 @@
     "format": "multiple_choice",
     "prompt": "What is inflation?",
     "choices": [
-      "A fall in interest rates",
-      "A general rise in the price level",
-      "A rise in unemployment",
-      "Growth in GDP"
+      "A rise in the rate of unemployment",
+      "A general fall in interest rates",
+      "Growth in real GDP over a year",
+      "A general rise in the price level"
     ],
     "answer": "A general rise in the price level",
     "explanation": "Usually measured by a consumer price index. A general fall in prices is deflation.",
@@ -777,10 +777,10 @@
     "format": "multiple_choice",
     "prompt": "What does the law of demand state?",
     "choices": [
-      "Higher prices increase demand",
-      "Demand is fixed",
+      "Higher prices increase demand, because buyers expect quality",
       "Other things equal, quantity demanded falls as price rises",
-      "Supply always equals demand"
+      "Demand for a good is fixed whatever its price",
+      "Supply always equals demand at every price in a market"
     ],
     "answer": "Other things equal, quantity demanded falls as price rises",
     "explanation": "Demand curves slope downward. Giffen goods are a rare theoretical exception.",
@@ -849,10 +849,10 @@
     "format": "multiple_choice",
     "prompt": "What is phonology the study of?",
     "choices": [
-      "Language history",
-      "Word meanings",
-      "The sound systems of languages",
-      "Sentence structure"
+      "How words combine into sentences",
+      "How words and sentences mean things",
+      "How languages change over time",
+      "The sound systems of languages"
     ],
     "answer": "The sound systems of languages",
     "explanation": "Phonetics studies speech sounds physically; phonology studies how languages organize them into contrasting units (phonemes).",
@@ -867,10 +867,10 @@
     "format": "multiple_choice",
     "prompt": "Which language has the most native speakers?",
     "choices": [
-      "Hindi",
       "Mandarin Chinese",
-      "English",
-      "Spanish"
+      "Hindi–Urdu (Hindustani)",
+      "Spanish, counting all varieties",
+      "English, counting all varieties"
     ],
     "answer": "Mandarin Chinese",
     "explanation": "Around 940 million native speakers; English has more total speakers when second-language users are counted.",
@@ -1054,12 +1054,12 @@
     "format": "multiple_choice",
     "prompt": "What is a Neapolitan chord?",
     "choices": [
-      "A major chord built on the lowered second scale degree, usually in first inversion",
-      "A chord built on the leading tone",
-      "A dominant seventh with a raised fifth",
-      "A minor chord on the fourth degree"
+      "A dominant seventh chord with a raised fifth, resolving to the tonic",
+      "A major chord on the lowered second degree, usually in first inversion",
+      "A diminished chord on the leading tone, usually in first inversion",
+      "A minor chord on the fourth degree borrowed from the parallel minor"
     ],
-    "answer": "A major chord built on the lowered second scale degree, usually in first inversion",
+    "answer": "A major chord on the lowered second degree, usually in first inversion",
     "explanation": "In C minor, D♭–F–A♭. It usually precedes the dominant. Its name comes from 18th-century Neapolitan opera composers.",
     "source": "Kostka and Payne, Tonal Harmony, ch. 20",
     "url": "https://en.wikipedia.org/wiki/Neapolitan_chord"
@@ -1108,10 +1108,10 @@
     "format": "multiple_choice",
     "prompt": "What is a 'deceptive cadence'?",
     "choices": [
-      "Dominant resolving to the submediant (V–vi) instead of the tonic",
-      "Dominant to tonic",
-      "Subdominant to tonic",
-      "Tonic to dominant"
+      "A phrase ending on the dominant (I–V), left open for an answer",
+      "Subdominant resolving to the tonic (IV–I), the 'Amen' cadence",
+      "Dominant resolving directly to the tonic (V–I) in root position",
+      "Dominant resolving to the submediant (V–vi) instead of the tonic"
     ],
     "answer": "Dominant resolving to the submediant (V–vi) instead of the tonic",
     "explanation": "It sets up the expected resolution and defers it. IV–I is a plagal ('Amen') cadence; ending on V is a half cadence.",
@@ -1144,10 +1144,10 @@
     "format": "multiple_choice",
     "prompt": "Which opera cycle by Wagner comprises four operas, from Das Rheingold to Götterdämmerung?",
     "choices": [
-      "Die Meistersinger",
+      "Die Meistersinger von Nürnberg",
       "Tristan und Isolde",
-      "Der Ring des Nibelungen",
-      "Parsifal"
+      "Parsifal, a Bühnenweihfestspiel",
+      "Der Ring des Nibelungen"
     ],
     "answer": "Der Ring des Nibelungen",
     "explanation": "First performed complete at Bayreuth in 1876. Wagner built the Festspielhaus for it.",
@@ -1162,10 +1162,10 @@
     "format": "multiple_choice",
     "prompt": "What is chiaroscuro?",
     "choices": [
+      "Painting with pigment bound in egg yolk on panels",
       "Strong contrasts of light and dark to model form",
-      "Painting with egg-based paint",
-      "Painting on wet plaster",
-      "Use of tiny dots of colour"
+      "Painting onto wet lime plaster so the colours set",
+      "Building images from tiny dots of pure colour"
     ],
     "answer": "Strong contrasts of light and dark to model form",
     "explanation": "Caravaggio's extreme version is called tenebrism. Wet plaster is fresco; dots are pointillism; egg paint is tempera.",
@@ -1216,9 +1216,9 @@
     "format": "multiple_choice",
     "prompt": "What is ukiyo-e?",
     "choices": [
-      "Indian miniature painting",
-      "Chinese ink landscape painting",
-      "Korean celadon pottery",
+      "Chinese ink landscape paintings on silk and paper scrolls",
+      "Korean celadon pottery with inlaid decoration under the glaze",
+      "Indian miniature paintings made for the Mughal and Rajput courts",
       "Japanese woodblock prints and paintings of the 'floating world'"
     ],
     "answer": "Japanese woodblock prints and paintings of the 'floating world'",
@@ -1252,10 +1252,10 @@
     "format": "multiple_choice",
     "prompt": "What did Le Corbusier list as his 'Five Points of Architecture'?",
     "choices": [
-      "Symmetry, proportion, order, harmony and decoration",
-      "Light, air, mass, volume and colour",
-      "Column, arch, dome, vault and buttress",
-      "Pilotis, free plan, free façade, horizontal windows and roof garden"
+      "Symmetry, proportion, order, harmony and applied decoration",
+      "Column, arch, dome, vault and buttress in reinforced concrete",
+      "Pilotis, free plan, free façade, horizontal windows and roof garden",
+      "Light, air, mass, volume and colour in every interior"
     ],
     "answer": "Pilotis, free plan, free façade, horizontal windows and roof garden",
     "explanation": "Villa Savoye (1931) embodies all five.",
@@ -1270,12 +1270,12 @@
     "format": "multiple_choice",
     "prompt": "What is price elasticity of demand?",
     "choices": [
-      "The slope of the supply curve",
-      "The total revenue of a firm",
-      "The difference between price and cost",
-      "The percentage change in quantity demanded divided by the percentage change in price"
+      "The slope of the supply curve, measured in units of output per dollar",
+      "The difference between price and marginal cost, as a share of price",
+      "The percentage change in quantity demanded over the percentage change in price",
+      "The total revenue a firm earns at its profit-maximizing level of output"
     ],
-    "answer": "The percentage change in quantity demanded divided by the percentage change in price",
+    "answer": "The percentage change in quantity demanded over the percentage change in price",
     "explanation": "Elastic demand (above 1 in absolute value) means total revenue falls when price rises.",
     "source": "Mankiw, Principles of Economics, ch. 5",
     "url": "https://en.wikipedia.org/wiki/Price_elasticity_of_demand"
@@ -1288,12 +1288,12 @@
     "format": "multiple_choice",
     "prompt": "What does the Phillips curve originally describe?",
     "choices": [
-      "Income inequality",
-      "The link between money supply and GDP",
-      "An inverse relationship between unemployment and inflation (or wage growth)",
-      "A relationship between tax rates and revenue"
+      "A hump-shaped relationship between tax rates and revenue",
+      "A stable link between the money supply and nominal GDP",
+      "A rise in income inequality as an economy develops",
+      "An inverse relationship between unemployment and inflation"
     ],
-    "answer": "An inverse relationship between unemployment and inflation (or wage growth)",
+    "answer": "An inverse relationship between unemployment and inflation",
     "explanation": "A. W. Phillips (1958) used UK data. Friedman and Phelps argued it vanishes in the long run (the natural rate). Tax rates and revenue is the Laffer curve.",
     "source": "Phillips, Economica 25 (1958)",
     "url": "https://en.wikipedia.org/wiki/Phillips_curve"
@@ -1306,12 +1306,12 @@
     "format": "multiple_choice",
     "prompt": "What is a Nash equilibrium?",
     "choices": [
-      "A set of strategies where no player can gain by changing their own strategy alone",
-      "An outcome maximizing total welfare",
-      "A strategy that always wins",
-      "A market where supply equals demand"
+      "A set of strategies where no player gains by changing their own alone",
+      "An outcome that maximizes the total payoff of all the players",
+      "A market price at which the quantity supplied equals that demanded",
+      "A strategy that wins whatever the other players choose to do"
     ],
-    "answer": "A set of strategies where no player can gain by changing their own strategy alone",
+    "answer": "A set of strategies where no player gains by changing their own alone",
     "explanation": "In the prisoner's dilemma both defect, though mutual cooperation is better for both.",
     "source": "Nash, PNAS 36 (1950)",
     "url": "https://en.wikipedia.org/wiki/Nash_equilibrium"
@@ -1324,10 +1324,10 @@
     "format": "multiple_choice",
     "prompt": "What is comparative advantage, as described by Ricardo?",
     "choices": [
-      "Producing a good at a lower opportunity cost than another producer",
-      "Having lower wages",
-      "Having natural resources others lack",
-      "Producing more of a good with the same resources"
+      "Paying lower wages than other countries in the same industries",
+      "Producing more of a good than others with the same resources",
+      "Having natural resources that other countries lack entirely",
+      "Producing a good at a lower opportunity cost than another producer"
     ],
     "answer": "Producing a good at a lower opportunity cost than another producer",
     "explanation": "Ricardo's 1817 example of England and Portugal trading cloth and wine shows trade benefits both even if one is better at everything.",
@@ -1342,10 +1342,10 @@
     "format": "multiple_choice",
     "prompt": "What is a creole?",
     "choices": [
-      "A sign language",
-      "A dialect of French only",
-      "A dead language",
-      "A stable, native language that developed from a pidgin"
+      "A regional dialect of French spoken in the Caribbean",
+      "A language that no longer has any native speakers",
+      "A stable, native language that developed from a pidgin",
+      "A sign language that arose in a deaf community"
     ],
     "answer": "A stable, native language that developed from a pidgin",
     "explanation": "Pidgins have no native speakers; creoles do. Haitian Creole and Tok Pisin (now creolized) are examples.",
@@ -1360,12 +1360,12 @@
     "format": "multiple_choice",
     "prompt": "What is the International Phonetic Alphabet used for?",
     "choices": [
-      "Spelling English words",
-      "Translating between languages",
-      "Representing the sounds of any spoken language with one symbol per sound",
-      "Writing Latin"
+      "Translating between languages through a universal intermediate code",
+      "Writing classical Latin with marks for vowel length and stress",
+      "Standardizing the spelling of English words in British and US usage",
+      "Representing the sounds of any spoken language, one symbol per sound"
     ],
-    "answer": "Representing the sounds of any spoken language with one symbol per sound",
+    "answer": "Representing the sounds of any spoken language, one symbol per sound",
     "explanation": "Created by the International Phonetic Association in 1888.",
     "source": "Handbook of the International Phonetic Association (1999)",
     "url": "https://en.wikipedia.org/wiki/International_Phonetic_Alphabet"
@@ -1378,10 +1378,10 @@
     "format": "multiple_choice",
     "prompt": "What does Zipf's law say about word frequencies?",
     "choices": [
-      "Longer words are more frequent",
-      "All words occur equally often",
-      "Frequency doubles with each rank",
-      "A word's frequency is roughly inversely proportional to its rank"
+      "A word's frequency doubles with each step down in rank",
+      "A word's frequency is roughly inversely proportional to its rank",
+      "Longer words tend to be more frequent than shorter ones",
+      "In large enough texts all words occur about equally often"
     ],
     "answer": "A word's frequency is roughly inversely proportional to its rank",
     "explanation": "The second most common word appears about half as often as the first, and so on. 'The' tops English counts.",
@@ -1462,10 +1462,10 @@
     "format": "multiple_choice",
     "prompt": "What is the 'Pythagorean comma'?",
     "choices": [
-      "The difference between a major and minor third",
       "The small gap between twelve pure fifths and seven octaves",
-      "The ratio of an octave",
-      "A pause in Greek music"
+      "The ratio of 2:1 between the two notes of an octave",
+      "A notated pause or breath mark in ancient Greek music",
+      "The difference between a pure major third and a pure minor third"
     ],
     "answer": "The small gap between twelve pure fifths and seven octaves",
     "explanation": "(3/2)¹² / 2⁷ ≈ 1.01364, about 23.5 cents. Equal temperament spreads it over all twelve fifths.",
@@ -1534,12 +1534,12 @@
     "format": "multiple_choice",
     "prompt": "What does Arrow's impossibility theorem show?",
     "choices": [
-      "Markets never reach equilibrium",
-      "Public goods cannot be provided",
-      "Inflation and unemployment cannot both fall",
-      "No rank-order voting rule for three or more options satisfies a small set of fairness conditions"
+      "Competitive markets never reach a general equilibrium when there are externalities",
+      "No ranked voting rule for three or more options meets a few basic fairness conditions",
+      "Public goods cannot be provided efficiently through voluntary contributions",
+      "Inflation and unemployment cannot both be lowered by policy at the same time"
     ],
-    "answer": "No rank-order voting rule for three or more options satisfies a small set of fairness conditions",
+    "answer": "No ranked voting rule for three or more options meets a few basic fairness conditions",
     "explanation": "With unrestricted domain, Pareto efficiency and independence of irrelevant alternatives, only dictatorship remains (Arrow, 1951).",
     "source": "Arrow, Social Choice and Individual Values (1951)",
     "url": "https://en.wikipedia.org/wiki/Arrow's_impossibility_theorem"
@@ -1552,10 +1552,10 @@
     "format": "multiple_choice",
     "prompt": "What does the Modigliani–Miller theorem say, in its basic form?",
     "choices": [
-      "In perfect markets, a firm's value does not depend on its capital structure",
-      "Firms should never pay dividends",
-      "Interest rates determine all investment",
-      "Debt is always cheaper than equity"
+      "Firms should never pay dividends, because retained earnings are always cheaper",
+      "Interest rates alone determine how much firms choose to invest",
+      "Debt is always cheaper than equity, so firms should borrow as much as possible",
+      "In perfect markets, a firm's value does not depend on its capital structure"
     ],
     "answer": "In perfect markets, a firm's value does not depend on its capital structure",
     "explanation": "Proposed in 1958, it fails with taxes, bankruptcy costs and asymmetric information, which is why capital structure matters in practice.",
@@ -1570,12 +1570,12 @@
     "format": "multiple_choice",
     "prompt": "What does the Stolper–Samuelson theorem predict?",
     "choices": [
-      "Tariffs raise everyone's income",
-      "A rise in a good's relative price raises the real return to the factor used intensively in producing it and lowers the other",
-      "Trade always equalizes wages",
-      "Countries export goods using their scarce factors"
+      "Tariffs on imports raise the real incomes of every group in the protecting country",
+      "A rise in a good's price raises the real return to the factor it uses intensively",
+      "Free trade always equalizes wages across countries, whatever their technology",
+      "Countries export the goods that use their scarce factors of production most"
     ],
-    "answer": "A rise in a good's relative price raises the real return to the factor used intensively in producing it and lowers the other",
+    "answer": "A rise in a good's price raises the real return to the factor it uses intensively",
     "explanation": "Derived in 1941 within the Heckscher–Ohlin model; it implies trade can hurt owners of a country's scarce factor.",
     "source": "Stolper and Samuelson, Review of Economic Studies 9 (1941)",
     "url": "https://en.wikipedia.org/wiki/Stolper–Samuelson_theorem"
@@ -1588,12 +1588,12 @@
     "format": "multiple_choice",
     "prompt": "What is Verner's law?",
     "choices": [
-      "An explanation of exceptions to Grimm's law by the position of the original Indo-European accent",
-      "A rule for the Great Vowel Shift",
-      "A sound law of Sanskrit",
-      "A law of vowel harmony in Finnish"
+      "A sound law of Sanskrit in which aspirated stops lose aspiration",
+      "A law of vowel harmony in Finnish suffixes after front and back vowels",
+      "An explanation of exceptions to Grimm's law by the position of the old accent",
+      "A rule describing the raising of long vowels in the Great Vowel Shift"
     ],
-    "answer": "An explanation of exceptions to Grimm's law by the position of the original Indo-European accent",
+    "answer": "An explanation of exceptions to Grimm's law by the position of the old accent",
     "explanation": "Karl Verner (1875) showed that Proto-Germanic voiceless fricatives became voiced when the accent did not immediately precede them, as in father vs brother.",
     "source": "Verner, Zeitschrift für vergleichende Sprachforschung 23 (1877)",
     "url": "https://en.wikipedia.org/wiki/Verner's_law"
@@ -1671,10 +1671,10 @@
     "format": "multiple_choice",
     "prompt": "What is a public good, in the economic sense?",
     "choices": [
-      "A good everyone wants",
-      "A good with no price",
+      "Any good or service that the government provides",
+      "A good that nearly everyone wants to consume",
       "A good that is non-rival and non-excludable",
-      "Any good the government provides"
+      "A good that is provided with no price at all"
     ],
     "answer": "A good that is non-rival and non-excludable",
     "explanation": "National defence and lighthouses are standard examples. Because no one can be excluded, markets tend to underprovide them (the free-rider problem).",

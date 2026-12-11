@@ -71,10 +71,10 @@
     "format": "multiple_choice",
     "prompt": "In Descartes' Meditations, what does the evil demon hypothesis cast into doubt that the dream argument leaves standing?",
     "choices": [
+      "The existence of his own body and limbs",
+      "The reliability of the senses at a distance",
       "Simple truths of arithmetic and geometry",
-      "The existence of his own body",
-      "The existence of the external world",
-      "The reliability of the senses"
+      "The existence of the external world"
     ],
     "answer": "Simple truths of arithmetic and geometry",
     "explanation": "Descartes grants that, dreaming or awake, 2 + 3 = 5 and a square has four sides. Only the hypothesis of a powerful deceiver who makes him err even about these extends doubt to mathematics.",
@@ -136,10 +136,10 @@
     "format": "multiple_choice",
     "prompt": "What does Hume's problem of induction question?",
     "choices": [
+      "Whether introspection gives us reliable knowledge of our own minds",
+      "Whether we can know that other people have minds like ours",
       "Whether we are justified in inferring unobserved cases from observed ones",
-      "Whether we can know our own minds",
-      "Whether mathematics is certain",
-      "Whether other people have minds"
+      "Whether mathematical truths are certain or merely habitual"
     ],
     "answer": "Whether we are justified in inferring unobserved cases from observed ones",
     "explanation": "Inductive inference assumes that nature is uniform, that the future will resemble the past. Hume argued that this assumption cannot be justified without circularly appealing to past experience, so induction rests on custom or habit.",
@@ -180,10 +180,10 @@
     "format": "multiple_choice",
     "prompt": "In Aristotle's ethics, where does a virtue such as courage lie?",
     "choices": [
-      "At a mean between a vice of excess and a vice of deficiency",
-      "At the extreme of the relevant feeling",
-      "Wherever the law places it",
-      "In following one's strongest desire"
+      "In following one's strongest desire with full knowledge",
+      "At the extreme of the relevant feeling, fully cultivated",
+      "Wherever the laws of the city happen to place it",
+      "At a mean between a vice of excess and a vice of deficiency"
     ],
     "answer": "At a mean between a vice of excess and a vice of deficiency",
     "explanation": "Courage lies between rashness (excess) and cowardice (deficiency). The mean is 'relative to us': not an arithmetic midpoint, but what practical wisdom judges right for the situation.",
@@ -202,10 +202,10 @@
     "format": "multiple_choice",
     "prompt": "Russell's paradox concerns which set?",
     "choices": [
+      "The empty set, which is a member of every other set",
+      "The set of all natural numbers, taken as a completed whole",
       "The set of all sets that are not members of themselves",
-      "The set of all natural numbers",
-      "The empty set",
-      "The set of all finite sets"
+      "The set of all finite sets, which must itself be finite"
     ],
     "answer": "The set of all sets that are not members of themselves",
     "explanation": "If R contains exactly the sets that do not contain themselves, then R ∈ R if and only if R ∉ R. Russell's 1901 discovery broke Frege's naive comprehension principle and led to type theory and ZF set theory.",
@@ -224,10 +224,10 @@
     "format": "multiple_choice",
     "prompt": "Searle's Chinese Room argument is aimed against which claim?",
     "choices": [
-      "Running the right program is enough for a computer to understand",
-      "Computers can simulate the weather",
-      "Brains are made of neurons",
-      "Consciousness is non-physical"
+      "Thinking is nothing more than the firing of biological neurons",
+      "Computers can simulate any physical process, such as the weather",
+      "Consciousness is a non-physical property that machines lack",
+      "Running the right program is enough for a computer to understand"
     ],
     "answer": "Running the right program is enough for a computer to understand",
     "explanation": "Searle imagines following rules to manipulate Chinese symbols well enough to fool native speakers without understanding a word. He concludes that syntax alone is not sufficient for semantics, against 'strong AI'.",
@@ -268,9 +268,9 @@
     "prompt": "Behind Rawls's 'veil of ignorance', what do the parties choosing principles of justice not know?",
     "choices": [
       "Their own place in society, talents and conception of the good",
-      "The general facts of economics and psychology",
-      "That they will live in a society at all",
-      "Which principles other philosophers prefer"
+      "Which principles of justice other philosophers have defended",
+      "The general facts of economics, psychology and social theory",
+      "That they will live in a society with others at all"
     ],
     "answer": "Their own place in society, talents and conception of the good",
     "explanation": "In Rawls's original position, people know general facts about society but not their own class, abilities or values. Rawls argued they would then choose equal basic liberties and the difference principle.",
@@ -304,12 +304,12 @@
     "format": "multiple_choice",
     "prompt": "Quine's 'Two Dogmas of Empiricism' attacks the analytic–synthetic distinction and which other dogma?",
     "choices": [
-      "Reductionism: that each statement has its own empirical content",
-      "Foundationalism about perception",
-      "The correspondence theory of truth",
-      "Nominalism about universals"
+      "Reductionism: each statement has its own empirical content",
+      "Nominalism: only particular things exist, not universals",
+      "Foundationalism: perception gives us certain basic beliefs",
+      "The correspondence theory: truth is agreement with fact"
     ],
-    "answer": "Reductionism: that each statement has its own empirical content",
+    "answer": "Reductionism: each statement has its own empirical content",
     "explanation": "Quine argued that statements face experience 'not individually but only as a corporate body'. Confirmation holism means any claim can be kept true by revising others, so no statement is immune to revision.",
     "source": "Quine, 'Two Dogmas of Empiricism', Philosophical Review 60 (1951)",
     "url": "https://en.wikipedia.org/wiki/Two_Dogmas_of_Empiricism",
@@ -326,12 +326,12 @@
     "format": "multiple_choice",
     "prompt": "What is the is–ought problem, associated with Hume?",
     "choices": [
-      "Statements about what ought to be cannot be derived from purely factual premises",
-      "We cannot know what is, only what ought to be",
-      "Moral claims are always false",
-      "Laws ought to follow custom"
+      "Laws ought to follow established custom rather than reason",
+      "We can know only what ought to be, never what simply is",
+      "Conclusions about what ought to be cannot follow from facts alone",
+      "Moral claims are always false because they describe nothing"
     ],
-    "answer": "Statements about what ought to be cannot be derived from purely factual premises",
+    "answer": "Conclusions about what ought to be cannot follow from facts alone",
     "explanation": "In the Treatise, Hume notes that authors slide from 'is' to 'ought' without explaining how the new relation follows. The gap is often linked to, but is distinct from, G. E. Moore's 'naturalistic fallacy'.",
     "source": "Hume, A Treatise of Human Nature (1739–40), 3.1.1",
     "url": "https://en.wikipedia.org/wiki/Is%E2%80%93ought_problem",
@@ -387,12 +387,12 @@
     "format": "multiple_choice",
     "prompt": "What is David Chalmers's 'hard problem of consciousness'?",
     "choices": [
-      "Explaining why physical processing is accompanied by subjective experience at all",
-      "Explaining how the brain stores memories",
-      "Explaining how neurons fire",
-      "Explaining how we can know other people's minds"
+      "Explaining how neurons generate and transmit electrical signals",
+      "Explaining how the brain encodes, stores and retrieves memories",
+      "Explaining how we can know the contents of other people's minds",
+      "Explaining why physical processing is accompanied by experience at all"
     ],
-    "answer": "Explaining why physical processing is accompanied by subjective experience at all",
+    "answer": "Explaining why physical processing is accompanied by experience at all",
     "explanation": "Chalmers (1995) contrasted 'easy' problems of explaining functions like attention and report with the hard problem of why there is something it is like to undergo them. Knowing other minds is a separate, older problem.",
     "source": "Chalmers, 'Facing Up to the Problem of Consciousness', Journal of Consciousness Studies 2 (1995)",
     "url": "https://en.wikipedia.org/wiki/Hard_problem_of_consciousness",
@@ -409,12 +409,12 @@
     "format": "multiple_choice",
     "prompt": "What does Leibniz's principle of the identity of indiscernibles state?",
     "choices": [
-      "If two things have all the same properties, they are one and the same thing",
-      "If two things are identical, they have all the same properties",
-      "Everything has a sufficient reason for being as it is",
-      "Monads cannot interact with one another"
+      "If two things share all their properties, they are the same thing",
+      "If two things are identical, then they share all their properties",
+      "Everything has a sufficient reason for being as it is and not otherwise",
+      "Monads cannot causally interact with one another"
     ],
-    "answer": "If two things have all the same properties, they are one and the same thing",
+    "answer": "If two things share all their properties, they are the same thing",
     "explanation": "The converse, that identical things share all properties, is the uncontroversial indiscernibility of identicals. Max Black's two qualitatively identical spheres in an otherwise empty universe are a famous challenge to Leibniz's principle.",
     "source": "Leibniz, Discourse on Metaphysics (1686), §9; Black, Mind 61 (1952)",
     "url": "https://en.wikipedia.org/wiki/Identity_of_indiscernibles",
@@ -431,10 +431,10 @@
     "format": "multiple_choice",
     "prompt": "Philosophers use the trolley problem mainly to explore what?",
     "choices": [
+      "Whether machines could ever be trusted to make genuine moral decisions",
+      "What makes the distribution of goods and burdens in a society just",
       "Whether there is a moral difference between doing harm and allowing it",
-      "Whether machines can think",
-      "Whether we can know the external world",
-      "What makes a society just"
+      "Whether we can know anything about the external world through our senses"
     ],
     "answer": "Whether there is a moral difference between doing harm and allowing it",
     "explanation": "Philippa Foot (1967) and Judith Jarvis Thomson asked why many people would divert a trolley to kill one instead of five, yet would not push a man off a bridge to the same effect. The doctrine of double effect is one proposed answer.",
@@ -514,12 +514,12 @@
     "format": "multiple_choice",
     "prompt": "What does Pascal's Wager argue?",
     "choices": [
-      "Believing in God is a rational bet, because the possible gain is infinite and the cost finite",
-      "God's existence can be proved from the concept of God",
-      "The order in nature shows a designer",
-      "Faith must be based on evidence"
+      "Belief in God is a rational bet, since the possible gain is infinite",
+      "God's existence can be proved from the very concept of God",
+      "The order and purpose found in nature reveal an intelligent designer",
+      "Faith is rational only when it is proportioned to the evidence"
     ],
-    "answer": "Believing in God is a rational bet, because the possible gain is infinite and the cost finite",
+    "answer": "Belief in God is a rational bet, since the possible gain is infinite",
     "explanation": "In the Pensées, Pascal argues from decision theory rather than evidence. A standard objection is the 'many gods' problem: the same reasoning seems to back incompatible religions.",
     "source": "Pascal, Pensées (1670), §233",
     "url": "https://en.wikipedia.org/wiki/Pascal%27s_wager",
@@ -535,12 +535,12 @@
     "format": "multiple_choice",
     "prompt": "What does Wittgenstein's private language argument target?",
     "choices": [
-      "The idea of a language whose words refer to sensations only the speaker can know",
-      "The claim that animals can think",
-      "The use of logic in mathematics",
-      "Translation between natural languages"
+      "The use of formal logic as the foundation of mathematics",
+      "The possibility of exact translation between natural languages",
+      "A language whose words refer to sensations only the speaker can know",
+      "The claim that animals without language can nonetheless think"
     ],
-    "answer": "The idea of a language whose words refer to sensations only the speaker can know",
+    "answer": "A language whose words refer to sensations only the speaker can know",
     "explanation": "In the Philosophical Investigations, Wittgenstein argues that such a language would have no criterion for using a word correctly, so meaning must rest on public practice.",
     "source": "Wittgenstein, Philosophical Investigations (1953), §§243–315",
     "url": "https://en.wikipedia.org/wiki/Private_language_argument",
@@ -579,10 +579,10 @@
     "format": "multiple_choice",
     "prompt": "Kierkegaard's 'teleological suspension of the ethical' in Fear and Trembling centres on which figure?",
     "choices": [
-      "Abraham, called to sacrifice Isaac",
-      "Job, in his suffering",
-      "Socrates, at his trial",
-      "Antigone, burying her brother"
+      "Antigone, burying her brother",
+      "Job, tested by his suffering",
+      "Socrates, condemned at his trial",
+      "Abraham, called to sacrifice Isaac"
     ],
     "answer": "Abraham, called to sacrifice Isaac",
     "explanation": "Writing as Johannes de silentio, Kierkegaard asks whether Abraham's obedience can be justified if the ethical is the highest, universal standard, and concludes that faith would place the individual above it.",
@@ -601,12 +601,12 @@
     "format": "multiple_choice",
     "prompt": "In Reasons and Persons (1984), what does Derek Parfit conclude matters in survival?",
     "choices": [
-      "Psychological connectedness and continuity, not personal identity as such",
-      "The persistence of an immaterial soul",
-      "Having the same body and brain",
-      "Being remembered by others"
+      "Being remembered by others after one's death",
+      "The persistence of an immaterial soul through all changes",
+      "Psychological connectedness and continuity, not identity as such",
+      "Having the same body and, above all, the same brain"
     ],
-    "answer": "Psychological connectedness and continuity, not personal identity as such",
+    "answer": "Psychological connectedness and continuity, not identity as such",
     "explanation": "Using cases such as fission, where one person splits into two, Parfit argues that identity is not what matters. What we care about is 'Relation R', psychological connectedness and continuity, which can come in degrees.",
     "source": "Parfit, Reasons and Persons (1984), Part III",
     "url": "https://en.wikipedia.org/wiki/Reasons_and_Persons",
@@ -622,12 +622,12 @@
     "format": "multiple_choice",
     "prompt": "What was Frege's distinction between sense (Sinn) and reference (Bedeutung) introduced to explain?",
     "choices": [
-      "Why 'Hesperus is Phosphorus' is informative while 'Hesperus is Hesperus' is not",
-      "Why some sentences are neither true nor false",
-      "How words get their emotional colour",
-      "Why there is no private language"
+      "Why the meaning of a word cannot be identified with a private mental image",
+      "Why some sentences containing empty names are neither true nor false",
+      "How words carry emotional colouring beyond their literal meaning in context",
+      "Why 'Hesperus is Phosphorus' tells us something but 'Hesperus is Hesperus' does not"
     ],
-    "answer": "Why 'Hesperus is Phosphorus' is informative while 'Hesperus is Hesperus' is not",
+    "answer": "Why 'Hesperus is Phosphorus' tells us something but 'Hesperus is Hesperus' does not",
     "explanation": "Both names refer to Venus but present it in different ways, so the first identity can be a discovery. Frege set this out in 'Über Sinn und Bedeutung' (1892).",
     "source": "Frege, 'On Sense and Reference' (1892)",
     "url": "https://en.wikipedia.org/wiki/Sense_and_reference",
@@ -662,10 +662,10 @@
     "format": "multiple_choice",
     "prompt": "What is the Socratic method?",
     "choices": [
-      "Writing long systematic treatises",
+      "Writing long systematic treatises from first principles",
       "Probing beliefs through questions to expose contradictions",
-      "Meditating in silence",
-      "Proving theorems from axioms"
+      "Proving theorems from self-evident axioms, as in geometry",
+      "Meditating in silence to reach direct insight into the Forms"
     ],
     "answer": "Probing beliefs through questions to expose contradictions",
     "explanation": "In Plato's early dialogues Socrates asks for definitions (of piety, courage) and refutes them by cross-examination, the elenchus.",
@@ -698,10 +698,10 @@
     "format": "multiple_choice",
     "prompt": "What did John Locke mean by calling the mind at birth a 'tabula rasa'?",
     "choices": [
+      "A mind already furnished with innate ideas of God",
+      "A divine spark that recalls truths from a past life",
       "A blank slate, with all ideas coming from experience",
-      "A mind that cannot learn",
-      "A mind full of innate ideas",
-      "A divine spark"
+      "A mind incapable of learning without divine aid"
     ],
     "answer": "A blank slate, with all ideas coming from experience",
     "explanation": "In the Essay Concerning Human Understanding (1689) Locke attacked innate ideas, a founding move of British empiricism.",
@@ -770,10 +770,10 @@
     "format": "multiple_choice",
     "prompt": "Which philosopher wrote The Social Contract, opening 'Man is born free, and everywhere he is in chains'?",
     "choices": [
+      "Voltaire (François-Marie Arouet)",
+      "John Locke",
       "Jean-Jacques Rousseau",
-      "Voltaire",
-      "Thomas Hobbes",
-      "John Locke"
+      "Thomas Hobbes"
     ],
     "answer": "Jean-Jacques Rousseau",
     "explanation": "Published in 1762, it grounds legitimacy in the 'general will'.",
@@ -788,10 +788,10 @@
     "format": "multiple_choice",
     "prompt": "What is a syllogism?",
     "choices": [
+      "A question asked to make a point, not to get an answer",
+      "A pair of statements that cannot both be true",
       "An argument drawing a conclusion from two premises",
-      "A definition",
-      "A rhetorical question",
-      "A contradiction"
+      "A definition by genus and specific difference"
     ],
     "answer": "An argument drawing a conclusion from two premises",
     "explanation": "Aristotle's Prior Analytics classified them: 'All men are mortal; Socrates is a man; so Socrates is mortal.'",
@@ -806,10 +806,10 @@
     "format": "multiple_choice",
     "prompt": "What is an ad hominem fallacy?",
     "choices": [
+      "Misrepresenting an opponent's view to make it easier to refute",
+      "Assuming the very conclusion that one is trying to prove",
       "Attacking the person making an argument instead of the argument",
-      "Misrepresenting an opponent's view",
-      "Appealing to popularity",
-      "Assuming what you are trying to prove"
+      "Appealing to how many people believe a claim as proof of it"
     ],
     "answer": "Attacking the person making an argument instead of the argument",
     "explanation": "Begging the question assumes the conclusion; a straw man misrepresents the opposing view.",
@@ -824,10 +824,10 @@
     "format": "multiple_choice",
     "prompt": "What is the mind–body problem?",
     "choices": [
+      "How intelligence can be measured and compared",
+      "Whether minds survive the death of the body",
       "How mental states relate to physical states of the body",
-      "Whether minds are immortal",
-      "Whether bodies exist",
-      "How to measure intelligence"
+      "Whether bodies exist when no mind perceives them"
     ],
     "answer": "How mental states relate to physical states of the body",
     "explanation": "Descartes' dualism made the problem sharp: how could an unextended mind move an extended body?",
@@ -860,10 +860,10 @@
     "format": "multiple_choice",
     "prompt": "Which essay by Albert Camus ends 'One must imagine Sisyphus happy'?",
     "choices": [
-      "The Rebel",
+      "The Fall",
+      "The Rebel (L'Homme révolté)",
       "The Stranger",
-      "The Myth of Sisyphus",
-      "The Plague"
+      "The Myth of Sisyphus"
     ],
     "answer": "The Myth of Sisyphus",
     "explanation": "Published 1942, it treats the absurd: life lacks inherent meaning, yet we can revolt by living fully.",
@@ -878,12 +878,12 @@
     "format": "multiple_choice",
     "prompt": "What is skepticism in epistemology?",
     "choices": [
-      "The view that senses never deceive",
-      "The view that knowledge, or certain kinds of it, is impossible or doubtful",
-      "The study of logical fallacies",
-      "The view that all knowledge comes from reason"
+      "The view that the senses, used carefully, never deceive us",
+      "The view that knowledge, or some kinds of it, is impossible",
+      "The study of logical fallacies and how to avoid them",
+      "The view that all knowledge comes from reason, not experience"
     ],
-    "answer": "The view that knowledge, or certain kinds of it, is impossible or doubtful",
+    "answer": "The view that knowledge, or some kinds of it, is impossible",
     "explanation": "Pyrrho and Sextus Empiricus advocated suspending judgment; Descartes used doubt methodically to reach certainty.",
     "source": "Stanford Encyclopedia of Philosophy, 'Skepticism'",
     "url": "https://en.wikipedia.org/wiki/Philosophical_skepticism"
@@ -896,10 +896,10 @@
     "format": "multiple_choice",
     "prompt": "What is the Turing test meant to assess?",
     "choices": [
-      "How fast a computer runs",
       "Whether a machine's conversation is indistinguishable from a human's",
-      "Whether a machine can solve any math problem",
-      "Whether animals are conscious"
+      "Whether a computer can compute any function a human can compute",
+      "Whether a machine can solve any well-posed mathematical problem",
+      "Whether animals other than humans are conscious"
     ],
     "answer": "Whether a machine's conversation is indistinguishable from a human's",
     "explanation": "Turing proposed the 'imitation game' in 'Computing Machinery and Intelligence' (1950), in place of the vague question 'Can machines think?'.",
@@ -950,10 +950,10 @@
     "format": "multiple_choice",
     "prompt": "What does 'determinism' claim?",
     "choices": [
-      "Every event is necessitated by prior events and the laws of nature",
-      "The future is completely random",
-      "Humans always act freely",
-      "God decides every action directly"
+      "Humans always act freely, whatever the causes of their actions",
+      "The future is open because some events happen purely by chance",
+      "God directly decides every event and every human action",
+      "Every event is necessitated by prior events and the laws of nature"
     ],
     "answer": "Every event is necessitated by prior events and the laws of nature",
     "explanation": "Laplace imagined a demon who knowing all positions and forces could predict everything. Compatibilists argue free will survives determinism.",
@@ -1084,12 +1084,12 @@
     "format": "multiple_choice",
     "prompt": "What is foundationalism in epistemology?",
     "choices": [
-      "The view that knowledge requires certainty",
-      "The view that justification is a web of mutual support",
-      "The view that justified beliefs rest on basic beliefs not justified by others",
-      "The view that no beliefs are justified"
+      "Justified beliefs rest on basic beliefs not justified by others",
+      "No belief is ever justified, so we must suspend judgment",
+      "Knowledge requires certainty that cannot be doubted",
+      "Justification is a web of beliefs supporting one another"
     ],
-    "answer": "The view that justified beliefs rest on basic beliefs not justified by others",
+    "answer": "Justified beliefs rest on basic beliefs not justified by others",
     "explanation": "It answers the regress problem. Coherentism instead lets beliefs justify one another in a web.",
     "source": "Stanford Encyclopedia of Philosophy, 'Foundationalist Theories of Epistemic Justification'",
     "url": "https://en.wikipedia.org/wiki/Foundationalism"
@@ -1102,12 +1102,12 @@
     "format": "multiple_choice",
     "prompt": "What is Molyneux's problem?",
     "choices": [
-      "Whether a man born blind who gains sight could tell a cube from a sphere by sight alone",
-      "Whether we can know other minds",
-      "Whether induction is justified",
-      "Whether colour is in objects or in the mind"
+      "Whether induction from past experience can ever be justified",
+      "Whether a man born blind who gains sight could tell a cube from a sphere",
+      "Whether we can know that other people have minds like our own",
+      "Whether colours exist in objects or only in the perceiving mind"
     ],
-    "answer": "Whether a man born blind who gains sight could tell a cube from a sphere by sight alone",
+    "answer": "Whether a man born blind who gains sight could tell a cube from a sphere",
     "explanation": "William Molyneux posed it to Locke in 1688. Locke and Berkeley said no. A 2011 study of newly sighted patients suggested not immediately.",
     "source": "Locke, Essay, II.ix.8",
     "url": "https://en.wikipedia.org/wiki/Molyneux's_problem"
@@ -1120,12 +1120,12 @@
     "format": "multiple_choice",
     "prompt": "What is the Ship of Theseus puzzle about?",
     "choices": [
-      "Whether ships have souls",
-      "How to measure a moving object",
-      "Whether an object whose parts are all replaced remains the same object",
-      "Whether Theseus existed"
+      "Whether the legendary hero Theseus was a historical person",
+      "How to measure the position of an object while it is moving",
+      "Whether a ship crewed by different sailors is the same ship",
+      "Whether an object whose parts are all replaced is the same object"
     ],
-    "answer": "Whether an object whose parts are all replaced remains the same object",
+    "answer": "Whether an object whose parts are all replaced is the same object",
     "explanation": "Plutarch reported it; Hobbes added the twist of rebuilding the original planks into a second ship.",
     "source": "Plutarch, Life of Theseus",
     "url": "https://en.wikipedia.org/wiki/Ship_of_Theseus"
@@ -1156,12 +1156,12 @@
     "format": "multiple_choice",
     "prompt": "What is the problem of universals about?",
     "choices": [
-      "Whether properties shared by many things, such as redness, exist and in what way",
-      "Whether there are universal moral laws",
-      "Whether logic applies everywhere",
-      "Whether the universe is infinite"
+      "Whether shared properties, such as redness, exist and in what way",
+      "Whether there are moral laws that bind all rational beings",
+      "Whether the laws of logic apply in every possible world",
+      "Whether the universe is infinite in space and time"
     ],
-    "answer": "Whether properties shared by many things, such as redness, exist and in what way",
+    "answer": "Whether shared properties, such as redness, exist and in what way",
     "explanation": "Realists (Plato) say universals exist; nominalists (Ockham) say only particulars do; conceptualists say they are mental.",
     "source": "Stanford Encyclopedia of Philosophy, 'Properties'",
     "url": "https://en.wikipedia.org/wiki/Problem_of_universals"
@@ -1174,10 +1174,10 @@
     "format": "multiple_choice",
     "prompt": "What is functionalism in philosophy of mind?",
     "choices": [
-      "Mental states are identical to brain states of a particular kind",
-      "The mind is a non-physical substance",
+      "The mind is a non-physical substance that interacts with the brain",
+      "Mental states are identical to brain states of a particular physical kind",
       "Mental states are defined by their causal roles, not their physical makeup",
-      "Only behaviour exists"
+      "Only behaviour and dispositions to behave exist, not inner states"
     ],
     "answer": "Mental states are defined by their causal roles, not their physical makeup",
     "explanation": "Putnam developed it in the 1960s partly from the multiple-realizability argument against type identity theory.",
@@ -1192,12 +1192,12 @@
     "format": "multiple_choice",
     "prompt": "What does Frank Jackson's 'Mary's room' thought experiment target?",
     "choices": [
-      "Free will: Mary chooses to leave",
-      "Physicalism: Mary knows all physical facts about colour yet seems to learn something on seeing red",
-      "Behaviourism: Mary behaves differently in colour",
-      "Dualism: Mary cannot exist without a body"
+      "Behaviourism: Mary behaves differently after seeing colours, so her mind has changed",
+      "Free will: Mary could have chosen to stay in her black-and-white room but did not",
+      "Physicalism: Mary knows every physical fact about colour yet learns something new",
+      "Dualism: Mary's mind could not exist apart from her body and brain in the room"
     ],
-    "answer": "Physicalism: Mary knows all physical facts about colour yet seems to learn something on seeing red",
+    "answer": "Physicalism: Mary knows every physical fact about colour yet learns something new",
     "explanation": "Published 1982 ('Epiphenomenal Qualia'), the knowledge argument. Jackson later rejected its conclusion.",
     "source": "Jackson, Philosophical Quarterly 32 (1982)",
     "url": "https://en.wikipedia.org/wiki/Knowledge_argument"
@@ -1228,10 +1228,10 @@
     "format": "multiple_choice",
     "prompt": "What is J. L. Austin best known for introducing?",
     "choices": [
-      "Truth-conditional semantics",
-      "Speech act theory, including performative utterances",
-      "The verification principle",
-      "The picture theory of meaning"
+      "Truth-conditional semantics for natural languages",
+      "The picture theory of language and the world",
+      "The verification principle of meaning",
+      "Speech act theory, including performative utterances"
     ],
     "answer": "Speech act theory, including performative utterances",
     "explanation": "In How to Do Things with Words (1962), utterances like 'I promise' perform acts rather than describe. The picture theory is early Wittgenstein's.",
@@ -1246,12 +1246,12 @@
     "format": "multiple_choice",
     "prompt": "What did Russell's theory of descriptions aim to explain?",
     "choices": [
-      "How children learn words",
-      "Why proper names have senses",
-      "How sentences like 'The present King of France is bald' are meaningful though nothing answers to the description",
-      "How metaphors work"
+      "Why proper names have a sense as well as a reference",
+      "How children acquire the meanings of words without explicit definition",
+      "How 'The present King of France is bald' is meaningful with no such king",
+      "How metaphors convey meaning beyond their literal content"
     ],
-    "answer": "How sentences like 'The present King of France is bald' are meaningful though nothing answers to the description",
+    "answer": "How 'The present King of France is bald' is meaningful with no such king",
     "explanation": "In 'On Denoting' (1905), Russell analyses 'the F is G' as a quantified claim: there is exactly one F, and it is G. The sentence comes out false.",
     "source": "Russell, Mind 14 (1905)",
     "url": "https://en.wikipedia.org/wiki/Theory_of_descriptions"
@@ -1264,12 +1264,12 @@
     "format": "multiple_choice",
     "prompt": "What is Grice's notion of conversational implicature?",
     "choices": [
-      "The literal truth conditions of a sentence",
-      "The grammar of a language",
-      "What a speaker communicates beyond the literal meaning, inferred from cooperative norms",
-      "A logical entailment"
+      "The grammatical rules that make a sentence well formed in a given language",
+      "The literal truth conditions of a sentence, fixed by the meanings of its words",
+      "A logical entailment that holds in every context in which a sentence is used",
+      "What a speaker conveys beyond the literal meaning, via cooperative norms"
     ],
-    "answer": "What a speaker communicates beyond the literal meaning, inferred from cooperative norms",
+    "answer": "What a speaker conveys beyond the literal meaning, via cooperative norms",
     "explanation": "'Some students passed' implicates 'not all', via the maxim of quantity, but does not entail it.",
     "source": "Grice, 'Logic and Conversation' (1975)",
     "url": "https://en.wikipedia.org/wiki/Implicature"
@@ -1282,10 +1282,10 @@
     "format": "multiple_choice",
     "prompt": "What is moral luck, as discussed by Williams and Nagel?",
     "choices": [
-      "The idea that good people are luckier",
-      "Gambling as unethical",
-      "Luck as a moral virtue",
-      "Moral judgement depending on factors beyond the agent's control"
+      "The view that gambling and games of chance are unethical",
+      "Moral judgement depending on factors beyond the agent's control",
+      "The idea that virtuous people tend to be luckier in life",
+      "The view that good fortune is itself a moral virtue"
     ],
     "answer": "Moral judgement depending on factors beyond the agent's control",
     "explanation": "Two equally careless drivers, one of whom hits a child, are judged very differently. Both wrote essays titled 'Moral Luck' in 1976.",
@@ -1300,10 +1300,10 @@
     "format": "multiple_choice",
     "prompt": "In Mill's Utilitarianism, what distinguishes him from Bentham on pleasure?",
     "choices": [
-      "Some pleasures are higher in quality than others",
-      "Only bodily pleasures count",
-      "All pleasures are equal in kind",
-      "Pleasure is not relevant to morality"
+      "Pleasure is irrelevant to morality, which concerns duty",
+      "All pleasures are equal in kind, differing only in amount",
+      "Only bodily pleasures count in the moral calculus",
+      "Some pleasures are higher in quality than others"
     ],
     "answer": "Some pleasures are higher in quality than others",
     "explanation": "'It is better to be a human being dissatisfied than a pig satisfied; better to be Socrates dissatisfied than a fool satisfied.'",
@@ -1336,10 +1336,10 @@
     "format": "multiple_choice",
     "prompt": "What was Robert Nozick's main argument in Anarchy, State, and Utopia (1974)?",
     "choices": [
-      "Wealth should be distributed equally",
-      "A strong welfare state is required by justice",
-      "Only a minimal state limited to protection and contracts is justified",
-      "All states are illegitimate"
+      "A strong welfare state is required by principles of fair equality",
+      "Wealth should be redistributed so that everyone holds an equal share",
+      "All states are illegitimate, and private agencies should replace them",
+      "Only a minimal state limited to protection and contracts is justified"
     ],
     "answer": "Only a minimal state limited to protection and contracts is justified",
     "explanation": "His 'Wilt Chamberlain' example argues that patterned distributions require continual interference with liberty. It was a reply to Rawls.",
@@ -1354,10 +1354,10 @@
     "format": "multiple_choice",
     "prompt": "What is Isaiah Berlin's distinction between negative and positive liberty?",
     "choices": [
-      "Freedom for the rich versus the poor",
       "Freedom from interference versus freedom to be one's own master",
-      "Freedom within states versus between them",
-      "Freedom of speech versus of religion"
+      "Freedom enjoyed by the rich versus freedom available to the poor",
+      "Freedom within a state versus freedom of states from each other",
+      "Freedom of speech and the press versus freedom of religion"
     ],
     "answer": "Freedom from interference versus freedom to be one's own master",
     "explanation": "Berlin's 1958 lecture 'Two Concepts of Liberty' warned that positive liberty can be twisted to justify coercion.",
@@ -1390,12 +1390,12 @@
     "format": "multiple_choice",
     "prompt": "What is Hempel's raven paradox?",
     "choices": [
-      "Induction never confirms anything",
-      "Colours are not real properties",
-      "Ravens cannot be classified",
-      "A non-black non-raven seems to confirm 'all ravens are black', by logical equivalence"
+      "Colours are not real properties, so 'black' cannot be confirmed",
+      "No number of observed black ravens can confirm the generalization",
+      "Ravens cannot be classified without already knowing their colour",
+      "A non-black non-raven seems to confirm 'all ravens are black'"
     ],
-    "answer": "A non-black non-raven seems to confirm 'all ravens are black', by logical equivalence",
+    "answer": "A non-black non-raven seems to confirm 'all ravens are black'",
     "explanation": "'All ravens are black' is equivalent to 'all non-black things are non-ravens', so a green apple seems to confirm it.",
     "source": "Hempel, Mind 54 (1945)",
     "url": "https://en.wikipedia.org/wiki/Raven_paradox"
@@ -1473,12 +1473,12 @@
     "format": "multiple_choice",
     "prompt": "What is David Lewis's modal realism?",
     "choices": [
-      "Every possible world exists as concretely as ours, and 'actual' is indexical",
-      "Possible worlds are mental constructions",
-      "Only the actual world exists",
-      "Possible worlds are abstract sets of propositions"
+      "Only the actual world exists; other worlds are mere fictions",
+      "Every possible world exists as concretely as ours",
+      "Possible worlds are abstract, maximal sets of propositions",
+      "Possible worlds are mental constructions we use in reasoning"
     ],
-    "answer": "Every possible world exists as concretely as ours, and 'actual' is indexical",
+    "answer": "Every possible world exists as concretely as ours",
     "explanation": "Defended in On the Plurality of Worlds (1986). Lewis took the 'incredulous stare' as the main objection.",
     "source": "Lewis, On the Plurality of Worlds (1986)",
     "url": "https://en.wikipedia.org/wiki/Modal_realism"
@@ -1491,12 +1491,12 @@
     "format": "multiple_choice",
     "prompt": "What is the 'grounding' relation in recent metaphysics?",
     "choices": [
-      "A causal relation between physical events",
-      "A non-causal relation of metaphysical dependence, as when facts about a whole hold in virtue of facts about its parts",
-      "The relation between a word and its referent",
-      "A logical entailment between sentences"
+      "A relation of logical entailment between sentences",
+      "The relation between a word and the object it refers to",
+      "A causal relation between physical events across time",
+      "A non-causal relation of metaphysical dependence between facts"
     ],
-    "answer": "A non-causal relation of metaphysical dependence, as when facts about a whole hold in virtue of facts about its parts",
+    "answer": "A non-causal relation of metaphysical dependence between facts",
     "explanation": "Developed by Kit Fine, Gideon Rosen and Jonathan Schaffer, among others, from around 2001.",
     "source": "Stanford Encyclopedia of Philosophy, 'Metaphysical Grounding'",
     "url": "https://en.wikipedia.org/wiki/Grounding_(metaphysics)"
@@ -1509,12 +1509,12 @@
     "format": "multiple_choice",
     "prompt": "What is the lottery paradox, due to Henry Kyburg?",
     "choices": [
-      "Buying lottery tickets is irrational",
-      "Rational belief that each ticket will lose seems to conflict with knowing one ticket will win",
-      "Probabilities cannot be known",
-      "Luck cannot be quantified"
+      "Rational belief that each ticket loses conflicts with knowing one wins",
+      "Objective probabilities cannot be known before the draw",
+      "Luck cannot be quantified, so it cannot affect rational belief",
+      "Buying lottery tickets is irrational given their expected value"
     ],
-    "answer": "Rational belief that each ticket will lose seems to conflict with knowing one ticket will win",
+    "answer": "Rational belief that each ticket loses conflicts with knowing one wins",
     "explanation": "High probability seems to justify belief, yet closure under conjunction would then yield a belief contradicting what we know (1961).",
     "source": "Kyburg, Probability and the Logic of Rational Belief (1961)",
     "url": "https://en.wikipedia.org/wiki/Lottery_paradox"
@@ -1527,12 +1527,12 @@
     "format": "multiple_choice",
     "prompt": "What does Timothy Williamson's 'knowledge-first' epistemology claim?",
     "choices": [
-      "Belief is prior to knowledge",
-      "Knowledge is a basic mental state not analysable into belief plus further conditions",
-      "Knowledge requires certainty",
-      "Knowledge is merely justified true belief"
+      "Knowledge requires certainty that rules out every possible error",
+      "Belief is prior to knowledge and must be analysed first",
+      "Knowledge is a basic mental state, not belief plus further conditions",
+      "Knowledge is justified true belief, despite Gettier's cases"
     ],
-    "answer": "Knowledge is a basic mental state not analysable into belief plus further conditions",
+    "answer": "Knowledge is a basic mental state, not belief plus further conditions",
     "explanation": "In Knowledge and Its Limits (2000), Williamson also identifies one's evidence with what one knows (E = K).",
     "source": "Williamson, Knowledge and Its Limits (2000)",
     "url": "https://en.wikipedia.org/wiki/Knowledge_and_Its_Limits"
@@ -1545,12 +1545,12 @@
     "format": "multiple_choice",
     "prompt": "What is the 'explanatory gap', a term coined by Joseph Levine?",
     "choices": [
-      "The apparent failure of physical facts to explain why particular experiences feel as they do",
-      "The gap between neurons",
-      "Gaps in Darwin's theory",
-      "The lack of evidence for evolution of the mind"
+      "The failure of physical facts to explain why experiences feel as they do",
+      "Gaps in our knowledge of how brain regions communicate with each other",
+      "The lack of fossil or genetic evidence for when consciousness first evolved",
+      "The microscopic gap between neurons across which chemical signals pass"
     ],
-    "answer": "The apparent failure of physical facts to explain why particular experiences feel as they do",
+    "answer": "The failure of physical facts to explain why experiences feel as they do",
     "explanation": "Levine (1983) argued that even if pain is C-fibre firing, we cannot see why it should feel like that, unlike 'water is H₂O'.",
     "source": "Levine, Pacific Philosophical Quarterly 64 (1983)",
     "url": "https://en.wikipedia.org/wiki/Explanatory_gap"
@@ -1563,10 +1563,10 @@
     "format": "multiple_choice",
     "prompt": "What does Putnam's Twin Earth thought experiment show, he argued?",
     "choices": [
-      "Language is innate",
       "Meanings 'ain't in the head': reference depends on the environment",
-      "Minds can exist without bodies",
-      "Water is not H₂O"
+      "Language is innate, so all speakers share a single universal grammar",
+      "Water need not be H₂O in every possible world, only in the actual one",
+      "Minds could exist without bodies on a planet otherwise just like ours"
     ],
     "answer": "Meanings 'ain't in the head': reference depends on the environment",
     "explanation": "Oscar and Twin-Oscar are molecule-for-molecule duplicates, but 'water' refers to H₂O for one and XYZ for the other. ('The Meaning of \"Meaning\"', 1975).",
@@ -1581,12 +1581,12 @@
     "format": "multiple_choice",
     "prompt": "What did Kripke's 'Wittgenstein on Rules and Private Language' (1982) argue?",
     "choices": [
-      "No fact about a speaker's past use fixes that by 'plus' they meant addition rather than 'quus'",
-      "Rules are innate",
-      "Names have no meaning",
-      "Private languages are possible"
+      "Proper names have no meaning beyond the objects they name",
+      "Private languages are possible if a speaker keeps a careful diary",
+      "No fact about past use fixes that 'plus' meant addition",
+      "Rules of language are innate and so need no justification"
     ],
-    "answer": "No fact about a speaker's past use fixes that by 'plus' they meant addition rather than 'quus'",
+    "answer": "No fact about past use fixes that 'plus' meant addition",
     "explanation": "The skeptical paradox: any finite past usage fits infinitely many rules. Kripke offers a 'skeptical solution' grounded in community assent.",
     "source": "Kripke, Wittgenstein on Rules and Private Language (1982)",
     "url": "https://en.wikipedia.org/wiki/Kripkenstein"
@@ -1635,12 +1635,12 @@
     "format": "multiple_choice",
     "prompt": "What is the 'non-identity problem'?",
     "choices": [
-      "Identity over time is impossible",
-      "Choices that cause different people to exist seem not to harm those people, even if their lives are worse",
-      "Two people can never be identical",
-      "Moral obligations cannot apply to groups"
+      "Choices that change who will exist seem not to harm those who result",
+      "Two people can never be identical, even if they share every property",
+      "Moral obligations cannot apply to groups, only to individual agents",
+      "Identity over time is impossible, since every object constantly changes"
     ],
-    "answer": "Choices that cause different people to exist seem not to harm those people, even if their lives are worse",
+    "answer": "Choices that change who will exist seem not to harm those who result",
     "explanation": "If a policy leads to a different set of people being born, none of them is worse off than they would have been, since they would not have existed. Parfit discussed it at length.",
     "source": "Parfit, Reasons and Persons (1984), ch. 16",
     "url": "https://en.wikipedia.org/wiki/Non-identity_problem"
@@ -1653,12 +1653,12 @@
     "format": "multiple_choice",
     "prompt": "What is G. A. Cohen's main charge against Rawls's difference principle in Rescuing Justice and Equality?",
     "choices": [
-      "It relies on utilitarian reasoning",
-      "It is too egalitarian",
-      "It ignores the worst off",
-      "It wrongly permits inequality-generating incentives that the talented could forgo"
+      "It relies covertly on utilitarian reasoning about total welfare",
+      "It is too egalitarian to respect people's rights to their talents",
+      "It ignores the worst off in favour of the average citizen",
+      "It permits incentive-driven inequality that the talented could forgo"
     ],
-    "answer": "It wrongly permits inequality-generating incentives that the talented could forgo",
+    "answer": "It permits incentive-driven inequality that the talented could forgo",
     "explanation": "Cohen argued that in a just society the talented would not demand incentives; Rawls's restriction of justice to the 'basic structure' lets them off.",
     "source": "Cohen, Rescuing Justice and Equality (2008)",
     "url": "https://en.wikipedia.org/wiki/G._A._Cohen"
@@ -1700,12 +1700,12 @@
     "format": "multiple_choice",
     "prompt": "What is the logical problem of evil?",
     "choices": [
-      "The claim that evil does not exist",
-      "The claim that an omnipotent, omniscient, wholly good God is inconsistent with the existence of evil",
-      "The question of why people choose evil",
-      "The claim that good requires evil to be meaningful"
+      "The question of why free human beings ever choose to do evil",
+      "The claim that God's omnipotence and goodness are inconsistent with evil",
+      "The claim that evil does not really exist but is only absence of good",
+      "The claim that good requires evil as a contrast to be meaningful"
     ],
-    "answer": "The claim that an omnipotent, omniscient, wholly good God is inconsistent with the existence of evil",
+    "answer": "The claim that God's omnipotence and goodness are inconsistent with evil",
     "explanation": "J. L. Mackie pressed it in 'Evil and Omnipotence' (1955). Alvin Plantinga's free will defence argues the set is consistent, and most philosophers now discuss the evidential version instead.",
     "source": "Mackie, Mind 64 (1955)",
     "url": "https://en.wikipedia.org/wiki/Problem_of_evil"

@@ -29,12 +29,12 @@
     "format": "multiple_choice",
     "prompt": "In New Testament scholarship, what is 'Q'?",
     "choices": [
-      "A hypothetical collection of Jesus' sayings used by Matthew and Luke but not by Mark",
-      "A lost fifth gospel found at Qumran",
-      "The oldest surviving manuscript of Mark",
-      "A Gnostic gospel found at Nag Hammadi"
+      "The oldest surviving papyrus manuscript of the Gospel of Mark",
+      "A lost fifth gospel recovered among the Dead Sea Scrolls at Qumran",
+      "A hypothetical sayings source used by Matthew and Luke but not Mark",
+      "A Gnostic gospel of Jesus' sayings found at Nag Hammadi"
     ],
-    "answer": "A hypothetical collection of Jesus' sayings used by Matthew and Luke but not by Mark",
+    "answer": "A hypothetical sayings source used by Matthew and Luke but not Mark",
     "explanation": "Q (from German Quelle, 'source') explains the material Matthew and Luke share that is absent from Mark. It is the second half of the two-source hypothesis; no copy survives, and some scholars, following the Farrer hypothesis, doubt it existed.",
     "source": "Ehrman, The New Testament: A Historical Introduction, ch. 6",
     "url": "https://en.wikipedia.org/wiki/Q_source",
@@ -72,10 +72,10 @@
     "format": "multiple_choice",
     "prompt": "Anselm's ontological argument starts from which definition of God?",
     "choices": [
+      "The ground of all moral obligation and value",
+      "The uncaused first cause on which all things depend",
       "That than which nothing greater can be conceived",
-      "The uncaused first cause of all things",
-      "The designer of an orderly universe",
-      "The ground of all moral obligation"
+      "The intelligent designer of an orderly universe"
     ],
     "answer": "That than which nothing greater can be conceived",
     "explanation": "In the Proslogion (1078), Anselm argues that such a being must exist in reality, since existing in reality is greater than existing only in the mind. The first-cause and design arguments are cosmological and teleological, not ontological.",
@@ -201,12 +201,12 @@
     "format": "multiple_choice",
     "prompt": "Why do historical-critical scholars treat Isaiah 40–55 as the work of a later author ('Second Isaiah')?",
     "choices": [
-      "These chapters address Jews in Babylonian exile and name Cyrus of Persia, about two centuries after Isaiah of Jerusalem",
-      "They are written in Aramaic rather than Hebrew",
-      "They are missing from the Dead Sea Scrolls",
-      "They quote the Gospel of Matthew"
+      "They are missing from every copy of Isaiah among the Dead Sea Scrolls",
+      "They quote the Psalms of the Second Temple period word for word",
+      "They are written in Aramaic, not the Hebrew of chapters 1–39",
+      "They address exiles in Babylon and name Cyrus, long after Isaiah's time"
     ],
-    "answer": "These chapters address Jews in Babylonian exile and name Cyrus of Persia, about two centuries after Isaiah of Jerusalem",
+    "answer": "They address exiles in Babylon and name Cyrus, long after Isaiah's time",
     "explanation": "Isaiah of Jerusalem worked in the late 8th century BCE, while chapters 40–55 assume the exile is ending and name Cyrus (who took Babylon in 539 BCE) as God's anointed. The Great Isaiah Scroll from Qumran contains the whole book.",
     "source": "Blenkinsopp, Isaiah 40–55 (Anchor Bible)",
     "url": "https://en.wikipedia.org/wiki/Deutero-Isaiah",
@@ -366,9 +366,9 @@
     "prompt": "What did Rudolf Bultmann's program of 'demythologization' aim to do?",
     "choices": [
       "Reinterpret the New Testament's mythical worldview in existential terms",
-      "Prove that Jesus never existed",
-      "Restore a literal reading of the miracle stories",
-      "Reconstruct the original Aramaic words of Jesus"
+      "Reconstruct the original Aramaic words of Jesus behind the Greek text",
+      "Show that Jesus never existed and that the Gospels are pure myth",
+      "Restore a literal reading of the miracle stories against liberal critics"
     ],
     "answer": "Reinterpret the New Testament's mythical worldview in existential terms",
     "explanation": "Bultmann held that the three-storey cosmos and miracles of the New Testament could not be believed by modern people, but that its proclamation (kerygma) could be heard as a call to authentic existence, drawing on Heidegger. He did not deny that Jesus existed.",
@@ -409,10 +409,10 @@
     "format": "multiple_choice",
     "prompt": "Al-Ghazālī's The Incoherence of the Philosophers attacked the views of which thinkers, including their claim that the world is eternal?",
     "choices": [
+      "The Muʿtazilite rationalist theologians",
+      "Ibn Rushd (Averroes) and his followers",
       "Al-Fārābī and Ibn Sīnā (Avicenna)",
-      "Ibn Rushd (Averroes)",
-      "The Muʿtazilite theologians",
-      "Plotinus and Proclus"
+      "Plotinus and Proclus, the Neoplatonists"
     ],
     "answer": "Al-Fārābī and Ibn Sīnā (Avicenna)",
     "explanation": "Al-Ghazālī (d. 1111) charged the Aristotelian falāsifa, above all Avicenna, with unbelief on three points: the world's eternity, God's knowing only universals, and denial of bodily resurrection. Ibn Rushd replied decades later in The Incoherence of the Incoherence.",
@@ -432,9 +432,9 @@
     "prompt": "What are the Vedas?",
     "choices": [
       "The oldest scriptures of Hinduism, composed in Vedic Sanskrit",
-      "Buddhist monastic rules",
-      "Sikh hymns compiled by Guru Arjan",
-      "Commentaries on the Qur'an"
+      "The hymns of the Sikh Gurus, compiled by Guru Arjan",
+      "Medieval Persian commentaries on the Qur'an",
+      "The rules of Buddhist monastic discipline, written in Pali"
     ],
     "answer": "The oldest scriptures of Hinduism, composed in Vedic Sanskrit",
     "explanation": "There are four: the Rigveda, Samaveda, Yajurveda and Atharvaveda. The Rigveda dates to roughly 1500–1200 BCE and was passed down orally for centuries. Buddhist monastic rules are the Vinaya.",
@@ -452,10 +452,10 @@
     "format": "multiple_choice",
     "prompt": "In Sikhism, what is the Guru Granth Sahib?",
     "choices": [
+      "The first Guru, who founded the Sikh tradition",
       "The scripture, regarded as the eternal living Guru",
-      "The founder of Sikhism",
-      "The Golden Temple in Amritsar",
-      "The Sikh code of conduct"
+      "The Golden Temple complex in Amritsar",
+      "The Sikh code of conduct issued by the Khalsa"
     ],
     "answer": "The scripture, regarded as the eternal living Guru",
     "explanation": "Guru Gobind Singh, the tenth Guru, named the scripture his successor in 1708. It holds hymns of the Sikh Gurus and of Hindu and Muslim saints such as Kabir. Guru Nanak founded the faith.",
@@ -473,10 +473,10 @@
     "format": "multiple_choice",
     "prompt": "Which Jewish festival commemorates the Exodus from Egypt?",
     "choices": [
+      "Hanukkah (Dedication)",
+      "Sukkot (Tabernacles)",
       "Passover (Pesach)",
-      "Yom Kippur",
-      "Hanukkah",
-      "Purim"
+      "Shavuot (Weeks)"
     ],
     "answer": "Passover (Pesach)",
     "explanation": "The seder meal retells the story with matzah and bitter herbs. Yom Kippur is the Day of Atonement, Hanukkah recalls the Maccabean rededication of the Temple, and Purim the Book of Esther.",
@@ -515,12 +515,12 @@
     "format": "multiple_choice",
     "prompt": "What is form criticism, as pioneered by Hermann Gunkel?",
     "choices": [
-      "Classifying biblical passages by genre and tracing each to its setting in life in oral tradition",
-      "Comparing manuscripts to reconstruct the original wording",
-      "Identifying the written sources of the Pentateuch",
-      "Studying how editors shaped their sources into a book"
+      "Comparing manuscripts to reconstruct the original wording of the text",
+      "Identifying the written documents behind the Pentateuch",
+      "Classifying passages by genre and tracing each to its setting in oral life",
+      "Studying how final editors shaped their sources into a finished book"
     ],
-    "answer": "Classifying biblical passages by genre and tracing each to its setting in life in oral tradition",
+    "answer": "Classifying passages by genre and tracing each to its setting in oral life",
     "explanation": "Gunkel asked what social setting (Sitz im Leben) produced each form, such as laments or legends; Bultmann and Dibelius applied it to the Gospels. The other options describe textual, source and redaction criticism.",
     "source": "Gunkel, Genesis (1901); Barton, Reading the Old Testament",
     "url": "https://en.wikipedia.org/wiki/Form_criticism",
@@ -579,12 +579,12 @@
     "format": "multiple_choice",
     "prompt": "How did Émile Durkheim define religion in The Elementary Forms of Religious Life (1912)?",
     "choices": [
-      "A system of beliefs and practices about sacred things that unites adherents into one moral community",
-      "Belief in supernatural beings",
-      "A projection of human ideals onto God",
-      "An illusion born of wish fulfilment"
+      "A projection of idealized human qualities onto an imagined divine being",
+      "Belief in spiritual beings, which he took as the minimum definition of religion",
+      "A system of beliefs and practices about sacred things, uniting a moral community",
+      "An illusion born of wish fulfilment and the longing for a protecting father"
     ],
-    "answer": "A system of beliefs and practices about sacred things that unites adherents into one moral community",
+    "answer": "A system of beliefs and practices about sacred things, uniting a moral community",
     "explanation": "Durkheim stressed the sacred–profane distinction and the social function of religion, drawing on Australian totemism. 'Belief in spiritual beings' was Tylor's definition, projection was Feuerbach's view and illusion Freud's.",
     "source": "Durkheim, The Elementary Forms of Religious Life (1912), ch. 1",
     "url": "https://en.wikipedia.org/wiki/The_Elementary_Forms_of_the_Religious_Life",
@@ -601,10 +601,10 @@
     "format": "multiple_choice",
     "prompt": "Which Muʿtazilite doctrine did Caliph al-Maʾmūn enforce in the miḥna (833–c. 848)?",
     "choices": [
+      "That Greek philosophy is forbidden",
+      "That the caliph is infallible in religion",
       "That the Qur'an is created, not eternal",
-      "That the caliph is infallible",
-      "That free will does not exist",
-      "That philosophy is forbidden"
+      "That human free will does not exist"
     ],
     "answer": "That the Qur'an is created, not eternal",
     "explanation": "The Muʿtazila held that an eternal Qur'an would compromise God's unity. Scholars were questioned on it, and Aḥmad ibn Ḥanbal's refusal to affirm it made him a hero of Sunni traditionalism. Al-Mutawakkil ended the inquisition.",
@@ -623,12 +623,12 @@
     "format": "multiple_choice",
     "prompt": "In historical Jesus research, what does the 'criterion of embarrassment' hold?",
     "choices": [
-      "Material awkward for the early church, such as Jesus' baptism by John, is unlikely to have been invented",
-      "Stories found in only one Gospel are unreliable",
-      "Sayings in Aramaic are later additions",
-      "Miracle stories are always legendary"
+      "Stories found in only one Gospel should be treated as unreliable",
+      "Sayings that translate easily into Aramaic are later additions",
+      "Material awkward for the early church is unlikely to have been invented",
+      "Miracle stories are always legendary and should be set aside"
     ],
-    "answer": "Material awkward for the early church, such as Jesus' baptism by John, is unlikely to have been invented",
+    "answer": "Material awkward for the early church is unlikely to have been invented",
     "explanation": "Early Christians would hardly invent their Messiah submitting to John's baptism of repentance, so the event probably happened. Critics note the criterion is only probabilistic and depends on what we assume embarrassed early believers.",
     "source": "Meier, A Marginal Jew, vol. 1, ch. 6",
     "url": "https://en.wikipedia.org/wiki/Criterion_of_embarrassment",
@@ -717,12 +717,12 @@
     "format": "multiple_choice",
     "prompt": "What are the Five Pillars of Islam?",
     "choices": [
-      "The five daily prayers only",
-      "Prayer, fasting, charity, jihad and study",
-      "Shahada, prayer, almsgiving, fasting in Ramadan and pilgrimage",
-      "Faith, hope, love, peace and justice"
+      "Shahada, prayer, almsgiving, fasting and pilgrimage",
+      "The five daily prayers performed facing Mecca",
+      "Faith, hope, love, peace and justice",
+      "Prayer, fasting, charity, jihad and study of the Qur'an"
     ],
-    "answer": "Shahada, prayer, almsgiving, fasting in Ramadan and pilgrimage",
+    "answer": "Shahada, prayer, almsgiving, fasting and pilgrimage",
     "explanation": "Shahada is the declaration of faith; salat prayer; zakat almsgiving; sawm fasting; hajj pilgrimage.",
     "source": "Berkey, The Formation of Islam",
     "url": "https://en.wikipedia.org/wiki/Five_Pillars_of_Islam"
@@ -753,10 +753,10 @@
     "format": "multiple_choice",
     "prompt": "What is karma in Indian religions?",
     "choices": [
-      "A form of prayer",
-      "A priestly class",
-      "A holy city",
-      "The principle that actions shape future experiences and rebirths"
+      "A form of devotional prayer addressed to a personal god",
+      "The principle that actions shape future experiences and rebirths",
+      "The hereditary priestly class that performs Vedic rituals",
+      "The cosmic law of duty that governs each social class"
     ],
     "answer": "The principle that actions shape future experiences and rebirths",
     "explanation": "Hindu, Buddhist and Jain traditions interpret it differently; Jains treat karma as a fine material substance that clings to the soul.",
@@ -843,10 +843,10 @@
     "format": "multiple_choice",
     "prompt": "What is the Christian doctrine of the Trinity?",
     "choices": [
+      "Three separate gods united only in purpose and will",
       "One God in three persons: Father, Son and Holy Spirit",
-      "Three separate gods",
-      "Jesus as a prophet only",
-      "God appearing in three historical periods"
+      "Jesus as a prophet adopted by God at his baptism",
+      "God revealing himself in three successive historical modes"
     ],
     "answer": "One God in three persons: Father, Son and Holy Spirit",
     "explanation": "Formalized at the councils of Nicaea (325) and Constantinople (381). The 'three periods' view resembles modalism, rejected as heresy.",
@@ -1066,10 +1066,10 @@
     "format": "multiple_choice",
     "prompt": "What is the Septuagint?",
     "choices": [
-      "An Aramaic paraphrase of scripture",
-      "The 70 books of the Christian Bible",
       "The Greek translation of the Hebrew Bible made in the last centuries BCE",
-      "The Latin Bible of Jerome"
+      "The Latin translation of the Bible made by Jerome around 400 CE",
+      "An Aramaic paraphrase of scripture read in early synagogues",
+      "The seventy books of the early Christian Bible"
     ],
     "answer": "The Greek translation of the Hebrew Bible made in the last centuries BCE",
     "explanation": "Legend in the Letter of Aristeas tells of 72 translators in Alexandria. The New Testament mostly quotes it. Jerome's Latin is the Vulgate; Aramaic paraphrases are targums.",
@@ -1084,12 +1084,12 @@
     "format": "multiple_choice",
     "prompt": "Which New Testament letters do most scholars agree Paul himself wrote?",
     "choices": [
-      "All thirteen letters bearing his name",
-      "Hebrews and the pastoral epistles",
-      "Only Romans",
-      "Romans, 1–2 Corinthians, Galatians, Philippians, 1 Thessalonians and Philemon"
+      "Only Romans and Galatians; all the other letters are pseudonymous",
+      "All thirteen letters that bear his name, including the pastoral epistles",
+      "Hebrews, Ephesians, Colossians, and the three pastoral epistles to Timothy and Titus",
+      "Romans, 1–2 Corinthians, Galatians, Philippians, 1 Thessalonians, Philemon"
     ],
-    "answer": "Romans, 1–2 Corinthians, Galatians, Philippians, 1 Thessalonians and Philemon",
+    "answer": "Romans, 1–2 Corinthians, Galatians, Philippians, 1 Thessalonians, Philemon",
     "explanation": "The pastoral epistles (1–2 Timothy, Titus) are widely considered pseudonymous; Hebrews does not name Paul at all.",
     "source": "Ehrman, The New Testament: A Historical Introduction",
     "url": "https://en.wikipedia.org/wiki/Authorship_of_the_Pauline_epistles"
@@ -1102,10 +1102,10 @@
     "format": "multiple_choice",
     "prompt": "What is the 'synoptic problem'?",
     "choices": [
-      "Reconciling Paul with James",
-      "Explaining the literary relationships among Matthew, Mark and Luke",
-      "Dating the Gospel of John",
-      "Translating Hebrew poetry"
+      "Explaining why the Gospels disagree on the date of the crucifixion",
+      "Reconciling Paul's teaching on faith with the letter of James",
+      "Dating the Gospel of John relative to the other three",
+      "Explaining the literary relationships among Matthew, Mark and Luke"
     ],
     "answer": "Explaining the literary relationships among Matthew, Mark and Luke",
     "explanation": "The two-source hypothesis says Matthew and Luke used Mark and Q. The Farrer hypothesis dispenses with Q, holding Luke used Matthew.",
@@ -1120,12 +1120,12 @@
     "format": "multiple_choice",
     "prompt": "What is the Deuteronomistic History, in Martin Noth's hypothesis?",
     "choices": [
-      "The book of Chronicles",
-      "The Torah's priestly source",
-      "A unified history from Deuteronomy through 2 Kings, shaped by Deuteronomy's theology",
-      "A lost history of Israel"
+      "A unified history from Deuteronomy to 2 Kings, shaped by Deuteronomy's theology",
+      "A lost royal chronicle cited as a source in the books of Kings",
+      "A late history retelling Samuel and Kings from a priestly point of view",
+      "The priestly source of the Torah, with its genealogies and laws"
     ],
-    "answer": "A unified history from Deuteronomy through 2 Kings, shaped by Deuteronomy's theology",
+    "answer": "A unified history from Deuteronomy to 2 Kings, shaped by Deuteronomy's theology",
     "explanation": "Noth (1943) argued an exilic author shaped Joshua, Judges, Samuel and Kings. Frank Moore Cross proposed a pre-exilic Josianic edition.",
     "source": "Collins, Introduction to the Hebrew Bible",
     "url": "https://en.wikipedia.org/wiki/Deuteronomist"
@@ -1138,10 +1138,10 @@
     "format": "multiple_choice",
     "prompt": "What is Martin Luther's doctrine of sola fide?",
     "choices": [
-      "Salvation for all",
+      "Scripture alone as the final authority",
+      "Salvation offered to all who are baptized",
       "Justification by faith alone, not by works",
-      "Grace through the sacraments",
-      "Scripture as the sole authority"
+      "Grace received through the sacraments"
     ],
     "answer": "Justification by faith alone, not by works",
     "explanation": "One of the Reformation 'solas', with sola scriptura and sola gratia. The Council of Trent rejected it in 1547.",
@@ -1156,10 +1156,10 @@
     "format": "multiple_choice",
     "prompt": "What is Calvin's doctrine of double predestination?",
     "choices": [
-      "Christ died twice",
-      "Grace comes in two stages",
-      "Everyone gets two chances at salvation",
-      "God eternally decrees some to salvation and others to damnation"
+      "Grace comes in two stages: justification and then sanctification",
+      "Everyone receives a second chance at salvation after death",
+      "God eternally decrees some to salvation and others to damnation",
+      "Christ's death atones both for original sin and for actual sins"
     ],
     "answer": "God eternally decrees some to salvation and others to damnation",
     "explanation": "Calvin set it out in the Institutes. The Synod of Dort (1618–19) codified Calvinist positions against the Remonstrants.",
@@ -1174,10 +1174,10 @@
     "format": "multiple_choice",
     "prompt": "In Thomas Aquinas, what are the 'Five Ways'?",
     "choices": [
-      "Five stages of prayer",
-      "Five sacraments",
+      "Five cardinal and theological virtues",
+      "Five sacraments of the Church",
       "Five arguments for God's existence",
-      "Five virtues"
+      "Five stages of contemplative prayer"
     ],
     "answer": "Five arguments for God's existence",
     "explanation": "From the Summa Theologiae I.2.3: motion, efficient causation, contingency, degrees of perfection and governance (design).",
@@ -1192,10 +1192,10 @@
     "format": "multiple_choice",
     "prompt": "What is Sufism?",
     "choices": [
-      "A legal school of Sunni Islam",
-      "An Islamic political movement",
       "Islamic mysticism seeking direct experience of God",
-      "A Shia sect"
+      "A legal school of Sunni Islam founded in Baghdad",
+      "A political reform movement of the 18th century",
+      "A Shia sect that awaits a hidden Imam"
     ],
     "answer": "Islamic mysticism seeking direct experience of God",
     "explanation": "Rūmī, Ibn ʿArabī and al-Ghazālī are central figures; orders (ṭarīqas) like the Mevlevi practise dhikr and sama.",
@@ -1210,12 +1210,12 @@
     "format": "multiple_choice",
     "prompt": "What is the Jain principle of anekāntavāda?",
     "choices": [
-      "The eternity of the soul",
-      "Non-violence toward all beings",
-      "Many-sidedness: reality is complex and no single viewpoint grasps it fully",
-      "Renunciation of possessions"
+      "Renunciation of all possessions, including clothing",
+      "The eternity and individuality of every living soul",
+      "Many-sidedness: no single viewpoint grasps reality fully",
+      "Non-violence toward all living beings, however small"
     ],
-    "answer": "Many-sidedness: reality is complex and no single viewpoint grasps it fully",
+    "answer": "Many-sidedness: no single viewpoint grasps reality fully",
     "explanation": "Illustrated by the parable of the blind men and the elephant. Non-violence is ahiṃsā.",
     "source": "Dundas, The Jains",
     "url": "https://en.wikipedia.org/wiki/Anekantavada"
@@ -1228,12 +1228,12 @@
     "format": "multiple_choice",
     "prompt": "How do the ideals of Theravāda and Mahāyāna Buddhism differ?",
     "choices": [
-      "Mahāyāna rejects the Buddha",
-      "Theravāda worships many gods",
-      "Theravāda rejects meditation",
-      "Theravāda emphasizes the arhat; Mahāyāna the bodhisattva who delays nirvana to help all beings"
+      "Theravāda accepts only the Buddha; Mahāyāna rejects him as a mere teacher",
+      "Theravāda rejects meditation; Mahāyāna makes it the centre of practice",
+      "Theravāda worships many gods; Mahāyāna holds that there are none",
+      "Theravāda stresses the arhat; Mahāyāna the bodhisattva who helps all beings"
     ],
-    "answer": "Theravāda emphasizes the arhat; Mahāyāna the bodhisattva who delays nirvana to help all beings",
+    "answer": "Theravāda stresses the arhat; Mahāyāna the bodhisattva who helps all beings",
     "explanation": "Theravāda dominates Sri Lanka and Southeast Asia; Mahāyāna East Asia and, with Vajrayāna, Tibet.",
     "source": "Harvey, An Introduction to Buddhism",
     "url": "https://en.wikipedia.org/wiki/Bodhisattva"
@@ -1246,10 +1246,10 @@
     "format": "multiple_choice",
     "prompt": "What split Sunni and Shia Muslims originally?",
     "choices": [
-      "Disagreement over the Qur'an's text",
-      "The dating of Ramadan",
+      "Disagreement over whether to fight the Byzantine Empire",
       "Disagreement over who should lead the community after Muhammad",
-      "The Crusades"
+      "Disagreement over how to calculate the start of Ramadan",
+      "Disagreement over which written version of the Qur'an to accept"
     ],
     "answer": "Disagreement over who should lead the community after Muhammad",
     "explanation": "Shia hold that leadership belonged to ʿAlī and his descendants; the killing of Ḥusayn at Karbala in 680 deepened the rift.",
@@ -1282,9 +1282,9 @@
     "format": "multiple_choice",
     "prompt": "What did the First Council of Nicaea (325) condemn?",
     "choices": [
-      "Nestorianism",
-      "Pelagianism",
-      "Iconoclasm",
+      "Pelagianism, which denied original sin",
+      "Iconoclasm, which rejected religious images",
+      "Nestorianism, which divided Christ's natures",
       "Arianism, which held the Son was created"
     ],
     "answer": "Arianism, which held the Son was created",
@@ -1300,12 +1300,12 @@
     "format": "multiple_choice",
     "prompt": "What was the Second Vatican Council (1962–65) known for?",
     "choices": [
-      "Condemning Luther",
-      "Defining papal infallibility",
-      "Launching the Counter-Reformation",
-      "Reforms including the Mass in vernacular languages and openness to other religions"
+      "Reforms including the vernacular Mass and openness to other religions",
+      "Launching the Counter-Reformation against Protestant teaching",
+      "Condemning modernism and requiring an anti-modernist oath",
+      "Defining papal infallibility when the pope speaks ex cathedra"
     ],
-    "answer": "Reforms including the Mass in vernacular languages and openness to other religions",
+    "answer": "Reforms including the vernacular Mass and openness to other religions",
     "explanation": "Nostra Aetate repudiated collective Jewish guilt for Jesus' death. Papal infallibility was defined at Vatican I (1870).",
     "source": "O'Malley, What Happened at Vatican II",
     "url": "https://en.wikipedia.org/wiki/Second_Vatican_Council"
@@ -1318,10 +1318,10 @@
     "format": "multiple_choice",
     "prompt": "What is the secularization thesis?",
     "choices": [
-      "Religious belief is innate",
-      "Religion and state should be separated by law",
-      "Religions all share a common core",
-      "Modernization leads to declining religious influence"
+      "Modernization leads to declining religious influence",
+      "All religions share a single common mystical core",
+      "Religious belief is innate and universal in humans",
+      "Religion and state should be separated by law"
     ],
     "answer": "Modernization leads to declining religious influence",
     "explanation": "Associated with Weber, Bryan and the early Berger. Berger later recanted, pointing to resurgent religion worldwide.",
@@ -1354,12 +1354,12 @@
     "format": "multiple_choice",
     "prompt": "How did Clifford Geertz define religion?",
     "choices": [
-      "A system of symbols establishing powerful moods and motivations by formulating conceptions of a general order of existence",
-      "Belief in spiritual beings",
-      "A collective representation of society",
-      "The opium of the people"
+      "A system of symbols that creates lasting moods by picturing a general order of existence",
+      "The sigh of the oppressed creature and the opium of the people",
+      "Belief in spiritual beings, the minimal definition that all religions share",
+      "A collective representation through which a society worships itself as sacred"
     ],
-    "answer": "A system of symbols establishing powerful moods and motivations by formulating conceptions of a general order of existence",
+    "answer": "A system of symbols that creates lasting moods by picturing a general order of existence",
     "explanation": "From 'Religion as a Cultural System' (1966). 'Belief in spiritual beings' is Tylor's minimal definition; 'opium of the people' is Marx.",
     "source": "Geertz, The Interpretation of Cultures (1973)",
     "url": "https://en.wikipedia.org/wiki/Clifford_Geertz"
@@ -1372,10 +1372,10 @@
     "format": "multiple_choice",
     "prompt": "How does the Babylonian Talmud compare with the Jerusalem Talmud?",
     "choices": [
-      "Written in Greek",
       "Larger and more authoritative in later Jewish law",
-      "Older and shorter",
-      "Not accepted by rabbinic Judaism"
+      "Older and shorter, completed about a century earlier",
+      "Not accepted as authoritative by rabbinic Judaism",
+      "Written mainly in Greek rather than Aramaic"
     ],
     "answer": "Larger and more authoritative in later Jewish law",
     "explanation": "The Babylonian Talmud was redacted around 500–600 CE; the Jerusalem (Palestinian) Talmud earlier, around 400.",
@@ -1390,10 +1390,10 @@
     "format": "multiple_choice",
     "prompt": "What are the Nag Hammadi codices?",
     "choices": [
-      "A collection of mainly Gnostic texts found in Egypt in 1945",
-      "Buddhist sutras from Dunhuang",
-      "The oldest copies of the Hebrew Bible",
-      "The earliest Qur'an manuscripts"
+      "The oldest complete copies of the Hebrew Bible",
+      "A collection of Buddhist sutras found in a cave at Dunhuang",
+      "The earliest Qur'an manuscripts, found in Sanaa",
+      "A collection of mainly Gnostic texts found in Egypt in 1945"
     ],
     "answer": "A collection of mainly Gnostic texts found in Egypt in 1945",
     "explanation": "Found near Nag Hammadi in Upper Egypt, they include the Gospel of Thomas in Coptic.",
@@ -1456,12 +1456,12 @@
     "format": "multiple_choice",
     "prompt": "What is the 'Two Powers in Heaven' heresy, studied by Alan Segal?",
     "choices": [
-      "A Gnostic dualism of good and evil gods",
-      "Zoroastrian influence on Judaism",
-      "The Arian controversy",
-      "Rabbinic polemic against the belief in a second divine figure alongside God"
+      "Rabbinic polemic against belief in a second divine figure",
+      "The early Christian dispute over the Son's divinity",
+      "Zoroastrian influence on Jewish ideas of angels and demons",
+      "A Gnostic dualism of a good god and an evil creator"
     ],
-    "answer": "Rabbinic polemic against the belief in a second divine figure alongside God",
+    "answer": "Rabbinic polemic against belief in a second divine figure",
     "explanation": "Segal (1977) argued the rabbis opposed views of a principal angel or 'second power', relevant to early Christology.",
     "source": "Segal, Two Powers in Heaven (1977)",
     "url": "https://en.wikipedia.org/wiki/Two_Powers_in_Heaven"
@@ -1474,12 +1474,12 @@
     "format": "multiple_choice",
     "prompt": "Why are the Elephantine papyri important for the history of Judaism?",
     "choices": [
-      "They are the earliest New Testament fragments",
-      "They show a 5th-century BCE Jewish colony in Egypt with its own temple to YHW",
-      "They record the Exodus",
-      "They contain the oldest Torah scroll"
+      "They record an Egyptian account of the Israelite Exodus",
+      "They contain the oldest known complete scroll of the Torah",
+      "They include the earliest surviving fragments of the New Testament",
+      "They show a 5th-century BCE Jewish colony in Egypt with its own temple"
     ],
-    "answer": "They show a 5th-century BCE Jewish colony in Egypt with its own temple to YHW",
+    "answer": "They show a 5th-century BCE Jewish colony in Egypt with its own temple",
     "explanation": "The community wrote to Jerusalem and Samaria for help rebuilding its temple after its destruction in 410 BCE, and names Anat-Yahu among its deities.",
     "source": "Porten, Archives from Elephantine",
     "url": "https://en.wikipedia.org/wiki/Elephantine_papyri_and_ostraca"
@@ -1510,12 +1510,12 @@
     "format": "multiple_choice",
     "prompt": "What is Karl Barth's main objection to natural theology?",
     "choices": [
-      "Natural theology is too pessimistic",
+      "God is known only through his self-revelation in Christ",
+      "Nature is fallen and so reveals the devil rather than God",
       "Reason proves God too easily, making faith unnecessary",
-      "Nature does not exist",
-      "God is known only through his self-revelation in Christ, not by human reason from nature"
+      "Natural theology takes too pessimistic a view of human reason"
     ],
-    "answer": "God is known only through his self-revelation in Christ, not by human reason from nature",
+    "answer": "God is known only through his self-revelation in Christ",
     "explanation": "Barth's 'Nein!' to Emil Brunner (1934) rejected any 'point of contact' in human nature for revelation.",
     "source": "Barth, Nein! Antwort an Emil Brunner (1934)",
     "url": "https://en.wikipedia.org/wiki/Karl_Barth"
@@ -1528,10 +1528,10 @@
     "format": "multiple_choice",
     "prompt": "In Mahāyāna Yogācāra Buddhism, what is the ālayavijñāna?",
     "choices": [
-      "The Pure Land of Amitābha",
-      "The emptiness of all phenomena",
       "The 'storehouse consciousness' holding karmic seeds",
-      "The body of the Buddha"
+      "The cosmic truth-body (dharmakāya) of the Buddha",
+      "The Pure Land paradise of the Buddha Amitābha",
+      "The emptiness of all phenomena of inherent existence"
     ],
     "answer": "The 'storehouse consciousness' holding karmic seeds",
     "explanation": "Asaṅga and Vasubandhu developed it in the 4th–5th centuries; it carries continuity between lives without a permanent self.",
@@ -1546,12 +1546,12 @@
     "format": "multiple_choice",
     "prompt": "What is Rāmānuja's Viśiṣṭādvaita ('qualified non-dualism')?",
     "choices": [
-      "There is no god at all",
-      "Brahman alone is real and the world is illusion",
-      "God and souls are entirely separate",
-      "Brahman is real and one, with souls and matter as its real body or modes"
+      "There is no creator god, only eternal souls and matter",
+      "Brahman alone is real, and the world is an illusion (māyā)",
+      "God and individual souls are eternally and entirely distinct",
+      "Brahman is one and real, with souls and matter as its real body"
     ],
-    "answer": "Brahman is real and one, with souls and matter as its real body or modes",
+    "answer": "Brahman is one and real, with souls and matter as its real body",
     "explanation": "Rāmānuja (11th–12th century) opposed Śaṅkara's view of the world as māyā. Madhva taught full dualism (Dvaita).",
     "source": "Flood, An Introduction to Hinduism",
     "url": "https://en.wikipedia.org/wiki/Vishishtadvaita"
@@ -1564,12 +1564,12 @@
     "format": "multiple_choice",
     "prompt": "What was the Arian controversy's key Greek word dispute about?",
     "choices": [
-      "Whether the Spirit proceeds from the Son",
-      "Whether icons were allowed",
-      "Whether the Son was homoousios (same substance) or homoiousios (similar substance) with the Father",
-      "Whether Mary was Theotokos"
+      "Whether the Holy Spirit proceeds from the Father and also from the Son",
+      "Whether the Son is of the same or only similar substance to the Father",
+      "Whether Mary should be called Mother of God (Theotokos) or Mother of Christ",
+      "Whether images of Christ and the saints may be venerated in churches"
     ],
-    "answer": "Whether the Son was homoousios (same substance) or homoiousios (similar substance) with the Father",
+    "answer": "Whether the Son is of the same or only similar substance to the Father",
     "explanation": "Gibbon mocked the dispute over a single iota. 'Theotokos' was the Nestorian issue; the filioque divided East and West.",
     "source": "Hanson, The Search for the Christian Doctrine of God",
     "url": "https://en.wikipedia.org/wiki/Homoousion"
@@ -1600,10 +1600,10 @@
     "format": "multiple_choice",
     "prompt": "What did Rodney Stark and others' 'religious economies' model argue?",
     "choices": [
-      "Religious belief is declining everywhere",
       "Religious pluralism and competition increase participation",
-      "Religion is irrational and will vanish",
-      "State churches increase participation"
+      "Religion is irrational and will vanish with education",
+      "Religious belief is declining everywhere with modernity",
+      "State-supported churches increase religious participation"
     ],
     "answer": "Religious pluralism and competition increase participation",
     "explanation": "A supply-side theory using rational choice, explaining high US participation by its unregulated market. Critics cite European data and measurement issues.",
@@ -1618,12 +1618,12 @@
     "format": "multiple_choice",
     "prompt": "What did Wilfred Cantwell Smith argue in The Meaning and End of Religion (1962)?",
     "choices": [
-      "All religions are the same",
-      "'Religion' as a reified system is a modern Western concept; he proposed 'faith' and 'cumulative tradition' instead",
-      "Religion is a psychological illness",
-      "Religion will soon disappear"
+      "'Religion' as a reified system is a modern Western concept",
+      "Religion will soon disappear from modern industrial societies",
+      "Religion is a collective neurosis that science will cure",
+      "All religions share a single mystical core of experience"
     ],
-    "answer": "'Religion' as a reified system is a modern Western concept; he proposed 'faith' and 'cumulative tradition' instead",
+    "answer": "'Religion' as a reified system is a modern Western concept",
     "explanation": "His critique anticipated later work by Talal Asad, Tomoko Masuzawa and others on the genealogy of 'religion'.",
     "source": "Smith, The Meaning and End of Religion (1962)",
     "url": "https://en.wikipedia.org/wiki/Wilfred_Cantwell_Smith"
@@ -1636,12 +1636,12 @@
     "format": "multiple_choice",
     "prompt": "Why is the Sanaa palimpsest important for Qur'anic studies?",
     "choices": [
-      "It is the original Qur'an written by Muhammad",
-      "Its lower text is one of the earliest Qur'an manuscripts, with variants from the standard ʿUthmānic text",
-      "It contains the Gospel in Arabic",
-      "It records the Battle of Badr"
+      "It contains the earliest known Arabic translation of the Gospels",
+      "It is the original copy of the Qur'an dictated by Muhammad",
+      "Its lower text is a very early Qur'an with non-standard variants",
+      "It is the oldest written account of the Battle of Badr"
     ],
-    "answer": "Its lower text is one of the earliest Qur'an manuscripts, with variants from the standard ʿUthmānic text",
+    "answer": "Its lower text is a very early Qur'an with non-standard variants",
     "explanation": "Found in 1972 in Sanaa's Great Mosque; radiocarbon dating puts the parchment before about 671 CE.",
     "source": "Sadeghi and Goudarzi, Der Islam 87 (2012)",
     "url": "https://en.wikipedia.org/wiki/Sanaa_manuscript"
@@ -1702,10 +1702,10 @@
     "format": "multiple_choice",
     "prompt": "What does the Buddhist doctrine of anattā teach?",
     "choices": [
-      "The Buddha is a god",
-      "The soul is reborn unchanged",
-      "Everything is suffering",
-      "There is no permanent, unchanging self"
+      "There is no permanent, unchanging self",
+      "The Buddha is an eternal, all-powerful god",
+      "All existence is suffering and illusion",
+      "The soul is reborn unchanged in each life"
     ],
     "answer": "There is no permanent, unchanging self",
     "explanation": "Together with impermanence (anicca) and suffering (dukkha) it forms the three marks of existence. The person is analysed into five aggregates (skandhas).",

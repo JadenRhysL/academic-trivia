@@ -7,10 +7,10 @@
     "format": "multiple_choice",
     "prompt": "Which property of the real numbers fails for the rationals and is needed to prove the Intermediate Value Theorem?",
     "choices": [
+      "Density of the set between any two elements",
       "Completeness (the least-upper-bound property)",
-      "The Archimedean property",
-      "Density",
-      "Commutativity of multiplication"
+      "Commutativity and associativity of multiplication",
+      "The Archimedean property of the ordering"
     ],
     "answer": "Completeness (the least-upper-bound property)",
     "explanation": "The rationals are Archimedean, dense and commutative, but not complete. Over the rationals, f(x) = x² − 2 changes sign on [1, 2] yet has no rational root, so the IVT fails there.",
@@ -255,10 +255,10 @@
     "format": "multiple_choice",
     "prompt": "A continuous random variable is memoryless: P(X > s + t | X > s) = P(X > t). Which distribution must it have?",
     "choices": [
+      "Poisson",
+      "Normal (Gaussian)",
       "Exponential",
-      "Normal",
-      "Uniform",
-      "Poisson"
+      "Uniform"
     ],
     "answer": "Exponential",
     "explanation": "The exponential is the only continuous memoryless distribution; the geometric plays that role among discrete ones. The Poisson distribution is discrete and counts events, while exponential gaps separate them.",
@@ -524,10 +524,10 @@
     "format": "multiple_choice",
     "prompt": "What does the Bolzano–Weierstrass theorem state?",
     "choices": [
+      "Every monotone sequence of real numbers converges to a limit",
+      "Every continuous function on a closed interval [a, b] is bounded",
       "Every bounded sequence in ℝⁿ has a convergent subsequence",
-      "Every continuous function on [a, b] is bounded",
-      "Every Cauchy sequence converges",
-      "Every monotone sequence converges"
+      "Every Cauchy sequence of real numbers converges to a limit"
     ],
     "answer": "Every bounded sequence in ℝⁿ has a convergent subsequence",
     "explanation": "It is equivalent to the completeness of the reals and underlies the extreme value theorem. Only bounded monotone sequences converge, so the last option is false as stated.",
@@ -590,9 +590,9 @@
     "prompt": "What does the law of quadratic reciprocity relate, for distinct odd primes p and q?",
     "choices": [
       "Whether p is a square mod q and whether q is a square mod p",
-      "The number of primes below p and below q",
-      "Whether p + q is prime",
-      "The orders of p and q modulo each other"
+      "Whether p + q and p − q can both be prime at the same time",
+      "How many primes lie below p compared with how many lie below q",
+      "The multiplicative orders of p and q modulo each other"
     ],
     "answer": "Whether p is a square mod q and whether q is a square mod p",
     "explanation": "(p/q)(q/p) = (−1)^((p−1)(q−1)/4): the two questions have the same answer unless both primes are 3 mod 4. Gauss called it the 'golden theorem' and gave eight proofs.",
@@ -740,12 +740,12 @@
     "format": "multiple_choice",
     "prompt": "What does the Pythagorean theorem state for a right triangle?",
     "choices": [
-      "The hypotenuse is twice the shortest side",
-      "The angles sum to 180°",
-      "The area is half the base times the height",
-      "The square of the hypotenuse equals the sum of the squares of the other two sides"
+      "The square on the hypotenuse equals the sum of the squares on the other sides",
+      "The hypotenuse is twice the shortest side when one angle is thirty degrees",
+      "The angles of the triangle sum to two right angles, or 180°",
+      "The area of the triangle is half the base times the perpendicular height"
     ],
-    "answer": "The square of the hypotenuse equals the sum of the squares of the other two sides",
+    "answer": "The square on the hypotenuse equals the sum of the squares on the other sides",
     "explanation": "a² + b² = c². The Babylonian tablet Plimpton 322 lists Pythagorean triples about a millennium before Pythagoras.",
     "source": "Boyer and Merzbach, A History of Mathematics, ch. 2",
     "url": "https://en.wikipedia.org/wiki/Pythagorean_theorem"
@@ -758,10 +758,10 @@
     "format": "multiple_choice",
     "prompt": "What is a perfect number?",
     "choices": [
+      "A positive integer divisible by every smaller positive integer",
       "A positive integer equal to the sum of its proper divisors",
-      "A number that is a perfect square",
-      "A number divisible by every smaller number",
-      "A prime number"
+      "A positive integer that is the square of another integer",
+      "A positive integer with no divisors other than 1 and itself"
     ],
     "answer": "A positive integer equal to the sum of its proper divisors",
     "explanation": "6 = 1 + 2 + 3 and 28 = 1 + 2 + 4 + 7 + 14. Euclid and Euler showed that even perfect numbers are exactly 2^(p−1)(2^p − 1) with 2^p − 1 prime. No odd one is known.",
@@ -1070,10 +1070,10 @@
     "format": "multiple_choice",
     "prompt": "What does the mean value theorem guarantee for f continuous on [a, b] and differentiable on (a, b)?",
     "choices": [
-      "f is monotone",
-      "Some c in (a, b) has f′(c) = (f(b) − f(a))/(b − a)",
-      "f has a maximum at the midpoint",
-      "f′ is continuous"
+      "f attains its maximum at the midpoint (a + b)/2",
+      "f is monotone on the whole interval [a, b]",
+      "f′ is continuous on the open interval (a, b)",
+      "Some c in (a, b) has f′(c) = (f(b) − f(a))/(b − a)"
     ],
     "answer": "Some c in (a, b) has f′(c) = (f(b) − f(a))/(b − a)",
     "explanation": "Geometrically, some tangent is parallel to the secant. Rolle's theorem is the case f(a) = f(b).",
@@ -1124,10 +1124,10 @@
     "format": "multiple_choice",
     "prompt": "What does the rank–nullity theorem state for a linear map T: V → W, with V finite-dimensional?",
     "choices": [
-      "dim(range T) ≤ dim(null T)",
-      "rank T = nullity T",
+      "rank T = nullity T when T is onto",
       "dim V = dim(range T) + dim(null T)",
-      "dim W = dim V"
+      "dim W = dim V whenever T is linear",
+      "dim(range T) ≤ dim(null T) for every T"
     ],
     "answer": "dim V = dim(range T) + dim(null T)",
     "explanation": "The dimensions of the image and kernel add up to the domain's dimension.",
@@ -1178,10 +1178,10 @@
     "format": "multiple_choice",
     "prompt": "What does Fermat's little theorem state for a prime p and an integer a not divisible by p?",
     "choices": [
+      "a² ≡ p (mod a) for all a",
       "a^(p−1) ≡ 1 (mod p)",
-      "a² ≡ p (mod a)",
-      "a^p ≡ 0 (mod p)",
-      "p divides a + 1"
+      "p divides a + 1 or a − 1",
+      "a^p ≡ 0 (mod p) always"
     ],
     "answer": "a^(p−1) ≡ 1 (mod p)",
     "explanation": "It underlies primality tests and RSA. Euler generalized it to a^φ(n) ≡ 1 (mod n) for a coprime to n.",
@@ -1196,12 +1196,12 @@
     "format": "multiple_choice",
     "prompt": "What does the Chinese remainder theorem guarantee?",
     "choices": [
-      "There are infinitely many primes",
-      "Every prime is a sum of two squares",
-      "Every even number is a sum of two primes",
-      "A system of congruences with pairwise coprime moduli has a unique solution modulo their product"
+      "Congruences with pairwise coprime moduli have a unique joint solution",
+      "There are infinitely many primes in every residue class modulo n",
+      "Every prime congruent to 1 mod 4 is a sum of two squares",
+      "Every even number greater than 2 is a sum of two primes"
     ],
-    "answer": "A system of congruences with pairwise coprime moduli has a unique solution modulo their product",
+    "answer": "Congruences with pairwise coprime moduli have a unique joint solution",
     "explanation": "The 3rd-century Sunzi Suanjing asks for a number leaving remainders 2, 3, 2 mod 3, 5, 7: the answer is 23.",
     "source": "Hardy and Wright, An Introduction to the Theory of Numbers, ch. 8",
     "url": "https://en.wikipedia.org/wiki/Chinese_remainder_theorem"
@@ -1232,10 +1232,10 @@
     "format": "multiple_choice",
     "prompt": "What is a Möbius strip's most famous property?",
     "choices": [
-      "It is a closed surface",
-      "It has two sides but no edge",
-      "Its Euler characteristic is 2",
-      "It has only one side and one boundary edge"
+      "It has two sides but no boundary edge",
+      "It is a closed surface with no boundary",
+      "It has only one side and one boundary edge",
+      "Its Euler characteristic is 2, like a sphere"
     ],
     "answer": "It has only one side and one boundary edge",
     "explanation": "It is non-orientable: an ant can walk to the 'other' side without crossing an edge. Its Euler characteristic is 0.",
@@ -1268,9 +1268,9 @@
     "format": "multiple_choice",
     "prompt": "Which topological space is homeomorphic to a coffee mug, in the classic joke?",
     "choices": [
-      "A sphere",
-      "A disk",
-      "A cube",
+      "A flat disk",
+      "A sphere (a ball)",
+      "A solid cube",
       "A doughnut (torus)"
     ],
     "answer": "A doughnut (torus)",
@@ -1304,10 +1304,10 @@
     "format": "multiple_choice",
     "prompt": "What does the central limit theorem say about the sum of many independent, identically distributed variables with finite variance?",
     "choices": [
-      "It always becomes uniform",
-      "It converges to zero",
+      "It converges almost surely to zero, whatever the distribution",
+      "Its variance shrinks to zero as more and more terms are added",
       "Its standardized distribution tends to a normal distribution",
-      "Its variance shrinks to zero"
+      "Its distribution tends to a uniform distribution on an interval"
     ],
     "answer": "Its standardized distribution tends to a normal distribution",
     "explanation": "This holds whatever the underlying distribution, which is why normal distributions are everywhere. The law of large numbers concerns the mean converging to its expectation.",
@@ -1340,12 +1340,12 @@
     "format": "multiple_choice",
     "prompt": "What does Gödel's first incompleteness theorem state?",
     "choices": [
-      "Arithmetic cannot be axiomatized at all",
-      "Mathematics is inconsistent",
-      "Every true statement can be proved in ZFC",
-      "Any consistent, effectively axiomatized theory containing basic arithmetic has true but unprovable statements"
+      "Arithmetic cannot be axiomatized at all by any recursively enumerable set of axioms",
+      "Any consistent, effective theory containing arithmetic has true but unprovable statements",
+      "Every true statement of arithmetic can be proved in ZFC from its axioms",
+      "Mathematics as formalized in ZFC is inconsistent, since it proves a contradiction"
     ],
-    "answer": "Any consistent, effectively axiomatized theory containing basic arithmetic has true but unprovable statements",
+    "answer": "Any consistent, effective theory containing arithmetic has true but unprovable statements",
     "explanation": "Published in 1931. The second theorem says such a theory cannot prove its own consistency.",
     "source": "Enderton, A Mathematical Introduction to Logic, ch. 3",
     "url": "https://en.wikipedia.org/wiki/Gödel's_incompleteness_theorems"
@@ -1358,12 +1358,12 @@
     "format": "multiple_choice",
     "prompt": "What does the four colour theorem state?",
     "choices": [
-      "Every graph needs at least four colours",
-      "Four regions can always touch each other on a sphere",
-      "Four colours suffice for any graph",
-      "Any planar map can be coloured with four colours so no two adjacent regions match"
+      "Any planar map can be coloured with four colours so no neighbours match",
+      "Every graph, planar or not, needs at least four colours to be coloured",
+      "Four colours suffice to colour the vertices of any finite graph properly",
+      "Four regions on a sphere can always be drawn so each touches the other three"
     ],
-    "answer": "Any planar map can be coloured with four colours so no two adjacent regions match",
+    "answer": "Any planar map can be coloured with four colours so no neighbours match",
     "explanation": "Appel and Haken proved it in 1976 with extensive computer checking, the first major proof to rely on one.",
     "source": "Appel and Haken, Illinois Journal of Mathematics 21 (1977)",
     "url": "https://en.wikipedia.org/wiki/Four_color_theorem"
@@ -1472,10 +1472,10 @@
     "format": "multiple_choice",
     "prompt": "Which is a consequence of the Baire category theorem?",
     "choices": [
-      "Every Banach space is finite-dimensional",
-      "A complete metric space is not a countable union of nowhere dense sets",
-      "Every bounded function is integrable",
-      "Every continuous function is differentiable somewhere"
+      "Every bounded function on a closed interval is Riemann integrable",
+      "Every Banach space is finite-dimensional if it has a countable basis",
+      "Every continuous function on the reals is differentiable somewhere",
+      "A complete metric space is not a countable union of nowhere dense sets"
     ],
     "answer": "A complete metric space is not a countable union of nowhere dense sets",
     "explanation": "It yields the open mapping, closed graph and uniform boundedness theorems, and shows most continuous functions are nowhere differentiable.",
@@ -1526,9 +1526,9 @@
     "format": "multiple_choice",
     "prompt": "Which statement about finite fields is true?",
     "choices": [
-      "No finite field has order 4",
-      "Finite fields can have any characteristic",
-      "There is a field of every finite order",
+      "No finite field has order 4, since ℤ/4ℤ has zero divisors",
+      "Finite fields can have any characteristic, including zero",
+      "There is a field of every finite order n, constructed as integers modulo n",
       "For every prime power q there is a field of order q, unique up to isomorphism"
     ],
     "answer": "For every prime power q there is a field of order q, unique up to isomorphism",
@@ -1544,12 +1544,12 @@
     "format": "multiple_choice",
     "prompt": "What does Dirichlet's theorem on arithmetic progressions state?",
     "choices": [
-      "If a and d are coprime, there are infinitely many primes ≡ a (mod d)",
-      "Primes contain arbitrarily long progressions",
-      "Every progression contains a prime",
-      "There are infinitely many twin primes"
+      "If a and d are coprime, infinitely many primes are ≡ a (mod d)",
+      "There are infinitely many pairs of primes differing by two",
+      "The primes contain arithmetic progressions of every finite length",
+      "Every arithmetic progression contains at least one prime"
     ],
-    "answer": "If a and d are coprime, there are infinitely many primes ≡ a (mod d)",
+    "answer": "If a and d are coprime, infinitely many primes are ≡ a (mod d)",
     "explanation": "Dirichlet (1837) introduced L-functions to prove it. Arbitrarily long progressions of primes is the Green–Tao theorem (2004).",
     "source": "Davenport, Multiplicative Number Theory, ch. 1",
     "url": "https://en.wikipedia.org/wiki/Dirichlet's_theorem_on_arithmetic_progressions"
@@ -1562,10 +1562,10 @@
     "format": "multiple_choice",
     "prompt": "Which question does the Poincaré conjecture, proved by Perelman, answer?",
     "choices": [
-      "Every manifold admits a smooth structure",
-      "Every knot can be untied in four dimensions",
-      "Every surface can be embedded in ℝ³",
-      "Every simply connected, closed 3-manifold is homeomorphic to the 3-sphere"
+      "Every simply connected, closed 3-manifold is homeomorphic to the 3-sphere",
+      "Every topological manifold admits a smooth structure, unique up to diffeomorphism",
+      "Every closed surface, orientable or not, can be embedded in three-space",
+      "Every knot in three dimensions can be untied when placed in four dimensions"
     ],
     "answer": "Every simply connected, closed 3-manifold is homeomorphic to the 3-sphere",
     "explanation": "Perelman completed Hamilton's Ricci flow program in 2002–03 and declined both the Fields Medal and the Clay Millennium Prize.",
@@ -1580,12 +1580,12 @@
     "format": "multiple_choice",
     "prompt": "What is the 'hairy ball' theorem?",
     "choices": [
-      "A torus cannot be combed",
-      "Every sphere can be combed flat",
-      "There is no non-vanishing continuous tangent vector field on the 2-sphere",
-      "Every surface has a vector field without zeros"
+      "No continuous tangent vector field on the 2-sphere is nowhere zero",
+      "A torus cannot carry any continuous, nowhere-zero tangent field",
+      "Every sphere can be combed flat by a smooth tangent vector field",
+      "Every closed surface has a tangent vector field without zeros"
     ],
-    "answer": "There is no non-vanishing continuous tangent vector field on the 2-sphere",
+    "answer": "No continuous tangent vector field on the 2-sphere is nowhere zero",
     "explanation": "So at any moment some point on Earth has zero horizontal wind. A torus can be combed, and the theorem holds on every even-dimensional sphere.",
     "source": "Milnor, Topology from the Differentiable Viewpoint",
     "url": "https://en.wikipedia.org/wiki/Hairy_ball_theorem"
@@ -1616,12 +1616,12 @@
     "format": "multiple_choice",
     "prompt": "What does the Löwenheim–Skolem theorem imply about first-order set theory?",
     "choices": [
-      "Every model of ZFC is uncountable",
-      "ZFC is inconsistent",
-      "ZFC has no models",
-      "If ZFC has a model it has a countable one, even though it proves uncountable sets exist"
+      "Every model of ZFC is uncountable, since ZFC proves that the reals are uncountable",
+      "ZFC has no models at all, because its axioms quantify over every set",
+      "If ZFC has a model, it has a countable one, though it proves uncountable sets exist",
+      "ZFC is inconsistent, since it has a countable model with uncountable sets"
     ],
-    "answer": "If ZFC has a model it has a countable one, even though it proves uncountable sets exist",
+    "answer": "If ZFC has a model, it has a countable one, though it proves uncountable sets exist",
     "explanation": "Skolem's paradox is resolved because 'uncountable' is relative: the bijection the model lacks exists outside it.",
     "source": "Enderton, A Mathematical Introduction to Logic, ch. 2",
     "url": "https://en.wikipedia.org/wiki/Skolem's_paradox"
@@ -1652,10 +1652,10 @@
     "format": "multiple_choice",
     "prompt": "Which of these functions is Lebesgue integrable on [0, 1] but not Riemann integrable?",
     "choices": [
-      "The floor function",
-      "x²",
-      "The indicator function of the rationals",
-      "sin(1/x) extended by 0 at 0"
+      "The function x² on [0, 1]",
+      "The floor function restricted to [0, 1]",
+      "sin(1/x), extended by 0 at 0",
+      "The indicator function of the rationals"
     ],
     "answer": "The indicator function of the rationals",
     "explanation": "The Dirichlet function is discontinuous everywhere, so it fails Riemann's criterion, but its Lebesgue integral is 0 since the rationals have measure zero.",
