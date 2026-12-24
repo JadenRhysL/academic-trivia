@@ -3303,5 +3303,1609 @@
     "explanation": "1946, 1949, 1957 and 1962.",
     "source": "Jansen and Osterhammel, Decolonization",
     "url": "https://en.wikipedia.org/wiki/Decolonization"
+  },
+  {
+    "id": "hist-0183",
+    "field": "History",
+    "subfield": "Ancient",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Which ancient wonder stood in the harbour of Rhodes until an earthquake in 226 BCE?",
+    "choices": [
+      "The Pharos",
+      "The Colossus",
+      "The Hanging Gardens",
+      "The Mausoleum"
+    ],
+    "answer": "The Colossus",
+    "explanation": "The Pharos was at Alexandria and the Mausoleum at Halicarnassus.",
+    "source": "Encyclopaedia Britannica",
+    "url": "https://en.wikipedia.org/wiki/Colossus_of_Rhodes"
+  },
+  {
+    "id": "hist-0184",
+    "field": "History",
+    "subfield": "Ancient",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Which people built the city of Carthage?",
+    "choices": [
+      "The Greeks",
+      "The Etruscans",
+      "The Phoenicians",
+      "The Hittites"
+    ],
+    "answer": "The Phoenicians",
+    "explanation": "Settlers from Tyre founded it, traditionally in 814 BCE.",
+    "source": "Cambridge Ancient History",
+    "url": "https://en.wikipedia.org/wiki/Ancient_Carthage"
+  },
+  {
+    "id": "hist-0185",
+    "field": "History",
+    "subfield": "Ancient",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What language did the ancient Romans speak?",
+    "choices": [
+      "Latin",
+      "Aramaic",
+      "Greek",
+      "Etruscan"
+    ],
+    "answer": "Latin",
+    "explanation": "Greek was the common language of the eastern empire.",
+    "source": "Cambridge Ancient History",
+    "url": "https://en.wikipedia.org/wiki/Latin"
+  },
+  {
+    "id": "hist-0186",
+    "field": "History",
+    "subfield": "Ancient",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Which Egyptian queen allied with Mark Antony against Octavian?",
+    "choices": [
+      "Berenice II",
+      "Cleopatra VII",
+      "Nefertiti",
+      "Hatshepsut"
+    ],
+    "answer": "Cleopatra VII",
+    "explanation": "She was the last active ruler of the Ptolemaic kingdom and died in 30 BCE.",
+    "source": "Cambridge Ancient History",
+    "url": "https://en.wikipedia.org/wiki/Cleopatra"
+  },
+  {
+    "id": "hist-0187",
+    "field": "History",
+    "subfield": "Ancient",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Where were the original Olympic Games held?",
+    "choices": [
+      "Delphi, in Phocis",
+      "Mount Olympus, in Thessaly",
+      "Olympia, in the Peloponnese",
+      "Athens, in Attica"
+    ],
+    "answer": "Olympia, in the Peloponnese",
+    "explanation": "Traditionally from 776 BCE, at the sanctuary of Zeus.",
+    "source": "Encyclopaedia Britannica",
+    "url": "https://en.wikipedia.org/wiki/Ancient_Olympic_Games"
+  },
+  {
+    "id": "hist-0188",
+    "field": "History",
+    "subfield": "Ancient",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Which empire built the Royal Road from Sardis to Susa?",
+    "choices": [
+      "The Roman Empire",
+      "The Achaemenid Persian Empire",
+      "The Neo-Assyrian Empire of Nineveh",
+      "The Seleucid Empire"
+    ],
+    "answer": "The Achaemenid Persian Empire",
+    "explanation": "Herodotus describes its relay stations.",
+    "source": "Herodotus, Histories V.52",
+    "url": "https://en.wikipedia.org/wiki/Royal_Road"
+  },
+  {
+    "id": "hist-0189",
+    "field": "History",
+    "subfield": "Medieval",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What was feudalism?",
+    "choices": [
+      "A system of elected councils governing towns and their markets",
+      "A system of monasteries that owned and farmed most of the land",
+      "A system of land held in return for military service and loyalty",
+      "A system of trade between merchant cities around the Baltic Sea"
+    ],
+    "answer": "A system of land held in return for military service and loyalty",
+    "explanation": "The term is debated by historians; Susan Reynolds's Fiefs and Vassals (1994) challenged it.",
+    "source": "New Cambridge Medieval History",
+    "url": "https://en.wikipedia.org/wiki/Feudalism"
+  },
+  {
+    "id": "hist-0190",
+    "field": "History",
+    "subfield": "Medieval",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Which Frankish leader defeated an Umayyad army in 732 and was grandfather of Charlemagne?",
+    "choices": [
+      "Charles Martel",
+      "Louis the Pious",
+      "Pepin the Short",
+      "Clovis I"
+    ],
+    "answer": "Charles Martel",
+    "explanation": "Pepin the Short was his son.",
+    "source": "New Cambridge Medieval History",
+    "url": "https://en.wikipedia.org/wiki/Charles_Martel"
+  },
+  {
+    "id": "hist-0191",
+    "field": "History",
+    "subfield": "Medieval",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Which people founded Kievan Rus' in the 9th century, according to the Primary Chronicle?",
+    "choices": [
+      "The Bulgars",
+      "The Khazars",
+      "The Varangians (Rus')",
+      "The Volga Bulgars"
+    ],
+    "answer": "The Varangians (Rus')",
+    "explanation": "The Chronicle tells of Rurik's being invited to rule at Novgorod in 862.",
+    "source": "Russian Primary Chronicle",
+    "url": "https://en.wikipedia.org/wiki/Kievan_Rus%27"
+  },
+  {
+    "id": "hist-0192",
+    "field": "History",
+    "subfield": "Medieval",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What were the Crusades?",
+    "choices": [
+      "Pilgrimages made on foot by monks and lay people to the shrine of Santiago in Spain",
+      "Military expeditions sanctioned by the papacy, notably to the Holy Land",
+      "Trading voyages by Italian merchants to the ports of North Africa",
+      "Missions sent by the Byzantine emperor to convert the Slavic peoples"
+    ],
+    "answer": "Military expeditions sanctioned by the papacy, notably to the Holy Land",
+    "explanation": "The First Crusade was called by Urban II at Clermont in 1095.",
+    "source": "New Cambridge Medieval History",
+    "url": "https://en.wikipedia.org/wiki/Crusades"
+  },
+  {
+    "id": "hist-0193",
+    "field": "History",
+    "subfield": "Medieval",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Which English king led the Third Crusade, earning the name 'Lionheart'?",
+    "choices": [
+      "Henry II",
+      "John",
+      "Richard I",
+      "Edward I"
+    ],
+    "answer": "Richard I",
+    "explanation": "He fought Saladin but did not take Jerusalem.",
+    "source": "New Cambridge Medieval History",
+    "url": "https://en.wikipedia.org/wiki/Richard_I_of_England"
+  },
+  {
+    "id": "hist-0194",
+    "field": "History",
+    "subfield": "Medieval",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What disease caused the Black Death, in the modern consensus?",
+    "choices": [
+      "Smallpox, caused by the variola virus",
+      "Cholera, caused by Vibrio cholerae",
+      "Bubonic plague, caused by Yersinia pestis",
+      "Typhus, caused by Rickettsia prowazekii"
+    ],
+    "answer": "Bubonic plague, caused by Yersinia pestis",
+    "explanation": "Ancient-DNA studies of plague pits confirmed Y. pestis.",
+    "source": "Encyclopaedia Britannica",
+    "url": "https://en.wikipedia.org/wiki/Yersinia_pestis"
+  },
+  {
+    "id": "hist-0195",
+    "field": "History",
+    "subfield": "Early modern",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Which Italian city-state was ruled by an elected doge?",
+    "choices": [
+      "Florence",
+      "Venice",
+      "Milan",
+      "Naples"
+    ],
+    "answer": "Venice",
+    "explanation": "The office lasted from the 7th century to 1797.",
+    "source": "Encyclopaedia Britannica",
+    "url": "https://en.wikipedia.org/wiki/Doge_of_Venice"
+  },
+  {
+    "id": "hist-0196",
+    "field": "History",
+    "subfield": "Early modern",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What did the Spanish Inquisition, set up in 1478, mainly investigate?",
+    "choices": [
+      "Whether nobles were paying their taxes in full to the Spanish crown",
+      "Whether soldiers were deserting the armies fighting in the Low Countries",
+      "Whether merchants were trading illegally with the enemies of Spain",
+      "Whether converts to Christianity were secretly practising Judaism or Islam"
+    ],
+    "answer": "Whether converts to Christianity were secretly practising Judaism or Islam",
+    "explanation": "Its targets were conversos and moriscos above all.",
+    "source": "Encyclopaedia Britannica",
+    "url": "https://en.wikipedia.org/wiki/Spanish_Inquisition"
+  },
+  {
+    "id": "hist-0197",
+    "field": "History",
+    "subfield": "Early modern",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Which Inca emperor did Francisco Pizarro capture at Cajamarca in 1532?",
+    "choices": [
+      "Atahualpa",
+      "Manco Inca",
+      "Pachacuti",
+      "Huáscar"
+    ],
+    "answer": "Atahualpa",
+    "explanation": "He was executed in 1533 despite paying a room full of gold as ransom.",
+    "source": "Encyclopaedia Britannica",
+    "url": "https://en.wikipedia.org/wiki/Atahualpa"
+  },
+  {
+    "id": "hist-0198",
+    "field": "History",
+    "subfield": "Early modern",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Which English explorer led the first English circumnavigation, 1577–80?",
+    "choices": [
+      "Francis Drake",
+      "Henry Hudson",
+      "Walter Raleigh",
+      "John Cabot"
+    ],
+    "answer": "Francis Drake",
+    "explanation": "Elizabeth I knighted him aboard the Golden Hind.",
+    "source": "Encyclopaedia Britannica",
+    "url": "https://en.wikipedia.org/wiki/Francis_Drake"
+  },
+  {
+    "id": "hist-0199",
+    "field": "History",
+    "subfield": "Early modern",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What was the transatlantic 'triangular trade'?",
+    "choices": [
+      "Silver from Peru to Manila, silk from Manila to Acapulco, and spices back to Seville",
+      "Goods from Europe to Africa, enslaved people to the Americas, and produce back to Europe",
+      "Furs from Canada to France, wine from France to Britain, and wool back to Canada",
+      "Tea from China to Britain, cloth from Britain to India, and opium back to China"
+    ],
+    "answer": "Goods from Europe to Africa, enslaved people to the Americas, and produce back to Europe",
+    "explanation": "The middle passage was the voyage from Africa to the Americas.",
+    "source": "Encyclopaedia Britannica",
+    "url": "https://en.wikipedia.org/wiki/Triangular_trade"
+  },
+  {
+    "id": "hist-0200",
+    "field": "History",
+    "subfield": "Early modern",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Which country's East India Company was founded in 1602 as the VOC?",
+    "choices": [
+      "Portugal",
+      "The Kingdom of England",
+      "The Dutch Republic",
+      "France"
+    ],
+    "answer": "The Dutch Republic",
+    "explanation": "The Verenigde Oostindische Compagnie; the English company dates from 1600.",
+    "source": "Encyclopaedia Britannica",
+    "url": "https://en.wikipedia.org/wiki/Dutch_East_India_Company"
+  },
+  {
+    "id": "hist-0201",
+    "field": "History",
+    "subfield": "Modern",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Which French emperor was exiled to the island of Elba in 1814?",
+    "choices": [
+      "Charles X",
+      "Louis-Napoléon Bonaparte",
+      "Napoleon Bonaparte",
+      "Louis XVIII"
+    ],
+    "answer": "Napoleon Bonaparte",
+    "explanation": "He escaped in 1815 for the Hundred Days.",
+    "source": "Encyclopaedia Britannica",
+    "url": "https://en.wikipedia.org/wiki/Napoleon"
+  },
+  {
+    "id": "hist-0202",
+    "field": "History",
+    "subfield": "Modern",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What was the Industrial Revolution?",
+    "choices": [
+      "The shift to machine and factory production, beginning in 18th-century Britain",
+      "The move of farmers to new lands in the American West during the 19th century",
+      "The spread of printing that allowed books to be made cheaply in 15th-century Europe",
+      "The rise of guilds that regulated the crafts of medieval towns across Europe"
+    ],
+    "answer": "The shift to machine and factory production, beginning in 18th-century Britain",
+    "explanation": "Arnold Toynbee's 1884 lectures popularised the phrase.",
+    "source": "Encyclopaedia Britannica",
+    "url": "https://en.wikipedia.org/wiki/Industrial_Revolution"
+  },
+  {
+    "id": "hist-0203",
+    "field": "History",
+    "subfield": "Modern",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Which war was fought between the Union and the Confederacy from 1861 to 1865?",
+    "choices": [
+      "The Mexican–American War",
+      "The American Civil War",
+      "The Spanish–American War",
+      "The War of 1812"
+    ],
+    "answer": "The American Civil War",
+    "explanation": "It began at Fort Sumter in April 1861.",
+    "source": "Encyclopaedia Britannica",
+    "url": "https://en.wikipedia.org/wiki/American_Civil_War"
+  },
+  {
+    "id": "hist-0204",
+    "field": "History",
+    "subfield": "Modern",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Who was the British prime minister for most of the Second World War?",
+    "choices": [
+      "Anthony Eden",
+      "Neville Chamberlain",
+      "Clement Attlee",
+      "Winston Churchill"
+    ],
+    "answer": "Winston Churchill",
+    "explanation": "He took office in May 1940.",
+    "source": "Encyclopaedia Britannica",
+    "url": "https://en.wikipedia.org/wiki/Winston_Churchill"
+  },
+  {
+    "id": "hist-0205",
+    "field": "History",
+    "subfield": "Modern",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Which organization was founded in 1945 to replace the League of Nations?",
+    "choices": [
+      "The Warsaw Pact",
+      "The United Nations",
+      "NATO",
+      "The European Union"
+    ],
+    "answer": "The United Nations",
+    "explanation": "Its charter was signed at San Francisco in June 1945.",
+    "source": "Encyclopaedia Britannica",
+    "url": "https://en.wikipedia.org/wiki/United_Nations"
+  },
+  {
+    "id": "hist-0206",
+    "field": "History",
+    "subfield": "Modern",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Which US civil rights leader gave the 'I Have a Dream' speech in 1963?",
+    "choices": [
+      "Rosa Parks",
+      "Martin Luther King Jr.",
+      "John Lewis",
+      "Ralph David Abernathy"
+    ],
+    "answer": "Martin Luther King Jr.",
+    "explanation": "At the March on Washington.",
+    "source": "Encyclopaedia Britannica",
+    "url": "https://en.wikipedia.org/wiki/I_Have_a_Dream"
+  },
+  {
+    "id": "hist-0207",
+    "field": "History",
+    "subfield": "Modern",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Which country did the Khmer Rouge rule from 1975 to 1979?",
+    "choices": [
+      "Thailand",
+      "Cambodia",
+      "Laos",
+      "Vietnam"
+    ],
+    "answer": "Cambodia",
+    "explanation": "Under Pol Pot, about a quarter of the population died.",
+    "source": "Encyclopaedia Britannica",
+    "url": "https://en.wikipedia.org/wiki/Khmer_Rouge"
+  },
+  {
+    "id": "hist-0208",
+    "field": "History",
+    "subfield": "Modern",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "In which country did the 1979 revolution bring Ayatollah Khomeini to power?",
+    "choices": [
+      "Iraq",
+      "Iran",
+      "Afghanistan",
+      "Saudi Arabia"
+    ],
+    "answer": "Iran",
+    "explanation": "The Shah left in January 1979.",
+    "source": "Encyclopaedia Britannica",
+    "url": "https://en.wikipedia.org/wiki/Iranian_Revolution"
+  },
+  {
+    "id": "hist-0209",
+    "field": "History",
+    "subfield": "Modern",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Which empire collapsed after defeat in the First World War, leading to the Republic of Turkey?",
+    "choices": [
+      "The Mughal Empire",
+      "The Russian Empire",
+      "The Persian Empire",
+      "The Ottoman Empire"
+    ],
+    "answer": "The Ottoman Empire",
+    "explanation": "Atatürk proclaimed the republic in 1923.",
+    "source": "Encyclopaedia Britannica",
+    "url": "https://en.wikipedia.org/wiki/Dissolution_of_the_Ottoman_Empire"
+  },
+  {
+    "id": "hist-0210",
+    "field": "History",
+    "subfield": "History of science",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Who developed the first vaccine, against smallpox, using cowpox in 1796?",
+    "choices": [
+      "Edward Jenner",
+      "Louis Pasteur",
+      "Robert Koch",
+      "Joseph Lister"
+    ],
+    "answer": "Edward Jenner",
+    "explanation": "He inoculated James Phipps with matter from a cowpox sore.",
+    "source": "Encyclopaedia Britannica",
+    "url": "https://en.wikipedia.org/wiki/Edward_Jenner"
+  },
+  {
+    "id": "hist-0211",
+    "field": "History",
+    "subfield": "History of science",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Who invented the telephone, patented in 1876?",
+    "choices": [
+      "Samuel Morse",
+      "Nikola Tesla",
+      "Alexander Graham Bell",
+      "Thomas Alva Edison"
+    ],
+    "answer": "Alexander Graham Bell",
+    "explanation": "Elisha Gray filed a caveat the same day.",
+    "source": "Encyclopaedia Britannica",
+    "url": "https://en.wikipedia.org/wiki/Invention_of_the_telephone"
+  },
+  {
+    "id": "hist-0212",
+    "field": "History",
+    "subfield": "History of science",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Which Polish-French scientist won Nobel Prizes in both physics and chemistry?",
+    "choices": [
+      "Marie Curie",
+      "Dorothy Hodgkin",
+      "Irène Joliot-Curie",
+      "Lise Meitner"
+    ],
+    "answer": "Marie Curie",
+    "explanation": "Physics 1903, chemistry 1911.",
+    "source": "Encyclopaedia Britannica",
+    "url": "https://en.wikipedia.org/wiki/Marie_Curie"
+  },
+  {
+    "id": "hist-0213",
+    "field": "History",
+    "subfield": "Modern",
+    "tier": 1,
+    "format": "numeric",
+    "prompt": "In what year did the United States enter the First World War?",
+    "answer": "1917",
+    "toleranceAbs": 0,
+    "explanation": "The US declared war on Germany in April 1917.",
+    "source": "Encyclopaedia Britannica",
+    "url": "https://en.wikipedia.org/wiki/American_entry_into_World_War_I"
+  },
+  {
+    "id": "hist-0214",
+    "field": "History",
+    "subfield": "Ancient",
+    "tier": 1,
+    "format": "numeric",
+    "prompt": "In what year BCE did the Battle of Marathon take place?",
+    "answer": "490",
+    "toleranceAbs": 0,
+    "explanation": "Athens and Plataea defeated the Persian landing force.",
+    "source": "Herodotus, Histories VI",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Marathon"
+  },
+  {
+    "id": "hist-0215",
+    "field": "History",
+    "subfield": "Modern",
+    "tier": 1,
+    "format": "free_text",
+    "prompt": "Which Soviet leader ruled from the late 1920s until his death in 1953?",
+    "answer": "Joseph Stalin",
+    "accepted": [
+      "Stalin",
+      "Joseph Stalin",
+      "Josef Stalin",
+      "Iosif Stalin"
+    ],
+    "explanation": "He consolidated power after Lenin's death in 1924.",
+    "source": "Encyclopaedia Britannica",
+    "url": "https://en.wikipedia.org/wiki/Joseph_Stalin"
+  },
+  {
+    "id": "hist-0216",
+    "field": "History",
+    "subfield": "Medieval",
+    "tier": 1,
+    "format": "free_text",
+    "prompt": "Which Italian city's 'Duomo' got Brunelleschi's dome, finished in 1436?",
+    "answer": "Florence",
+    "accepted": [
+      "Florence",
+      "Firenze"
+    ],
+    "explanation": "Santa Maria del Fiore.",
+    "source": "Encyclopaedia Britannica",
+    "url": "https://en.wikipedia.org/wiki/Florence_Cathedral"
+  },
+  {
+    "id": "hist-0217",
+    "field": "History",
+    "subfield": "Modern",
+    "tier": 1,
+    "format": "ordering",
+    "prompt": "Put these wars in order of when they began, earliest first.",
+    "answer": "Crimean War → Franco-Prussian War → Boer War (Second) → Russo-Japanese War",
+    "items": [
+      "Crimean War",
+      "Franco-Prussian War",
+      "Boer War (Second)",
+      "Russo-Japanese War"
+    ],
+    "explanation": "1853, 1870, 1899 and 1904.",
+    "source": "Encyclopaedia Britannica",
+    "url": "https://en.wikipedia.org/wiki/Modern_history"
+  },
+  {
+    "id": "hist-0218",
+    "field": "History",
+    "subfield": "History of science",
+    "tier": 1,
+    "format": "ordering",
+    "prompt": "Put these inventions in order, earliest first.",
+    "answer": "Steam engine (Newcomen) → Electric telegraph (Morse) → Light bulb (Edison) → Transistor",
+    "items": [
+      "Steam engine (Newcomen)",
+      "Electric telegraph (Morse)",
+      "Light bulb (Edison)",
+      "Transistor"
+    ],
+    "explanation": "1712, 1837–44, 1879 and 1947.",
+    "source": "Encyclopaedia Britannica",
+    "url": "https://en.wikipedia.org/wiki/History_of_technology"
+  },
+  {
+    "id": "hist-0219",
+    "field": "History",
+    "subfield": "Early modern",
+    "tier": 1,
+    "format": "ordering",
+    "prompt": "Put these monarchs in order of accession, earliest first.",
+    "answer": "Henry VIII → Elizabeth I → James I → Charles I",
+    "items": [
+      "Henry VIII",
+      "Elizabeth I",
+      "James I",
+      "Charles I"
+    ],
+    "explanation": "1509, 1558, 1603 and 1625.",
+    "source": "Encyclopaedia Britannica",
+    "url": "https://en.wikipedia.org/wiki/List_of_English_monarchs"
+  },
+  {
+    "id": "hist-0220",
+    "field": "History",
+    "subfield": "Ancient",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What was the Delian League, founded in 478 BCE?",
+    "choices": [
+      "A religious league of states that managed the oracle and games at Delphi",
+      "An alliance of Greek states against Persia, which Athens turned into an empire",
+      "An alliance of Peloponnesian states led by Sparta to oppose the power of Athens",
+      "A union of Ionian cities that rebelled against Persian rule in 499 BCE"
+    ],
+    "answer": "An alliance of Greek states against Persia, which Athens turned into an empire",
+    "explanation": "Its treasury moved from Delos to Athens in 454 BCE.",
+    "source": "Thucydides I.96",
+    "url": "https://en.wikipedia.org/wiki/Delian_League"
+  },
+  {
+    "id": "hist-0221",
+    "field": "History",
+    "subfield": "Ancient",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "Which Roman general defeated Hannibal at Zama in 202 BCE?",
+    "choices": [
+      "Marcus Claudius Marcellus",
+      "Fabius Maximus",
+      "Scipio Africanus",
+      "Aemilius Paullus"
+    ],
+    "answer": "Scipio Africanus",
+    "explanation": "Fabius was 'the Delayer'; Paullus died at Cannae.",
+    "source": "Livy XXX",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Zama"
+  },
+  {
+    "id": "hist-0222",
+    "field": "History",
+    "subfield": "Ancient",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What did the 'Marian reforms' of c. 107 BCE do to the Roman army?",
+    "choices": [
+      "Replaced the legion with the phalanx, copied from Macedonian armies",
+      "Opened recruitment to landless citizens, making it more professional",
+      "Required every soldier to own land worth at least a set amount",
+      "Gave command of each legion to a slave freed for his loyal service"
+    ],
+    "answer": "Opened recruitment to landless citizens, making it more professional",
+    "explanation": "Attributed to Gaius Marius; historians now doubt how sudden the change was.",
+    "source": "Cambridge Ancient History, vol. IX",
+    "url": "https://en.wikipedia.org/wiki/Marian_reforms"
+  },
+  {
+    "id": "hist-0223",
+    "field": "History",
+    "subfield": "Ancient",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "Which Chinese dynasty is famous for the Terracotta Army buried with its first emperor?",
+    "choices": [
+      "Shang",
+      "Zhou",
+      "Qin",
+      "Han"
+    ],
+    "answer": "Qin",
+    "explanation": "Found near Xi'an in 1974.",
+    "source": "Encyclopaedia Britannica",
+    "url": "https://en.wikipedia.org/wiki/Terracotta_Army"
+  },
+  {
+    "id": "hist-0224",
+    "field": "History",
+    "subfield": "Ancient",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What was the Twelve Tables of Rome (c. 450 BCE)?",
+    "choices": [
+      "The calendar of festivals and market days used by the Roman people",
+      "The record of land given to soldiers when they retired from the army",
+      "The list of consuls for each year, kept by the high priest of Rome",
+      "The first written code of Roman law, displayed publicly in the Forum"
+    ],
+    "answer": "The first written code of Roman law, displayed publicly in the Forum",
+    "explanation": "The plebeians demanded the law be written down. The second option is the fasti.",
+    "source": "Cambridge Ancient History, vol. VII.2",
+    "url": "https://en.wikipedia.org/wiki/Twelve_Tables"
+  },
+  {
+    "id": "hist-0225",
+    "field": "History",
+    "subfield": "Ancient",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "Which Hellenistic kingdom was ruled from Pergamon?",
+    "choices": [
+      "The Attalid kingdom",
+      "The Ptolemaic kingdom",
+      "The Antigonid kingdom",
+      "The Seleucid kingdom"
+    ],
+    "answer": "The Attalid kingdom",
+    "explanation": "Attalus III bequeathed it to Rome in 133 BCE.",
+    "source": "Cambridge Ancient History, vol. VII.1",
+    "url": "https://en.wikipedia.org/wiki/Attalid_dynasty"
+  },
+  {
+    "id": "hist-0226",
+    "field": "History",
+    "subfield": "Medieval",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What did the 843 Treaty of Verdun do?",
+    "choices": [
+      "United the kingdoms of the East and West Franks under one ruler",
+      "Gave the lands of central Italy to the pope as a state of his own",
+      "Divided the Carolingian Empire among Louis the Pious's three sons",
+      "Ended the wars between the Franks and the Saxons under Charlemagne"
+    ],
+    "answer": "Divided the Carolingian Empire among Louis the Pious's three sons",
+    "explanation": "The last option is the Donation of Pepin (756).",
+    "source": "New Cambridge Medieval History, vol. II",
+    "url": "https://en.wikipedia.org/wiki/Treaty_of_Verdun"
+  },
+  {
+    "id": "hist-0227",
+    "field": "History",
+    "subfield": "Medieval",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "Which Norman adventurer founded a kingdom in southern Italy and Sicily, crowned in 1130?",
+    "choices": [
+      "Bohemond of Taranto",
+      "Roger II",
+      "Robert Guiscard",
+      "Tancred of Hauteville"
+    ],
+    "answer": "Roger II",
+    "explanation": "Robert Guiscard was his uncle; Bohemond led the First Crusade.",
+    "source": "New Cambridge Medieval History, vol. IV",
+    "url": "https://en.wikipedia.org/wiki/Roger_II_of_Sicily"
+  },
+  {
+    "id": "hist-0228",
+    "field": "History",
+    "subfield": "Medieval",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What were the Cathars?",
+    "choices": [
+      "A dualist Christian movement in southern France, crushed by the Albigensian Crusade",
+      "A Muslim dynasty that ruled Sicily before the Norman conquest",
+      "A Byzantine order of monks who guarded the holy places in Palestine for the emperor",
+      "A guild of Flemish weavers who rose against the counts of Flanders"
+    ],
+    "answer": "A dualist Christian movement in southern France, crushed by the Albigensian Crusade",
+    "explanation": "The crusade began in 1209.",
+    "source": "New Cambridge Medieval History, vol. V",
+    "url": "https://en.wikipedia.org/wiki/Catharism"
+  },
+  {
+    "id": "hist-0229",
+    "field": "History",
+    "subfield": "Medieval",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "Which Ethiopian king commissioned the rock-hewn churches of Lalibela?",
+    "choices": [
+      "Gebre Mesqel Lalibela",
+      "Ezana, king of Aksum",
+      "Menelik II",
+      "Zara Yaqob"
+    ],
+    "answer": "Gebre Mesqel Lalibela",
+    "explanation": "Late 12th to early 13th century, under the Zagwe dynasty. Ezana converted Aksum to Christianity.",
+    "source": "Encyclopaedia Britannica",
+    "url": "https://en.wikipedia.org/wiki/Lalibela"
+  },
+  {
+    "id": "hist-0230",
+    "field": "History",
+    "subfield": "Medieval",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What was the Golden Horde?",
+    "choices": [
+      "The Turkic dynasty that ruled Egypt and Syria after the end of the Ayyubids",
+      "The confederation of German cities that controlled trade in the Baltic",
+      "The Mongol khanate that ruled the Pontic–Caspian steppe and dominated Rus'",
+      "The Chinese army that defended the northern frontier against the Mongols"
+    ],
+    "answer": "The Mongol khanate that ruled the Pontic–Caspian steppe and dominated Rus'",
+    "explanation": "The second option is the Mamluks; the last the Hanse.",
+    "source": "New Cambridge Medieval History, vol. V",
+    "url": "https://en.wikipedia.org/wiki/Golden_Horde"
+  },
+  {
+    "id": "hist-0231",
+    "field": "History",
+    "subfield": "Medieval",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "Which Mali ruler founded the empire, defeating the Sosso at Kirina around 1235?",
+    "choices": [
+      "Sonni Ali",
+      "Mansa Musa",
+      "Sundiata Keita",
+      "Askia Muhammad"
+    ],
+    "answer": "Sundiata Keita",
+    "explanation": "The Epic of Sundiata is still told by griots. The last two ruled Songhai.",
+    "source": "Encyclopaedia Britannica",
+    "url": "https://en.wikipedia.org/wiki/Sundiata_Keita"
+  },
+  {
+    "id": "hist-0232",
+    "field": "History",
+    "subfield": "Medieval",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What was the Peasants' Revolt of 1381 in England sparked by?",
+    "choices": [
+      "The loss of Normandy to the French king",
+      "A plague that killed most of the landowners",
+      "The king's order to close all the monasteries and sell their land",
+      "A poll tax, levied for the third time in four years"
+    ],
+    "answer": "A poll tax, levied for the third time in four years",
+    "explanation": "Wat Tyler was killed at Smithfield.",
+    "source": "Encyclopaedia Britannica",
+    "url": "https://en.wikipedia.org/wiki/Peasants%27_Revolt"
+  },
+  {
+    "id": "hist-0233",
+    "field": "History",
+    "subfield": "Early modern",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What was the 1555 Peace of Augsburg's principle?",
+    "choices": [
+      "Pacta sunt servanda: treaties must be kept by those who sign them",
+      "Quod principi placuit legis habet vigorem: the prince's will is law",
+      "Cuius regio, eius religio: each prince chose his territory's religion",
+      "Rex in regno suo est imperator: each king is emperor in his realm"
+    ],
+    "answer": "Cuius regio, eius religio: each prince chose his territory's religion",
+    "explanation": "It recognized Lutheranism alongside Catholicism, but not Calvinism.",
+    "source": "New Cambridge Modern History, vol. II",
+    "url": "https://en.wikipedia.org/wiki/Peace_of_Augsburg"
+  },
+  {
+    "id": "hist-0234",
+    "field": "History",
+    "subfield": "Early modern",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What was the Defenestration of Prague in 1618 a trigger for?",
+    "choices": [
+      "The War of the Spanish Succession",
+      "The Eighty Years' War",
+      "The Hussite Wars",
+      "The Thirty Years' War"
+    ],
+    "answer": "The Thirty Years' War",
+    "explanation": "Protestant nobles threw two Catholic regents from a window.",
+    "source": "New Cambridge Modern History, vol. IV",
+    "url": "https://en.wikipedia.org/wiki/Defenestrations_of_Prague"
+  },
+  {
+    "id": "hist-0235",
+    "field": "History",
+    "subfield": "Early modern",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "Which Ming admiral led seven great voyages into the Indian Ocean, 1405–33?",
+    "choices": [
+      "Koxinga",
+      "Wang Zhi",
+      "Zheng He",
+      "Qi Jiguang"
+    ],
+    "answer": "Zheng He",
+    "explanation": "Koxinga (Zheng Chenggong) took Taiwan from the Dutch in 1662.",
+    "source": "Encyclopaedia Britannica",
+    "url": "https://en.wikipedia.org/wiki/Zheng_He"
+  },
+  {
+    "id": "hist-0236",
+    "field": "History",
+    "subfield": "Early modern",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "Which Japanese warlord began the unification of Japan, before his death at Honnō-ji in 1582?",
+    "choices": [
+      "Tokugawa Ieyasu",
+      "Toyotomi Hideyoshi",
+      "Oda Nobunaga",
+      "Takeda Shingen"
+    ],
+    "answer": "Oda Nobunaga",
+    "explanation": "Hideyoshi completed it; Ieyasu founded the shogunate.",
+    "source": "Encyclopaedia Britannica",
+    "url": "https://en.wikipedia.org/wiki/Oda_Nobunaga"
+  },
+  {
+    "id": "hist-0237",
+    "field": "History",
+    "subfield": "Early modern",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What was the War of the Spanish Succession (1701–14) fought over?",
+    "choices": [
+      "Who would inherit Spain after the childless Charles II",
+      "Whether Portugal would be ruled again from Madrid",
+      "Whether Spain could keep its colonies in the Americas",
+      "Which branch of the Habsburgs would rule the Netherlands"
+    ],
+    "answer": "Who would inherit Spain after the childless Charles II",
+    "explanation": "The Bourbon Philip V kept the throne at the Treaty of Utrecht.",
+    "source": "New Cambridge Modern History, vol. VI",
+    "url": "https://en.wikipedia.org/wiki/War_of_the_Spanish_Succession"
+  },
+  {
+    "id": "hist-0238",
+    "field": "History",
+    "subfield": "Early modern",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What were the Janissaries?",
+    "choices": [
+      "Palace eunuchs who guarded the sultan's harem in the Topkapı Palace",
+      "Mounted Ottoman archers raised from Turkic nomads on the Anatolian frontier",
+      "Elite Ottoman infantry, first recruited from Christian boys through the devshirme",
+      "Hired Venetian sailors who crewed the Ottoman galleys in the Mediterranean"
+    ],
+    "answer": "Elite Ottoman infantry, first recruited from Christian boys through the devshirme",
+    "explanation": "Mahmud II abolished the corps in 1826.",
+    "source": "Encyclopaedia Britannica",
+    "url": "https://en.wikipedia.org/wiki/Janissary"
+  },
+  {
+    "id": "hist-0239",
+    "field": "History",
+    "subfield": "Early modern",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "Which Safavid shah made Isfahan his capital in 1598?",
+    "choices": [
+      "Abbas I",
+      "Tahmasp I",
+      "Ismail I",
+      "Nader Shah"
+    ],
+    "answer": "Abbas I",
+    "explanation": "He built the great Naqsh-e Jahan square there. Nader Shah was an Afsharid.",
+    "source": "Encyclopaedia Britannica",
+    "url": "https://en.wikipedia.org/wiki/Abbas_the_Great"
+  },
+  {
+    "id": "hist-0240",
+    "field": "History",
+    "subfield": "Modern",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What was the Kulturkampf in 1870s Germany?",
+    "choices": [
+      "Bismarck's policy of building a navy to rival Britain's fleet",
+      "Bismarck's attempt to ban the Social Democratic Party by law",
+      "Bismarck's struggle against the political power of the Catholic Church",
+      "Bismarck's campaign to make German the only language of schools in Poland"
+    ],
+    "answer": "Bismarck's struggle against the political power of the Catholic Church",
+    "explanation": "The anti-socialist laws came in 1878.",
+    "source": "Encyclopaedia Britannica",
+    "url": "https://en.wikipedia.org/wiki/Kulturkampf"
+  },
+  {
+    "id": "hist-0241",
+    "field": "History",
+    "subfield": "Modern",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "Which 1904 agreement settled colonial disputes between Britain and France?",
+    "choices": [
+      "The Reinsurance Treaty",
+      "The Entente Cordiale",
+      "The Dual Alliance",
+      "The Triple Alliance"
+    ],
+    "answer": "The Entente Cordiale",
+    "explanation": "Britain took a free hand in Egypt, France in Morocco.",
+    "source": "Encyclopaedia Britannica",
+    "url": "https://en.wikipedia.org/wiki/Entente_Cordiale"
+  },
+  {
+    "id": "hist-0242",
+    "field": "History",
+    "subfield": "Modern",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What was the Dreyfus affair?",
+    "choices": [
+      "The wrongful conviction of a Jewish French army officer for treason",
+      "The scandal over the sale of honours by a French president's son-in-law",
+      "The bankruptcy of the company building the Panama Canal for France",
+      "The mutiny of French troops at the front in the spring of 1917"
+    ],
+    "answer": "The wrongful conviction of a Jewish French army officer for treason",
+    "explanation": "Zola's 'J'accuse…!' appeared in 1898. The second is the Panama scandal; the third the Wilson affair.",
+    "source": "Encyclopaedia Britannica",
+    "url": "https://en.wikipedia.org/wiki/Dreyfus_affair"
+  },
+  {
+    "id": "hist-0243",
+    "field": "History",
+    "subfield": "Modern",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What was the Long March (1934–35)?",
+    "choices": [
+      "The Nationalists' withdrawal from Nanjing to Chongqing",
+      "The Japanese army's advance from Manchuria to Beijing",
+      "The Chinese Communists' retreat from Jiangxi to Shaanxi",
+      "The Communists' final march on Beijing to take power"
+    ],
+    "answer": "The Chinese Communists' retreat from Jiangxi to Shaanxi",
+    "explanation": "It raised Mao Zedong to the party's leadership.",
+    "source": "Encyclopaedia Britannica",
+    "url": "https://en.wikipedia.org/wiki/Long_March"
+  },
+  {
+    "id": "hist-0244",
+    "field": "History",
+    "subfield": "Modern",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "Which 1956 crisis saw Britain, France and Israel invade Egypt?",
+    "choices": [
+      "The Suez Crisis",
+      "The Aden Emergency",
+      "The Yom Kippur War",
+      "The Six-Day War"
+    ],
+    "answer": "The Suez Crisis",
+    "explanation": "US pressure forced a withdrawal.",
+    "source": "Encyclopaedia Britannica",
+    "url": "https://en.wikipedia.org/wiki/Suez_Crisis"
+  },
+  {
+    "id": "hist-0245",
+    "field": "History",
+    "subfield": "Modern",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What was the Prague Spring of 1968?",
+    "choices": [
+      "A strike by Polish shipyard workers that led to the Solidarity union",
+      "A period of reform in Czechoslovakia, ended by a Warsaw Pact invasion",
+      "A wave of student protests that brought down the government of France",
+      "An uprising in Hungary against Soviet rule, crushed by Soviet tanks"
+    ],
+    "answer": "A period of reform in Czechoslovakia, ended by a Warsaw Pact invasion",
+    "explanation": "Under Alexander Dubček, 'socialism with a human face'. Hungary was 1956; Solidarity 1980.",
+    "source": "Encyclopaedia Britannica",
+    "url": "https://en.wikipedia.org/wiki/Prague_Spring"
+  },
+  {
+    "id": "hist-0246",
+    "field": "History",
+    "subfield": "Modern",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "Which Mexican president was overthrown at the start of the Mexican Revolution in 1911?",
+    "choices": [
+      "Francisco Madero",
+      "Porfirio Díaz",
+      "Victoriano Huerta",
+      "Benito Juárez"
+    ],
+    "answer": "Porfirio Díaz",
+    "explanation": "Madero led the revolt and then became president.",
+    "source": "Encyclopaedia Britannica",
+    "url": "https://en.wikipedia.org/wiki/Porfirio_Díaz"
+  },
+  {
+    "id": "hist-0247",
+    "field": "History",
+    "subfield": "Modern",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What was the 'Scramble for Africa' mostly over by?",
+    "choices": [
+      "About 1800",
+      "About 1914",
+      "About 1960",
+      "About 1850"
+    ],
+    "answer": "About 1914",
+    "explanation": "By 1914 only Ethiopia and Liberia were independent.",
+    "source": "Encyclopaedia Britannica",
+    "url": "https://en.wikipedia.org/wiki/Scramble_for_Africa"
+  },
+  {
+    "id": "hist-0248",
+    "field": "History",
+    "subfield": "History of science",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "Who discovered the electron, in 1897?",
+    "choices": [
+      "James Chadwick",
+      "J. J. Thomson",
+      "Ernest Rutherford",
+      "Robert Millikan"
+    ],
+    "answer": "J. J. Thomson",
+    "explanation": "Rutherford found the nucleus; Chadwick the neutron; Millikan measured the charge.",
+    "source": "Encyclopaedia Britannica",
+    "url": "https://en.wikipedia.org/wiki/Electron"
+  },
+  {
+    "id": "hist-0249",
+    "field": "History",
+    "subfield": "History of science",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "Which Persian polymath wrote The Canon of Medicine, used in Europe for centuries?",
+    "choices": [
+      "al-Biruni",
+      "Avicenna (Ibn Sina)",
+      "al-Khwarizmi",
+      "al-Razi (Rhazes) of Ray"
+    ],
+    "answer": "Avicenna (Ibn Sina)",
+    "explanation": "It was finished in 1025.",
+    "source": "Encyclopaedia Britannica",
+    "url": "https://en.wikipedia.org/wiki/The_Canon_of_Medicine"
+  },
+  {
+    "id": "hist-0250",
+    "field": "History",
+    "subfield": "Medieval",
+    "tier": 2,
+    "format": "numeric",
+    "prompt": "In what year did the First Crusade capture Jerusalem?",
+    "answer": "1099",
+    "toleranceAbs": 0,
+    "explanation": "On 15 July 1099.",
+    "source": "New Cambridge Medieval History, vol. IV",
+    "url": "https://en.wikipedia.org/wiki/Siege_of_Jerusalem_(1099)"
+  },
+  {
+    "id": "hist-0251",
+    "field": "History",
+    "subfield": "Modern",
+    "tier": 2,
+    "format": "numeric",
+    "prompt": "In what year did the Suez Canal open?",
+    "answer": "1869",
+    "toleranceAbs": 0,
+    "explanation": "It opened on 17 November 1869.",
+    "source": "Encyclopaedia Britannica",
+    "url": "https://en.wikipedia.org/wiki/Suez_Canal"
+  },
+  {
+    "id": "hist-0252",
+    "field": "History",
+    "subfield": "Ancient",
+    "tier": 2,
+    "format": "free_text",
+    "prompt": "Which Roman emperor made Christianity the official religion of the empire by the Edict of Thessalonica (380)?",
+    "answer": "Theodosius I",
+    "accepted": [
+      "Theodosius",
+      "Theodosius I",
+      "Theodosius the Great"
+    ],
+    "explanation": "It made Nicene Christianity the state religion.",
+    "source": "Encyclopaedia Britannica",
+    "url": "https://en.wikipedia.org/wiki/Edict_of_Thessalonica"
+  },
+  {
+    "id": "hist-0253",
+    "field": "History",
+    "subfield": "Early modern",
+    "tier": 2,
+    "format": "free_text",
+    "prompt": "Which Swedish king, killed at Lützen in 1632, intervened in the Thirty Years' War?",
+    "answer": "Gustavus Adolphus",
+    "accepted": [
+      "Gustavus Adolphus",
+      "Gustav II Adolf",
+      "Gustav Adolf",
+      "Gustavus II Adolphus"
+    ],
+    "explanation": "He won at Breitenfeld in 1631.",
+    "source": "New Cambridge Modern History, vol. IV",
+    "url": "https://en.wikipedia.org/wiki/Gustavus_Adolphus"
+  },
+  {
+    "id": "hist-0254",
+    "field": "History",
+    "subfield": "Modern",
+    "tier": 2,
+    "format": "free_text",
+    "prompt": "Which Ethiopian emperor defeated Italy at the Battle of Adwa in 1896?",
+    "answer": "Menelik II",
+    "accepted": [
+      "Menelik",
+      "Menelik II"
+    ],
+    "explanation": "It secured Ethiopia's independence.",
+    "source": "Encyclopaedia Britannica",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Adwa"
+  },
+  {
+    "id": "hist-0255",
+    "field": "History",
+    "subfield": "Ancient",
+    "tier": 2,
+    "format": "ordering",
+    "prompt": "Put these Roman figures in order of birth, earliest first.",
+    "answer": "Cato the Elder → Sulla → Augustus → Trajan",
+    "items": [
+      "Cato the Elder",
+      "Sulla",
+      "Augustus",
+      "Trajan"
+    ],
+    "explanation": "234 BCE, 138 BCE, 63 BCE and 53 CE.",
+    "source": "Cambridge Ancient History",
+    "url": "https://en.wikipedia.org/wiki/Ancient_Rome"
+  },
+  {
+    "id": "hist-0256",
+    "field": "History",
+    "subfield": "Modern",
+    "tier": 2,
+    "format": "ordering",
+    "prompt": "Put these treaties in order, earliest first.",
+    "answer": "Treaty of Paris (1783) → Treaty of Versailles (1919) → Treaty of Rome (1957) → Maastricht Treaty",
+    "items": [
+      "Treaty of Paris (1783)",
+      "Treaty of Versailles (1919)",
+      "Treaty of Rome (1957)",
+      "Maastricht Treaty"
+    ],
+    "explanation": "1783, 1919, 1957 and 1992.",
+    "source": "Encyclopaedia Britannica",
+    "url": "https://en.wikipedia.org/wiki/List_of_treaties"
+  },
+  {
+    "id": "hist-0257",
+    "field": "History",
+    "subfield": "Ancient",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "What was the 'Peace of Callias' (c. 449 BCE), whose existence historians debate?",
+    "choices": [
+      "An alliance said to bind Macedon to Athens against Thebes",
+      "A truce said to end the first war between Athens and Sparta",
+      "A pact said to unite the cities of Sicily against Carthage",
+      "A treaty said to end hostilities between Athens and Persia"
+    ],
+    "answer": "A treaty said to end hostilities between Athens and Persia",
+    "explanation": "Theopompus already called it a forgery. The Thirty Years' Peace with Sparta was 446/445.",
+    "source": "Cambridge Ancient History, vol. V",
+    "url": "https://en.wikipedia.org/wiki/Peace_of_Callias"
+  },
+  {
+    "id": "hist-0258",
+    "field": "History",
+    "subfield": "Ancient",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "Which Roman emperor issued the Constitutio Antoniniana (212 CE)?",
+    "choices": [
+      "Marcus Aurelius",
+      "Hadrian",
+      "Caracalla",
+      "Septimius Severus"
+    ],
+    "answer": "Caracalla",
+    "explanation": "It granted citizenship to almost all free inhabitants of the empire.",
+    "source": "Cambridge Ancient History, vol. XII",
+    "url": "https://en.wikipedia.org/wiki/Constitutio_Antoniniana"
+  },
+  {
+    "id": "hist-0259",
+    "field": "History",
+    "subfield": "Medieval",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "What was the Byzantine 'theme' system?",
+    "choices": [
+      "Tax districts run by bishops on behalf of the emperor in Constantinople",
+      "Trading quarters granted to Italian merchants in Byzantine ports",
+      "Military districts where soldiers held land in return for service",
+      "Circus factions, such as the Blues and Greens, that held political power"
+    ],
+    "answer": "Military districts where soldiers held land in return for service",
+    "explanation": "It developed in the 7th century after the Arab conquests.",
+    "source": "New Cambridge Medieval History, vol. II",
+    "url": "https://en.wikipedia.org/wiki/Theme_(Byzantine_district)"
+  },
+  {
+    "id": "hist-0260",
+    "field": "History",
+    "subfield": "Medieval",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "What was the 'Anarchy' in 12th-century England?",
+    "choices": [
+      "The struggle between Henry II and Thomas Becket over the clergy",
+      "The rising of the northern earls against William the Conqueror",
+      "The civil war between Stephen and the Empress Matilda over the throne",
+      "The rebellion of the barons against King John that led to Magna Carta"
+    ],
+    "answer": "The civil war between Stephen and the Empress Matilda over the throne",
+    "explanation": "1135/1138–1153, ended by the Treaty of Wallingford.",
+    "source": "New Cambridge Medieval History, vol. IV",
+    "url": "https://en.wikipedia.org/wiki/The_Anarchy"
+  },
+  {
+    "id": "hist-0261",
+    "field": "History",
+    "subfield": "Medieval",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "Which Sicilian revolt of 1282 drove out the Angevins and brought in Aragon?",
+    "choices": [
+      "The Sicilian Vespers",
+      "The Revolt of the Comuneros",
+      "The Jacquerie",
+      "The Ciompi revolt"
+    ],
+    "answer": "The Sicilian Vespers",
+    "explanation": "The Ciompi were Florentine wool-workers (1378); the Jacquerie French peasants (1358).",
+    "source": "New Cambridge Medieval History, vol. V",
+    "url": "https://en.wikipedia.org/wiki/Sicilian_Vespers"
+  },
+  {
+    "id": "hist-0262",
+    "field": "History",
+    "subfield": "Medieval",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "Which Delhi sultan moved his capital to Daulatabad in 1327?",
+    "choices": [
+      "Muhammad bin Tughluq",
+      "Iltutmish",
+      "Alauddin Khalji",
+      "Firuz Shah Tughluq"
+    ],
+    "answer": "Muhammad bin Tughluq",
+    "explanation": "He also issued token copper coins. The move failed and the capital returned to Delhi.",
+    "source": "Encyclopaedia Britannica",
+    "url": "https://en.wikipedia.org/wiki/Muhammad_bin_Tughluq"
+  },
+  {
+    "id": "hist-0263",
+    "field": "History",
+    "subfield": "Early modern",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "What was the 'Price Revolution' of 16th-century Europe?",
+    "choices": [
+      "A long period of inflation, linked to population growth and American silver",
+      "A rebellion of merchants against the taxes levied by the Spanish crown",
+      "A reform that fixed the prices of bread and wine in every market town",
+      "A sudden collapse of grain prices after a run of exceptionally good harvests"
+    ],
+    "answer": "A long period of inflation, linked to population growth and American silver",
+    "explanation": "Earl J. Hamilton's 1934 study tied it to silver; later historians stress population.",
+    "source": "New Cambridge Modern History, vol. II",
+    "url": "https://en.wikipedia.org/wiki/Price_revolution"
+  },
+  {
+    "id": "hist-0264",
+    "field": "History",
+    "subfield": "Early modern",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "What was the Treaty of Karlowitz (1699)?",
+    "choices": [
+      "The peace in which the Ottomans first ceded large lands, including most of Hungary",
+      "The peace in which Russia first gained access to the Baltic Sea from a defeated Sweden",
+      "The peace in which Poland lost Ukraine east of the Dnieper to Russia",
+      "The peace in which Spain recognized the independence of Portugal"
+    ],
+    "answer": "The peace in which the Ottomans first ceded large lands, including most of Hungary",
+    "explanation": "The second is Nystad (1721); the third Lisbon (1668); the last Andrusovo (1667).",
+    "source": "New Cambridge Modern History, vol. VI",
+    "url": "https://en.wikipedia.org/wiki/Treaty_of_Karlowitz"
+  },
+  {
+    "id": "hist-0265",
+    "field": "History",
+    "subfield": "Early modern",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "Who was acclaimed king when Portugal broke away from Spanish rule in 1640?",
+    "choices": [
+      "Afonso VI of Braganza",
+      "John IV of Braganza",
+      "Peter II of Braganza",
+      "Sebastian I of Aviz"
+    ],
+    "answer": "John IV of Braganza",
+    "explanation": "The Duke of Braganza was acclaimed in December 1640. Afonso VI and Peter II were his sons.",
+    "source": "New Cambridge Modern History, vol. IV",
+    "url": "https://en.wikipedia.org/wiki/Portuguese_Restoration_War"
+  },
+  {
+    "id": "hist-0266",
+    "field": "History",
+    "subfield": "Modern",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "What was the 1867 Ausgleich?",
+    "choices": [
+      "The treaty that ended the war between Prussia and Austria",
+      "The reform that freed the serfs throughout the Russian Empire",
+      "The law that gave all German men the vote for the Reichstag",
+      "The compromise that created the Dual Monarchy of Austria-Hungary"
+    ],
+    "answer": "The compromise that created the Dual Monarchy of Austria-Hungary",
+    "explanation": "Emancipation in Russia came in 1861; Prague ended the 1866 war.",
+    "source": "Encyclopaedia Britannica",
+    "url": "https://en.wikipedia.org/wiki/Austro-Hungarian_Compromise_of_1867"
+  },
+  {
+    "id": "hist-0267",
+    "field": "History",
+    "subfield": "Modern",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "Which 1919 movement in China began with student protests against the Versailles settlement?",
+    "choices": [
+      "The May Fourth Movement",
+      "The Hundred Days' Reform",
+      "The New Life Movement",
+      "The Self-Strengthening Movement"
+    ],
+    "answer": "The May Fourth Movement",
+    "explanation": "Versailles gave Germany's Shandong rights to Japan.",
+    "source": "Encyclopaedia Britannica",
+    "url": "https://en.wikipedia.org/wiki/May_Fourth_Movement"
+  },
+  {
+    "id": "hist-0268",
+    "field": "History",
+    "subfield": "Modern",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "What was the 'Fashoda incident' of 1898?",
+    "choices": [
+      "A clash between German and French troops in the port of Agadir",
+      "A standoff between British and French forces on the Upper Nile",
+      "A mutiny of Indian troops at a British fort in Sudan",
+      "A naval battle between Italy and Ottoman Turkey off Libya"
+    ],
+    "answer": "A standoff between British and French forces on the Upper Nile",
+    "explanation": "France backed down, opening the way to the Entente. The second option recalls the Moroccan crises.",
+    "source": "Encyclopaedia Britannica",
+    "url": "https://en.wikipedia.org/wiki/Fashoda_incident"
+  },
+  {
+    "id": "hist-0269",
+    "field": "History",
+    "subfield": "History of science",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "Which 1859 experiment by Louis Pasteur, with swan-necked flasks, argued against what?",
+    "choices": [
+      "Germ theory",
+      "Fermentation by yeast",
+      "Spontaneous generation",
+      "Vaccination"
+    ],
+    "answer": "Spontaneous generation",
+    "explanation": "He supported germ theory and showed yeast caused fermentation.",
+    "source": "Encyclopaedia Britannica",
+    "url": "https://en.wikipedia.org/wiki/Spontaneous_generation"
+  },
+  {
+    "id": "hist-0270",
+    "field": "History",
+    "subfield": "Medieval",
+    "tier": 3,
+    "format": "numeric",
+    "prompt": "In what year was the Treaty of Wallingford agreed, ending the Anarchy?",
+    "answer": "1153",
+    "toleranceAbs": 0,
+    "explanation": "Henry, son of Matilda, was to succeed Stephen.",
+    "source": "New Cambridge Medieval History, vol. IV",
+    "url": "https://en.wikipedia.org/wiki/Treaty_of_Wallingford"
+  },
+  {
+    "id": "hist-0271",
+    "field": "History",
+    "subfield": "Early modern",
+    "tier": 3,
+    "format": "numeric",
+    "prompt": "In what year did the Battle of the White Mountain crush the Bohemian revolt?",
+    "answer": "1620",
+    "toleranceAbs": 0,
+    "explanation": "Frederick V, the 'Winter King', fled.",
+    "source": "New Cambridge Modern History, vol. IV",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_White_Mountain"
+  },
+  {
+    "id": "hist-0272",
+    "field": "History",
+    "subfield": "Early modern",
+    "tier": 3,
+    "format": "free_text",
+    "prompt": "What Quechua name is given to the Inca road system, which ran some 30,000 km?",
+    "answer": "Qhapaq Ñan",
+    "accepted": [
+      "Qhapaq Ñan",
+      "Qhapaq Nan",
+      "Capac Nan",
+      "Capac Ñan",
+      "Qhapaq Ñan"
+    ],
+    "explanation": "It is a UNESCO World Heritage Site (2014).",
+    "source": "Encyclopaedia Britannica",
+    "url": "https://en.wikipedia.org/wiki/Inca_road_system"
+  },
+  {
+    "id": "hist-0273",
+    "field": "History",
+    "subfield": "Medieval",
+    "tier": 3,
+    "format": "ordering",
+    "prompt": "Put these Islamic dynasties in order of founding, earliest first.",
+    "answer": "Umayyad Caliphate → Abbasid Caliphate → Fatimid Caliphate → Mamluk Sultanate",
+    "items": [
+      "Umayyad Caliphate",
+      "Abbasid Caliphate",
+      "Fatimid Caliphate",
+      "Mamluk Sultanate"
+    ],
+    "explanation": "661, 750, 909 and 1250.",
+    "source": "Encyclopaedia Britannica",
+    "url": "https://en.wikipedia.org/wiki/List_of_Muslim_dynasties"
   }
 ]

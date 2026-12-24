@@ -3289,5 +3289,1613 @@
     "explanation": "Turing 1936, Shannon 1948, Cook 1971 and Shor 1994.",
     "source": "Sipser, Introduction to the Theory of Computation",
     "url": "https://en.wikipedia.org/wiki/Timeline_of_algorithms"
+  },
+  {
+    "id": "cs-0183",
+    "field": "Computer science",
+    "subfield": "Algorithms and complexity",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Which sorting algorithm repeatedly swaps adjacent items that are out of order?",
+    "choices": [
+      "Bubble sort",
+      "Heapsort",
+      "Merge sort, top-down",
+      "Quicksort"
+    ],
+    "answer": "Bubble sort",
+    "explanation": "It takes O(n²) time in the worst case and is mostly used for teaching.",
+    "source": "Cormen et al., Introduction to Algorithms",
+    "url": "https://en.wikipedia.org/wiki/Bubble_sort"
+  },
+  {
+    "id": "cs-0184",
+    "field": "Computer science",
+    "subfield": "Algorithms and complexity",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What does 'divide and conquer' mean as an algorithm design strategy?",
+    "choices": [
+      "Split a problem into smaller subproblems, solve them, and combine the results",
+      "Try every possible solution in turn and keep the best one that is found at the end",
+      "Store the answers to overlapping subproblems so none is solved twice",
+      "Make the locally best choice at each step without looking back at all"
+    ],
+    "answer": "Split a problem into smaller subproblems, solve them, and combine the results",
+    "explanation": "Merge sort and quicksort are classic examples. The others are brute force, greedy and dynamic programming.",
+    "source": "Cormen et al., Introduction to Algorithms, ch. 4",
+    "url": "https://en.wikipedia.org/wiki/Divide-and-conquer_algorithm"
+  },
+  {
+    "id": "cs-0185",
+    "field": "Computer science",
+    "subfield": "Algorithms and complexity",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What is an algorithm?",
+    "choices": [
+      "A table of data stored in a computer's main memory",
+      "A finite sequence of well-defined steps for solving a problem",
+      "A program written in a particular programming language",
+      "A piece of hardware inside the processor that carries out arithmetic operations"
+    ],
+    "answer": "A finite sequence of well-defined steps for solving a problem",
+    "explanation": "The word comes from the name of the mathematician al-Khwārizmī.",
+    "source": "Cormen et al., Introduction to Algorithms, ch. 1",
+    "url": "https://en.wikipedia.org/wiki/Algorithm"
+  },
+  {
+    "id": "cs-0186",
+    "field": "Computer science",
+    "subfield": "Data structures",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "In a binary search tree, where are keys smaller than a node's key stored?",
+    "choices": [
+      "In a separate list",
+      "In its left subtree",
+      "In its parent node",
+      "In its right subtree"
+    ],
+    "answer": "In its left subtree",
+    "explanation": "Larger keys go in the right subtree, so an in-order walk gives sorted output.",
+    "source": "Cormen et al., Introduction to Algorithms, §12.1",
+    "url": "https://en.wikipedia.org/wiki/Binary_search_tree"
+  },
+  {
+    "id": "cs-0187",
+    "field": "Computer science",
+    "subfield": "Data structures",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What is the root of a tree data structure?",
+    "choices": [
+      "The single node with no parent",
+      "A node with no children",
+      "The last node added to the tree",
+      "The node holding the largest key"
+    ],
+    "answer": "The single node with no parent",
+    "explanation": "Nodes with no children are leaves.",
+    "source": "Cormen et al., Introduction to Algorithms, App. B",
+    "url": "https://en.wikipedia.org/wiki/Tree_(data_structure)"
+  },
+  {
+    "id": "cs-0188",
+    "field": "Computer science",
+    "subfield": "Data structures",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What is the main drawback of a plain array compared with a linked list?",
+    "choices": [
+      "Inserting in the middle requires shifting many elements",
+      "Reading an element by its index position takes linear time",
+      "It cannot store numbers, only text",
+      "It uses more memory per element on average"
+    ],
+    "answer": "Inserting in the middle requires shifting many elements",
+    "explanation": "Arrays allow O(1) indexing; linked lists allow O(1) insertion at a known node.",
+    "source": "Cormen et al., Introduction to Algorithms, §10.2",
+    "url": "https://en.wikipedia.org/wiki/Array_(data_structure)"
+  },
+  {
+    "id": "cs-0189",
+    "field": "Computer science",
+    "subfield": "Systems",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What does a CPU do?",
+    "choices": [
+      "Displays images on a screen",
+      "Executes the instructions of programs",
+      "Connects the computer to the internet",
+      "Stores files when the power is off"
+    ],
+    "answer": "Executes the instructions of programs",
+    "explanation": "The central processing unit fetches, decodes and executes instructions.",
+    "source": "Bryant and O'Hallaron, Computer Systems: A Programmer's Perspective, ch. 1",
+    "url": "https://en.wikipedia.org/wiki/Central_processing_unit"
+  },
+  {
+    "id": "cs-0190",
+    "field": "Computer science",
+    "subfield": "Systems",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What is the main difference between RAM and a solid-state drive?",
+    "choices": [
+      "RAM is used only for graphics; an SSD is used only for programs",
+      "RAM stores data permanently even when off; an SSD loses its data when switched off",
+      "RAM is slower than an SSD but holds much more data per dollar",
+      "RAM is fast and loses its contents without power; an SSD keeps data"
+    ],
+    "answer": "RAM is fast and loses its contents without power; an SSD keeps data",
+    "explanation": "Main memory is volatile; flash storage is non-volatile.",
+    "source": "Bryant and O'Hallaron, Computer Systems: A Programmer's Perspective, ch. 6",
+    "url": "https://en.wikipedia.org/wiki/Random-access_memory"
+  },
+  {
+    "id": "cs-0191",
+    "field": "Computer science",
+    "subfield": "Systems",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What is an operating system?",
+    "choices": [
+      "Software that manages hardware and provides services to programs",
+      "The physical chip on the motherboard that carries out a computer's instructions",
+      "A program that protects a computer from viruses",
+      "A program that translates code from one language to another"
+    ],
+    "answer": "Software that manages hardware and provides services to programs",
+    "explanation": "Examples include Linux, Windows and macOS.",
+    "source": "Silberschatz, Galvin and Gagne, Operating System Concepts, ch. 1",
+    "url": "https://en.wikipedia.org/wiki/Operating_system"
+  },
+  {
+    "id": "cs-0192",
+    "field": "Computer science",
+    "subfield": "Systems",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What is a GPU especially good at?",
+    "choices": [
+      "Running many simple calculations in parallel",
+      "Running one long sequential task very quickly",
+      "Managing connections to the network",
+      "Storing large amounts of data permanently"
+    ],
+    "answer": "Running many simple calculations in parallel",
+    "explanation": "Graphics and neural networks both need huge numbers of parallel operations.",
+    "source": "Hennessy and Patterson, Computer Architecture: A Quantitative Approach, ch. 4",
+    "url": "https://en.wikipedia.org/wiki/Graphics_processing_unit"
+  },
+  {
+    "id": "cs-0193",
+    "field": "Computer science",
+    "subfield": "Systems",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What is open-source software?",
+    "choices": [
+      "Software that is free to download but whose code is kept secret",
+      "Software written by a government for public use only",
+      "Software whose source code anyone may read, change and share",
+      "Software that runs only in a web browser and not on a desktop"
+    ],
+    "answer": "Software whose source code anyone may read, change and share",
+    "explanation": "Linux and Firefox are examples. Free-of-charge closed software is 'freeware'.",
+    "source": "Ceruzzi, A History of Modern Computing",
+    "url": "https://en.wikipedia.org/wiki/Open-source_software"
+  },
+  {
+    "id": "cs-0194",
+    "field": "Computer science",
+    "subfield": "Networks",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What does a web browser use a URL for?",
+    "choices": [
+      "Locating a resource on the web",
+      "Storing passwords for websites",
+      "Compressing images for download",
+      "Encrypting a page before sending it"
+    ],
+    "answer": "Locating a resource on the web",
+    "explanation": "A URL names the scheme, host and path, as in https://example.com/page.",
+    "source": "Kurose and Ross, Computer Networking: A Top-Down Approach, §2.2",
+    "url": "https://en.wikipedia.org/wiki/URL"
+  },
+  {
+    "id": "cs-0195",
+    "field": "Computer science",
+    "subfield": "Networks",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What is Wi-Fi?",
+    "choices": [
+      "Wireless local networking based on IEEE 802.11 standards",
+      "A protocol that sends email between mail servers",
+      "A cable that connects a computer directly to a router in the same building",
+      "A service that turns domain names into addresses"
+    ],
+    "answer": "Wireless local networking based on IEEE 802.11 standards",
+    "explanation": "Wi-Fi Alliance certifies devices. The last option is DNS; the third is SMTP.",
+    "source": "Kurose and Ross, Computer Networking: A Top-Down Approach, §7.3",
+    "url": "https://en.wikipedia.org/wiki/Wi-Fi"
+  },
+  {
+    "id": "cs-0196",
+    "field": "Computer science",
+    "subfield": "Networks",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What is a firewall?",
+    "choices": [
+      "A program that copies files to a backup server each night",
+      "A protocol that encrypts email messages",
+      "A system that filters network traffic according to rules",
+      "A device that boosts a weak wireless signal"
+    ],
+    "answer": "A system that filters network traffic according to rules",
+    "explanation": "Firewalls can be hardware or software and filter by address, port or content.",
+    "source": "Anderson, Security Engineering",
+    "url": "https://en.wikipedia.org/wiki/Firewall_(computing)"
+  },
+  {
+    "id": "cs-0197",
+    "field": "Computer science",
+    "subfield": "Networks",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What does HTTP stand for?",
+    "choices": [
+      "Hyperlink Tracking Transport Protocol",
+      "High Throughput Transmission Process",
+      "Host Transfer Text Protocol",
+      "HyperText Transfer Protocol"
+    ],
+    "answer": "HyperText Transfer Protocol",
+    "explanation": "HTTP/1.0 was documented in 1996; HTTP/3 runs over QUIC.",
+    "source": "Kurose and Ross, Computer Networking: A Top-Down Approach, §2.2",
+    "url": "https://en.wikipedia.org/wiki/HTTP"
+  },
+  {
+    "id": "cs-0198",
+    "field": "Computer science",
+    "subfield": "Databases",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What is a database index for?",
+    "choices": [
+      "Joining two databases together",
+      "Encrypting a table's rows",
+      "Backing up a database",
+      "Speeding up lookups on a column"
+    ],
+    "answer": "Speeding up lookups on a column",
+    "explanation": "Indexes, often B-trees, trade extra storage and slower writes for faster reads.",
+    "source": "Silberschatz, Korth and Sudarshan, Database System Concepts, ch. 14",
+    "url": "https://en.wikipedia.org/wiki/Database_index"
+  },
+  {
+    "id": "cs-0199",
+    "field": "Computer science",
+    "subfield": "Databases",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Which SQL command adds new rows to a table?",
+    "choices": [
+      "SELECT",
+      "INSERT",
+      "UPDATE",
+      "CREATE"
+    ],
+    "answer": "INSERT",
+    "explanation": "UPDATE changes existing rows; SELECT reads them; CREATE makes tables.",
+    "source": "Silberschatz, Korth and Sudarshan, Database System Concepts, ch. 3",
+    "url": "https://en.wikipedia.org/wiki/Insert_(SQL)"
+  },
+  {
+    "id": "cs-0200",
+    "field": "Computer science",
+    "subfield": "Programming languages",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What is a bug in programming?",
+    "choices": [
+      "An error in a program that makes it behave wrongly",
+      "A program that copies itself to other computers across a network",
+      "A comment explaining a section of code",
+      "A feature that is planned for a later release"
+    ],
+    "answer": "An error in a program that makes it behave wrongly",
+    "explanation": "Grace Hopper's team taped a real moth into a log book in 1947: the 'first actual case of bug being found'.",
+    "source": "Ceruzzi, A History of Modern Computing",
+    "url": "https://en.wikipedia.org/wiki/Software_bug"
+  },
+  {
+    "id": "cs-0201",
+    "field": "Computer science",
+    "subfield": "Programming languages",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What is a 'string' in programming?",
+    "choices": [
+      "A sequence of characters",
+      "A whole number without decimals",
+      "A list of numbers",
+      "A true-or-false value"
+    ],
+    "answer": "A sequence of characters",
+    "explanation": "Most languages write strings in quotes.",
+    "source": "Pierce, Types and Programming Languages",
+    "url": "https://en.wikipedia.org/wiki/String_(computer_science)"
+  },
+  {
+    "id": "cs-0202",
+    "field": "Computer science",
+    "subfield": "Programming languages",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What does an 'if' statement do?",
+    "choices": [
+      "Repeats a block of code a fixed number of times",
+      "Stores a value in a variable",
+      "Defines a new function",
+      "Runs code only when a condition is true"
+    ],
+    "answer": "Runs code only when a condition is true",
+    "explanation": "Loops (for, while) repeat code; 'def' or similar defines functions.",
+    "source": "Pierce, Types and Programming Languages",
+    "url": "https://en.wikipedia.org/wiki/Conditional_(computer_programming)"
+  },
+  {
+    "id": "cs-0203",
+    "field": "Computer science",
+    "subfield": "Programming languages",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What is a comment in source code?",
+    "choices": [
+      "A command that stops the program from running",
+      "A test that runs automatically to check whether the code is correct",
+      "An instruction that prints text on the screen",
+      "Text for human readers that the computer ignores"
+    ],
+    "answer": "Text for human readers that the computer ignores",
+    "explanation": "In Python it starts with #; in C, // or /* */.",
+    "source": "Pierce, Types and Programming Languages",
+    "url": "https://en.wikipedia.org/wiki/Comment_(computer_programming)"
+  },
+  {
+    "id": "cs-0204",
+    "field": "Computer science",
+    "subfield": "Security and cryptography",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What is malware?",
+    "choices": [
+      "Software designed to harm or exploit a computer",
+      "Software that speeds up a slow computer",
+      "A tool for finding mistakes in program code",
+      "A program that backs up files automatically"
+    ],
+    "answer": "Software designed to harm or exploit a computer",
+    "explanation": "Viruses, worms, ransomware and spyware are kinds of malware.",
+    "source": "Anderson, Security Engineering",
+    "url": "https://en.wikipedia.org/wiki/Malware"
+  },
+  {
+    "id": "cs-0205",
+    "field": "Computer science",
+    "subfield": "Security and cryptography",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What is two-factor authentication?",
+    "choices": [
+      "Having two people approve every login to a shared account",
+      "Encrypting a password twice before it is sent to a server",
+      "Using two different passwords for the same account at different times of day",
+      "Logging in with two different kinds of proof, such as a password and a code"
+    ],
+    "answer": "Logging in with two different kinds of proof, such as a password and a code",
+    "explanation": "Factors are something you know, have or are.",
+    "source": "Anderson, Security Engineering",
+    "url": "https://en.wikipedia.org/wiki/Multi-factor_authentication"
+  },
+  {
+    "id": "cs-0206",
+    "field": "Computer science",
+    "subfield": "Security and cryptography",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What is ransomware?",
+    "choices": [
+      "Malware that spreads by copying itself across a network",
+      "Malware that shows unwanted advertisements in a browser",
+      "Malware that encrypts files and demands payment to unlock them",
+      "Malware that secretly records what a user types on the keyboard"
+    ],
+    "answer": "Malware that encrypts files and demands payment to unlock them",
+    "explanation": "WannaCry (2017) hit hospitals and firms in over 150 countries. The others are a keylogger, a worm and adware.",
+    "source": "Anderson, Security Engineering",
+    "url": "https://en.wikipedia.org/wiki/Ransomware"
+  },
+  {
+    "id": "cs-0207",
+    "field": "Computer science",
+    "subfield": "Artificial intelligence",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What is machine learning?",
+    "choices": [
+      "Robots that build other machines in factories",
+      "Programs that improve at a task by learning from data",
+      "Computers that are programmed only with fixed, hand-written rules",
+      "Software that repairs computer hardware"
+    ],
+    "answer": "Programs that improve at a task by learning from data",
+    "explanation": "Arthur Samuel coined the term in 1959 with his checkers program.",
+    "source": "Hastie, Tibshirani and Friedman, The Elements of Statistical Learning",
+    "url": "https://en.wikipedia.org/wiki/Machine_learning"
+  },
+  {
+    "id": "cs-0208",
+    "field": "Computer science",
+    "subfield": "Artificial intelligence",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Which company's program AlphaGo beat Lee Sedol at Go in 2016?",
+    "choices": [
+      "DeepMind",
+      "OpenAI",
+      "Meta",
+      "IBM"
+    ],
+    "answer": "DeepMind",
+    "explanation": "AlphaGo won 4–1. DeepMind had been acquired by Google in 2014.",
+    "source": "Silver et al., Nature 529 (2016)",
+    "url": "https://en.wikipedia.org/wiki/AlphaGo_versus_Lee_Sedol"
+  },
+  {
+    "id": "cs-0209",
+    "field": "Computer science",
+    "subfield": "History of computing",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Who wrote the seminal paper 'On Computable Numbers' (1936) and is often called the father of computer science?",
+    "choices": [
+      "Alan Turing",
+      "Charles Babbage",
+      "John von Neumann",
+      "Claude Shannon"
+    ],
+    "answer": "Alan Turing",
+    "explanation": "It introduced the Turing machine and proved the halting problem undecidable.",
+    "source": "Ceruzzi, A History of Modern Computing",
+    "url": "https://en.wikipedia.org/wiki/Alan_Turing"
+  },
+  {
+    "id": "cs-0210",
+    "field": "Computer science",
+    "subfield": "History of computing",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Which company introduced the IBM PC in 1981?",
+    "choices": [
+      "Intel",
+      "Microsoft",
+      "Apple",
+      "IBM"
+    ],
+    "answer": "IBM",
+    "explanation": "It used an Intel 8088 and Microsoft's PC DOS, which made 'IBM compatible' a standard.",
+    "source": "Ceruzzi, A History of Modern Computing",
+    "url": "https://en.wikipedia.org/wiki/IBM_Personal_Computer"
+  },
+  {
+    "id": "cs-0211",
+    "field": "Computer science",
+    "subfield": "History of computing",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Which early network, started in 1969, was the forerunner of the internet?",
+    "choices": [
+      "ARPANET",
+      "Usenet",
+      "Ethernet",
+      "BITNET"
+    ],
+    "answer": "ARPANET",
+    "explanation": "The first message, from UCLA to Stanford, crashed after 'LO'.",
+    "source": "Ceruzzi, A History of Modern Computing",
+    "url": "https://en.wikipedia.org/wiki/ARPANET"
+  },
+  {
+    "id": "cs-0212",
+    "field": "Computer science",
+    "subfield": "History of computing",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Who created the Linux kernel in 1991?",
+    "choices": [
+      "Linus Torvalds",
+      "Dennis Ritchie",
+      "Richard Stallman",
+      "Ken Thompson"
+    ],
+    "answer": "Linus Torvalds",
+    "explanation": "Stallman founded GNU; Ritchie and Thompson created Unix at Bell Labs.",
+    "source": "Ceruzzi, A History of Modern Computing",
+    "url": "https://en.wikipedia.org/wiki/Linux"
+  },
+  {
+    "id": "cs-0213",
+    "field": "Computer science",
+    "subfield": "Systems",
+    "tier": 1,
+    "format": "numeric",
+    "prompt": "How many bits are in a kilobit, in the decimal (SI) sense?",
+    "answer": "1000",
+    "toleranceAbs": 0,
+    "explanation": "In SI units kilo means 1,000. A kibibit is 1,024 bits.",
+    "source": "Bryant and O'Hallaron, Computer Systems: A Programmer's Perspective",
+    "url": "https://en.wikipedia.org/wiki/Kilobit"
+  },
+  {
+    "id": "cs-0214",
+    "field": "Computer science",
+    "subfield": "Systems",
+    "tier": 1,
+    "format": "numeric",
+    "prompt": "What is the binary number 1111 in decimal?",
+    "answer": "15",
+    "toleranceAbs": 0,
+    "explanation": "8 + 4 + 2 + 1 = 15.",
+    "source": "Bryant and O'Hallaron, Computer Systems: A Programmer's Perspective, §2.1",
+    "url": "https://en.wikipedia.org/wiki/Binary_number"
+  },
+  {
+    "id": "cs-0215",
+    "field": "Computer science",
+    "subfield": "History of computing",
+    "tier": 1,
+    "format": "free_text",
+    "prompt": "Which computer scientist and US Navy rear admiral led the team that developed COBOL?",
+    "answer": "Grace Hopper",
+    "accepted": [
+      "Grace Hopper",
+      "Hopper",
+      "Grace Murray Hopper",
+      "Admiral Grace Hopper"
+    ],
+    "explanation": "She wrote one of the first compilers (A-0, 1952).",
+    "source": "Ceruzzi, A History of Modern Computing",
+    "url": "https://en.wikipedia.org/wiki/Grace_Hopper"
+  },
+  {
+    "id": "cs-0216",
+    "field": "Computer science",
+    "subfield": "Programming languages",
+    "tier": 1,
+    "format": "free_text",
+    "prompt": "What is the name of the classic first program that prints a greeting to the world?",
+    "answer": "Hello, World!",
+    "accepted": [
+      "Hello, World!",
+      "Hello World",
+      "Hello, World",
+      "hello world",
+      "hello, world"
+    ],
+    "explanation": "Kernighan's 1972 B tutorial popularized it.",
+    "source": "Kernighan and Ritchie, The C Programming Language",
+    "url": "https://en.wikipedia.org/wiki/%22Hello,_World!%22_program"
+  },
+  {
+    "id": "cs-0217",
+    "field": "Computer science",
+    "subfield": "History of computing",
+    "tier": 1,
+    "format": "ordering",
+    "prompt": "Put these machines or products in order of introduction, earliest first.",
+    "answer": "ENIAC → IBM System/360 → Apple II → iPad",
+    "items": [
+      "ENIAC",
+      "IBM System/360",
+      "Apple II",
+      "iPad"
+    ],
+    "explanation": "1945, 1964, 1977 and 2010.",
+    "source": "Ceruzzi, A History of Modern Computing",
+    "url": "https://en.wikipedia.org/wiki/History_of_computing_hardware"
+  },
+  {
+    "id": "cs-0218",
+    "field": "Computer science",
+    "subfield": "Systems",
+    "tier": 1,
+    "format": "ordering",
+    "prompt": "Put these storage types in order of typical capacity in a laptop, smallest first.",
+    "answer": "CPU registers → L1 cache → Main memory (RAM) → Solid-state drive",
+    "items": [
+      "CPU registers",
+      "L1 cache",
+      "Main memory (RAM)",
+      "Solid-state drive"
+    ],
+    "explanation": "Bytes, kilobytes, gigabytes, then hundreds of gigabytes or terabytes.",
+    "source": "Bryant and O'Hallaron, Computer Systems: A Programmer's Perspective, ch. 6",
+    "url": "https://en.wikipedia.org/wiki/Memory_hierarchy"
+  },
+  {
+    "id": "cs-0219",
+    "field": "Computer science",
+    "subfield": "Networks",
+    "tier": 1,
+    "format": "ordering",
+    "prompt": "Put these in the order they usually happen when you visit a website, earliest first.",
+    "answer": "DNS lookup → TCP handshake → TLS handshake → HTTP request",
+    "items": [
+      "DNS lookup",
+      "TCP handshake",
+      "TLS handshake",
+      "HTTP request"
+    ],
+    "explanation": "The name is resolved, a connection opened, encrypted, then the page requested.",
+    "source": "Kurose and Ross, Computer Networking: A Top-Down Approach, ch. 2",
+    "url": "https://en.wikipedia.org/wiki/HTTPS"
+  },
+  {
+    "id": "cs-0220",
+    "field": "Computer science",
+    "subfield": "Algorithms and complexity",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What is the worst-case running time of heapsort?",
+    "choices": [
+      "O(n log n)",
+      "O(n)",
+      "O(log n)",
+      "O(n²)"
+    ],
+    "answer": "O(n log n)",
+    "explanation": "It sorts in place, but is not stable.",
+    "source": "Cormen et al., Introduction to Algorithms, ch. 6",
+    "url": "https://en.wikipedia.org/wiki/Heapsort"
+  },
+  {
+    "id": "cs-0221",
+    "field": "Computer science",
+    "subfield": "Algorithms and complexity",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "When does counting sort beat comparison sorts?",
+    "choices": [
+      "When the data do not fit in memory at once",
+      "When the data are already almost sorted",
+      "When keys are strings of very different lengths",
+      "When keys are integers in a small range"
+    ],
+    "answer": "When keys are integers in a small range",
+    "explanation": "It runs in O(n + k) for keys in 0..k and is often used inside radix sort.",
+    "source": "Cormen et al., Introduction to Algorithms, §8.2",
+    "url": "https://en.wikipedia.org/wiki/Counting_sort"
+  },
+  {
+    "id": "cs-0222",
+    "field": "Computer science",
+    "subfield": "Algorithms and complexity",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What does Huffman coding produce?",
+    "choices": [
+      "A fixed-length code in which every symbol uses the same number of bits",
+      "A code that can detect and correct any single bit that is flipped",
+      "An optimal prefix code giving shorter codes to more frequent symbols",
+      "A dictionary of repeated substrings that replaces them with pointers"
+    ],
+    "answer": "An optimal prefix code giving shorter codes to more frequent symbols",
+    "explanation": "David Huffman devised it in 1952 as a student. The last option describes LZ77/LZ78-style compression.",
+    "source": "Cormen et al., Introduction to Algorithms, §15.3",
+    "url": "https://en.wikipedia.org/wiki/Huffman_coding"
+  },
+  {
+    "id": "cs-0223",
+    "field": "Computer science",
+    "subfield": "Algorithms and complexity",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What is an NP-hard problem?",
+    "choices": [
+      "One that has been proved to require exponential time",
+      "One in NP whose solutions are unique",
+      "One that is solvable in polynomial time by a randomized algorithm",
+      "One at least as hard as every problem in NP"
+    ],
+    "answer": "One at least as hard as every problem in NP",
+    "explanation": "An NP-hard problem that is also in NP is NP-complete. The halting problem is NP-hard but not in NP.",
+    "source": "Sipser, Introduction to the Theory of Computation, ch. 7",
+    "url": "https://en.wikipedia.org/wiki/NP-hardness"
+  },
+  {
+    "id": "cs-0224",
+    "field": "Computer science",
+    "subfield": "Algorithms and complexity",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What is a polynomial-time reduction from A to B used to show?",
+    "choices": [
+      "That A and B have the same answers",
+      "That B can be solved in linear time",
+      "That B is at least as hard as A",
+      "That A is at least as hard as B"
+    ],
+    "answer": "That B is at least as hard as A",
+    "explanation": "If A reduces to B and B is easy, A is easy; so hardness of A transfers to B.",
+    "source": "Sipser, Introduction to the Theory of Computation, §7.4",
+    "url": "https://en.wikipedia.org/wiki/Polynomial-time_reduction"
+  },
+  {
+    "id": "cs-0225",
+    "field": "Computer science",
+    "subfield": "Algorithms and complexity",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What is the 'traveling salesman problem'?",
+    "choices": [
+      "Finding the shortest path between two given cities on a map",
+      "Finding the largest set of cities that are all connected directly",
+      "Finding the shortest tour that visits every city once and returns",
+      "Finding the fewest colours needed so no adjacent cities match"
+    ],
+    "answer": "Finding the shortest tour that visits every city once and returns",
+    "explanation": "Its decision version is NP-complete. The others are shortest path, graph colouring and maximum clique.",
+    "source": "Cormen et al., Introduction to Algorithms, §34.5",
+    "url": "https://en.wikipedia.org/wiki/Travelling_salesman_problem"
+  },
+  {
+    "id": "cs-0226",
+    "field": "Computer science",
+    "subfield": "Data structures",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What property does an AVL tree maintain?",
+    "choices": [
+      "All leaves are at the same depth and nodes hold many keys",
+      "Recently accessed nodes are rotated up to the root",
+      "Each node is coloured red or black with rules on black heights",
+      "The heights of each node's two subtrees differ by at most one"
+    ],
+    "answer": "The heights of each node's two subtrees differ by at most one",
+    "explanation": "Adelson-Velsky and Landis introduced it in 1962, the first self-balancing BST. The others are red–black, splay and B-trees.",
+    "source": "Knuth, The Art of Computer Programming, vol. 3",
+    "url": "https://en.wikipedia.org/wiki/AVL_tree"
+  },
+  {
+    "id": "cs-0227",
+    "field": "Computer science",
+    "subfield": "Data structures",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What is a priority queue usually implemented with?",
+    "choices": [
+      "A binary heap",
+      "A hash table",
+      "A singly linked list",
+      "A stack"
+    ],
+    "answer": "A binary heap",
+    "explanation": "A heap gives O(log n) insertion and removal of the highest-priority item.",
+    "source": "Cormen et al., Introduction to Algorithms, §6.5",
+    "url": "https://en.wikipedia.org/wiki/Priority_queue"
+  },
+  {
+    "id": "cs-0228",
+    "field": "Computer science",
+    "subfield": "Data structures",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What does open addressing do in a hash table?",
+    "choices": [
+      "Rejects any key that hashes to an occupied slot",
+      "Stores colliding keys in a separate linked list hanging from each slot",
+      "Stores colliding keys in other slots of the same array",
+      "Resizes the table every time a collision occurs"
+    ],
+    "answer": "Stores colliding keys in other slots of the same array",
+    "explanation": "Linear probing, quadratic probing and double hashing are open-addressing schemes. The second is separate chaining.",
+    "source": "Cormen et al., Introduction to Algorithms, §11.4",
+    "url": "https://en.wikipedia.org/wiki/Open_addressing"
+  },
+  {
+    "id": "cs-0229",
+    "field": "Computer science",
+    "subfield": "Systems",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What does 'little-endian' byte order mean?",
+    "choices": [
+      "Each byte's bits are stored in reverse order",
+      "Bytes are stored in random order to save space",
+      "The least significant byte is stored at the lowest address",
+      "The most significant byte is stored at the lowest address"
+    ],
+    "answer": "The least significant byte is stored at the lowest address",
+    "explanation": "x86 is little-endian; network byte order is big-endian. The terms come from Gulliver's Travels.",
+    "source": "Bryant and O'Hallaron, Computer Systems: A Programmer's Perspective, §2.1",
+    "url": "https://en.wikipedia.org/wiki/Endianness"
+  },
+  {
+    "id": "cs-0230",
+    "field": "Computer science",
+    "subfield": "Systems",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What is IEEE 754?",
+    "choices": [
+      "The standard for wired Ethernet networking",
+      "The standard for Wi-Fi networks",
+      "The standard for USB connectors",
+      "The standard for floating-point arithmetic"
+    ],
+    "answer": "The standard for floating-point arithmetic",
+    "explanation": "Kahan led its design (1985). Ethernet is 802.3 and Wi-Fi 802.11.",
+    "source": "Bryant and O'Hallaron, Computer Systems: A Programmer's Perspective, §2.4",
+    "url": "https://en.wikipedia.org/wiki/IEEE_754"
+  },
+  {
+    "id": "cs-0231",
+    "field": "Computer science",
+    "subfield": "Systems",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What is a hypervisor?",
+    "choices": [
+      "Software that creates and runs virtual machines",
+      "A program that schedules threads within one process",
+      "A chip that manages power to the processor",
+      "A tool that monitors network traffic for attacks"
+    ],
+    "answer": "Software that creates and runs virtual machines",
+    "explanation": "Type 1 hypervisors run on bare metal; type 2 run on a host OS.",
+    "source": "Silberschatz, Galvin and Gagne, Operating System Concepts, ch. 18",
+    "url": "https://en.wikipedia.org/wiki/Hypervisor"
+  },
+  {
+    "id": "cs-0232",
+    "field": "Computer science",
+    "subfield": "Systems",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "How do containers, such as Docker, differ from virtual machines?",
+    "choices": [
+      "They emulate a different CPU architecture in software",
+      "They can only run on physical servers, never on rented cloud machines",
+      "They share the host's kernel instead of running a full guest OS",
+      "They run a full guest operating system with its own kernel"
+    ],
+    "answer": "They share the host's kernel instead of running a full guest OS",
+    "explanation": "Linux containers use namespaces and cgroups for isolation.",
+    "source": "Silberschatz, Galvin and Gagne, Operating System Concepts, ch. 18",
+    "url": "https://en.wikipedia.org/wiki/OS-level_virtualization"
+  },
+  {
+    "id": "cs-0233",
+    "field": "Computer science",
+    "subfield": "Systems",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What does RAID 1 do?",
+    "choices": [
+      "Stripes data with parity spread over all disks",
+      "Mirrors data identically on two or more disks",
+      "Stripes data across disks with no redundancy",
+      "Stores parity on one dedicated disk"
+    ],
+    "answer": "Mirrors data identically on two or more disks",
+    "explanation": "RAID 0 stripes, RAID 4 uses a parity disk and RAID 5 distributes parity.",
+    "source": "Hennessy and Patterson, Computer Architecture: A Quantitative Approach, App. D",
+    "url": "https://en.wikipedia.org/wiki/RAID"
+  },
+  {
+    "id": "cs-0234",
+    "field": "Computer science",
+    "subfield": "Systems",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What is branch prediction?",
+    "choices": [
+      "A cache deciding which block to evict when it is full",
+      "A compiler removing branches that can never be taken anywhere in a program",
+      "A CPU guessing which way a conditional jump will go before it is known",
+      "A scheduler choosing which thread should run on each core next"
+    ],
+    "answer": "A CPU guessing which way a conditional jump will go before it is known",
+    "explanation": "Mispredictions flush the pipeline and cost cycles. Spectre abuses it.",
+    "source": "Hennessy and Patterson, Computer Architecture: A Quantitative Approach, ch. 3",
+    "url": "https://en.wikipedia.org/wiki/Branch_predictor"
+  },
+  {
+    "id": "cs-0235",
+    "field": "Computer science",
+    "subfield": "Systems",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What is the main idea of RISC processor design?",
+    "choices": [
+      "A processor with no registers that works only on memory",
+      "A large set of complex instructions that do a lot each",
+      "A processor that runs several operating systems at once",
+      "A small set of simple instructions that each run quickly"
+    ],
+    "answer": "A small set of simple instructions that each run quickly",
+    "explanation": "Patterson's Berkeley RISC and Hennessy's Stanford MIPS (early 1980s) led the way; ARM is RISC.",
+    "source": "Hennessy and Patterson, Computer Architecture: A Quantitative Approach",
+    "url": "https://en.wikipedia.org/wiki/Reduced_instruction_set_computer"
+  },
+  {
+    "id": "cs-0236",
+    "field": "Computer science",
+    "subfield": "Networks",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What does DHCP do?",
+    "choices": [
+      "Encrypts web traffic between a browser and a server",
+      "Automatically assigns IP addresses to devices on a network",
+      "Forwards packets between separate networks",
+      "Translates human-readable domain names into IP addresses for browsers"
+    ],
+    "answer": "Automatically assigns IP addresses to devices on a network",
+    "explanation": "DNS translates names; TLS encrypts; routers forward.",
+    "source": "Kurose and Ross, Computer Networking: A Top-Down Approach, §4.3",
+    "url": "https://en.wikipedia.org/wiki/Dynamic_Host_Configuration_Protocol"
+  },
+  {
+    "id": "cs-0237",
+    "field": "Computer science",
+    "subfield": "Networks",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What does TLS provide for web traffic?",
+    "choices": [
+      "Encryption and authentication of the connection",
+      "Assignment of addresses to new devices",
+      "Routing of packets around network failures",
+      "Faster delivery by compressing every page sent"
+    ],
+    "answer": "Encryption and authentication of the connection",
+    "explanation": "TLS succeeded SSL. TLS 1.3 was published in 2018.",
+    "source": "Kurose and Ross, Computer Networking: A Top-Down Approach, §8.6",
+    "url": "https://en.wikipedia.org/wiki/Transport_Layer_Security"
+  },
+  {
+    "id": "cs-0238",
+    "field": "Computer science",
+    "subfield": "Networks",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What is a CDN (content delivery network)?",
+    "choices": [
+      "A private network that links all of the offices of one company together",
+      "Servers spread worldwide that cache content close to users",
+      "A protocol for streaming video at changing bit rates",
+      "A system that assigns domain names to new websites"
+    ],
+    "answer": "Servers spread worldwide that cache content close to users",
+    "explanation": "Akamai, founded in 1998, was an early large CDN.",
+    "source": "Kurose and Ross, Computer Networking: A Top-Down Approach, §2.6",
+    "url": "https://en.wikipedia.org/wiki/Content_delivery_network"
+  },
+  {
+    "id": "cs-0239",
+    "field": "Computer science",
+    "subfield": "Databases",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What does ACID's 'A', atomicity, guarantee?",
+    "choices": [
+      "Committed changes survive crashes and power failures",
+      "A transaction's changes happen all together or not at all",
+      "Every transaction leaves the database obeying its rules",
+      "Transactions running at once do not see each other's changes"
+    ],
+    "answer": "A transaction's changes happen all together or not at all",
+    "explanation": "The others are isolation, durability and consistency.",
+    "source": "Silberschatz, Korth and Sudarshan, Database System Concepts, ch. 17",
+    "url": "https://en.wikipedia.org/wiki/Atomicity_(database_systems)"
+  },
+  {
+    "id": "cs-0240",
+    "field": "Computer science",
+    "subfield": "Databases",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What is a NoSQL database?",
+    "choices": [
+      "A database that holds only numeric data",
+      "A database that stores no data permanently on disk, only in memory",
+      "A database that can only be queried with SQL",
+      "A database that does not use the relational table model"
+    ],
+    "answer": "A database that does not use the relational table model",
+    "explanation": "Kinds include key–value, document, column-family and graph stores.",
+    "source": "Silberschatz, Korth and Sudarshan, Database System Concepts",
+    "url": "https://en.wikipedia.org/wiki/NoSQL"
+  },
+  {
+    "id": "cs-0241",
+    "field": "Computer science",
+    "subfield": "Programming languages",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What is polymorphism in programming?",
+    "choices": [
+      "One function calling itself on smaller inputs",
+      "One variable being visible across a whole program",
+      "One interface working with values of many types",
+      "One class being split across several source files"
+    ],
+    "answer": "One interface working with values of many types",
+    "explanation": "Subtype, parametric (generics) and ad hoc (overloading) are its kinds.",
+    "source": "Pierce, Types and Programming Languages",
+    "url": "https://en.wikipedia.org/wiki/Polymorphism_(computer_science)"
+  },
+  {
+    "id": "cs-0242",
+    "field": "Computer science",
+    "subfield": "Programming languages",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What is the difference between static and dynamic typing?",
+    "choices": [
+      "Static typing is only for compiled code; dynamic typing only for scripts",
+      "Static types are checked before running; dynamic types are checked while running",
+      "Static types never change size; dynamic types grow as the program runs",
+      "Static typing forbids changing variables; dynamic typing allows any number of changes"
+    ],
+    "answer": "Static types are checked before running; dynamic types are checked while running",
+    "explanation": "Java and Rust are statically typed; Python and JavaScript dynamically.",
+    "source": "Pierce, Types and Programming Languages, ch. 1",
+    "url": "https://en.wikipedia.org/wiki/Type_system"
+  },
+  {
+    "id": "cs-0243",
+    "field": "Computer science",
+    "subfield": "Programming languages",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What does a lexer (tokenizer) do in a compiler?",
+    "choices": [
+      "Assigns program variables to the CPU's registers",
+      "Splits source text into tokens such as keywords and numbers",
+      "Removes code that can never be reached at run time",
+      "Checks that the tokens form a valid grammatical structure"
+    ],
+    "answer": "Splits source text into tokens such as keywords and numbers",
+    "explanation": "The parser does the second; the third is register allocation; the last dead-code elimination.",
+    "source": "Aho, Lam, Sethi and Ullman, Compilers: Principles, Techniques, and Tools, ch. 3",
+    "url": "https://en.wikipedia.org/wiki/Lexical_analysis"
+  },
+  {
+    "id": "cs-0244",
+    "field": "Computer science",
+    "subfield": "Programming languages",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What is the 'generational hypothesis' in garbage collection?",
+    "choices": [
+      "Large objects live forever",
+      "Older objects are freed first",
+      "Most objects die young",
+      "Every object lives equally long"
+    ],
+    "answer": "Most objects die young",
+    "explanation": "Generational collectors scan the young generation often and the old one rarely.",
+    "source": "Jones, Hosking and Moss, The Garbage Collection Handbook",
+    "url": "https://en.wikipedia.org/wiki/Tracing_garbage_collection"
+  },
+  {
+    "id": "cs-0245",
+    "field": "Computer science",
+    "subfield": "Security and cryptography",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What is cross-site scripting (XSS)?",
+    "choices": [
+      "Injecting scripts into pages that other users' browsers then run",
+      "Intercepting traffic between a user and a website on a network",
+      "Tricking a user's browser into sending an unwanted request to a site",
+      "Guessing session cookies by trying many possible values in turn"
+    ],
+    "answer": "Injecting scripts into pages that other users' browsers then run",
+    "explanation": "Escaping output and a Content Security Policy help prevent it. The second option is CSRF.",
+    "source": "OWASP Top 10 (2021), A03",
+    "url": "https://en.wikipedia.org/wiki/Cross-site_scripting"
+  },
+  {
+    "id": "cs-0246",
+    "field": "Computer science",
+    "subfield": "Security and cryptography",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What is a buffer overflow?",
+    "choices": [
+      "Sending a server more requests than it can answer in time",
+      "Storing a password in a buffer that is never cleared",
+      "Writing past the end of a memory buffer, overwriting nearby data",
+      "Filling a disk with files until no more files can be saved on it"
+    ],
+    "answer": "Writing past the end of a memory buffer, overwriting nearby data",
+    "explanation": "Stack overflows let attackers overwrite return addresses. The Morris worm (1988) used one.",
+    "source": "Anderson, Security Engineering",
+    "url": "https://en.wikipedia.org/wiki/Buffer_overflow"
+  },
+  {
+    "id": "cs-0247",
+    "field": "Computer science",
+    "subfield": "Artificial intelligence",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What is the bias–variance trade-off?",
+    "choices": [
+      "Biased datasets give less variable results than fair ones",
+      "Training longer lowers variance but always raises bias",
+      "Bigger datasets always lower both bias and variance to zero",
+      "Simpler models underfit; more flexible ones overfit to noise"
+    ],
+    "answer": "Simpler models underfit; more flexible ones overfit to noise",
+    "explanation": "Test error can be split into bias², variance and irreducible noise.",
+    "source": "Hastie, Tibshirani and Friedman, The Elements of Statistical Learning, §7.3",
+    "url": "https://en.wikipedia.org/wiki/Bias–variance_tradeoff"
+  },
+  {
+    "id": "cs-0248",
+    "field": "Computer science",
+    "subfield": "Artificial intelligence",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What does k-means clustering do?",
+    "choices": [
+      "Reduces data to k dimensions along directions of greatest variance",
+      "Classifies each new point by the majority label of its k closest training points in the set",
+      "Partitions data into k groups around centroids, minimizing within-group distances",
+      "Builds a tree of k levels that splits data on the most informative features"
+    ],
+    "answer": "Partitions data into k groups around centroids, minimizing within-group distances",
+    "explanation": "Lloyd's algorithm alternates assignment and centroid updates. The second option is k-nearest neighbours; the third PCA.",
+    "source": "Hastie, Tibshirani and Friedman, The Elements of Statistical Learning, §14.3",
+    "url": "https://en.wikipedia.org/wiki/K-means_clustering"
+  },
+  {
+    "id": "cs-0249",
+    "field": "Computer science",
+    "subfield": "Artificial intelligence",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What is reinforcement learning?",
+    "choices": [
+      "Learning to label new data from a set of examples that come with answers",
+      "Learning to act by trial and error to maximize reward",
+      "Learning to group data without any labels",
+      "Learning to copy an expert's actions exactly"
+    ],
+    "answer": "Learning to act by trial and error to maximize reward",
+    "explanation": "Sutton and Barto's textbook is the standard reference.",
+    "source": "Sutton and Barto, Reinforcement Learning",
+    "url": "https://en.wikipedia.org/wiki/Reinforcement_learning"
+  },
+  {
+    "id": "cs-0250",
+    "field": "Computer science",
+    "subfield": "Algorithms and complexity",
+    "tier": 2,
+    "format": "numeric",
+    "prompt": "How many comparisons does merge sort need, at most, to merge two sorted lists of 5 items each?",
+    "answer": "9",
+    "toleranceAbs": 0,
+    "explanation": "Each comparison outputs one item; the last item needs no comparison: 5 + 5 − 1 = 9.",
+    "source": "Cormen et al., Introduction to Algorithms, §2.3",
+    "url": "https://en.wikipedia.org/wiki/Merge_sort"
+  },
+  {
+    "id": "cs-0251",
+    "field": "Computer science",
+    "subfield": "Systems",
+    "tier": 2,
+    "format": "numeric",
+    "prompt": "How many bytes are in a 64-bit word?",
+    "answer": "8",
+    "toleranceAbs": 0,
+    "explanation": "64 ÷ 8 = 8 bytes.",
+    "source": "Bryant and O'Hallaron, Computer Systems: A Programmer's Perspective, §2.1",
+    "url": "https://en.wikipedia.org/wiki/Word_(computer_architecture)"
+  },
+  {
+    "id": "cs-0252",
+    "field": "Computer science",
+    "subfield": "Systems",
+    "tier": 2,
+    "format": "free_text",
+    "prompt": "What name is given to the observation (1965) that transistor counts on chips double roughly every two years?",
+    "answer": "Moore's law",
+    "accepted": [
+      "Moore's law",
+      "Moores law",
+      "Moore law"
+    ],
+    "explanation": "Gordon Moore said yearly in 1965 and revised it to two years in 1975.",
+    "source": "Hennessy and Patterson, Computer Architecture: A Quantitative Approach, ch. 1",
+    "url": "https://en.wikipedia.org/wiki/Moore%27s_law"
+  },
+  {
+    "id": "cs-0253",
+    "field": "Computer science",
+    "subfield": "Programming languages",
+    "tier": 2,
+    "format": "free_text",
+    "prompt": "Which computer scientist wrote the 1968 letter 'Go To Statement Considered Harmful'?",
+    "answer": "Edsger Dijkstra",
+    "accepted": [
+      "Dijkstra",
+      "Edsger Dijkstra",
+      "Edsger W. Dijkstra",
+      "E. W. Dijkstra"
+    ],
+    "explanation": "The title was chosen by the editor, Niklaus Wirth.",
+    "source": "Dijkstra, Communications of the ACM 11 (1968)",
+    "url": "https://en.wikipedia.org/wiki/Considered_harmful"
+  },
+  {
+    "id": "cs-0254",
+    "field": "Computer science",
+    "subfield": "Security and cryptography",
+    "tier": 2,
+    "format": "free_text",
+    "prompt": "Which block cipher, chosen by NIST in 2001 from the Rijndael design, is the standard for symmetric encryption?",
+    "answer": "AES",
+    "accepted": [
+      "AES",
+      "Advanced Encryption Standard",
+      "Rijndael"
+    ],
+    "explanation": "Daemen and Rijmen designed it. It replaced DES.",
+    "source": "Katz and Lindell, Introduction to Modern Cryptography, ch. 7",
+    "url": "https://en.wikipedia.org/wiki/Advanced_Encryption_Standard"
+  },
+  {
+    "id": "cs-0255",
+    "field": "Computer science",
+    "subfield": "Artificial intelligence",
+    "tier": 2,
+    "format": "ordering",
+    "prompt": "Put these AI milestones in order, earliest first.",
+    "answer": "Dartmouth workshop names 'artificial intelligence' → Deep Blue beats Kasparov → AlexNet wins ImageNet → AlphaGo beats Lee Sedol → Transformer paper 'Attention Is All You Need'",
+    "items": [
+      "Dartmouth workshop names 'artificial intelligence'",
+      "Deep Blue beats Kasparov",
+      "AlexNet wins ImageNet",
+      "AlphaGo beats Lee Sedol",
+      "Transformer paper 'Attention Is All You Need'"
+    ],
+    "explanation": "1956, 1997, 2012, 2016 and 2017.",
+    "source": "Goodfellow, Bengio and Courville, Deep Learning",
+    "url": "https://en.wikipedia.org/wiki/Timeline_of_artificial_intelligence"
+  },
+  {
+    "id": "cs-0256",
+    "field": "Computer science",
+    "subfield": "Algorithms and complexity",
+    "tier": 2,
+    "format": "ordering",
+    "prompt": "Put these running times in order for large n, fastest first.",
+    "answer": "O(1) → O(log n) → O(n) → O(n log n) → O(2ⁿ)",
+    "items": [
+      "O(1)",
+      "O(log n)",
+      "O(n)",
+      "O(n log n)",
+      "O(2ⁿ)"
+    ],
+    "explanation": "Constant, logarithmic, linear, linearithmic and exponential.",
+    "source": "Cormen et al., Introduction to Algorithms, ch. 3",
+    "url": "https://en.wikipedia.org/wiki/Time_complexity"
+  },
+  {
+    "id": "cs-0257",
+    "field": "Computer science",
+    "subfield": "Algorithms and complexity",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "What does the Cook–Levin theorem state?",
+    "choices": [
+      "There are problems in NP that are not NP-complete",
+      "Boolean satisfiability (SAT) is NP-complete",
+      "Every problem in NP has a polynomial-size proof",
+      "Graph isomorphism is solvable in polynomial time"
+    ],
+    "answer": "Boolean satisfiability (SAT) is NP-complete",
+    "explanation": "Cook (1971) and Levin (1973) proved it independently. The last option is Ladner's theorem, assuming P ≠ NP.",
+    "source": "Sipser, Introduction to the Theory of Computation, §7.4",
+    "url": "https://en.wikipedia.org/wiki/Cook–Levin_theorem"
+  },
+  {
+    "id": "cs-0258",
+    "field": "Computer science",
+    "subfield": "Algorithms and complexity",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "What is Kolmogorov complexity of a string?",
+    "choices": [
+      "The number of distinct symbols the string contains",
+      "The number of steps a Turing machine takes to print it",
+      "The size of the smallest circuit that recognizes it",
+      "The length of the shortest program that outputs it"
+    ],
+    "answer": "The length of the shortest program that outputs it",
+    "explanation": "It is uncomputable. A random string has complexity close to its own length.",
+    "source": "Li and Vitányi, An Introduction to Kolmogorov Complexity",
+    "url": "https://en.wikipedia.org/wiki/Kolmogorov_complexity"
+  },
+  {
+    "id": "cs-0259",
+    "field": "Computer science",
+    "subfield": "Algorithms and complexity",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "What does the Myhill–Nerode theorem characterize?",
+    "choices": [
+      "Context-free languages, by the pumping property of their long strings",
+      "Recursively enumerable languages, by the existence of a machine that verifies membership",
+      "Regular languages, by finitely many equivalence classes of a natural relation",
+      "Decidable languages, by the existence of a machine that always halts"
+    ],
+    "answer": "Regular languages, by finitely many equivalence classes of a natural relation",
+    "explanation": "The number of classes equals the number of states of the minimal DFA.",
+    "source": "Sipser, Introduction to the Theory of Computation",
+    "url": "https://en.wikipedia.org/wiki/Myhill–Nerode_theorem"
+  },
+  {
+    "id": "cs-0260",
+    "field": "Computer science",
+    "subfield": "Algorithms and complexity",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "What is the amortized cost of an operation in a splay tree?",
+    "choices": [
+      "O(log n)",
+      "O(n log n)",
+      "O(√n)",
+      "O(n)"
+    ],
+    "answer": "O(log n)",
+    "explanation": "Sleator and Tarjan (1985). Single operations can take O(n), but sequences average out.",
+    "source": "Sleator and Tarjan, Journal of the ACM 32 (1985)",
+    "url": "https://en.wikipedia.org/wiki/Splay_tree"
+  },
+  {
+    "id": "cs-0261",
+    "field": "Computer science",
+    "subfield": "Systems",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "What is false sharing in multicore programs?",
+    "choices": [
+      "Two threads reading the same shared variable at once and both seeing a stale value",
+      "Threads writing different variables on the same cache line, forcing coherence traffic",
+      "A process sharing memory with another process that has already exited",
+      "A lock that appears to be free but is actually held by another thread"
+    ],
+    "answer": "Threads writing different variables on the same cache line, forcing coherence traffic",
+    "explanation": "Padding variables to separate cache lines avoids it.",
+    "source": "Hennessy and Patterson, Computer Architecture: A Quantitative Approach, ch. 5",
+    "url": "https://en.wikipedia.org/wiki/False_sharing"
+  },
+  {
+    "id": "cs-0262",
+    "field": "Computer science",
+    "subfield": "Systems",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "What does the MESI protocol maintain?",
+    "choices": [
+      "Atomicity of database transactions",
+      "Cache coherence between processor cores",
+      "Fairness among threads waiting on a lock",
+      "Order of packets on a network link"
+    ],
+    "answer": "Cache coherence between processor cores",
+    "explanation": "Each line is Modified, Exclusive, Shared or Invalid.",
+    "source": "Hennessy and Patterson, Computer Architecture: A Quantitative Approach, ch. 5",
+    "url": "https://en.wikipedia.org/wiki/MESI_protocol"
+  },
+  {
+    "id": "cs-0263",
+    "field": "Computer science",
+    "subfield": "Programming languages",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "What is continuation-passing style?",
+    "choices": [
+      "Writing functions so that each one returns another function instead of a plain value",
+      "Writing loops so that each iteration hands off to a new thread",
+      "Writing functions so each takes an explicit argument for what to do next",
+      "Writing programs so that every variable is assigned exactly once"
+    ],
+    "answer": "Writing functions so each takes an explicit argument for what to do next",
+    "explanation": "Compilers such as SML/NJ use it as an intermediate form. The last option is SSA.",
+    "source": "Appel, Compiling with Continuations",
+    "url": "https://en.wikipedia.org/wiki/Continuation-passing_style"
+  },
+  {
+    "id": "cs-0264",
+    "field": "Computer science",
+    "subfield": "Programming languages",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "What is SSA (static single assignment) form?",
+    "choices": [
+      "An intermediate form in which each variable is assigned exactly once",
+      "A style in which each function is called from only a single place",
+      "A memory model in which each address is written only one time",
+      "A type system in which each value has only one possible type"
+    ],
+    "answer": "An intermediate form in which each variable is assigned exactly once",
+    "explanation": "φ-functions merge values at control-flow joins. Cytron et al. (1991) gave an efficient construction.",
+    "source": "Aho, Lam, Sethi and Ullman, Compilers: Principles, Techniques, and Tools, ch. 9",
+    "url": "https://en.wikipedia.org/wiki/Static_single-assignment_form"
+  },
+  {
+    "id": "cs-0265",
+    "field": "Computer science",
+    "subfield": "Security and cryptography",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "What is a 'padding oracle' attack?",
+    "choices": [
+      "Decrypting ciphertext by observing whether a server reports bad padding",
+      "Recovering a key by timing how long a server takes to compare MACs",
+      "Guessing a password by replaying a captured authentication token",
+      "Forging a digital signature by finding two different messages with the same hash value"
+    ],
+    "answer": "Decrypting ciphertext by observing whether a server reports bad padding",
+    "explanation": "Vaudenay described it for CBC mode in 2002.",
+    "source": "Vaudenay, EUROCRYPT 2002",
+    "url": "https://en.wikipedia.org/wiki/Padding_oracle_attack"
+  },
+  {
+    "id": "cs-0266",
+    "field": "Computer science",
+    "subfield": "Security and cryptography",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "What is a Merkle tree used for?",
+    "choices": [
+      "Routing packets anonymously through a series of relays",
+      "Encrypting a very large file by splitting it into many small blocks first",
+      "Efficiently verifying that a piece of data belongs to a large set",
+      "Storing private keys so they can be recovered after loss"
+    ],
+    "answer": "Efficiently verifying that a piece of data belongs to a large set",
+    "explanation": "Git, Bitcoin and certificate transparency logs use them. The last option is onion routing.",
+    "source": "Katz and Lindell, Introduction to Modern Cryptography",
+    "url": "https://en.wikipedia.org/wiki/Merkle_tree"
+  },
+  {
+    "id": "cs-0267",
+    "field": "Computer science",
+    "subfield": "Artificial intelligence",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "What does the 'universal approximation theorem' say about neural networks?",
+    "choices": [
+      "Any network with enough layers will learn any function from any finite training set exactly",
+      "One hidden layer with enough units can approximate any continuous function on a compact set",
+      "Deep networks always generalize better than shallow ones with the same parameters",
+      "A network trained by gradient descent always reaches the global minimum of its loss"
+    ],
+    "answer": "One hidden layer with enough units can approximate any continuous function on a compact set",
+    "explanation": "Cybenko (1989) and Hornik (1991). It says nothing about how to find the weights.",
+    "source": "Goodfellow, Bengio and Courville, Deep Learning, §6.4",
+    "url": "https://en.wikipedia.org/wiki/Universal_approximation_theorem"
+  },
+  {
+    "id": "cs-0268",
+    "field": "Computer science",
+    "subfield": "Artificial intelligence",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "What problem does batch normalization address, as originally motivated?",
+    "choices": [
+      "Class imbalance in the training data",
+      "Overfitting caused by having far too many trainable parameters",
+      "Vanishing gradients in recurrent networks",
+      "Shifting distributions of layer inputs during training"
+    ],
+    "answer": "Shifting distributions of layer inputs during training",
+    "explanation": "Ioffe and Szegedy (2015) called it 'internal covariate shift'; later work questions that explanation.",
+    "source": "Goodfellow, Bengio and Courville, Deep Learning",
+    "url": "https://en.wikipedia.org/wiki/Batch_normalization"
+  },
+  {
+    "id": "cs-0269",
+    "field": "Computer science",
+    "subfield": "Distributed systems",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "What does two-phase commit risk if the coordinator crashes after 'prepare'?",
+    "choices": [
+      "The transaction is always silently lost without notice",
+      "Participants may commit different values from each other",
+      "The transaction is always committed twice on recovery",
+      "Participants may block, unsure whether to commit or abort"
+    ],
+    "answer": "Participants may block, unsure whether to commit or abort",
+    "explanation": "Three-phase commit and consensus-based commits reduce blocking.",
+    "source": "Silberschatz, Korth and Sudarshan, Database System Concepts, ch. 23",
+    "url": "https://en.wikipedia.org/wiki/Two-phase_commit_protocol"
+  },
+  {
+    "id": "cs-0270",
+    "field": "Computer science",
+    "subfield": "Algorithms and complexity",
+    "tier": 3,
+    "format": "numeric",
+    "prompt": "What is the minimum number of colours needed to colour the vertices of the Petersen graph?",
+    "answer": "3",
+    "toleranceAbs": 0,
+    "explanation": "It is not bipartite (it has 5-cycles) but is 3-colourable.",
+    "source": "Holton and Sheehan, The Petersen Graph",
+    "url": "https://en.wikipedia.org/wiki/Petersen_graph"
+  },
+  {
+    "id": "cs-0271",
+    "field": "Computer science",
+    "subfield": "Systems",
+    "tier": 3,
+    "format": "numeric",
+    "prompt": "How many bits are in the significand field of an IEEE 754 double-precision number (excluding the hidden bit)?",
+    "answer": "52",
+    "toleranceAbs": 0,
+    "explanation": "1 sign bit, 11 exponent bits and 52 fraction bits, with an implicit leading 1 giving 53 bits of precision.",
+    "source": "Bryant and O'Hallaron, Computer Systems: A Programmer's Perspective, §2.4",
+    "url": "https://en.wikipedia.org/wiki/Double-precision_floating-point_format"
+  },
+  {
+    "id": "cs-0272",
+    "field": "Computer science",
+    "subfield": "Distributed systems",
+    "tier": 3,
+    "format": "free_text",
+    "prompt": "Which Google storage system, described in a 2012 paper, used atomic clocks and GPS to give externally consistent transactions?",
+    "answer": "Spanner",
+    "accepted": [
+      "Spanner",
+      "Google Spanner"
+    ],
+    "explanation": "Its TrueTime API exposes clock uncertainty and waits it out at commit.",
+    "source": "Corbett et al., OSDI 2012",
+    "url": "https://en.wikipedia.org/wiki/Spanner_(database)"
+  },
+  {
+    "id": "cs-0273",
+    "field": "Computer science",
+    "subfield": "Programming languages",
+    "tier": 3,
+    "format": "ordering",
+    "prompt": "Put these compiler phases in order.",
+    "answer": "Lexical analysis → Parsing → Semantic analysis → Optimization → Code generation",
+    "items": [
+      "Lexical analysis",
+      "Parsing",
+      "Semantic analysis",
+      "Optimization",
+      "Code generation"
+    ],
+    "explanation": "The classic 'dragon book' pipeline.",
+    "source": "Aho, Lam, Sethi and Ullman, Compilers: Principles, Techniques, and Tools, ch. 1",
+    "url": "https://en.wikipedia.org/wiki/Compiler"
   }
 ]

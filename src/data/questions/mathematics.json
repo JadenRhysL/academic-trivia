@@ -3127,7 +3127,7 @@
     "prompt": "What does the classification of closed surfaces say?",
     "choices": [
       "Every one is a sphere, a connected sum of tori, or of projective planes",
-      "There are exactly five closed surfaces",
+      "Every closed surface is a sphere or a torus",
       "There are exactly five closed surfaces, one for each Platonic solid in space",
       "Every closed surface embeds in ℝ³"
     ],
@@ -3162,7 +3162,7 @@
     "format": "multiple_choice",
     "prompt": "What is a martingale?",
     "choices": [
-      "A sequence of independent identically distributed variables",
+      "A process whose increments are all normally distributed",
       "A process whose expected next value, given the past, equals its current value",
       "A sequence of independent identically distributed variables with a common positive mean",
       "A random walk with drift"
@@ -3290,5 +3290,1611 @@
     "explanation": "It is the special case of the mean value theorem where the secant is horizontal.",
     "source": "Abbott, Understanding Analysis, §5.3",
     "url": "https://en.wikipedia.org/wiki/Rolle%27s_theorem"
+  },
+  {
+    "id": "math-0183",
+    "field": "Mathematics",
+    "subfield": "Arithmetic",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What is 15% of 200?",
+    "choices": [
+      "30",
+      "35",
+      "20",
+      "15"
+    ],
+    "answer": "30",
+    "explanation": "0.15 × 200 = 30.",
+    "source": "Gelfand and Shen, Algebra",
+    "url": "https://en.wikipedia.org/wiki/Percentage"
+  },
+  {
+    "id": "math-0184",
+    "field": "Mathematics",
+    "subfield": "Arithmetic",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What is the square root of 144?",
+    "choices": [
+      "12",
+      "16",
+      "11",
+      "14"
+    ],
+    "answer": "12",
+    "explanation": "12 × 12 = 144.",
+    "source": "Gelfand and Shen, Algebra",
+    "url": "https://en.wikipedia.org/wiki/Square_root"
+  },
+  {
+    "id": "math-0185",
+    "field": "Mathematics",
+    "subfield": "Arithmetic",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What is 3/4 written as a decimal?",
+    "choices": [
+      "0.7",
+      "0.75",
+      "0.43",
+      "0.34"
+    ],
+    "answer": "0.75",
+    "explanation": "3 ÷ 4 = 0.75.",
+    "source": "Gelfand and Shen, Algebra",
+    "url": "https://en.wikipedia.org/wiki/Decimal"
+  },
+  {
+    "id": "math-0186",
+    "field": "Mathematics",
+    "subfield": "Arithmetic",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What is the value of 5³?",
+    "choices": [
+      "25",
+      "243",
+      "125",
+      "15"
+    ],
+    "answer": "125",
+    "explanation": "5 × 5 × 5 = 125. 243 is 3⁵.",
+    "source": "Gelfand and Shen, Algebra",
+    "url": "https://en.wikipedia.org/wiki/Cube_(algebra)"
+  },
+  {
+    "id": "math-0187",
+    "field": "Mathematics",
+    "subfield": "Arithmetic",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What is 2/5 written as a percentage?",
+    "choices": [
+      "25%",
+      "40%",
+      "52%",
+      "20%"
+    ],
+    "answer": "40%",
+    "explanation": "2 ÷ 5 = 0.4 = 40%.",
+    "source": "Gelfand and Shen, Algebra",
+    "url": "https://en.wikipedia.org/wiki/Percentage"
+  },
+  {
+    "id": "math-0188",
+    "field": "Mathematics",
+    "subfield": "Algebra",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What is the solution of 2x − 4 = 10?",
+    "choices": [
+      "x = 3",
+      "x = 14",
+      "x = 5",
+      "x = 7"
+    ],
+    "answer": "x = 7",
+    "explanation": "2x = 14, so x = 7.",
+    "source": "Gelfand and Shen, Algebra",
+    "url": "https://en.wikipedia.org/wiki/Linear_equation"
+  },
+  {
+    "id": "math-0189",
+    "field": "Mathematics",
+    "subfield": "Algebra",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What is the y-intercept of y = 3x + 2?",
+    "choices": [
+      "−2",
+      "3",
+      "2/3",
+      "2"
+    ],
+    "answer": "2",
+    "explanation": "Set x = 0 to get y = 2.",
+    "source": "Gelfand and Shen, Algebra",
+    "url": "https://en.wikipedia.org/wiki/Y-intercept"
+  },
+  {
+    "id": "math-0190",
+    "field": "Mathematics",
+    "subfield": "Algebra",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What is x² − 9 factored?",
+    "choices": [
+      "(x − 3)(x + 3)",
+      "(x − 9)(x + 1)",
+      "(x + 9)(x − 1)",
+      "(x − 3)²"
+    ],
+    "answer": "(x − 3)(x + 3)",
+    "explanation": "It is a difference of squares: a² − b² = (a − b)(a + b).",
+    "source": "Gelfand and Shen, Algebra",
+    "url": "https://en.wikipedia.org/wiki/Difference_of_two_squares"
+  },
+  {
+    "id": "math-0191",
+    "field": "Mathematics",
+    "subfield": "Algebra",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What is the quadratic formula for ax² + bx + c = 0?",
+    "choices": [
+      "x = (b ± √(b² + 4ac)) / 2a",
+      "x = −c / (b ± √(a² − 4bc))",
+      "x = (−b ± √(b² − 4ac)) / 2a",
+      "x = (−b ± √(4ac − b²)) / a"
+    ],
+    "answer": "x = (−b ± √(b² − 4ac)) / 2a",
+    "explanation": "The discriminant b² − 4ac decides whether roots are real.",
+    "source": "Gelfand and Shen, Algebra",
+    "url": "https://en.wikipedia.org/wiki/Quadratic_formula"
+  },
+  {
+    "id": "math-0192",
+    "field": "Mathematics",
+    "subfield": "Algebra",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What is a function?",
+    "choices": [
+      "A graph that always passes through the origin",
+      "A rule assigning each input exactly one output",
+      "A rule assigning each output exactly one input",
+      "An equation with exactly two variables"
+    ],
+    "answer": "A rule assigning each input exactly one output",
+    "explanation": "A function may send different inputs to the same output.",
+    "source": "Stewart, Calculus, §1.1",
+    "url": "https://en.wikipedia.org/wiki/Function_(mathematics)"
+  },
+  {
+    "id": "math-0193",
+    "field": "Mathematics",
+    "subfield": "Algebra",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What is the value of |−7|?",
+    "choices": [
+      "0",
+      "−7",
+      "7",
+      "1/7"
+    ],
+    "answer": "7",
+    "explanation": "Absolute value is distance from zero.",
+    "source": "Gelfand and Shen, Algebra",
+    "url": "https://en.wikipedia.org/wiki/Absolute_value"
+  },
+  {
+    "id": "math-0194",
+    "field": "Mathematics",
+    "subfield": "Geometry",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What is the sum of the interior angles of a triangle in Euclidean geometry?",
+    "choices": [
+      "90°",
+      "180°",
+      "270°",
+      "360°"
+    ],
+    "answer": "180°",
+    "explanation": "It follows from the parallel postulate. On a sphere, the sum exceeds 180°.",
+    "source": "Boyer and Merzbach, A History of Mathematics",
+    "url": "https://en.wikipedia.org/wiki/Triangle"
+  },
+  {
+    "id": "math-0195",
+    "field": "Mathematics",
+    "subfield": "Geometry",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What is the area of a triangle with base b and height h?",
+    "choices": [
+      "bh",
+      "b + h",
+      "2bh",
+      "½bh"
+    ],
+    "answer": "½bh",
+    "explanation": "A triangle is half of a parallelogram with the same base and height.",
+    "source": "Gelfand and Shen, Algebra",
+    "url": "https://en.wikipedia.org/wiki/Triangle"
+  },
+  {
+    "id": "math-0196",
+    "field": "Mathematics",
+    "subfield": "Geometry",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What do we call an angle greater than 90° but less than 180°?",
+    "choices": [
+      "Acute",
+      "Reflex",
+      "Straight",
+      "Obtuse"
+    ],
+    "answer": "Obtuse",
+    "explanation": "Acute is less than 90°; reflex is more than 180°.",
+    "source": "Boyer and Merzbach, A History of Mathematics",
+    "url": "https://en.wikipedia.org/wiki/Angle"
+  },
+  {
+    "id": "math-0197",
+    "field": "Mathematics",
+    "subfield": "Geometry",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What is the name of a triangle with two equal sides?",
+    "choices": [
+      "Equilateral",
+      "Right-angled",
+      "Scalene",
+      "Isosceles"
+    ],
+    "answer": "Isosceles",
+    "explanation": "Its two base angles are equal too, Euclid's pons asinorum.",
+    "source": "Boyer and Merzbach, A History of Mathematics",
+    "url": "https://en.wikipedia.org/wiki/Isosceles_triangle"
+  },
+  {
+    "id": "math-0198",
+    "field": "Mathematics",
+    "subfield": "Geometry",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "How many sides does a pentagon have?",
+    "choices": [
+      "4",
+      "7",
+      "6",
+      "5"
+    ],
+    "answer": "5",
+    "explanation": "The US Department of Defense headquarters is a pentagon.",
+    "source": "Boyer and Merzbach, A History of Mathematics",
+    "url": "https://en.wikipedia.org/wiki/Pentagon"
+  },
+  {
+    "id": "math-0199",
+    "field": "Mathematics",
+    "subfield": "Geometry",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What is the surface area of a cube with side length s?",
+    "choices": [
+      "12s",
+      "6s²",
+      "4s²",
+      "s³"
+    ],
+    "answer": "6s²",
+    "explanation": "Six square faces, each of area s². s³ is its volume.",
+    "source": "Gelfand and Shen, Algebra",
+    "url": "https://en.wikipedia.org/wiki/Cube"
+  },
+  {
+    "id": "math-0200",
+    "field": "Mathematics",
+    "subfield": "Calculus",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What does a derivative measure?",
+    "choices": [
+      "The average value of a function on an interval",
+      "A function's instantaneous rate of change",
+      "The largest value a function reaches",
+      "The total area under a function's curve"
+    ],
+    "answer": "A function's instantaneous rate of change",
+    "explanation": "Geometrically it is the slope of the tangent line.",
+    "source": "Stewart, Calculus, ch. 2",
+    "url": "https://en.wikipedia.org/wiki/Derivative"
+  },
+  {
+    "id": "math-0201",
+    "field": "Mathematics",
+    "subfield": "Calculus",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What is the derivative of a constant?",
+    "choices": [
+      "0",
+      "The constant itself",
+      "1",
+      "Undefined"
+    ],
+    "answer": "0",
+    "explanation": "A constant does not change, so its rate of change is zero.",
+    "source": "Stewart, Calculus, §3.1",
+    "url": "https://en.wikipedia.org/wiki/Derivative"
+  },
+  {
+    "id": "math-0202",
+    "field": "Mathematics",
+    "subfield": "Calculus",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What is the derivative of ln x?",
+    "choices": [
+      "x",
+      "1/x",
+      "ln x / x",
+      "eˣ"
+    ],
+    "answer": "1/x",
+    "explanation": "For x > 0. The integral of 1/x is ln|x| + C.",
+    "source": "Stewart, Calculus, §3.6",
+    "url": "https://en.wikipedia.org/wiki/Natural_logarithm"
+  },
+  {
+    "id": "math-0203",
+    "field": "Mathematics",
+    "subfield": "Probability and statistics",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What is the median of 3, 7, 9, 12, 20?",
+    "choices": [
+      "10.2",
+      "7",
+      "12",
+      "9"
+    ],
+    "answer": "9",
+    "explanation": "The middle value of the sorted list. The mean is 10.2.",
+    "source": "Ross, A First Course in Probability",
+    "url": "https://en.wikipedia.org/wiki/Median"
+  },
+  {
+    "id": "math-0204",
+    "field": "Mathematics",
+    "subfield": "Probability and statistics",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What is the mode of a data set?",
+    "choices": [
+      "The most frequent value",
+      "The largest value",
+      "The average value",
+      "The middle value when sorted"
+    ],
+    "answer": "The most frequent value",
+    "explanation": "A data set can have more than one mode.",
+    "source": "Ross, A First Course in Probability",
+    "url": "https://en.wikipedia.org/wiki/Mode_(statistics)"
+  },
+  {
+    "id": "math-0205",
+    "field": "Mathematics",
+    "subfield": "Probability and statistics",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What is the probability of drawing an ace from a standard 52-card deck?",
+    "choices": [
+      "4/13",
+      "1/52",
+      "1/13",
+      "1/4"
+    ],
+    "answer": "1/13",
+    "explanation": "Four aces among 52 cards: 4/52 = 1/13.",
+    "source": "Ross, A First Course in Probability",
+    "url": "https://en.wikipedia.org/wiki/Standard_52-card_deck"
+  },
+  {
+    "id": "math-0206",
+    "field": "Mathematics",
+    "subfield": "Probability and statistics",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What does a standard deviation measure?",
+    "choices": [
+      "How spread out values are around the mean",
+      "How many values lie above the mean",
+      "How far the median is from the mode",
+      "How skewed a distribution is to the right"
+    ],
+    "answer": "How spread out values are around the mean",
+    "explanation": "It is the square root of the variance.",
+    "source": "Ross, A First Course in Probability",
+    "url": "https://en.wikipedia.org/wiki/Standard_deviation"
+  },
+  {
+    "id": "math-0207",
+    "field": "Mathematics",
+    "subfield": "Number theory",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What is the smallest prime number?",
+    "choices": [
+      "0",
+      "1",
+      "2",
+      "3"
+    ],
+    "answer": "2",
+    "explanation": "2 is the only even prime. 1 is not prime by convention.",
+    "source": "Hardy and Wright, An Introduction to the Theory of Numbers",
+    "url": "https://en.wikipedia.org/wiki/Prime_number"
+  },
+  {
+    "id": "math-0208",
+    "field": "Mathematics",
+    "subfield": "Number theory",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What is the prime factorization of 60?",
+    "choices": [
+      "2² × 3 × 5",
+      "2³ × 3 × 5",
+      "2 × 3 × 10",
+      "2 × 5 × 6"
+    ],
+    "answer": "2² × 3 × 5",
+    "explanation": "60 = 4 × 15 = 2² × 3 × 5.",
+    "source": "Hardy and Wright, An Introduction to the Theory of Numbers",
+    "url": "https://en.wikipedia.org/wiki/Integer_factorization"
+  },
+  {
+    "id": "math-0209",
+    "field": "Mathematics",
+    "subfield": "Number theory",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Which number is a perfect square?",
+    "choices": [
+      "48",
+      "27",
+      "50",
+      "49"
+    ],
+    "answer": "49",
+    "explanation": "49 = 7². 27 is a perfect cube.",
+    "source": "Gelfand and Shen, Algebra",
+    "url": "https://en.wikipedia.org/wiki/Square_number"
+  },
+  {
+    "id": "math-0210",
+    "field": "Mathematics",
+    "subfield": "History of mathematics",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Which Persian mathematician gave his name to the word 'algorithm'?",
+    "choices": [
+      "Ibn al-Haytham",
+      "Omar Khayyam",
+      "al-Khwārizmī",
+      "al-Kindī"
+    ],
+    "answer": "al-Khwārizmī",
+    "explanation": "His book on Hindu numerals was Latinized as 'Algoritmi'. His al-jabr gave us 'algebra'.",
+    "source": "Boyer and Merzbach, A History of Mathematics",
+    "url": "https://en.wikipedia.org/wiki/Muhammad_ibn_Musa_al-Khwarizmi"
+  },
+  {
+    "id": "math-0211",
+    "field": "Mathematics",
+    "subfield": "History of mathematics",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Which mathematician co-invented calculus independently of Newton?",
+    "choices": [
+      "René Descartes",
+      "Christiaan Huygens of Holland",
+      "Pierre de Fermat",
+      "Gottfried Wilhelm Leibniz"
+    ],
+    "answer": "Gottfried Wilhelm Leibniz",
+    "explanation": "Leibniz's dy/dx and ∫ notation won out.",
+    "source": "Boyer and Merzbach, A History of Mathematics",
+    "url": "https://en.wikipedia.org/wiki/Gottfried_Wilhelm_Leibniz"
+  },
+  {
+    "id": "math-0212",
+    "field": "Mathematics",
+    "subfield": "Arithmetic",
+    "tier": 1,
+    "format": "numeric",
+    "prompt": "What is 12 × 13?",
+    "answer": "156",
+    "toleranceAbs": 0,
+    "explanation": "12 × 13 = 12 × 12 + 12 = 156.",
+    "source": "Gelfand and Shen, Algebra",
+    "url": "https://en.wikipedia.org/wiki/Multiplication"
+  },
+  {
+    "id": "math-0213",
+    "field": "Mathematics",
+    "subfield": "Geometry",
+    "tier": 1,
+    "format": "numeric",
+    "prompt": "How many diagonals does a hexagon have?",
+    "answer": "9",
+    "toleranceAbs": 0,
+    "explanation": "n(n − 3)/2 = 6 × 3 / 2 = 9.",
+    "source": "Boyer and Merzbach, A History of Mathematics",
+    "url": "https://en.wikipedia.org/wiki/Diagonal"
+  },
+  {
+    "id": "math-0214",
+    "field": "Mathematics",
+    "subfield": "Geometry",
+    "tier": 1,
+    "format": "free_text",
+    "prompt": "What is the name of a quadrilateral with exactly one pair of parallel sides (in US usage)?",
+    "answer": "trapezoid",
+    "accepted": [
+      "trapezoid",
+      "trapezium"
+    ],
+    "explanation": "In British usage this is a trapezium.",
+    "source": "Boyer and Merzbach, A History of Mathematics",
+    "url": "https://en.wikipedia.org/wiki/Trapezoid"
+  },
+  {
+    "id": "math-0215",
+    "field": "Mathematics",
+    "subfield": "Algebra",
+    "tier": 1,
+    "format": "free_text",
+    "prompt": "What name is given to a polynomial of degree 2?",
+    "answer": "quadratic",
+    "accepted": [
+      "quadratic",
+      "a quadratic",
+      "quadratic polynomial"
+    ],
+    "explanation": "Degree 3 is cubic, degree 4 quartic.",
+    "source": "Gelfand and Shen, Algebra",
+    "url": "https://en.wikipedia.org/wiki/Quadratic_function"
+  },
+  {
+    "id": "math-0216",
+    "field": "Mathematics",
+    "subfield": "Arithmetic",
+    "tier": 1,
+    "format": "ordering",
+    "prompt": "Put these fractions in order, smallest first.",
+    "answer": "1/5 → 1/4 → 2/7 → 1/3 → 3/8",
+    "items": [
+      "1/5",
+      "1/4",
+      "2/7",
+      "1/3",
+      "3/8"
+    ],
+    "explanation": "0.2, 0.25, about 0.286, about 0.333 and 0.375.",
+    "source": "Gelfand and Shen, Algebra",
+    "url": "https://en.wikipedia.org/wiki/Fraction"
+  },
+  {
+    "id": "math-0217",
+    "field": "Mathematics",
+    "subfield": "Geometry",
+    "tier": 1,
+    "format": "ordering",
+    "prompt": "Put these regular polygons in order of interior angle, smallest first.",
+    "answer": "Equilateral triangle → Square → Regular pentagon → Regular hexagon",
+    "items": [
+      "Equilateral triangle",
+      "Square",
+      "Regular pentagon",
+      "Regular hexagon"
+    ],
+    "explanation": "60°, 90°, 108° and 120°.",
+    "source": "Boyer and Merzbach, A History of Mathematics",
+    "url": "https://en.wikipedia.org/wiki/Regular_polygon"
+  },
+  {
+    "id": "math-0218",
+    "field": "Mathematics",
+    "subfield": "Arithmetic",
+    "tier": 1,
+    "format": "ordering",
+    "prompt": "Put these powers in order, smallest first.",
+    "answer": "5² → 3³ → 2⁵ → 4³",
+    "items": [
+      "5²",
+      "3³",
+      "2⁵",
+      "4³"
+    ],
+    "explanation": "25, 27, 32 and 64.",
+    "source": "Gelfand and Shen, Algebra",
+    "url": "https://en.wikipedia.org/wiki/Exponentiation"
+  },
+  {
+    "id": "math-0219",
+    "field": "Mathematics",
+    "subfield": "Analysis",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What is the derivative of tan x?",
+    "choices": [
+      "1 + cot² x",
+      "sec² x",
+      "−csc² x",
+      "sec x tan x"
+    ],
+    "answer": "sec² x",
+    "explanation": "−csc² x is the derivative of cot x; sec x tan x of sec x.",
+    "source": "Stewart, Calculus, §3.3",
+    "url": "https://en.wikipedia.org/wiki/Trigonometric_functions"
+  },
+  {
+    "id": "math-0220",
+    "field": "Mathematics",
+    "subfield": "Analysis",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What is ∫ eˣ cos x dx's standard solution method?",
+    "choices": [
+      "Substitute u = cos x and integrate once by the chain rule",
+      "Use partial fractions on eˣ and cos x",
+      "Write cos x as a power series and sum",
+      "Integrate by parts twice and solve for the integral"
+    ],
+    "answer": "Integrate by parts twice and solve for the integral",
+    "explanation": "The result is ½eˣ(sin x + cos x) + C.",
+    "source": "Stewart, Calculus, §7.1",
+    "url": "https://en.wikipedia.org/wiki/Integration_by_parts"
+  },
+  {
+    "id": "math-0221",
+    "field": "Mathematics",
+    "subfield": "Analysis",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What does it mean for a sequence to be Cauchy?",
+    "choices": [
+      "Its terms all lie between two fixed bounds",
+      "Its terms become arbitrarily close to each other",
+      "Its terms eventually equal a single constant",
+      "Its terms are always increasing or always decreasing"
+    ],
+    "answer": "Its terms become arbitrarily close to each other",
+    "explanation": "In ℝ every Cauchy sequence converges; in ℚ not every one does.",
+    "source": "Abbott, Understanding Analysis, §2.6",
+    "url": "https://en.wikipedia.org/wiki/Cauchy_sequence"
+  },
+  {
+    "id": "math-0222",
+    "field": "Mathematics",
+    "subfield": "Analysis",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What is the sum of the alternating harmonic series 1 − 1/2 + 1/3 − 1/4 + …?",
+    "choices": [
+      "1",
+      "π/4",
+      "ln 2",
+      "e − 1"
+    ],
+    "answer": "ln 2",
+    "explanation": "It converges conditionally. By Riemann's rearrangement theorem it can be rearranged to any sum.",
+    "source": "Abbott, Understanding Analysis, §2.7",
+    "url": "https://en.wikipedia.org/wiki/Harmonic_series_(mathematics)"
+  },
+  {
+    "id": "math-0223",
+    "field": "Mathematics",
+    "subfield": "Analysis",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What is the sum 1 − 1/3 + 1/5 − 1/7 + …?",
+    "choices": [
+      "π/4",
+      "π²/6",
+      "ln 2",
+      "1/2"
+    ],
+    "answer": "π/4",
+    "explanation": "This is the Leibniz (Madhava–Leibniz) series.",
+    "source": "Stewart, Calculus, §11.10",
+    "url": "https://en.wikipedia.org/wiki/Leibniz_formula_for_π"
+  },
+  {
+    "id": "math-0224",
+    "field": "Mathematics",
+    "subfield": "Analysis",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What does the intermediate value theorem guarantee?",
+    "choices": [
+      "A bounded sequence has a subsequence that converges to some real number",
+      "A differentiable function has a point where its derivative equals the mean slope",
+      "A continuous function on [a, b] attains both a maximum and a minimum value",
+      "A continuous function on [a, b] takes every value between f(a) and f(b)"
+    ],
+    "answer": "A continuous function on [a, b] takes every value between f(a) and f(b)",
+    "explanation": "It explains why a continuous function changing sign must have a root. The others are the mean value, extreme value and Bolzano–Weierstrass theorems.",
+    "source": "Abbott, Understanding Analysis, §4.5",
+    "url": "https://en.wikipedia.org/wiki/Intermediate_value_theorem"
+  },
+  {
+    "id": "math-0225",
+    "field": "Mathematics",
+    "subfield": "Algebra",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What is a group?",
+    "choices": [
+      "A set with two operations, each distributing over the other",
+      "A set of numbers closed under multiplication only",
+      "A set of vectors closed under addition and scaling",
+      "A set with an associative operation, an identity and inverses"
+    ],
+    "answer": "A set with an associative operation, an identity and inverses",
+    "explanation": "If the operation also commutes, the group is abelian.",
+    "source": "Dummit and Foote, Abstract Algebra, ch. 1",
+    "url": "https://en.wikipedia.org/wiki/Group_(mathematics)"
+  },
+  {
+    "id": "math-0226",
+    "field": "Mathematics",
+    "subfield": "Algebra",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What is the order of the element 3 in the group ℤ₇* under multiplication mod 7?",
+    "choices": [
+      "6",
+      "3",
+      "7",
+      "2"
+    ],
+    "answer": "6",
+    "explanation": "Powers of 3 mod 7: 3, 2, 6, 4, 5, 1. So 3 is a primitive root.",
+    "source": "Dummit and Foote, Abstract Algebra",
+    "url": "https://en.wikipedia.org/wiki/Primitive_root_modulo_n"
+  },
+  {
+    "id": "math-0227",
+    "field": "Mathematics",
+    "subfield": "Algebra",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What is a field in algebra?",
+    "choices": [
+      "A ring that has no zero divisors but may lack multiplicative inverses",
+      "A commutative ring in which every nonzero element has a multiplicative inverse",
+      "A set of vectors that is closed under addition and under scalar multiplication",
+      "A group in which the operation is commutative for every pair of elements"
+    ],
+    "answer": "A commutative ring in which every nonzero element has a multiplicative inverse",
+    "explanation": "ℚ, ℝ, ℂ and ℤ_p for prime p are fields. The last option is an integral domain.",
+    "source": "Dummit and Foote, Abstract Algebra, ch. 7",
+    "url": "https://en.wikipedia.org/wiki/Field_(mathematics)"
+  },
+  {
+    "id": "math-0228",
+    "field": "Mathematics",
+    "subfield": "Algebra",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "How many elements does the dihedral group of a square, D₄, have?",
+    "choices": [
+      "16",
+      "4",
+      "8",
+      "24"
+    ],
+    "answer": "8",
+    "explanation": "Four rotations and four reflections. 24 is the order of S₄.",
+    "source": "Dummit and Foote, Abstract Algebra, §1.2",
+    "url": "https://en.wikipedia.org/wiki/Dihedral_group"
+  },
+  {
+    "id": "math-0229",
+    "field": "Mathematics",
+    "subfield": "Linear algebra",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What is an eigenvector of a matrix A?",
+    "choices": [
+      "A vector that the matrix A sends to the zero vector",
+      "A vector orthogonal to every row of the matrix A",
+      "A vector whose entries sum to one, like a probability",
+      "A nonzero vector v with Av = λv for some scalar λ"
+    ],
+    "answer": "A nonzero vector v with Av = λv for some scalar λ",
+    "explanation": "The last option describes the null space.",
+    "source": "Axler, Linear Algebra Done Right, ch. 5",
+    "url": "https://en.wikipedia.org/wiki/Eigenvalues_and_eigenvectors"
+  },
+  {
+    "id": "math-0230",
+    "field": "Mathematics",
+    "subfield": "Linear algebra",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What is the determinant of a triangular matrix?",
+    "choices": [
+      "Always one",
+      "Always zero",
+      "The sum of all its diagonal entries",
+      "The product of its diagonal entries"
+    ],
+    "answer": "The product of its diagonal entries",
+    "explanation": "The sum of the diagonal entries is the trace.",
+    "source": "Axler, Linear Algebra Done Right",
+    "url": "https://en.wikipedia.org/wiki/Triangular_matrix"
+  },
+  {
+    "id": "math-0231",
+    "field": "Mathematics",
+    "subfield": "Linear algebra",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What is an orthogonal matrix?",
+    "choices": [
+      "A square matrix whose transpose is its inverse",
+      "A square matrix with determinant equal to zero",
+      "A square matrix with all diagonal entries zero",
+      "A square matrix equal to its own transpose"
+    ],
+    "answer": "A square matrix whose transpose is its inverse",
+    "explanation": "Its columns are orthonormal and its determinant is ±1.",
+    "source": "Axler, Linear Algebra Done Right",
+    "url": "https://en.wikipedia.org/wiki/Orthogonal_matrix"
+  },
+  {
+    "id": "math-0232",
+    "field": "Mathematics",
+    "subfield": "Linear algebra",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What does Gaussian elimination reduce a matrix to?",
+    "choices": [
+      "Jordan normal form",
+      "Its inverse directly",
+      "Diagonal form always",
+      "Row echelon form"
+    ],
+    "answer": "Row echelon form",
+    "explanation": "Gauss–Jordan elimination continues to reduced row echelon form.",
+    "source": "Axler, Linear Algebra Done Right",
+    "url": "https://en.wikipedia.org/wiki/Gaussian_elimination"
+  },
+  {
+    "id": "math-0233",
+    "field": "Mathematics",
+    "subfield": "Number theory",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What is 2¹⁰⁰ mod 3?",
+    "choices": [
+      "3",
+      "2",
+      "1",
+      "0"
+    ],
+    "answer": "1",
+    "explanation": "2 ≡ −1 mod 3, so 2¹⁰⁰ ≡ (−1)¹⁰⁰ = 1.",
+    "source": "Hardy and Wright, An Introduction to the Theory of Numbers",
+    "url": "https://en.wikipedia.org/wiki/Modular_arithmetic"
+  },
+  {
+    "id": "math-0234",
+    "field": "Mathematics",
+    "subfield": "Number theory",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What is the last digit of 7²⁰²⁶?",
+    "choices": [
+      "3",
+      "1",
+      "9",
+      "7"
+    ],
+    "answer": "9",
+    "explanation": "Powers of 7 end in 7, 9, 3, 1, repeating every 4. 2026 ≡ 2 mod 4, so the digit is 9.",
+    "source": "Hardy and Wright, An Introduction to the Theory of Numbers",
+    "url": "https://en.wikipedia.org/wiki/Modular_arithmetic"
+  },
+  {
+    "id": "math-0235",
+    "field": "Mathematics",
+    "subfield": "Number theory",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What are twin primes?",
+    "choices": [
+      "Primes that sum to an even square",
+      "Primes whose digits are reversed",
+      "Primes equal to 2ⁿ − 1",
+      "Primes that differ by 2"
+    ],
+    "answer": "Primes that differ by 2",
+    "explanation": "(11, 13) and (17, 19) are examples. Whether infinitely many exist is open.",
+    "source": "Hardy and Wright, An Introduction to the Theory of Numbers",
+    "url": "https://en.wikipedia.org/wiki/Twin_prime"
+  },
+  {
+    "id": "math-0236",
+    "field": "Mathematics",
+    "subfield": "Number theory",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What is the Euclidean algorithm used to find?",
+    "choices": [
+      "The prime factorization of a single integer",
+      "The number of primes below a bound",
+      "The greatest common divisor of two integers",
+      "The square root of a perfect square"
+    ],
+    "answer": "The greatest common divisor of two integers",
+    "explanation": "It repeatedly replaces (a, b) with (b, a mod b). Euclid gave it in Elements VII.",
+    "source": "Hardy and Wright, An Introduction to the Theory of Numbers",
+    "url": "https://en.wikipedia.org/wiki/Euclidean_algorithm"
+  },
+  {
+    "id": "math-0237",
+    "field": "Mathematics",
+    "subfield": "Combinatorics",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "How many ways can 8 rooks be placed on a chessboard so that none attack each other?",
+    "choices": [
+      "2⁸",
+      "64 choose 8",
+      "8! = 40,320",
+      "8⁸"
+    ],
+    "answer": "8! = 40,320",
+    "explanation": "One per row and column gives a permutation of 8 columns.",
+    "source": "Rosen, Discrete Mathematics and Its Applications",
+    "url": "https://en.wikipedia.org/wiki/Rook_polynomial"
+  },
+  {
+    "id": "math-0238",
+    "field": "Mathematics",
+    "subfield": "Combinatorics",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What are the Catalan numbers 1, 1, 2, 5, 14, … known for counting?",
+    "choices": [
+      "Ways to fully parenthesize products, among many other structures",
+      "Ways to partition a set into nonempty subsets of any size",
+      "Ways to colour a map with four colours so no neighbours match",
+      "Ways to arrange n items so no item is in its original place"
+    ],
+    "answer": "Ways to fully parenthesize products, among many other structures",
+    "explanation": "Cₙ = (2n choose n)/(n + 1). The others are chromatic polynomials, Bell numbers and derangements.",
+    "source": "Rosen, Discrete Mathematics and Its Applications",
+    "url": "https://en.wikipedia.org/wiki/Catalan_number"
+  },
+  {
+    "id": "math-0239",
+    "field": "Mathematics",
+    "subfield": "Combinatorics",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What is a derangement?",
+    "choices": [
+      "A permutation that leaves no element in its original place",
+      "A permutation that reverses the order of all of the elements",
+      "A permutation of a set that has repeated elements",
+      "A permutation that swaps exactly two elements"
+    ],
+    "answer": "A permutation that leaves no element in its original place",
+    "explanation": "The number of derangements of n items is close to n!/e.",
+    "source": "Rosen, Discrete Mathematics and Its Applications",
+    "url": "https://en.wikipedia.org/wiki/Derangement"
+  },
+  {
+    "id": "math-0240",
+    "field": "Mathematics",
+    "subfield": "Graph theory",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What is a tree in graph theory?",
+    "choices": [
+      "A graph where every vertex has degree two",
+      "A graph whose vertices can be two-coloured",
+      "A graph with exactly one cycle",
+      "A connected graph with no cycles"
+    ],
+    "answer": "A connected graph with no cycles",
+    "explanation": "A tree on n vertices has n − 1 edges.",
+    "source": "West, Introduction to Graph Theory, §2.1",
+    "url": "https://en.wikipedia.org/wiki/Tree_(graph_theory)"
+  },
+  {
+    "id": "math-0241",
+    "field": "Mathematics",
+    "subfield": "Graph theory",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "When does a connected graph have an Eulerian circuit?",
+    "choices": [
+      "When it has exactly two vertices of degree one",
+      "When every vertex has even degree",
+      "When it has a Hamiltonian cycle as well",
+      "When every vertex has odd degree"
+    ],
+    "answer": "When every vertex has even degree",
+    "explanation": "Euler stated it in 1736; Hierholzer proved sufficiency in 1873.",
+    "source": "West, Introduction to Graph Theory, §1.2",
+    "url": "https://en.wikipedia.org/wiki/Eulerian_path"
+  },
+  {
+    "id": "math-0242",
+    "field": "Mathematics",
+    "subfield": "Graph theory",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What is the chromatic number of a cycle with 7 vertices?",
+    "choices": [
+      "7",
+      "4",
+      "2",
+      "3"
+    ],
+    "answer": "3",
+    "explanation": "Odd cycles need 3 colours; even cycles need only 2.",
+    "source": "West, Introduction to Graph Theory, §5.1",
+    "url": "https://en.wikipedia.org/wiki/Graph_coloring"
+  },
+  {
+    "id": "math-0243",
+    "field": "Mathematics",
+    "subfield": "Probability and statistics",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What is the probability of at least one six in four rolls of a fair die?",
+    "choices": [
+      "About 0.482",
+      "About 0.518",
+      "Exactly 0.5",
+      "About 0.667"
+    ],
+    "answer": "About 0.518",
+    "explanation": "1 − (5/6)⁴ ≈ 0.518. This was the bet in the Chevalier de Méré's problem that Pascal and Fermat studied.",
+    "source": "Ross, A First Course in Probability",
+    "url": "https://en.wikipedia.org/wiki/Problem_of_points"
+  },
+  {
+    "id": "math-0244",
+    "field": "Mathematics",
+    "subfield": "Probability and statistics",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What is the expected number of flips of a fair coin until the first heads?",
+    "choices": [
+      "1.5",
+      "2",
+      "1",
+      "4"
+    ],
+    "answer": "2",
+    "explanation": "A geometric distribution with p = 1/2 has mean 1/p = 2.",
+    "source": "Ross, A First Course in Probability",
+    "url": "https://en.wikipedia.org/wiki/Geometric_distribution"
+  },
+  {
+    "id": "math-0245",
+    "field": "Mathematics",
+    "subfield": "Probability and statistics",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What is a p-value?",
+    "choices": [
+      "The probability, assuming the null hypothesis, of data at least as extreme as observed",
+      "The probability that the null hypothesis is true, given the data that were observed",
+      "The proportion of repeated studies that would find the same effect size again",
+      "The probability that the alternative hypothesis is true before any data are seen"
+    ],
+    "answer": "The probability, assuming the null hypothesis, of data at least as extreme as observed",
+    "explanation": "The second option is a common misreading. The ASA issued a statement on p-values in 2016.",
+    "source": "Ross, A First Course in Probability",
+    "url": "https://en.wikipedia.org/wiki/P-value"
+  },
+  {
+    "id": "math-0246",
+    "field": "Mathematics",
+    "subfield": "Probability and statistics",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What is Simpson's paradox?",
+    "choices": [
+      "A fair game in which a player still expects to go broke",
+      "A sample that is biased because of who chooses to respond",
+      "A trend in several groups reversing when the groups are combined",
+      "A test that is very accurate yet gives mostly false positives"
+    ],
+    "answer": "A trend in several groups reversing when the groups are combined",
+    "explanation": "A classic case is the 1973 Berkeley admissions data. The second is the base-rate fallacy.",
+    "source": "Ross, A First Course in Probability",
+    "url": "https://en.wikipedia.org/wiki/Simpson%27s_paradox"
+  },
+  {
+    "id": "math-0247",
+    "field": "Mathematics",
+    "subfield": "Topology and geometry",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "How many regular convex polyhedra (Platonic solids) are there?",
+    "choices": [
+      "6",
+      "13",
+      "4",
+      "5"
+    ],
+    "answer": "5",
+    "explanation": "Tetrahedron, cube, octahedron, dodecahedron and icosahedron. There are 13 Archimedean solids.",
+    "source": "Boyer and Merzbach, A History of Mathematics",
+    "url": "https://en.wikipedia.org/wiki/Platonic_solid"
+  },
+  {
+    "id": "math-0248",
+    "field": "Mathematics",
+    "subfield": "Topology and geometry",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What is Euler's formula for a convex polyhedron?",
+    "choices": [
+      "V + E + F = 2",
+      "V − E + F = 2",
+      "V + E − F = 2",
+      "V − E + F = 0"
+    ],
+    "answer": "V − E + F = 2",
+    "explanation": "A cube has 8 − 12 + 6 = 2. A torus-shaped polyhedron gives 0.",
+    "source": "Boyer and Merzbach, A History of Mathematics",
+    "url": "https://en.wikipedia.org/wiki/Euler_characteristic"
+  },
+  {
+    "id": "math-0249",
+    "field": "Mathematics",
+    "subfield": "Combinatorics",
+    "tier": 2,
+    "format": "numeric",
+    "prompt": "How many ways can you choose 3 items from 10?",
+    "answer": "120",
+    "toleranceAbs": 0,
+    "explanation": "10 × 9 × 8 / 3! = 120.",
+    "source": "Rosen, Discrete Mathematics and Its Applications",
+    "url": "https://en.wikipedia.org/wiki/Binomial_coefficient"
+  },
+  {
+    "id": "math-0250",
+    "field": "Mathematics",
+    "subfield": "Number theory",
+    "tier": 2,
+    "format": "numeric",
+    "prompt": "How many positive divisors does 72 have?",
+    "answer": "12",
+    "toleranceAbs": 0,
+    "explanation": "72 = 2³ × 3², so (3 + 1)(2 + 1) = 12.",
+    "source": "Hardy and Wright, An Introduction to the Theory of Numbers",
+    "url": "https://en.wikipedia.org/wiki/Divisor_function"
+  },
+  {
+    "id": "math-0251",
+    "field": "Mathematics",
+    "subfield": "Analysis",
+    "tier": 2,
+    "format": "free_text",
+    "prompt": "What name is given to the constant lim (1 + 1/2 + … + 1/n − ln n), about 0.5772?",
+    "answer": "Euler–Mascheroni constant",
+    "accepted": [
+      "Euler–Mascheroni constant",
+      "Euler-Mascheroni constant",
+      "Euler's constant",
+      "gamma",
+      "γ",
+      "Euler Mascheroni constant"
+    ],
+    "explanation": "Whether it is irrational is still unknown.",
+    "source": "Hardy and Wright, An Introduction to the Theory of Numbers",
+    "url": "https://en.wikipedia.org/wiki/Euler%27s_constant"
+  },
+  {
+    "id": "math-0252",
+    "field": "Mathematics",
+    "subfield": "Number theory",
+    "tier": 2,
+    "format": "free_text",
+    "prompt": "What name is given to an integer greater than 1 that is not prime?",
+    "answer": "composite",
+    "accepted": [
+      "composite",
+      "composite number",
+      "a composite number"
+    ],
+    "explanation": "Every composite has a prime factor no larger than its square root.",
+    "source": "Hardy and Wright, An Introduction to the Theory of Numbers",
+    "url": "https://en.wikipedia.org/wiki/Composite_number"
+  },
+  {
+    "id": "math-0253",
+    "field": "Mathematics",
+    "subfield": "Topology and geometry",
+    "tier": 2,
+    "format": "free_text",
+    "prompt": "What is the name of the curve traced by a point on a rolling circle's rim?",
+    "answer": "cycloid",
+    "accepted": [
+      "cycloid",
+      "a cycloid"
+    ],
+    "explanation": "It solves both the brachistochrone and the tautochrone problems.",
+    "source": "Boyer and Merzbach, A History of Mathematics",
+    "url": "https://en.wikipedia.org/wiki/Cycloid"
+  },
+  {
+    "id": "math-0254",
+    "field": "Mathematics",
+    "subfield": "Analysis",
+    "tier": 2,
+    "format": "ordering",
+    "prompt": "Put these functions in order of growth as x → ∞, slowest first.",
+    "answer": "ln x → √x → x → x ln x → eˣ",
+    "items": [
+      "ln x",
+      "√x",
+      "x",
+      "x ln x",
+      "eˣ"
+    ],
+    "explanation": "Each is eventually dominated by the next.",
+    "source": "Stewart, Calculus",
+    "url": "https://en.wikipedia.org/wiki/Asymptotic_analysis"
+  },
+  {
+    "id": "math-0255",
+    "field": "Mathematics",
+    "subfield": "History of mathematics",
+    "tier": 2,
+    "format": "ordering",
+    "prompt": "Put these mathematicians in order of birth, earliest first, from the modern era.",
+    "answer": "Leonhard Euler → Carl Friedrich Gauss → Bernhard Riemann → David Hilbert → Alan Turing",
+    "items": [
+      "Leonhard Euler",
+      "Carl Friedrich Gauss",
+      "Bernhard Riemann",
+      "David Hilbert",
+      "Alan Turing"
+    ],
+    "explanation": "1707, 1777, 1826, 1862 and 1912.",
+    "source": "Boyer and Merzbach, A History of Mathematics",
+    "url": "https://en.wikipedia.org/wiki/List_of_mathematicians"
+  },
+  {
+    "id": "math-0256",
+    "field": "Mathematics",
+    "subfield": "Algebra",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "What is the class equation of a finite group used to prove?",
+    "choices": [
+      "That every group of prime order is cyclic",
+      "That a group's order divides its subgroups' orders",
+      "That a nontrivial p-group has a nontrivial centre",
+      "That every finite abelian group is cyclic"
+    ],
+    "answer": "That a nontrivial p-group has a nontrivial centre",
+    "explanation": "|G| = |Z(G)| + Σ [G : C(gᵢ)]. The second follows from Lagrange's theorem; the others are false.",
+    "source": "Dummit and Foote, Abstract Algebra, §4.3",
+    "url": "https://en.wikipedia.org/wiki/Class_equation"
+  },
+  {
+    "id": "math-0257",
+    "field": "Mathematics",
+    "subfield": "Algebra",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "How many abelian groups of order 36 are there, up to isomorphism?",
+    "choices": [
+      "2",
+      "4",
+      "6",
+      "9"
+    ],
+    "answer": "4",
+    "explanation": "36 = 2² × 3²: two choices for the 2-part and two for the 3-part, so 2 × 2 = 4.",
+    "source": "Dummit and Foote, Abstract Algebra, §5.2",
+    "url": "https://en.wikipedia.org/wiki/Finitely_generated_abelian_group"
+  },
+  {
+    "id": "math-0258",
+    "field": "Mathematics",
+    "subfield": "Algebra",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "What does the Jordan–Hölder theorem say?",
+    "choices": [
+      "Every finite group can be generated by just two elements, each of prime order",
+      "Every subgroup of a free group is itself a free group",
+      "Every group of odd order is solvable",
+      "Any two composition series of a group have the same factors up to order and isomorphism"
+    ],
+    "answer": "Any two composition series of a group have the same factors up to order and isomorphism",
+    "explanation": "The last option is the Feit–Thompson theorem; the third is Nielsen–Schreier.",
+    "source": "Dummit and Foote, Abstract Algebra, §3.4",
+    "url": "https://en.wikipedia.org/wiki/Composition_series"
+  },
+  {
+    "id": "math-0259",
+    "field": "Mathematics",
+    "subfield": "Analysis",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "What is the Cantor set's Lebesgue measure?",
+    "choices": [
+      "1",
+      "0",
+      "1/2",
+      "1/3"
+    ],
+    "answer": "0",
+    "explanation": "It is uncountable yet has measure zero. Removed intervals sum to 1/3 + 2/9 + 4/27 + … = 1.",
+    "source": "Abbott, Understanding Analysis, §3.1",
+    "url": "https://en.wikipedia.org/wiki/Cantor_set"
+  },
+  {
+    "id": "math-0260",
+    "field": "Mathematics",
+    "subfield": "Analysis",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "What does the Arzelà–Ascoli theorem characterize?",
+    "choices": [
+      "Sequences of measurable functions whose integrals converge to the limit",
+      "Continuous functions that can be uniformly approximated by polynomials",
+      "Relatively compact sets of continuous functions: uniformly bounded and equicontinuous",
+      "Banach spaces whose closed unit ball is compact in the norm topology, the finite-dimensional ones"
+    ],
+    "answer": "Relatively compact sets of continuous functions: uniformly bounded and equicontinuous",
+    "explanation": "The second gives finite dimension (Riesz); the third Weierstrass; the last dominated convergence.",
+    "source": "Abbott, Understanding Analysis",
+    "url": "https://en.wikipedia.org/wiki/Arzelà–Ascoli_theorem"
+  },
+  {
+    "id": "math-0261",
+    "field": "Mathematics",
+    "subfield": "Analysis",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "What does the Riemann mapping theorem state?",
+    "choices": [
+      "Every meromorphic function on the whole Riemann sphere is a rational function of z",
+      "Every simply connected proper open subset of ℂ is conformally equivalent to the unit disc",
+      "Every analytic function on a domain is determined by its values on a small arc",
+      "Every holomorphic function on ℂ that is bounded must be a constant function"
+    ],
+    "answer": "Every simply connected proper open subset of ℂ is conformally equivalent to the unit disc",
+    "explanation": "Riemann stated it in 1851; the first rigorous proof came from Osgood in 1900.",
+    "source": "Ahlfors, Complex Analysis",
+    "url": "https://en.wikipedia.org/wiki/Riemann_mapping_theorem"
+  },
+  {
+    "id": "math-0262",
+    "field": "Mathematics",
+    "subfield": "Number theory",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "What is a Carmichael number's smallest example?",
+    "choices": [
+      "91",
+      "341",
+      "561",
+      "1105"
+    ],
+    "answer": "561",
+    "explanation": "561 = 3 × 11 × 17. 341 is a base-2 pseudoprime but not Carmichael.",
+    "source": "Hardy and Wright, An Introduction to the Theory of Numbers",
+    "url": "https://en.wikipedia.org/wiki/Carmichael_number"
+  },
+  {
+    "id": "math-0263",
+    "field": "Mathematics",
+    "subfield": "Number theory",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "What does the Green–Tao theorem (2004) state?",
+    "choices": [
+      "Every even number above 2 is a sum of two primes",
+      "The primes contain arbitrarily long arithmetic progressions",
+      "Gaps between consecutive primes are bounded infinitely often",
+      "There are infinitely many primes of the form n² + 1"
+    ],
+    "answer": "The primes contain arbitrarily long arithmetic progressions",
+    "explanation": "Zhang (2013) proved the last; the middle two are open.",
+    "source": "Hardy and Wright, An Introduction to the Theory of Numbers",
+    "url": "https://en.wikipedia.org/wiki/Green–Tao_theorem"
+  },
+  {
+    "id": "math-0264",
+    "field": "Mathematics",
+    "subfield": "Topology and geometry",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "What is the fundamental group of the circle?",
+    "choices": [
+      "ℤ × ℤ",
+      "ℤ",
+      "Trivial",
+      "ℤ/2ℤ"
+    ],
+    "answer": "ℤ",
+    "explanation": "Loops are classified by winding number. The torus has ℤ × ℤ.",
+    "source": "Munkres, Topology, §54",
+    "url": "https://en.wikipedia.org/wiki/Fundamental_group"
+  },
+  {
+    "id": "math-0265",
+    "field": "Mathematics",
+    "subfield": "Topology and geometry",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "What does the Borsuk–Ulam theorem imply about Earth's surface?",
+    "choices": [
+      "Some pair of antipodal points have the same temperature and pressure",
+      "Every continuous map of the sphere to itself has a fixed point",
+      "Some point on the surface must have zero wind speed at any given moment",
+      "Every map of the globe needs at least four colours"
+    ],
+    "answer": "Some pair of antipodal points have the same temperature and pressure",
+    "explanation": "The second is the hairy ball theorem. The third is false: the antipodal map has none.",
+    "source": "Munkres, Topology",
+    "url": "https://en.wikipedia.org/wiki/Borsuk–Ulam_theorem"
+  },
+  {
+    "id": "math-0266",
+    "field": "Mathematics",
+    "subfield": "Logic",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "What does Zorn's lemma state?",
+    "choices": [
+      "Every infinite set has a subset that can be put in bijection with the naturals",
+      "Every set can be well-ordered, so that each of its nonempty subsets has a least element",
+      "Every consistent set of first-order sentences has a model of countable size",
+      "A nonempty partial order in which every chain has an upper bound has a maximal element"
+    ],
+    "answer": "A nonempty partial order in which every chain has an upper bound has a maximal element",
+    "explanation": "It is equivalent to the axiom of choice and the well-ordering theorem (second option) over ZF. The last is the Löwenheim–Skolem theorem combined with completeness.",
+    "source": "Enderton, A Mathematical Introduction to Logic",
+    "url": "https://en.wikipedia.org/wiki/Zorn%27s_lemma"
+  },
+  {
+    "id": "math-0267",
+    "field": "Mathematics",
+    "subfield": "Probability and statistics",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "What is the Cauchy distribution notable for?",
+    "choices": [
+      "Its sample mean is always normally distributed",
+      "It has no defined mean or variance",
+      "It is the only memoryless continuous law",
+      "It is the maximum-entropy law on [0, 1]"
+    ],
+    "answer": "It has no defined mean or variance",
+    "explanation": "The mean of n independent Cauchy variables has the same Cauchy distribution. The exponential is memoryless; the uniform maximizes entropy on [0, 1].",
+    "source": "Ross, A First Course in Probability",
+    "url": "https://en.wikipedia.org/wiki/Cauchy_distribution"
+  },
+  {
+    "id": "math-0268",
+    "field": "Mathematics",
+    "subfield": "Combinatorics",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "What is the number of spanning trees of the complete graph Kₙ, by Cayley's formula?",
+    "choices": [
+      "nⁿ⁻²",
+      "n!",
+      "nⁿ",
+      "2ⁿ⁻¹"
+    ],
+    "answer": "nⁿ⁻²",
+    "explanation": "For K₄ that is 16. Prüfer sequences give a bijective proof.",
+    "source": "West, Introduction to Graph Theory, §2.2",
+    "url": "https://en.wikipedia.org/wiki/Cayley%27s_formula"
+  },
+  {
+    "id": "math-0269",
+    "field": "Mathematics",
+    "subfield": "Analysis",
+    "tier": 3,
+    "format": "numeric",
+    "prompt": "What is ζ(2) = Σ 1/n², to four decimal places?",
+    "answer": "1.6449",
+    "toleranceAbs": 0.0001,
+    "explanation": "π²/6 ≈ 1.6449. Euler solved this Basel problem in 1734.",
+    "source": "Euler (1734)",
+    "url": "https://en.wikipedia.org/wiki/Basel_problem"
+  },
+  {
+    "id": "math-0270",
+    "field": "Mathematics",
+    "subfield": "Combinatorics",
+    "tier": 3,
+    "format": "numeric",
+    "prompt": "What is the number of derangements of 5 items?",
+    "answer": "44",
+    "toleranceAbs": 0,
+    "explanation": "D₅ = 5!(1 − 1 + 1/2 − 1/6 + 1/24 − 1/120) = 44.",
+    "source": "Rosen, Discrete Mathematics and Its Applications",
+    "url": "https://en.wikipedia.org/wiki/Derangement"
+  },
+  {
+    "id": "math-0271",
+    "field": "Mathematics",
+    "subfield": "Logic",
+    "tier": 3,
+    "format": "free_text",
+    "prompt": "What name is given to the paradox of 'the smallest positive integer not definable in under sixty letters'?",
+    "answer": "Berry paradox",
+    "accepted": [
+      "Berry paradox",
+      "Berry's paradox",
+      "the Berry paradox"
+    ],
+    "explanation": "Russell credited G. G. Berry, an Oxford librarian, in 1906.",
+    "source": "Enderton, A Mathematical Introduction to Logic",
+    "url": "https://en.wikipedia.org/wiki/Berry_paradox"
+  },
+  {
+    "id": "math-0272",
+    "field": "Mathematics",
+    "subfield": "History of mathematics",
+    "tier": 3,
+    "format": "ordering",
+    "prompt": "Put these results in order of first proof, earliest first.",
+    "answer": "Irrationality of √2 → Transcendence of π → Fermat's Last Theorem → Poincaré conjecture",
+    "items": [
+      "Irrationality of √2",
+      "Transcendence of π",
+      "Fermat's Last Theorem",
+      "Poincaré conjecture"
+    ],
+    "explanation": "Ancient Greece, Lindemann 1882, Wiles 1994 and Perelman 2003.",
+    "source": "Boyer and Merzbach, A History of Mathematics",
+    "url": "https://en.wikipedia.org/wiki/Timeline_of_mathematics"
+  },
+  {
+    "id": "math-0273",
+    "field": "Mathematics",
+    "subfield": "Geometry",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "How many sides does an octagon have?",
+    "choices": [
+      "8",
+      "12",
+      "10",
+      "6"
+    ],
+    "answer": "8",
+    "explanation": "From Greek oktō, 'eight'. A stop sign is a regular octagon.",
+    "source": "Coxeter, Introduction to Geometry",
+    "url": "https://en.wikipedia.org/wiki/Octagon"
   }
 ]

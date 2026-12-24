@@ -3321,5 +3321,1610 @@
     "explanation": "Moses Isserles added Ashkenazi glosses, the Mappah. Maimonides' code is the Mishneh Torah.",
     "source": "Encyclopaedia Judaica",
     "url": "https://en.wikipedia.org/wiki/Shulchan_Aruch"
+  },
+  {
+    "id": "rel-0183",
+    "field": "Religion",
+    "subfield": "Christianity",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "In which town was Jesus born, according to the Gospels of Matthew and Luke?",
+    "choices": [
+      "Bethlehem",
+      "Jericho",
+      "Capernaum",
+      "Nazareth"
+    ],
+    "answer": "Bethlehem",
+    "explanation": "He grew up in Nazareth.",
+    "source": "Oxford Bible Commentary",
+    "url": "https://en.wikipedia.org/wiki/Bethlehem"
+  },
+  {
+    "id": "rel-0184",
+    "field": "Religion",
+    "subfield": "Christianity",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What is Advent in the Christian calendar?",
+    "choices": [
+      "The day commemorating the visit of the Magi to the child Jesus",
+      "The forty days of fasting and penitence before Easter",
+      "The fifty days of celebration that follow Easter Sunday",
+      "The season of preparation in the four weeks before Christmas"
+    ],
+    "answer": "The season of preparation in the four weeks before Christmas",
+    "explanation": "The others are Lent, Eastertide and Epiphany.",
+    "source": "Oxford Dictionary of the Christian Church",
+    "url": "https://en.wikipedia.org/wiki/Advent"
+  },
+  {
+    "id": "rel-0185",
+    "field": "Religion",
+    "subfield": "Christianity",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What is baptism?",
+    "choices": [
+      "A rite of initiation using water, signifying cleansing and new life",
+      "A formal confession of sins made privately to a priest",
+      "A blessing given by a bishop to confirm a person's faith",
+      "A meal of bread and wine recalling Jesus's Last Supper with his disciples"
+    ],
+    "answer": "A rite of initiation using water, signifying cleansing and new life",
+    "explanation": "The others are the Eucharist, confirmation and confession.",
+    "source": "Oxford Dictionary of the Christian Church",
+    "url": "https://en.wikipedia.org/wiki/Baptism"
+  },
+  {
+    "id": "rel-0186",
+    "field": "Religion",
+    "subfield": "Christianity",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Which apostle is traditionally regarded as the first bishop of Rome?",
+    "choices": [
+      "Andrew",
+      "Peter",
+      "James",
+      "Paul"
+    ],
+    "answer": "Peter",
+    "explanation": "Matthew 16:18: 'on this rock I will build my church'.",
+    "source": "Oxford Dictionary of the Christian Church",
+    "url": "https://en.wikipedia.org/wiki/Saint_Peter"
+  },
+  {
+    "id": "rel-0187",
+    "field": "Religion",
+    "subfield": "Christianity",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "On the road to which city did Paul (Saul) have his conversion vision?",
+    "choices": [
+      "Tarsus",
+      "Antioch",
+      "Damascus",
+      "Corinth"
+    ],
+    "answer": "Damascus",
+    "explanation": "Acts 9. Tarsus was his home city.",
+    "source": "Oxford Bible Commentary",
+    "url": "https://en.wikipedia.org/wiki/Conversion_of_Paul_the_Apostle"
+  },
+  {
+    "id": "rel-0188",
+    "field": "Religion",
+    "subfield": "Christianity",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What is the Rosary in Catholic devotion?",
+    "choices": [
+      "A book of hymns sung at evening services",
+      "A candle lit on the altar at Easter",
+      "A garment worn by priests when saying Mass",
+      "A set of prayers counted on a string of beads"
+    ],
+    "answer": "A set of prayers counted on a string of beads",
+    "explanation": "It centres on the Hail Mary.",
+    "source": "Oxford Dictionary of the Christian Church",
+    "url": "https://en.wikipedia.org/wiki/Rosary"
+  },
+  {
+    "id": "rel-0189",
+    "field": "Religion",
+    "subfield": "Christianity",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Which church did Henry VIII establish by breaking with Rome?",
+    "choices": [
+      "The Methodist Church",
+      "The Lutheran Church",
+      "The Church of Scotland",
+      "The Church of England"
+    ],
+    "answer": "The Church of England",
+    "explanation": "The Act of Supremacy, 1534.",
+    "source": "Oxford Dictionary of the Christian Church",
+    "url": "https://en.wikipedia.org/wiki/Church_of_England"
+  },
+  {
+    "id": "rel-0190",
+    "field": "Religion",
+    "subfield": "Christianity",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Who founded the Church of Jesus Christ of Latter-day Saints in 1830?",
+    "choices": [
+      "Charles Taze Russell",
+      "Joseph Smith",
+      "Ellen G. White",
+      "Brigham Young"
+    ],
+    "answer": "Joseph Smith",
+    "explanation": "Brigham Young led the move to Utah. Russell founded the Bible Students; White co-founded the Adventists.",
+    "source": "Encyclopedia of Religion (2nd ed.)",
+    "url": "https://en.wikipedia.org/wiki/Joseph_Smith"
+  },
+  {
+    "id": "rel-0191",
+    "field": "Religion",
+    "subfield": "Christianity",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Which group is formally called the Religious Society of Friends?",
+    "choices": [
+      "The Shakers",
+      "The Moravians",
+      "The Amish",
+      "The Quakers"
+    ],
+    "answer": "The Quakers",
+    "explanation": "Founded by George Fox in 17th-century England.",
+    "source": "Encyclopedia of Religion (2nd ed.)",
+    "url": "https://en.wikipedia.org/wiki/Quakers"
+  },
+  {
+    "id": "rel-0192",
+    "field": "Religion",
+    "subfield": "Judaism",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Which Jewish festival marks the new year?",
+    "choices": [
+      "Rosh Hashanah",
+      "Purim",
+      "Simchat Torah",
+      "Shavuot"
+    ],
+    "answer": "Rosh Hashanah",
+    "explanation": "It begins the Ten Days of Repentance before Yom Kippur.",
+    "source": "Encyclopaedia Judaica",
+    "url": "https://en.wikipedia.org/wiki/Rosh_Hashanah"
+  },
+  {
+    "id": "rel-0193",
+    "field": "Religion",
+    "subfield": "Judaism",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "On which mountain did Moses receive the Ten Commandments, according to Exodus?",
+    "choices": [
+      "Mount Carmel",
+      "Mount Zion",
+      "Mount Sinai",
+      "Mount Ararat"
+    ],
+    "answer": "Mount Sinai",
+    "explanation": "Deuteronomy calls it Horeb. Noah's ark landed on Ararat.",
+    "source": "Oxford Bible Commentary",
+    "url": "https://en.wikipedia.org/wiki/Mount_Sinai"
+  },
+  {
+    "id": "rel-0194",
+    "field": "Religion",
+    "subfield": "Judaism",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What does 'kosher' mean?",
+    "choices": [
+      "Fit or proper under Jewish dietary law",
+      "Forbidden under Jewish dietary law",
+      "Cooked without any meat or milk",
+      "Blessed by a rabbi before eating"
+    ],
+    "answer": "Fit or proper under Jewish dietary law",
+    "explanation": "Forbidden food is treif.",
+    "source": "Encyclopaedia Judaica",
+    "url": "https://en.wikipedia.org/wiki/Kashrut"
+  },
+  {
+    "id": "rel-0195",
+    "field": "Religion",
+    "subfield": "Judaism",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What is the Western Wall in Jerusalem?",
+    "choices": [
+      "The wall that encloses the Church of the Holy Sepulchre",
+      "The wall of the first synagogue built after the return from exile",
+      "A surviving retaining wall of the Second Temple's platform",
+      "The wall of the city that King David built when he took Jerusalem"
+    ],
+    "answer": "A surviving retaining wall of the Second Temple's platform",
+    "explanation": "Also the Kotel.",
+    "source": "Encyclopaedia Judaica",
+    "url": "https://en.wikipedia.org/wiki/Western_Wall"
+  },
+  {
+    "id": "rel-0196",
+    "field": "Religion",
+    "subfield": "Judaism",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Which Jewish festival recalls Esther saving the Jews of Persia from Haman?",
+    "choices": [
+      "Hanukkah",
+      "Purim",
+      "Passover",
+      "Sukkot"
+    ],
+    "answer": "Purim",
+    "explanation": "The Book of Esther is read aloud.",
+    "source": "Encyclopaedia Judaica",
+    "url": "https://en.wikipedia.org/wiki/Purim"
+  },
+  {
+    "id": "rel-0197",
+    "field": "Religion",
+    "subfield": "Islam",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "To which city did Muhammad migrate in 622, where he is buried?",
+    "choices": [
+      "Jerusalem",
+      "Damascus",
+      "Ta'if",
+      "Medina"
+    ],
+    "answer": "Medina",
+    "explanation": "Formerly Yathrib.",
+    "source": "Encyclopaedia of Islam",
+    "url": "https://en.wikipedia.org/wiki/Medina"
+  },
+  {
+    "id": "rel-0198",
+    "field": "Religion",
+    "subfield": "Islam",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What is the Dome of the Rock?",
+    "choices": [
+      "A shrine on Jerusalem's Temple Mount, completed in 691–92",
+      "The first mosque that Muhammad built after his migration",
+      "The tomb of the Prophet Muhammad in the city of Medina",
+      "The great mosque that surrounds the Kaaba in the city of Mecca"
+    ],
+    "answer": "A shrine on Jerusalem's Temple Mount, completed in 691–92",
+    "explanation": "Built under the Umayyad caliph Abd al-Malik.",
+    "source": "Encyclopaedia of Islam",
+    "url": "https://en.wikipedia.org/wiki/Dome_of_the_Rock"
+  },
+  {
+    "id": "rel-0199",
+    "field": "Religion",
+    "subfield": "Islam",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Which angel, in Islamic belief, revealed the Qur'an to Muhammad?",
+    "choices": [
+      "Mikail (Michael)",
+      "Azrael",
+      "Israfil (Raphael)",
+      "Jibril (Gabriel)"
+    ],
+    "answer": "Jibril (Gabriel)",
+    "explanation": "The first revelation came in the cave of Hira.",
+    "source": "Encyclopaedia of Islam",
+    "url": "https://en.wikipedia.org/wiki/Gabriel"
+  },
+  {
+    "id": "rel-0200",
+    "field": "Religion",
+    "subfield": "Islam",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What is an imam in Sunni Islam?",
+    "choices": [
+      "A ruler of the whole Muslim community",
+      "A judge who rules on Islamic law",
+      "A leader of congregational prayer",
+      "A pilgrim who has completed the Hajj"
+    ],
+    "answer": "A leader of congregational prayer",
+    "explanation": "The second is a qadi; the third a hajji; the last a caliph.",
+    "source": "Encyclopaedia of Islam",
+    "url": "https://en.wikipedia.org/wiki/Imam"
+  },
+  {
+    "id": "rel-0201",
+    "field": "Religion",
+    "subfield": "Hinduism",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Which Hindu god is often depicted as blue and playing a flute?",
+    "choices": [
+      "Brahma",
+      "Ganesha",
+      "Krishna",
+      "Shiva"
+    ],
+    "answer": "Krishna",
+    "explanation": "An avatar of Vishnu.",
+    "source": "Encyclopedia of Religion (2nd ed.)",
+    "url": "https://en.wikipedia.org/wiki/Krishna"
+  },
+  {
+    "id": "rel-0202",
+    "field": "Religion",
+    "subfield": "Hinduism",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What is reincarnation?",
+    "choices": [
+      "The worship of many gods within one religion",
+      "The return of a god to earth at the end of time",
+      "The belief that God is present in all of nature",
+      "The rebirth of the soul in a new body after death"
+    ],
+    "answer": "The rebirth of the soul in a new body after death",
+    "explanation": "In Sanskrit, punarjanma.",
+    "source": "Encyclopedia of Religion (2nd ed.)",
+    "url": "https://en.wikipedia.org/wiki/Reincarnation"
+  },
+  {
+    "id": "rel-0203",
+    "field": "Religion",
+    "subfield": "Hinduism",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Which monkey god is a devoted helper of Rama in the Ramayana?",
+    "choices": [
+      "Nandi",
+      "Hanuman",
+      "Garuda",
+      "Ganesha"
+    ],
+    "answer": "Hanuman",
+    "explanation": "Garuda is Vishnu's eagle mount; Nandi Shiva's bull.",
+    "source": "Encyclopedia of Religion (2nd ed.)",
+    "url": "https://en.wikipedia.org/wiki/Hanuman"
+  },
+  {
+    "id": "rel-0204",
+    "field": "Religion",
+    "subfield": "Hinduism",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What is a guru?",
+    "choices": [
+      "A temple priest who performs rituals",
+      "A sacred chant repeated in meditation",
+      "A spiritual teacher or guide",
+      "A wandering monk who owns nothing"
+    ],
+    "answer": "A spiritual teacher or guide",
+    "explanation": "The last is a mantra; the third a sannyasi.",
+    "source": "Encyclopedia of Religion (2nd ed.)",
+    "url": "https://en.wikipedia.org/wiki/Guru"
+  },
+  {
+    "id": "rel-0205",
+    "field": "Religion",
+    "subfield": "Buddhism",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Where was the Buddha born, according to tradition?",
+    "choices": [
+      "Kushinagar",
+      "Lumbini",
+      "Sarnath",
+      "Bodh Gaya"
+    ],
+    "answer": "Lumbini",
+    "explanation": "In modern Nepal. He was enlightened at Bodh Gaya, preached first at Sarnath and died at Kushinagar.",
+    "source": "Encyclopedia of Religion (2nd ed.)",
+    "url": "https://en.wikipedia.org/wiki/Lumbini"
+  },
+  {
+    "id": "rel-0206",
+    "field": "Religion",
+    "subfield": "Buddhism",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What is a stupa?",
+    "choices": [
+      "A prayer wheel turned by hand",
+      "A scroll of sacred Buddhist texts",
+      "A monastery where monks live together",
+      "A dome-shaped monument holding relics"
+    ],
+    "answer": "A dome-shaped monument holding relics",
+    "explanation": "Sanchi's Great Stupa dates from the 3rd century BCE.",
+    "source": "Encyclopedia of Religion (2nd ed.)",
+    "url": "https://en.wikipedia.org/wiki/Stupa"
+  },
+  {
+    "id": "rel-0207",
+    "field": "Religion",
+    "subfield": "Buddhism",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What are the 'Three Jewels' of Buddhism?",
+    "choices": [
+      "Greed, hatred and delusion",
+      "Wisdom, morality and right meditation",
+      "The Buddha, the Dharma and the Sangha",
+      "Birth, death and rebirth"
+    ],
+    "answer": "The Buddha, the Dharma and the Sangha",
+    "explanation": "The last are the 'three poisons'; the second the threefold training.",
+    "source": "Encyclopedia of Religion (2nd ed.)",
+    "url": "https://en.wikipedia.org/wiki/Refuge_(Buddhism)"
+  },
+  {
+    "id": "rel-0208",
+    "field": "Religion",
+    "subfield": "Sikhism",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Which Sikh shrine in Amritsar is known as the Golden Temple?",
+    "choices": [
+      "Akal Takht",
+      "Hemkund Sahib",
+      "Harmandir Sahib",
+      "Anandpur Sahib"
+    ],
+    "answer": "Harmandir Sahib",
+    "explanation": "The Akal Takht stands facing it.",
+    "source": "Encyclopedia of Religion (2nd ed.)",
+    "url": "https://en.wikipedia.org/wiki/Golden_Temple"
+  },
+  {
+    "id": "rel-0209",
+    "field": "Religion",
+    "subfield": "Sikhism",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What is the Sikh term for the turban-wearing initiated community founded by Guru Gobind Singh in 1699?",
+    "choices": [
+      "The Langar",
+      "The Sangat",
+      "The Khalsa",
+      "The Panth"
+    ],
+    "answer": "The Khalsa",
+    "explanation": "Langar is the free communal kitchen.",
+    "source": "Encyclopedia of Religion (2nd ed.)",
+    "url": "https://en.wikipedia.org/wiki/Khalsa"
+  },
+  {
+    "id": "rel-0210",
+    "field": "Religion",
+    "subfield": "Other traditions",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Which 20th-century religious movement, born in Jamaica, honours Emperor Haile Selassie?",
+    "choices": [
+      "Vodou",
+      "Candomblé",
+      "Santería",
+      "Rastafari"
+    ],
+    "answer": "Rastafari",
+    "explanation": "It emerged in the 1930s.",
+    "source": "Encyclopedia of Religion (2nd ed.)",
+    "url": "https://en.wikipedia.org/wiki/Rastafari"
+  },
+  {
+    "id": "rel-0211",
+    "field": "Religion",
+    "subfield": "Other traditions",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Who founded Jainism in its present form, as its 24th tīrthaṅkara?",
+    "choices": [
+      "Parshvanatha",
+      "Rishabhanatha",
+      "Mahavira",
+      "Neminatha"
+    ],
+    "answer": "Mahavira",
+    "explanation": "A contemporary of the Buddha. Parshvanatha was the 23rd.",
+    "source": "Encyclopedia of Religion (2nd ed.)",
+    "url": "https://en.wikipedia.org/wiki/Mahavira"
+  },
+  {
+    "id": "rel-0212",
+    "field": "Religion",
+    "subfield": "Other traditions",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Which Shinto sun goddess is enshrined at Ise?",
+    "choices": [
+      "Benzaiten",
+      "Inari",
+      "Izanami",
+      "Amaterasu"
+    ],
+    "answer": "Amaterasu",
+    "explanation": "The Inner Shrine is rebuilt every 20 years.",
+    "source": "Encyclopedia of Religion (2nd ed.)",
+    "url": "https://en.wikipedia.org/wiki/Amaterasu"
+  },
+  {
+    "id": "rel-0213",
+    "field": "Religion",
+    "subfield": "Christianity",
+    "tier": 1,
+    "format": "numeric",
+    "prompt": "In what year was the King James Bible first published?",
+    "answer": "1611",
+    "toleranceAbs": 0,
+    "explanation": "Commissioned at the Hampton Court Conference of 1604.",
+    "source": "Oxford Dictionary of the Christian Church",
+    "url": "https://en.wikipedia.org/wiki/King_James_Version"
+  },
+  {
+    "id": "rel-0214",
+    "field": "Religion",
+    "subfield": "Judaism",
+    "tier": 1,
+    "format": "numeric",
+    "prompt": "How many commandments are traditionally in the Decalogue?",
+    "answer": "10",
+    "toleranceAbs": 0,
+    "explanation": "Exodus 20 and Deuteronomy 5.",
+    "source": "Oxford Bible Commentary",
+    "url": "https://en.wikipedia.org/wiki/Ten_Commandments"
+  },
+  {
+    "id": "rel-0215",
+    "field": "Religion",
+    "subfield": "Islam",
+    "tier": 1,
+    "format": "free_text",
+    "prompt": "What is the name of the Islamic 'festival of the sacrifice', held during the Hajj season?",
+    "answer": "Eid al-Adha",
+    "accepted": [
+      "Eid al-Adha",
+      "Eid ul-Adha",
+      "Id al-Adha",
+      "Bakrid",
+      "Kurban Bayram"
+    ],
+    "explanation": "It recalls Abraham's willingness to sacrifice his son.",
+    "source": "Encyclopaedia of Islam",
+    "url": "https://en.wikipedia.org/wiki/Eid_al-Adha"
+  },
+  {
+    "id": "rel-0216",
+    "field": "Religion",
+    "subfield": "Sikhism",
+    "tier": 1,
+    "format": "free_text",
+    "prompt": "Who was the first Sikh Guru?",
+    "answer": "Guru Nanak",
+    "accepted": [
+      "Nanak",
+      "Guru Nanak",
+      "Guru Nanak Dev"
+    ],
+    "explanation": "Born 1469 at Talwandi, now Nankana Sahib.",
+    "source": "Encyclopedia of Religion (2nd ed.)",
+    "url": "https://en.wikipedia.org/wiki/Guru_Nanak"
+  },
+  {
+    "id": "rel-0217",
+    "field": "Religion",
+    "subfield": "Christianity",
+    "tier": 1,
+    "format": "ordering",
+    "prompt": "Put these Christian movements in order of founding, earliest first.",
+    "answer": "Franciscans → Jesuits → Methodists → Salvation Army",
+    "items": [
+      "Franciscans",
+      "Jesuits",
+      "Methodists",
+      "Salvation Army"
+    ],
+    "explanation": "1209, 1540, 1730s–40s and 1865.",
+    "source": "Oxford Dictionary of the Christian Church",
+    "url": "https://en.wikipedia.org/wiki/History_of_Christianity"
+  },
+  {
+    "id": "rel-0218",
+    "field": "Religion",
+    "subfield": "Judaism",
+    "tier": 1,
+    "format": "ordering",
+    "prompt": "Put these Jewish festivals in calendar order, starting from Rosh Hashanah.",
+    "answer": "Rosh Hashanah → Yom Kippur → Hanukkah → Passover",
+    "items": [
+      "Rosh Hashanah",
+      "Yom Kippur",
+      "Hanukkah",
+      "Passover"
+    ],
+    "explanation": "Tishrei 1, Tishrei 10, Kislev 25 and Nisan 15.",
+    "source": "Encyclopaedia Judaica",
+    "url": "https://en.wikipedia.org/wiki/Jewish_holidays"
+  },
+  {
+    "id": "rel-0219",
+    "field": "Religion",
+    "subfield": "Hinduism",
+    "tier": 1,
+    "format": "ordering",
+    "prompt": "Put these Hindu texts in their traditional order of composition, earliest first.",
+    "answer": "Rigveda → Upaniṣads (early) → Bhagavad Gita → Purāṇas",
+    "items": [
+      "Rigveda",
+      "Upaniṣads (early)",
+      "Bhagavad Gita",
+      "Purāṇas"
+    ],
+    "explanation": "c. 1500–1200 BCE, c. 800–500 BCE, c. 2nd century BCE, and the Gupta era onward.",
+    "source": "Encyclopedia of Religion (2nd ed.)",
+    "url": "https://en.wikipedia.org/wiki/Hindu_texts"
+  },
+  {
+    "id": "rel-0220",
+    "field": "Religion",
+    "subfield": "Christianity",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "Who founded the Society of Jesus (Jesuits) in 1540?",
+    "choices": [
+      "Francis Xavier",
+      "Dominic de Guzmán",
+      "Teresa of Ávila",
+      "Ignatius of Loyola"
+    ],
+    "answer": "Ignatius of Loyola",
+    "explanation": "Xavier was a co-founder; Dominic founded the Dominicans.",
+    "source": "Oxford Dictionary of the Christian Church",
+    "url": "https://en.wikipedia.org/wiki/Ignatius_of_Loyola"
+  },
+  {
+    "id": "rel-0221",
+    "field": "Religion",
+    "subfield": "Christianity",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "Which Zurich reformer debated Luther on the Eucharist at Marburg in 1529?",
+    "choices": [
+      "Heinrich Bullinger",
+      "John Calvin",
+      "Martin Bucer",
+      "Huldrych Zwingli"
+    ],
+    "answer": "Huldrych Zwingli",
+    "explanation": "Zwingli held the bread and wine to be memorial signs.",
+    "source": "Oxford Dictionary of the Christian Church",
+    "url": "https://en.wikipedia.org/wiki/Marburg_Colloquy"
+  },
+  {
+    "id": "rel-0222",
+    "field": "Religion",
+    "subfield": "Christianity",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What is the Rule of St Benedict?",
+    "choices": [
+      "A 4th-century collection of sayings by the desert fathers",
+      "A 13th-century rule for friars devoted to poverty and preaching",
+      "A 16th-century set of spiritual exercises for retreatants",
+      "A 6th-century guide for monastic life, balancing prayer and work"
+    ],
+    "answer": "A 6th-century guide for monastic life, balancing prayer and work",
+    "explanation": "'Ora et labora'. The others are the Franciscan rule, Ignatius and the Apophthegmata.",
+    "source": "Oxford Dictionary of the Christian Church",
+    "url": "https://en.wikipedia.org/wiki/Rule_of_Saint_Benedict"
+  },
+  {
+    "id": "rel-0223",
+    "field": "Religion",
+    "subfield": "Christianity",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "Which revival at a Los Angeles mission in 1906 is seen as the birth of Pentecostalism?",
+    "choices": [
+      "The Second Great Awakening",
+      "The Welsh Revival",
+      "The Cane Ridge Revival",
+      "The Azusa Street Revival"
+    ],
+    "answer": "The Azusa Street Revival",
+    "explanation": "Led by William J. Seymour.",
+    "source": "Encyclopedia of Religion (2nd ed.)",
+    "url": "https://en.wikipedia.org/wiki/Azusa_Street_Revival"
+  },
+  {
+    "id": "rel-0224",
+    "field": "Religion",
+    "subfield": "Christianity",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What is liberation theology?",
+    "choices": [
+      "A Latin American movement reading the gospel as God's 'preferential option for the poor'",
+      "A German movement that sought to free the Gospels from the mythical worldview of their age",
+      "A British movement seeking to return the Church of England to Catholic worship",
+      "An American movement holding that God wills the faithful to be wealthy and healthy"
+    ],
+    "answer": "A Latin American movement reading the gospel as God's 'preferential option for the poor'",
+    "explanation": "Gustavo Gutiérrez's A Theology of Liberation (1971). The others are demythologization, the prosperity gospel and the Oxford Movement.",
+    "source": "Encyclopedia of Religion (2nd ed.)",
+    "url": "https://en.wikipedia.org/wiki/Liberation_theology"
+  },
+  {
+    "id": "rel-0225",
+    "field": "Religion",
+    "subfield": "Christianity",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "Which German theologian was executed in 1945 for resisting the Nazis and wrote The Cost of Discipleship?",
+    "choices": [
+      "Friedrich Gogarten",
+      "Dietrich Bonhoeffer",
+      "Martin Niemöller",
+      "Paul Tillich"
+    ],
+    "answer": "Dietrich Bonhoeffer",
+    "explanation": "He criticized 'cheap grace'. Barth drafted the Barmen Declaration.",
+    "source": "Oxford Dictionary of the Christian Church",
+    "url": "https://en.wikipedia.org/wiki/Dietrich_Bonhoeffer"
+  },
+  {
+    "id": "rel-0226",
+    "field": "Religion",
+    "subfield": "Christianity",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "How did Paul Tillich define faith?",
+    "choices": [
+      "As the state of being ultimately concerned",
+      "As obedience to the commands of the Church",
+      "As assent to propositions revealed by God",
+      "As a feeling of absolute dependence"
+    ],
+    "answer": "As the state of being ultimately concerned",
+    "explanation": "Dynamics of Faith (1957). The last is Schleiermacher.",
+    "source": "Encyclopedia of Religion (2nd ed.)",
+    "url": "https://en.wikipedia.org/wiki/Paul_Tillich"
+  },
+  {
+    "id": "rel-0227",
+    "field": "Religion",
+    "subfield": "Christianity",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What was Marcion of Sinope's teaching?",
+    "choices": [
+      "Christ had only a divine nature, his human nature being wholly absorbed into the divine",
+      "Christians who lapsed in persecution could never be received back into the Church",
+      "The Holy Spirit was speaking new prophecies through a group of ecstatic prophets",
+      "The God of the Hebrew Bible differs from the God of Jesus, and the canon is Luke and Paul"
+    ],
+    "answer": "The God of the Hebrew Bible differs from the God of Jesus, and the canon is Luke and Paul",
+    "explanation": "Excommunicated at Rome c. 144. The others are monophysitism, Novatianism and Montanism.",
+    "source": "Oxford Dictionary of the Christian Church",
+    "url": "https://en.wikipedia.org/wiki/Marcionism"
+  },
+  {
+    "id": "rel-0228",
+    "field": "Religion",
+    "subfield": "Christianity",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "Whose festal letter of 367 first lists exactly the 27 books of the New Testament?",
+    "choices": [
+      "Irenaeus of Lyon",
+      "Athanasius of Alexandria",
+      "Jerome",
+      "Gregory of Nazianzus"
+    ],
+    "answer": "Athanasius of Alexandria",
+    "explanation": "His 39th Festal Letter.",
+    "source": "Oxford Dictionary of the Christian Church",
+    "url": "https://en.wikipedia.org/wiki/Athanasius_of_Alexandria"
+  },
+  {
+    "id": "rel-0229",
+    "field": "Religion",
+    "subfield": "Bible",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "Which island, according to Revelation, was its author John on when he received his vision?",
+    "choices": [
+      "Patmos",
+      "Malta",
+      "Cyprus",
+      "Crete"
+    ],
+    "answer": "Patmos",
+    "explanation": "Revelation 1:9.",
+    "source": "Oxford Bible Commentary",
+    "url": "https://en.wikipedia.org/wiki/Patmos"
+  },
+  {
+    "id": "rel-0230",
+    "field": "Religion",
+    "subfield": "Bible",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "Which book of the Hebrew Bible never mentions God?",
+    "choices": [
+      "Jonah",
+      "Lamentations",
+      "Ruth",
+      "Esther"
+    ],
+    "answer": "Esther",
+    "explanation": "The Greek additions supply prayers.",
+    "source": "Oxford Bible Commentary",
+    "url": "https://en.wikipedia.org/wiki/Book_of_Esther"
+  },
+  {
+    "id": "rel-0231",
+    "field": "Religion",
+    "subfield": "Bible",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "When do most critical scholars date the final form of the Book of Daniel?",
+    "choices": [
+      "c. 539 BCE, at the fall of Babylon to Cyrus of Persia",
+      "c. 587 BCE, at the Babylonian destruction of Jerusalem",
+      "c. 167–164 BCE, during the persecution under Antiochus IV",
+      "c. 70 CE, at the Roman destruction of the Second Temple"
+    ],
+    "answer": "c. 167–164 BCE, during the persecution under Antiochus IV",
+    "explanation": "Its 'predictions' are accurate up to the Maccabean crisis.",
+    "source": "Oxford Bible Commentary",
+    "url": "https://en.wikipedia.org/wiki/Book_of_Daniel"
+  },
+  {
+    "id": "rel-0232",
+    "field": "Religion",
+    "subfield": "Bible",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What is Codex Sinaiticus?",
+    "choices": [
+      "A 5th-century Latin manuscript of Jerome's translation, made for the Pope",
+      "A 10th-century Hebrew manuscript of the Bible, the oldest complete Masoretic text",
+      "A 2nd-century papyrus fragment of John's Gospel, the earliest New Testament text",
+      "A 4th-century Greek manuscript of the Bible, with the earliest complete New Testament"
+    ],
+    "answer": "A 4th-century Greek manuscript of the Bible, with the earliest complete New Testament",
+    "explanation": "Found at St Catherine's Monastery by Tischendorf in 1844–59. The others describe the Leningrad Codex and P52.",
+    "source": "Oxford Bible Commentary",
+    "url": "https://en.wikipedia.org/wiki/Codex_Sinaiticus"
+  },
+  {
+    "id": "rel-0233",
+    "field": "Religion",
+    "subfield": "Judaism",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "Who compiled the Mishnah around 200 CE?",
+    "choices": [
+      "Yohanan ben Zakkai",
+      "Rabbi Akiva",
+      "Judah ha-Nasi",
+      "Hillel the Elder"
+    ],
+    "answer": "Judah ha-Nasi",
+    "explanation": "Called simply 'Rabbi'.",
+    "source": "Encyclopaedia Judaica",
+    "url": "https://en.wikipedia.org/wiki/Judah_ha-Nasi"
+  },
+  {
+    "id": "rel-0234",
+    "field": "Religion",
+    "subfield": "Judaism",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "Which medieval commentator's notes on the Bible and Talmud are printed in almost every edition?",
+    "choices": [
+      "Ibn Ezra",
+      "Maimonides",
+      "Rashi",
+      "Nachmanides"
+    ],
+    "answer": "Rashi",
+    "explanation": "Rabbi Shlomo Yitzchaki of Troyes (1040–1105).",
+    "source": "Encyclopaedia Judaica",
+    "url": "https://en.wikipedia.org/wiki/Rashi"
+  },
+  {
+    "id": "rel-0235",
+    "field": "Religion",
+    "subfield": "Judaism",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What is the Zohar?",
+    "choices": [
+      "The prayer book used by Ashkenazi Jews for daily and festival services",
+      "The foundational text of Kabbalah, appearing in 13th-century Spain",
+      "The collection of rabbinic commentary on the Book of Genesis",
+      "The code of Jewish law compiled by Maimonides in 12th-century Egypt"
+    ],
+    "answer": "The foundational text of Kabbalah, appearing in 13th-century Spain",
+    "explanation": "Attributed to Shimon bar Yochai; scholars credit Moses de León.",
+    "source": "Encyclopaedia Judaica",
+    "url": "https://en.wikipedia.org/wiki/Zohar"
+  },
+  {
+    "id": "rel-0236",
+    "field": "Religion",
+    "subfield": "Judaism",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "Which movement, beginning in 19th-century Germany, adapted Jewish practice to modern life, with figures like Abraham Geiger?",
+    "choices": [
+      "Hasidic Judaism",
+      "Reform Judaism",
+      "Reconstructionist Judaism",
+      "Karaite Judaism"
+    ],
+    "answer": "Reform Judaism",
+    "explanation": "Reconstructionism was founded by Mordecai Kaplan in 20th-century America.",
+    "source": "Encyclopaedia Judaica",
+    "url": "https://en.wikipedia.org/wiki/Reform_Judaism"
+  },
+  {
+    "id": "rel-0237",
+    "field": "Religion",
+    "subfield": "Judaism",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What is the Haggadah?",
+    "choices": [
+      "The scroll of Esther read aloud at the festival of Purim",
+      "The text read at the Passover Seder, retelling the Exodus",
+      "The mourner's prayer praising God, recited after a death",
+      "The blessing said over wine at the start of the Sabbath"
+    ],
+    "answer": "The text read at the Passover Seder, retelling the Exodus",
+    "explanation": "The others are the Megillah, Kaddish and Kiddush.",
+    "source": "Encyclopaedia Judaica",
+    "url": "https://en.wikipedia.org/wiki/Passover_Haggadah"
+  },
+  {
+    "id": "rel-0238",
+    "field": "Religion",
+    "subfield": "Islam",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "At which battle in 680 was Husayn ibn Ali killed, an event Shia Muslims mourn at Ashura?",
+    "choices": [
+      "Badr",
+      "Karbala",
+      "Uhud",
+      "Siffin"
+    ],
+    "answer": "Karbala",
+    "explanation": "Badr (624) and Uhud (625) were fought by Muhammad; Siffin (657) by Ali.",
+    "source": "Encyclopaedia of Islam",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Karbala"
+  },
+  {
+    "id": "rel-0239",
+    "field": "Religion",
+    "subfield": "Islam",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What is the Isra and Mi'raj?",
+    "choices": [
+      "Muhammad's farewell sermon delivered on his final pilgrimage",
+      "Muhammad's peaceful return with his followers to conquer Mecca",
+      "Muhammad's first revelation from the angel Gabriel in the cave of Hira",
+      "Muhammad's night journey to Jerusalem and ascent through the heavens"
+    ],
+    "answer": "Muhammad's night journey to Jerusalem and ascent through the heavens",
+    "explanation": "Alluded to in Qur'an 17:1.",
+    "source": "Encyclopaedia of Islam",
+    "url": "https://en.wikipedia.org/wiki/Isra%27_and_Mi%27raj"
+  },
+  {
+    "id": "rel-0240",
+    "field": "Religion",
+    "subfield": "Islam",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "Which Sunni school of law was founded by Abu Hanifa?",
+    "choices": [
+      "The Hanafi",
+      "The Hanbali",
+      "The Maliki",
+      "The Shafi'i"
+    ],
+    "answer": "The Hanafi",
+    "explanation": "The most widespread school, official in the Ottoman Empire.",
+    "source": "Encyclopaedia of Islam",
+    "url": "https://en.wikipedia.org/wiki/Hanafi_school"
+  },
+  {
+    "id": "rel-0241",
+    "field": "Religion",
+    "subfield": "Islam",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "Which Shia branch recognizes the Aga Khan as its imam?",
+    "choices": [
+      "The Alawites",
+      "The Zaydis",
+      "The Musta'li Ismailis",
+      "The Nizari Ismailis"
+    ],
+    "answer": "The Nizari Ismailis",
+    "explanation": "Since the 1830s the title has been held by the Nizari imams.",
+    "source": "Encyclopaedia of Islam",
+    "url": "https://en.wikipedia.org/wiki/Nizari_Isma%27ilism"
+  },
+  {
+    "id": "rel-0242",
+    "field": "Religion",
+    "subfield": "Islam",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "Which 18th-century Arabian reformer allied with Muhammad ibn Saud in 1744?",
+    "choices": [
+      "Jamal al-Din al-Afghani",
+      "Muhammad Abduh",
+      "Muhammad ibn Abd al-Wahhab",
+      "Muhammad ibn Ali al-Sanusi"
+    ],
+    "answer": "Muhammad ibn Abd al-Wahhab",
+    "explanation": "The origin of Wahhabism. Ibn Taymiyya lived in the 13th–14th centuries.",
+    "source": "Encyclopaedia of Islam",
+    "url": "https://en.wikipedia.org/wiki/Muhammad_ibn_Abd_al-Wahhab"
+  },
+  {
+    "id": "rel-0243",
+    "field": "Religion",
+    "subfield": "Hinduism",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "Which Hindu text by Patañjali sets out the eight limbs of yoga?",
+    "choices": [
+      "The Haṭha Yoga Pradīpikā",
+      "The Bhagavata Purāṇa",
+      "The Yoga Sūtras",
+      "The Manusmṛti"
+    ],
+    "answer": "The Yoga Sūtras",
+    "explanation": "Its date is debated, roughly 2nd century BCE to 5th century CE.",
+    "source": "Encyclopedia of Religion (2nd ed.)",
+    "url": "https://en.wikipedia.org/wiki/Yoga_Sutras_of_Patanjali"
+  },
+  {
+    "id": "rel-0244",
+    "field": "Religion",
+    "subfield": "Hinduism",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "Which Hindu monk spoke at the 1893 Parliament of the World's Religions in Chicago?",
+    "choices": [
+      "Swami Vivekananda",
+      "Sri Aurobindo",
+      "Ramakrishna",
+      "Dayananda Saraswati"
+    ],
+    "answer": "Swami Vivekananda",
+    "explanation": "He was Ramakrishna's disciple.",
+    "source": "Encyclopedia of Religion (2nd ed.)",
+    "url": "https://en.wikipedia.org/wiki/Swami_Vivekananda"
+  },
+  {
+    "id": "rel-0245",
+    "field": "Religion",
+    "subfield": "Hinduism",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What is the Kumbh Mela?",
+    "choices": [
+      "A festival in honour of Ganesha, ending with his image immersed in water",
+      "A spring festival of colours marking the victory of good over evil",
+      "A mass pilgrimage of bathing in a sacred river, held in a 12-year cycle",
+      "A ten-night festival honouring the goddess Durga's defeat of a demon"
+    ],
+    "answer": "A mass pilgrimage of bathing in a sacred river, held in a 12-year cycle",
+    "explanation": "Held at Prayagraj, Haridwar, Ujjain and Nashik. The others are Holi, Navaratri and Ganesh Chaturthi.",
+    "source": "Encyclopedia of Religion (2nd ed.)",
+    "url": "https://en.wikipedia.org/wiki/Kumbh_Mela"
+  },
+  {
+    "id": "rel-0246",
+    "field": "Religion",
+    "subfield": "Buddhism",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "Which Buddhist school centres on devotion to Amitābha and rebirth in his western paradise?",
+    "choices": [
+      "Nichiren",
+      "Zen",
+      "Vajrayāna",
+      "Pure Land"
+    ],
+    "answer": "Pure Land",
+    "explanation": "Hōnen and Shinran founded Japanese Pure Land sects.",
+    "source": "Encyclopedia of Religion (2nd ed.)",
+    "url": "https://en.wikipedia.org/wiki/Pure_Land_Buddhism"
+  },
+  {
+    "id": "rel-0247",
+    "field": "Religion",
+    "subfield": "Buddhism",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "Which Buddhist sutra is the central text of Nichiren Buddhism?",
+    "choices": [
+      "The Lotus Sūtra",
+      "The Heart Sūtra",
+      "The Diamond Sūtra",
+      "The Platform Sūtra"
+    ],
+    "answer": "The Lotus Sūtra",
+    "explanation": "The chant is 'Namu Myōhō Renge Kyō'.",
+    "source": "Encyclopedia of Religion (2nd ed.)",
+    "url": "https://en.wikipedia.org/wiki/Lotus_Sutra"
+  },
+  {
+    "id": "rel-0248",
+    "field": "Religion",
+    "subfield": "Study of religion",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "Which Scottish anthropologist wrote The Golden Bough (1890), tracing magic, religion and science?",
+    "choices": [
+      "Andrew Lang",
+      "William Robertson Smith",
+      "Edward Burnett Tylor",
+      "James George Frazer"
+    ],
+    "answer": "James George Frazer",
+    "explanation": "Tylor wrote Primitive Culture; Robertson Smith Religion of the Semites.",
+    "source": "Encyclopedia of Religion (2nd ed.)",
+    "url": "https://en.wikipedia.org/wiki/The_Golden_Bough"
+  },
+  {
+    "id": "rel-0249",
+    "field": "Religion",
+    "subfield": "Study of religion",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What did Arnold van Gennep describe in The Rites of Passage (1909)?",
+    "choices": [
+      "A two-part division of all things into the sacred and the profane",
+      "A cycle of a god's death and rebirth that mirrors the seasons",
+      "A sequence of stages from magic to religion to modern science",
+      "A three-phase pattern of separation, transition and incorporation"
+    ],
+    "answer": "A three-phase pattern of separation, transition and incorporation",
+    "explanation": "Victor Turner later developed 'liminality'. The others are Durkheim and Frazer.",
+    "source": "Encyclopedia of Religion (2nd ed.)",
+    "url": "https://en.wikipedia.org/wiki/Rites_of_passage"
+  },
+  {
+    "id": "rel-0250",
+    "field": "Religion",
+    "subfield": "Christianity",
+    "tier": 2,
+    "format": "numeric",
+    "prompt": "In what year was the Augsburg Confession presented to Emperor Charles V?",
+    "answer": "1530",
+    "toleranceAbs": 0,
+    "explanation": "Drafted mainly by Philip Melanchthon.",
+    "source": "Oxford Dictionary of the Christian Church",
+    "url": "https://en.wikipedia.org/wiki/Augsburg_Confession"
+  },
+  {
+    "id": "rel-0251",
+    "field": "Religion",
+    "subfield": "Islam",
+    "tier": 2,
+    "format": "numeric",
+    "prompt": "How many verses (āyāt) does Sūrat al-Fātiḥa, the Qur'an's opening chapter, traditionally have?",
+    "answer": "7",
+    "toleranceAbs": 0,
+    "explanation": "It is recited in every unit (rak'a) of prayer.",
+    "source": "Encyclopaedia of Islam",
+    "url": "https://en.wikipedia.org/wiki/Al-Fatiha"
+  },
+  {
+    "id": "rel-0252",
+    "field": "Religion",
+    "subfield": "Christianity",
+    "tier": 2,
+    "format": "free_text",
+    "prompt": "Which French reformer wrote the Institutes of the Christian Religion and led the church in Geneva?",
+    "answer": "John Calvin",
+    "accepted": [
+      "Calvin",
+      "John Calvin",
+      "Jean Calvin"
+    ],
+    "explanation": "First edition 1536.",
+    "source": "Oxford Dictionary of the Christian Church",
+    "url": "https://en.wikipedia.org/wiki/John_Calvin"
+  },
+  {
+    "id": "rel-0253",
+    "field": "Religion",
+    "subfield": "Study of religion",
+    "tier": 2,
+    "format": "free_text",
+    "prompt": "Which German sociologist distinguished traditional, legal-rational and charismatic authority?",
+    "answer": "Max Weber",
+    "accepted": [
+      "Weber",
+      "Max Weber"
+    ],
+    "explanation": "He described the 'routinization of charisma'.",
+    "source": "Encyclopedia of Religion (2nd ed.)",
+    "url": "https://en.wikipedia.org/wiki/Charismatic_authority"
+  },
+  {
+    "id": "rel-0254",
+    "field": "Religion",
+    "subfield": "Judaism",
+    "tier": 2,
+    "format": "free_text",
+    "prompt": "What Hebrew word names the eight-branched candelabrum lit at Hanukkah (or, more strictly, its nine-branched form)?",
+    "answer": "hanukkiah",
+    "accepted": [
+      "hanukkiah",
+      "chanukiah",
+      "hanukiah",
+      "menorah",
+      "Hanukkah menorah"
+    ],
+    "explanation": "The Temple menorah had seven branches.",
+    "source": "Encyclopaedia Judaica",
+    "url": "https://en.wikipedia.org/wiki/Hanukkah_menorah"
+  },
+  {
+    "id": "rel-0255",
+    "field": "Religion",
+    "subfield": "Christianity",
+    "tier": 2,
+    "format": "ordering",
+    "prompt": "Put these Christian thinkers in order of birth, earliest first.",
+    "answer": "Origen → Gregory of Nyssa → Bernard of Clairvaux → Teresa of Ávila",
+    "items": [
+      "Origen",
+      "Gregory of Nyssa",
+      "Bernard of Clairvaux",
+      "Teresa of Ávila"
+    ],
+    "explanation": "c. 185, c. 335, 1090 and 1515.",
+    "source": "Oxford Dictionary of the Christian Church",
+    "url": "https://en.wikipedia.org/wiki/Christian_theology"
+  },
+  {
+    "id": "rel-0256",
+    "field": "Religion",
+    "subfield": "Study of religion",
+    "tier": 2,
+    "format": "ordering",
+    "prompt": "Put these works on religion in order of publication, earliest first.",
+    "answer": "Frazer, The Golden Bough → Durkheim, The Elementary Forms of Religious Life → Eliade, The Sacred and the Profane → Geertz, 'Religion as a Cultural System'",
+    "items": [
+      "Frazer, The Golden Bough",
+      "Durkheim, The Elementary Forms of Religious Life",
+      "Eliade, The Sacred and the Profane",
+      "Geertz, 'Religion as a Cultural System'"
+    ],
+    "explanation": "1890, 1912, 1957 and 1966.",
+    "source": "Encyclopedia of Religion (2nd ed.)",
+    "url": "https://en.wikipedia.org/wiki/Religious_studies"
+  },
+  {
+    "id": "rel-0257",
+    "field": "Religion",
+    "subfield": "Study of religion",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "What did Karl Jaspers mean by the 'Axial Age'?",
+    "choices": [
+      "A period c. 300–700 CE when the great world religions spread along trade routes",
+      "A period c. 800–200 BCE when new religious and philosophical thought arose across Eurasia",
+      "A period c. 1500–1700 CE when reformations reshaped Christianity and Islam alike",
+      "A period c. 3000–1500 BCE when writing spread and the first temple states were founded"
+    ],
+    "answer": "A period c. 800–200 BCE when new religious and philosophical thought arose across Eurasia",
+    "explanation": "The Origin and Goal of History (1949).",
+    "source": "Encyclopedia of Religion (2nd ed.)",
+    "url": "https://en.wikipedia.org/wiki/Axial_Age"
+  },
+  {
+    "id": "rel-0258",
+    "field": "Religion",
+    "subfield": "Study of religion",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "What did Mary Douglas argue in Purity and Danger (1966)?",
+    "choices": [
+      "Ritual purity laws were invented by priests to strengthen their own power over the people",
+      "Sacred and profane are universal categories found in every human society in the same form",
+      "Food taboos began as practical health rules that protected ancient peoples from disease",
+      "Dirt is 'matter out of place', and pollution rules reflect a society's classifications"
+    ],
+    "answer": "Dirt is 'matter out of place', and pollution rules reflect a society's classifications",
+    "explanation": "She reread the Levitical food laws this way.",
+    "source": "Encyclopedia of Religion (2nd ed.)",
+    "url": "https://en.wikipedia.org/wiki/Purity_and_Danger"
+  },
+  {
+    "id": "rel-0259",
+    "field": "Religion",
+    "subfield": "Study of religion",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "What does Robert Bellah's 1967 essay mean by American 'civil religion'?",
+    "choices": [
+      "The influence of Puritan theology on the founding documents of the republic",
+      "The tendency of Americans to switch freely between different denominations",
+      "The legal separation between church and state set out in the First Amendment's clauses",
+      "A set of beliefs, symbols and rituals around the nation, distinct from the churches"
+    ],
+    "answer": "A set of beliefs, symbols and rituals around the nation, distinct from the churches",
+    "explanation": "'Civil Religion in America' (Daedalus).",
+    "source": "Encyclopedia of Religion (2nd ed.)",
+    "url": "https://en.wikipedia.org/wiki/American_civil_religion"
+  },
+  {
+    "id": "rel-0260",
+    "field": "Religion",
+    "subfield": "Christianity",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "What was the Montanist movement of the 2nd century?",
+    "choices": [
+      "A rigorist group refusing to readmit any Christians who had lapsed under Roman persecution",
+      "A teaching that Christ only seemed to have a body and did not truly suffer",
+      "A school that held the Father himself suffered on the cross as the Son",
+      "A prophetic movement claiming new revelations of the Paraclete through ecstatic prophets"
+    ],
+    "answer": "A prophetic movement claiming new revelations of the Paraclete through ecstatic prophets",
+    "explanation": "With Priscilla and Maximilla. Tertullian joined it. The others are Novatianism, docetism and patripassianism.",
+    "source": "Oxford Dictionary of the Christian Church",
+    "url": "https://en.wikipedia.org/wiki/Montanism"
+  },
+  {
+    "id": "rel-0261",
+    "field": "Religion",
+    "subfield": "Christianity",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "What did the Synod of Dort (1618–19) define against the Remonstrants?",
+    "choices": [
+      "The rejection of infant baptism in favour of believers' baptism",
+      "The real presence of Christ in the bread and wine of the Eucharist",
+      "The five points of Calvinism, including unconditional election",
+      "The authority of bishops in the governance of the Dutch Church"
+    ],
+    "answer": "The five points of Calvinism, including unconditional election",
+    "explanation": "Often summarized as TULIP.",
+    "source": "Oxford Dictionary of the Christian Church",
+    "url": "https://en.wikipedia.org/wiki/Synod_of_Dort"
+  },
+  {
+    "id": "rel-0262",
+    "field": "Religion",
+    "subfield": "Bible",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "What is the Muratorian fragment?",
+    "choices": [
+      "A Coptic translation of the Gospel of Thomas found at Nag Hammadi",
+      "A papyrus scrap of the Gospel of John, often dated to the early 2nd century",
+      "An early Latin list of New Testament books, often dated to the late 2nd century",
+      "A Greek manuscript of the Psalms found in a monastery on Mount Sinai"
+    ],
+    "answer": "An early Latin list of New Testament books, often dated to the late 2nd century",
+    "explanation": "Discovered by Ludovico Muratori and published in 1740. Some scholars date it to the 4th century.",
+    "source": "Oxford Bible Commentary",
+    "url": "https://en.wikipedia.org/wiki/Muratorian_fragment"
+  },
+  {
+    "id": "rel-0263",
+    "field": "Religion",
+    "subfield": "Bible",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "What was Origen's Hexapla?",
+    "choices": [
+      "A six-column edition of the Old Testament comparing Hebrew and Greek versions",
+      "A commentary on the six days of creation in the Book of Genesis",
+      "A harmony that wove the four Gospels together into one continuous Greek narrative",
+      "A list of six books that he argued should be dropped from the canon"
+    ],
+    "answer": "A six-column edition of the Old Testament comparing Hebrew and Greek versions",
+    "explanation": "The Gospel harmony is Tatian's Diatessaron; the commentary on the six days is Basil's Hexaemeron.",
+    "source": "Oxford Bible Commentary",
+    "url": "https://en.wikipedia.org/wiki/Hexapla"
+  },
+  {
+    "id": "rel-0264",
+    "field": "Religion",
+    "subfield": "Judaism",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "Who were the Karaites?",
+    "choices": [
+      "Jews who believe the Messiah came in the 17th century in the person of Sabbatai Zevi",
+      "Jews of the Ethiopian community who preserved a non-rabbinic form of Judaism",
+      "Jews who reject the authority of the rabbinic oral law, relying on scripture alone",
+      "Jews who converted to Islam in public while keeping Jewish practice in secret"
+    ],
+    "answer": "Jews who reject the authority of the rabbinic oral law, relying on scripture alone",
+    "explanation": "Emerged in 8th–9th century Babylonia, linked with Anan ben David.",
+    "source": "Encyclopaedia Judaica",
+    "url": "https://en.wikipedia.org/wiki/Karaite_Judaism"
+  },
+  {
+    "id": "rel-0265",
+    "field": "Religion",
+    "subfield": "Islam",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "What was the Ash'arite doctrine of 'kasb' (acquisition)?",
+    "choices": [
+      "God creates human acts, and humans 'acquire' them, bearing responsibility",
+      "God's knowledge of the future is limited to what humans choose to do",
+      "Humans create their own acts freely, and God rewards or punishes them",
+      "Humans gain merit by acquiring knowledge of the Qur'an and the law"
+    ],
+    "answer": "God creates human acts, and humans 'acquire' them, bearing responsibility",
+    "explanation": "A middle path between determinism and Mu'tazilite free will.",
+    "source": "Encyclopaedia of Islam",
+    "url": "https://en.wikipedia.org/wiki/Kasb"
+  },
+  {
+    "id": "rel-0266",
+    "field": "Religion",
+    "subfield": "Islam",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "Who were the Kharijites?",
+    "choices": [
+      "A sect that venerated Ali as divine and as the successor chosen by God himself",
+      "A sect that left Ali after Siffin, holding that grave sinners cease to be Muslims",
+      "A sect that refused to judge whether Ali or Mu'awiya had been in the right",
+      "A sect that held the caliph must always come from the Quraysh tribe"
+    ],
+    "answer": "A sect that left Ali after Siffin, holding that grave sinners cease to be Muslims",
+    "explanation": "The third view is the Murji'a.",
+    "source": "Encyclopaedia of Islam",
+    "url": "https://en.wikipedia.org/wiki/Kharijites"
+  },
+  {
+    "id": "rel-0267",
+    "field": "Religion",
+    "subfield": "Hinduism",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "Which 19th-century reformer founded the Arya Samaj, calling for a return to the Vedas?",
+    "choices": [
+      "Dayananda Saraswati",
+      "Ram Mohan Roy",
+      "Debendranath Tagore",
+      "Keshub Chandra Sen"
+    ],
+    "answer": "Dayananda Saraswati",
+    "explanation": "Founded 1875. Roy founded the Brahmo Samaj in 1828.",
+    "source": "Encyclopedia of Religion (2nd ed.)",
+    "url": "https://en.wikipedia.org/wiki/Arya_Samaj"
+  },
+  {
+    "id": "rel-0268",
+    "field": "Religion",
+    "subfield": "Buddhism",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "Which Japanese monk founded the Sōtō school of Zen after studying in China?",
+    "choices": [
+      "Dōgen",
+      "Hakuin",
+      "Ikkyū",
+      "Eisai"
+    ],
+    "answer": "Dōgen",
+    "explanation": "Author of the Shōbōgenzō. Eisai brought Rinzai Zen; Hakuin revived it.",
+    "source": "Encyclopedia of Religion (2nd ed.)",
+    "url": "https://en.wikipedia.org/wiki/Dōgen"
+  },
+  {
+    "id": "rel-0269",
+    "field": "Religion",
+    "subfield": "Other traditions",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "Who founded the Way of the Celestial Masters, the first organized Daoist movement, in the 2nd century?",
+    "choices": [
+      "Tao Hongjing",
+      "Ge Hong",
+      "Wang Chongyang",
+      "Zhang Daoling"
+    ],
+    "answer": "Zhang Daoling",
+    "explanation": "Wang Chongyang founded the Quanzhen school in the 12th century.",
+    "source": "Encyclopedia of Religion (2nd ed.)",
+    "url": "https://en.wikipedia.org/wiki/Way_of_the_Celestial_Masters"
+  },
+  {
+    "id": "rel-0270",
+    "field": "Religion",
+    "subfield": "Bible",
+    "tier": 3,
+    "format": "numeric",
+    "prompt": "How many books are in the Catholic Old Testament?",
+    "answer": "46",
+    "toleranceAbs": 0,
+    "explanation": "It includes the seven deuterocanonical books, such as Tobit and Judith.",
+    "source": "Oxford Dictionary of the Christian Church",
+    "url": "https://en.wikipedia.org/wiki/Biblical_canon"
+  },
+  {
+    "id": "rel-0271",
+    "field": "Religion",
+    "subfield": "Christianity",
+    "tier": 3,
+    "format": "numeric",
+    "prompt": "In what year did Pope Leo X excommunicate Martin Luther, by the bull Decet Romanum Pontificem?",
+    "answer": "1521",
+    "toleranceAbs": 0,
+    "explanation": "The Diet of Worms followed in April 1521.",
+    "source": "Oxford Dictionary of the Christian Church",
+    "url": "https://en.wikipedia.org/wiki/Decet_Romanum_Pontificem"
+  },
+  {
+    "id": "rel-0272",
+    "field": "Religion",
+    "subfield": "Islam",
+    "tier": 3,
+    "format": "free_text",
+    "prompt": "What is the name of the Islamic science of Qur'anic exegesis?",
+    "answer": "tafsir",
+    "accepted": [
+      "tafsir",
+      "tafseer",
+      "tafsīr"
+    ],
+    "explanation": "Al-Tabari's tafsir (early 10th century) is a landmark.",
+    "source": "Encyclopaedia of Islam",
+    "url": "https://en.wikipedia.org/wiki/Tafsir"
+  },
+  {
+    "id": "rel-0273",
+    "field": "Religion",
+    "subfield": "Bible",
+    "tier": 3,
+    "format": "ordering",
+    "prompt": "Put these Bible translations in order of completion, earliest first.",
+    "answer": "Septuagint (Pentateuch) → Vulgate → Luther's German Bible → King James Version",
+    "items": [
+      "Septuagint (Pentateuch)",
+      "Vulgate",
+      "Luther's German Bible",
+      "King James Version"
+    ],
+    "explanation": "3rd century BCE, c. 405, 1534 and 1611.",
+    "source": "Oxford Bible Commentary",
+    "url": "https://en.wikipedia.org/wiki/Bible_translations"
   }
 ]

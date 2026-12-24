@@ -3306,5 +3306,1608 @@
     "explanation": "1098, c. 1450, 1567, 1659 and 1732.",
     "source": "Taruskin, Oxford History of Western Music",
     "url": "https://en.wikipedia.org/wiki/List_of_classical_music_composers_by_era"
+  },
+  {
+    "id": "arts-0183",
+    "field": "Arts and other fields",
+    "subfield": "Art history",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Who painted Water Lilies, a series of about 250 paintings of his garden at Giverny?",
+    "choices": [
+      "Édouard Manet",
+      "Camille Pissarro",
+      "Claude Monet",
+      "Pierre-Auguste Renoir"
+    ],
+    "answer": "Claude Monet",
+    "explanation": "He painted them over the last thirty years of his life.",
+    "source": "Grove Art Online",
+    "url": "https://en.wikipedia.org/wiki/Water_Lilies_(Monet_series)"
+  },
+  {
+    "id": "arts-0184",
+    "field": "Arts and other fields",
+    "subfield": "Art history",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Who painted American Gothic (1930), with a farmer holding a pitchfork?",
+    "choices": [
+      "Grant Wood",
+      "Edward Hopper",
+      "Thomas Hart Benton",
+      "Norman Rockwell"
+    ],
+    "answer": "Grant Wood",
+    "explanation": "The models were his sister and his dentist.",
+    "source": "Grove Art Online",
+    "url": "https://en.wikipedia.org/wiki/American_Gothic"
+  },
+  {
+    "id": "arts-0185",
+    "field": "Arts and other fields",
+    "subfield": "Art history",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Who painted Nighthawks (1942), showing a late-night diner?",
+    "choices": [
+      "Grant Wood",
+      "Edward Hopper",
+      "Andrew Wyeth",
+      "Georgia O'Keeffe"
+    ],
+    "answer": "Edward Hopper",
+    "explanation": "It hangs in the Art Institute of Chicago.",
+    "source": "Grove Art Online",
+    "url": "https://en.wikipedia.org/wiki/Nighthawks"
+  },
+  {
+    "id": "arts-0186",
+    "field": "Arts and other fields",
+    "subfield": "Art history",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Who sculpted The Thinker, first conceived for The Gates of Hell?",
+    "choices": [
+      "Antonio Canova",
+      "Auguste Rodin",
+      "Constantin Brâncuși",
+      "Camille Claudel"
+    ],
+    "answer": "Auguste Rodin",
+    "explanation": "It originally represented Dante.",
+    "source": "Grove Art Online",
+    "url": "https://en.wikipedia.org/wiki/The_Thinker"
+  },
+  {
+    "id": "arts-0187",
+    "field": "Arts and other fields",
+    "subfield": "Art history",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Which artist painted The Great Wave off Kanagawa?",
+    "choices": [
+      "Utagawa Hiroshige",
+      "Tōshūsai Sharaku",
+      "Kitagawa Utamaro",
+      "Katsushika Hokusai"
+    ],
+    "answer": "Katsushika Hokusai",
+    "explanation": "From Thirty-six Views of Mount Fuji, c. 1831.",
+    "source": "Grove Art Online",
+    "url": "https://en.wikipedia.org/wiki/The_Great_Wave_off_Kanagawa"
+  },
+  {
+    "id": "arts-0188",
+    "field": "Arts and other fields",
+    "subfield": "Art history",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Which artist is famous for paintings of ballet dancers, such as The Dance Class?",
+    "choices": [
+      "Edgar Degas",
+      "Mary Cassatt",
+      "Henri de Toulouse-Lautrec",
+      "Berthe Morisot"
+    ],
+    "answer": "Edgar Degas",
+    "explanation": "He preferred to be called a realist rather than an Impressionist.",
+    "source": "Grove Art Online",
+    "url": "https://en.wikipedia.org/wiki/Edgar_Degas"
+  },
+  {
+    "id": "arts-0189",
+    "field": "Arts and other fields",
+    "subfield": "Art history",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What is a still life?",
+    "choices": [
+      "A painting of a person seated quietly in a room",
+      "A painting of inanimate objects such as fruit, flowers or vessels",
+      "A painting made entirely in shades of a single colour",
+      "A painting of a landscape seen at one particular time of day"
+    ],
+    "answer": "A painting of inanimate objects such as fruit, flowers or vessels",
+    "explanation": "The last is monochrome.",
+    "source": "Grove Art Online",
+    "url": "https://en.wikipedia.org/wiki/Still_life"
+  },
+  {
+    "id": "arts-0190",
+    "field": "Arts and other fields",
+    "subfield": "Art history",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What is a mosaic?",
+    "choices": [
+      "A picture printed from a carved block of wood onto paper",
+      "A picture made of small pieces of coloured stone, glass or tile",
+      "A picture painted on wet plaster so the colour becomes part of the wall",
+      "A picture woven on a loom from coloured threads of wool or silk"
+    ],
+    "answer": "A picture made of small pieces of coloured stone, glass or tile",
+    "explanation": "The others are fresco, tapestry and woodcut.",
+    "source": "Grove Art Online",
+    "url": "https://en.wikipedia.org/wiki/Mosaic"
+  },
+  {
+    "id": "arts-0191",
+    "field": "Arts and other fields",
+    "subfield": "Architecture",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Which architect designed the Sydney Opera House?",
+    "choices": [
+      "Oscar Niemeyer",
+      "Eero Saarinen",
+      "Jørn Utzon",
+      "Alvar Aalto"
+    ],
+    "answer": "Jørn Utzon",
+    "explanation": "It opened in 1973; Utzon had resigned in 1966.",
+    "source": "Fletcher, A History of Architecture",
+    "url": "https://en.wikipedia.org/wiki/Sydney_Opera_House"
+  },
+  {
+    "id": "arts-0192",
+    "field": "Arts and other fields",
+    "subfield": "Architecture",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "In which city is the Colosseum?",
+    "choices": [
+      "Athens",
+      "Alexandria",
+      "Constantinople",
+      "Rome"
+    ],
+    "answer": "Rome",
+    "explanation": "Completed under Titus in 80 CE.",
+    "source": "Fletcher, A History of Architecture",
+    "url": "https://en.wikipedia.org/wiki/Colosseum"
+  },
+  {
+    "id": "arts-0193",
+    "field": "Arts and other fields",
+    "subfield": "Architecture",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Which engineer's company built the iron tower for the 1889 Paris Exposition?",
+    "choices": [
+      "Georges-Eugène Haussmann",
+      "Hector Guimard",
+      "Charles Garnier",
+      "Gustave Eiffel"
+    ],
+    "answer": "Gustave Eiffel",
+    "explanation": "It was the tallest structure in the world until 1930.",
+    "source": "Fletcher, A History of Architecture",
+    "url": "https://en.wikipedia.org/wiki/Eiffel_Tower"
+  },
+  {
+    "id": "arts-0194",
+    "field": "Arts and other fields",
+    "subfield": "Architecture",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What is a dome?",
+    "choices": [
+      "A pointed arch formed by two curves that meet at the top",
+      "A tall, slender tower attached to a mosque",
+      "A row of columns supporting a roof or a series of arches",
+      "A rounded vault forming a roof, shaped like half a sphere"
+    ],
+    "answer": "A rounded vault forming a roof, shaped like half a sphere",
+    "explanation": "The others are a pointed arch, a colonnade and a minaret.",
+    "source": "Fletcher, A History of Architecture",
+    "url": "https://en.wikipedia.org/wiki/Dome"
+  },
+  {
+    "id": "arts-0195",
+    "field": "Arts and other fields",
+    "subfield": "Music history",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Which composer wrote the Hungarian Rhapsodies for piano?",
+    "choices": [
+      "Johannes Brahms",
+      "Frédéric Chopin",
+      "Franz Liszt",
+      "Béla Bartók"
+    ],
+    "answer": "Franz Liszt",
+    "explanation": "Brahms wrote Hungarian Dances.",
+    "source": "Grove Music Online",
+    "url": "https://en.wikipedia.org/wiki/Hungarian_Rhapsodies_(Liszt)"
+  },
+  {
+    "id": "arts-0196",
+    "field": "Arts and other fields",
+    "subfield": "Music history",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Which composer wrote the Messiah (1741), including the 'Hallelujah' chorus?",
+    "choices": [
+      "Georg Philipp Telemann",
+      "George Frideric Handel",
+      "Joseph Haydn",
+      "Henry Purcell"
+    ],
+    "answer": "George Frideric Handel",
+    "explanation": "First performed in Dublin in 1742.",
+    "source": "Grove Music Online",
+    "url": "https://en.wikipedia.org/wiki/Messiah_(Handel)"
+  },
+  {
+    "id": "arts-0197",
+    "field": "Arts and other fields",
+    "subfield": "Music history",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Which Polish composer is best known for his piano nocturnes, mazurkas and polonaises?",
+    "choices": [
+      "Franz Liszt",
+      "Karol Szymanowski",
+      "Robert Schumann",
+      "Frédéric Chopin"
+    ],
+    "answer": "Frédéric Chopin",
+    "explanation": "He settled in Paris in 1831.",
+    "source": "Grove Music Online",
+    "url": "https://en.wikipedia.org/wiki/Frédéric_Chopin"
+  },
+  {
+    "id": "arts-0198",
+    "field": "Arts and other fields",
+    "subfield": "Music history",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Which composer wrote the opera Madama Butterfly?",
+    "choices": [
+      "Gioachino Rossini",
+      "Pietro Mascagni",
+      "Giacomo Puccini",
+      "Giuseppe Verdi"
+    ],
+    "answer": "Giacomo Puccini",
+    "explanation": "First performed at La Scala in 1904.",
+    "source": "Grove Music Online",
+    "url": "https://en.wikipedia.org/wiki/Madama_Butterfly"
+  },
+  {
+    "id": "arts-0199",
+    "field": "Arts and other fields",
+    "subfield": "Music history",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Which composer wrote the 'Surprise' Symphony (No. 94)?",
+    "choices": [
+      "Joseph Haydn",
+      "Wolfgang Amadeus Mozart",
+      "Carl Philipp Emanuel Bach",
+      "Franz Schubert"
+    ],
+    "answer": "Joseph Haydn",
+    "explanation": "Named for the sudden loud chord in the slow movement.",
+    "source": "Grove Music Online",
+    "url": "https://en.wikipedia.org/wiki/Symphony_No._94_(Haydn)"
+  },
+  {
+    "id": "arts-0200",
+    "field": "Arts and other fields",
+    "subfield": "Music history",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Which instrument family does the trumpet belong to?",
+    "choices": [
+      "Brass",
+      "Percussion",
+      "Woodwind",
+      "Strings"
+    ],
+    "answer": "Brass",
+    "explanation": "Its sound is made by buzzing the lips.",
+    "source": "Grove Music Online",
+    "url": "https://en.wikipedia.org/wiki/Trumpet"
+  },
+  {
+    "id": "arts-0201",
+    "field": "Arts and other fields",
+    "subfield": "Music history",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "How many strings does a standard violin have?",
+    "choices": [
+      "Four",
+      "Five",
+      "Six",
+      "Three"
+    ],
+    "answer": "Four",
+    "explanation": "Tuned G, D, A, E.",
+    "source": "Grove Music Online",
+    "url": "https://en.wikipedia.org/wiki/Violin"
+  },
+  {
+    "id": "arts-0202",
+    "field": "Arts and other fields",
+    "subfield": "Music theory",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What does 'piano' mean as a musical dynamic?",
+    "choices": [
+      "Slow",
+      "Soft",
+      "Loud",
+      "Fast"
+    ],
+    "answer": "Soft",
+    "explanation": "'Pianoforte' meant an instrument that could play soft and loud.",
+    "source": "Grove Music Online",
+    "url": "https://en.wikipedia.org/wiki/Dynamics_(music)"
+  },
+  {
+    "id": "arts-0203",
+    "field": "Arts and other fields",
+    "subfield": "Music theory",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What is tempo?",
+    "choices": [
+      "The loudness or softness of the music",
+      "The highness or lowness of a musical note",
+      "The speed at which a piece of music is played",
+      "The tone colour of an instrument or voice"
+    ],
+    "answer": "The speed at which a piece of music is played",
+    "explanation": "The others are pitch, dynamics and timbre.",
+    "source": "Grove Music Online",
+    "url": "https://en.wikipedia.org/wiki/Tempo"
+  },
+  {
+    "id": "arts-0204",
+    "field": "Arts and other fields",
+    "subfield": "Economics",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What is unemployment, in the official sense?",
+    "choices": [
+      "Being without work while actively looking for it",
+      "Being without paid work for any reason at all",
+      "Working fewer hours than one would like",
+      "Working in a job below one's skill level"
+    ],
+    "answer": "Being without work while actively looking for it",
+    "explanation": "The third and fourth are forms of underemployment.",
+    "source": "Mankiw, Principles of Economics",
+    "url": "https://en.wikipedia.org/wiki/Unemployment"
+  },
+  {
+    "id": "arts-0205",
+    "field": "Arts and other fields",
+    "subfield": "Economics",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What is a budget deficit?",
+    "choices": [
+      "When a company's costs are greater than its revenue in a year",
+      "When a household's debts are greater than the value of its assets",
+      "When a country imports more goods than it exports in a year",
+      "When a government spends more than it receives in revenue in a year"
+    ],
+    "answer": "When a government spends more than it receives in revenue in a year",
+    "explanation": "The second is a trade deficit.",
+    "source": "Mankiw, Principles of Economics",
+    "url": "https://en.wikipedia.org/wiki/Government_budget_balance"
+  },
+  {
+    "id": "arts-0206",
+    "field": "Arts and other fields",
+    "subfield": "Economics",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What is a stock (share)?",
+    "choices": [
+      "A tax on the profits of a company",
+      "A loan made to a company or government",
+      "A unit of ownership in a company",
+      "A fee charged by a bank for an account"
+    ],
+    "answer": "A unit of ownership in a company",
+    "explanation": "The second is a bond.",
+    "source": "Mankiw, Principles of Economics",
+    "url": "https://en.wikipedia.org/wiki/Stock"
+  },
+  {
+    "id": "arts-0207",
+    "field": "Arts and other fields",
+    "subfield": "Economics",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What does a bank pay a saver for keeping money in a deposit account?",
+    "choices": [
+      "Interest",
+      "Wages",
+      "Dividends",
+      "Rent"
+    ],
+    "answer": "Interest",
+    "explanation": "Dividends are paid by companies to shareholders.",
+    "source": "Mankiw, Principles of Economics",
+    "url": "https://en.wikipedia.org/wiki/Interest"
+  },
+  {
+    "id": "arts-0208",
+    "field": "Arts and other fields",
+    "subfield": "Economics",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What is barter?",
+    "choices": [
+      "Exchanging goods or services directly without money",
+      "Paying workers in shares instead of wages",
+      "Buying goods on credit and paying for them later",
+      "Selling goods abroad at below the home price"
+    ],
+    "answer": "Exchanging goods or services directly without money",
+    "explanation": "It requires a 'double coincidence of wants'.",
+    "source": "Mankiw, Principles of Economics",
+    "url": "https://en.wikipedia.org/wiki/Barter"
+  },
+  {
+    "id": "arts-0209",
+    "field": "Arts and other fields",
+    "subfield": "Linguistics",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Which writing system is used for Hebrew?",
+    "choices": [
+      "The Syriac alphabet (an abjad)",
+      "The Cyrillic alphabet",
+      "The Hebrew alphabet (an abjad)",
+      "The Devanagari script"
+    ],
+    "answer": "The Hebrew alphabet (an abjad)",
+    "explanation": "It is written right to left and mostly omits vowels.",
+    "source": "Crystal, Cambridge Encyclopedia of Language",
+    "url": "https://en.wikipedia.org/wiki/Hebrew_alphabet"
+  },
+  {
+    "id": "arts-0210",
+    "field": "Arts and other fields",
+    "subfield": "Linguistics",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What is a synonym?",
+    "choices": [
+      "A word formed from the first letters of other words",
+      "A word with the opposite meaning to another word",
+      "A word that sounds the same as another but means something different",
+      "A word with the same or nearly the same meaning as another"
+    ],
+    "answer": "A word with the same or nearly the same meaning as another",
+    "explanation": "The others are an antonym, a homophone and an acronym.",
+    "source": "Crystal, Cambridge Encyclopedia of Language",
+    "url": "https://en.wikipedia.org/wiki/Synonym"
+  },
+  {
+    "id": "arts-0211",
+    "field": "Arts and other fields",
+    "subfield": "Linguistics",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What is semantics the study of?",
+    "choices": [
+      "The history of words",
+      "The sounds of speech",
+      "Meaning in language",
+      "The structure of sentences"
+    ],
+    "answer": "Meaning in language",
+    "explanation": "The others are phonetics, syntax and etymology.",
+    "source": "Crystal, Cambridge Encyclopedia of Language",
+    "url": "https://en.wikipedia.org/wiki/Semantics"
+  },
+  {
+    "id": "arts-0212",
+    "field": "Arts and other fields",
+    "subfield": "Linguistics",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Which language is the official language of Iran?",
+    "choices": [
+      "Turkish",
+      "Kurdish",
+      "Arabic",
+      "Persian"
+    ],
+    "answer": "Persian",
+    "explanation": "Called Farsi in Iran.",
+    "source": "Crystal, Cambridge Encyclopedia of Language",
+    "url": "https://en.wikipedia.org/wiki/Persian_language"
+  },
+  {
+    "id": "arts-0213",
+    "field": "Arts and other fields",
+    "subfield": "Music theory",
+    "tier": 1,
+    "format": "numeric",
+    "prompt": "How many notes are in a major scale, not counting the repeated octave?",
+    "answer": "7",
+    "toleranceAbs": 0,
+    "explanation": "Do, re, mi, fa, sol, la, ti.",
+    "source": "Grove Music Online",
+    "url": "https://en.wikipedia.org/wiki/Major_scale"
+  },
+  {
+    "id": "arts-0214",
+    "field": "Arts and other fields",
+    "subfield": "Music history",
+    "tier": 1,
+    "format": "numeric",
+    "prompt": "How many players are in a string quartet?",
+    "answer": "4",
+    "toleranceAbs": 0,
+    "explanation": "Two violins, a viola and a cello.",
+    "source": "Grove Music Online",
+    "url": "https://en.wikipedia.org/wiki/String_quartet"
+  },
+  {
+    "id": "arts-0215",
+    "field": "Arts and other fields",
+    "subfield": "Art history",
+    "tier": 1,
+    "format": "free_text",
+    "prompt": "Which French Post-Impressionist painted many views of Mont Sainte-Victoire?",
+    "answer": "Paul Cézanne",
+    "accepted": [
+      "Cézanne",
+      "Cezanne",
+      "Paul Cézanne",
+      "Paul Cezanne"
+    ],
+    "explanation": "He painted the mountain more than 60 times.",
+    "source": "Grove Art Online",
+    "url": "https://en.wikipedia.org/wiki/Mont_Sainte-Victoire_(Cézanne)"
+  },
+  {
+    "id": "arts-0216",
+    "field": "Arts and other fields",
+    "subfield": "Economics",
+    "tier": 1,
+    "format": "free_text",
+    "prompt": "What name is given to the economic system in which the means of production are mostly privately owned and run for profit?",
+    "answer": "capitalism",
+    "accepted": [
+      "capitalism",
+      "free-market capitalism",
+      "market capitalism"
+    ],
+    "explanation": "The term became common in the 19th century.",
+    "source": "Mankiw, Principles of Economics",
+    "url": "https://en.wikipedia.org/wiki/Capitalism"
+  },
+  {
+    "id": "arts-0217",
+    "field": "Arts and other fields",
+    "subfield": "Art history",
+    "tier": 1,
+    "format": "ordering",
+    "prompt": "Put these paintings in order of creation, earliest first.",
+    "answer": "The Birth of Venus → Las Meninas → Impression, Sunrise → The Persistence of Memory",
+    "items": [
+      "The Birth of Venus",
+      "Las Meninas",
+      "Impression, Sunrise",
+      "The Persistence of Memory"
+    ],
+    "explanation": "c. 1485, 1656, 1872 and 1931.",
+    "source": "Grove Art Online",
+    "url": "https://en.wikipedia.org/wiki/History_of_painting"
+  },
+  {
+    "id": "arts-0218",
+    "field": "Arts and other fields",
+    "subfield": "Architecture",
+    "tier": 1,
+    "format": "ordering",
+    "prompt": "Put these landmark structures in order of completion, earliest first.",
+    "answer": "Colosseum → Alhambra's Court of the Lions → St Paul's Cathedral, London → Sydney Opera House",
+    "items": [
+      "Colosseum",
+      "Alhambra's Court of the Lions",
+      "St Paul's Cathedral, London",
+      "Sydney Opera House"
+    ],
+    "explanation": "80 CE, 1360s–1390s, 1710 and 1973.",
+    "source": "Fletcher, A History of Architecture",
+    "url": "https://en.wikipedia.org/wiki/History_of_architecture"
+  },
+  {
+    "id": "arts-0219",
+    "field": "Arts and other fields",
+    "subfield": "Music history",
+    "tier": 1,
+    "format": "ordering",
+    "prompt": "Put these operas in order of first performance, earliest first.",
+    "answer": "The Marriage of Figaro → The Barber of Seville (Rossini) → La traviata → Madama Butterfly",
+    "items": [
+      "The Marriage of Figaro",
+      "The Barber of Seville (Rossini)",
+      "La traviata",
+      "Madama Butterfly"
+    ],
+    "explanation": "1786, 1816, 1853 and 1904.",
+    "source": "Grove Music Online",
+    "url": "https://en.wikipedia.org/wiki/Opera"
+  },
+  {
+    "id": "arts-0220",
+    "field": "Arts and other fields",
+    "subfield": "Art history",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "Which Renaissance artist painted the Isenheim Altarpiece?",
+    "choices": [
+      "Albrecht Dürer",
+      "Hans Holbein the Younger",
+      "Lucas Cranach the Elder",
+      "Matthias Grünewald"
+    ],
+    "answer": "Matthias Grünewald",
+    "explanation": "Painted 1512–16 for a monastery that cared for sufferers of ergotism.",
+    "source": "Grove Art Online",
+    "url": "https://en.wikipedia.org/wiki/Isenheim_Altarpiece"
+  },
+  {
+    "id": "arts-0221",
+    "field": "Arts and other fields",
+    "subfield": "Art history",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "Which Venetian painter made The Tempest, an enigmatic landscape with a storm?",
+    "choices": [
+      "Tintoretto",
+      "Giovanni Bellini",
+      "Giorgione",
+      "Titian"
+    ],
+    "answer": "Giorgione",
+    "explanation": "Its subject has never been convincingly identified.",
+    "source": "Grove Art Online",
+    "url": "https://en.wikipedia.org/wiki/The_Tempest_(Giorgione)"
+  },
+  {
+    "id": "arts-0222",
+    "field": "Arts and other fields",
+    "subfield": "Art history",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "Which painting by Théodore Géricault depicts survivors of a French naval wreck in 1816?",
+    "choices": [
+      "The Raft of the Medusa",
+      "Liberty Leading the People",
+      "The Third of May 1808",
+      "The Death of Sardanapalus"
+    ],
+    "answer": "The Raft of the Medusa",
+    "explanation": "The others are by Delacroix and Goya.",
+    "source": "Grove Art Online",
+    "url": "https://en.wikipedia.org/wiki/The_Raft_of_the_Medusa"
+  },
+  {
+    "id": "arts-0223",
+    "field": "Arts and other fields",
+    "subfield": "Art history",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "Which Neoclassical painter made The Death of Marat (1793)?",
+    "choices": [
+      "Jacques-Louis David",
+      "Jean-Baptiste Greuze",
+      "Antoine-Jean Gros",
+      "Jean-Auguste-Dominique Ingres"
+    ],
+    "answer": "Jacques-Louis David",
+    "explanation": "Marat was stabbed in his bath by Charlotte Corday.",
+    "source": "Grove Art Online",
+    "url": "https://en.wikipedia.org/wiki/The_Death_of_Marat"
+  },
+  {
+    "id": "arts-0224",
+    "field": "Arts and other fields",
+    "subfield": "Art history",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "Which Édouard Manet painting caused a scandal at the 1863 Salon des Refusés?",
+    "choices": [
+      "A Bar at the Folies-Bergère",
+      "Olympia",
+      "The Execution of Emperor Maximilian",
+      "Le Déjeuner sur l'herbe"
+    ],
+    "answer": "Le Déjeuner sur l'herbe",
+    "explanation": "Olympia caused a scandal at the 1865 Salon.",
+    "source": "Grove Art Online",
+    "url": "https://en.wikipedia.org/wiki/Le_Déjeuner_sur_l%27herbe"
+  },
+  {
+    "id": "arts-0225",
+    "field": "Arts and other fields",
+    "subfield": "Art history",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "Which art movement is associated with Kazimir Malevich's Black Square (1915)?",
+    "choices": [
+      "Futurism",
+      "De Stijl",
+      "Suprematism",
+      "Constructivism"
+    ],
+    "answer": "Suprematism",
+    "explanation": "De Stijl was Dutch, with Mondrian.",
+    "source": "Grove Art Online",
+    "url": "https://en.wikipedia.org/wiki/Suprematism"
+  },
+  {
+    "id": "arts-0226",
+    "field": "Arts and other fields",
+    "subfield": "Art history",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "Which Dutch movement, founded in 1917, included Piet Mondrian and Theo van Doesburg?",
+    "choices": [
+      "Die Brücke",
+      "Der Blaue Reiter",
+      "CoBrA",
+      "De Stijl"
+    ],
+    "answer": "De Stijl",
+    "explanation": "Primary colours, straight lines and right angles.",
+    "source": "Grove Art Online",
+    "url": "https://en.wikipedia.org/wiki/De_Stijl"
+  },
+  {
+    "id": "arts-0227",
+    "field": "Arts and other fields",
+    "subfield": "Art history",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "Which Italian movement, founded by Marinetti's 1909 manifesto, celebrated speed and machines?",
+    "choices": [
+      "Arte Povera",
+      "Metaphysical painting",
+      "Vorticism",
+      "Futurism"
+    ],
+    "answer": "Futurism",
+    "explanation": "Vorticism was its British cousin.",
+    "source": "Grove Art Online",
+    "url": "https://en.wikipedia.org/wiki/Futurism"
+  },
+  {
+    "id": "arts-0228",
+    "field": "Arts and other fields",
+    "subfield": "Architecture",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What is a 'cantilever'?",
+    "choices": [
+      "An arch built across the corner of a square room to carry a dome",
+      "A beam fixed at only one end, projecting without outside support",
+      "A column carved in the shape of a draped female figure",
+      "A wall that carries no load and hangs from the building's frame"
+    ],
+    "answer": "A beam fixed at only one end, projecting without outside support",
+    "explanation": "The others are a squinch, a curtain wall and a caryatid.",
+    "source": "Fletcher, A History of Architecture",
+    "url": "https://en.wikipedia.org/wiki/Cantilever"
+  },
+  {
+    "id": "arts-0229",
+    "field": "Arts and other fields",
+    "subfield": "Architecture",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "Which Brazilian architect designed the main government buildings of Brasília?",
+    "choices": [
+      "Lina Bo Bardi",
+      "Lúcio Costa",
+      "Oscar Niemeyer",
+      "Paulo Mendes da Rocha"
+    ],
+    "answer": "Oscar Niemeyer",
+    "explanation": "Lúcio Costa drew the city plan.",
+    "source": "Fletcher, A History of Architecture",
+    "url": "https://en.wikipedia.org/wiki/Oscar_Niemeyer"
+  },
+  {
+    "id": "arts-0230",
+    "field": "Arts and other fields",
+    "subfield": "Architecture",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What is the Hagia Sophia's dome supported on, which lets a round dome sit on a square base?",
+    "choices": [
+      "Ribbed vaults",
+      "Flying buttresses",
+      "Squinches",
+      "Pendentives"
+    ],
+    "answer": "Pendentives",
+    "explanation": "Curved triangles of masonry between the arches.",
+    "source": "Fletcher, A History of Architecture",
+    "url": "https://en.wikipedia.org/wiki/Pendentive"
+  },
+  {
+    "id": "arts-0231",
+    "field": "Arts and other fields",
+    "subfield": "Architecture",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "Which style of architecture does Chartres Cathedral exemplify?",
+    "choices": [
+      "Byzantine",
+      "High Gothic",
+      "Baroque",
+      "Romanesque"
+    ],
+    "answer": "High Gothic",
+    "explanation": "Mostly rebuilt after a fire in 1194.",
+    "source": "Fletcher, A History of Architecture",
+    "url": "https://en.wikipedia.org/wiki/Chartres_Cathedral"
+  },
+  {
+    "id": "arts-0232",
+    "field": "Arts and other fields",
+    "subfield": "Architecture",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "Which Baroque architect designed the colonnade of St Peter's Square?",
+    "choices": [
+      "Francesco Borromini",
+      "Carlo Maderno",
+      "Pietro da Cortona",
+      "Gian Lorenzo Bernini"
+    ],
+    "answer": "Gian Lorenzo Bernini",
+    "explanation": "Built 1656–67.",
+    "source": "Fletcher, A History of Architecture",
+    "url": "https://en.wikipedia.org/wiki/St._Peter%27s_Square"
+  },
+  {
+    "id": "arts-0233",
+    "field": "Arts and other fields",
+    "subfield": "Music history",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "Which composer wrote the song cycle Winterreise (1827)?",
+    "choices": [
+      "Franz Schubert",
+      "Johannes Brahms",
+      "Hugo Wolf",
+      "Robert Schumann"
+    ],
+    "answer": "Franz Schubert",
+    "explanation": "24 songs to poems by Wilhelm Müller.",
+    "source": "Grove Music Online",
+    "url": "https://en.wikipedia.org/wiki/Winterreise"
+  },
+  {
+    "id": "arts-0234",
+    "field": "Arts and other fields",
+    "subfield": "Music history",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "Which composer wrote the Enigma Variations (1899)?",
+    "choices": [
+      "Frederick Delius",
+      "Edward Elgar",
+      "Ralph Vaughan Williams",
+      "Gustav Holst"
+    ],
+    "answer": "Edward Elgar",
+    "explanation": "Each variation portrays one of his friends.",
+    "source": "Grove Music Online",
+    "url": "https://en.wikipedia.org/wiki/Enigma_Variations"
+  },
+  {
+    "id": "arts-0235",
+    "field": "Arts and other fields",
+    "subfield": "Music history",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "Which composer wrote The Planets (1914–16)?",
+    "choices": [
+      "Gustav Holst",
+      "Benjamin Britten",
+      "William Walton",
+      "Edward Elgar"
+    ],
+    "answer": "Gustav Holst",
+    "explanation": "Seven movements, from Mars to Neptune.",
+    "source": "Grove Music Online",
+    "url": "https://en.wikipedia.org/wiki/The_Planets"
+  },
+  {
+    "id": "arts-0236",
+    "field": "Arts and other fields",
+    "subfield": "Music history",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "Which Russian group of five composers included Mussorgsky and Rimsky-Korsakov?",
+    "choices": [
+      "The Second Viennese School",
+      "The Darmstadt School",
+      "The Mighty Handful (The Five)",
+      "The Belyayev Circle (The Five)"
+    ],
+    "answer": "The Mighty Handful (The Five)",
+    "explanation": "Also Balakirev, Cui and Borodin. Les Six were French.",
+    "source": "Grove Music Online",
+    "url": "https://en.wikipedia.org/wiki/The_Five_(composers)"
+  },
+  {
+    "id": "arts-0237",
+    "field": "Arts and other fields",
+    "subfield": "Music history",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "Which composer wrote the opera Boris Godunov?",
+    "choices": [
+      "Mikhail Glinka",
+      "Pyotr Ilyich Tchaikovsky",
+      "Alexander Borodin",
+      "Modest Mussorgsky"
+    ],
+    "answer": "Modest Mussorgsky",
+    "explanation": "After Pushkin's play.",
+    "source": "Grove Music Online",
+    "url": "https://en.wikipedia.org/wiki/Boris_Godunov_(opera)"
+  },
+  {
+    "id": "arts-0238",
+    "field": "Arts and other fields",
+    "subfield": "Music history",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "Which composer wrote the 'Resurrection' Symphony and Das Lied von der Erde?",
+    "choices": [
+      "Richard Strauss",
+      "Alexander Zemlinsky",
+      "Anton Bruckner",
+      "Gustav Mahler"
+    ],
+    "answer": "Gustav Mahler",
+    "explanation": "The Second Symphony (1894).",
+    "source": "Grove Music Online",
+    "url": "https://en.wikipedia.org/wiki/Gustav_Mahler"
+  },
+  {
+    "id": "arts-0239",
+    "field": "Arts and other fields",
+    "subfield": "Music theory",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What is a 'hemiola'?",
+    "choices": [
+      "A melody that is played upside down, with each of its intervals inverted",
+      "Three beats of duple metre heard in the time of two of triple, or vice versa",
+      "A sudden switch to a distant key without any modulation",
+      "A chord built from stacked fourths instead of the usual thirds"
+    ],
+    "answer": "Three beats of duple metre heard in the time of two of triple, or vice versa",
+    "explanation": "Common at Baroque cadences.",
+    "source": "Grove Music Online",
+    "url": "https://en.wikipedia.org/wiki/Hemiola"
+  },
+  {
+    "id": "arts-0240",
+    "field": "Arts and other fields",
+    "subfield": "Music theory",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What is a 'pedal point'?",
+    "choices": [
+      "The lowest note that an instrument is able to play",
+      "A sustained note, usually in the bass, held while the harmony changes",
+      "A short note that decorates a longer one on the beat",
+      "A note held with the piano's sustaining pedal pressed down to the floor"
+    ],
+    "answer": "A sustained note, usually in the bass, held while the harmony changes",
+    "explanation": "The last is an appoggiatura.",
+    "source": "Grove Music Online",
+    "url": "https://en.wikipedia.org/wiki/Pedal_point"
+  },
+  {
+    "id": "arts-0241",
+    "field": "Arts and other fields",
+    "subfield": "Economics",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What is 'stagflation'?",
+    "choices": [
+      "Rising wages combined with falling prices and rising profits",
+      "Stable prices combined with zero growth and no unemployment",
+      "High inflation combined with stagnant growth and high unemployment",
+      "Falling prices combined with rapid growth and full employment"
+    ],
+    "answer": "High inflation combined with stagnant growth and high unemployment",
+    "explanation": "Associated with the 1970s oil shocks.",
+    "source": "Mankiw, Principles of Economics",
+    "url": "https://en.wikipedia.org/wiki/Stagflation"
+  },
+  {
+    "id": "arts-0242",
+    "field": "Arts and other fields",
+    "subfield": "Economics",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What is 'quantitative easing'?",
+    "choices": [
+      "A central bank raising reserve requirements on banks",
+      "A government selling public companies to private buyers",
+      "A central bank buying financial assets with newly created money",
+      "A government cutting income taxes to boost consumer spending"
+    ],
+    "answer": "A central bank buying financial assets with newly created money",
+    "explanation": "Used widely after 2008.",
+    "source": "Mankiw, Principles of Economics",
+    "url": "https://en.wikipedia.org/wiki/Quantitative_easing"
+  },
+  {
+    "id": "arts-0243",
+    "field": "Arts and other fields",
+    "subfield": "Economics",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What is an 'oligopoly'?",
+    "choices": [
+      "A market dominated by a few large sellers",
+      "A market with a single buyer of a good",
+      "A market with a single seller and no substitutes",
+      "A market with many sellers of identical goods"
+    ],
+    "answer": "A market dominated by a few large sellers",
+    "explanation": "The second is a monopsony; the third perfect competition.",
+    "source": "Mankiw, Principles of Economics",
+    "url": "https://en.wikipedia.org/wiki/Oligopoly"
+  },
+  {
+    "id": "arts-0244",
+    "field": "Arts and other fields",
+    "subfield": "Economics",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What does the Gini coefficient measure?",
+    "choices": [
+      "Inequality of income or wealth, from 0 (equal) to 1",
+      "The rate at which prices rise across an economy each year",
+      "The share of national income that goes to taxes",
+      "The ratio of a country's debt to its GDP"
+    ],
+    "answer": "Inequality of income or wealth, from 0 (equal) to 1",
+    "explanation": "Corrado Gini, 1912.",
+    "source": "Mankiw, Principles of Economics",
+    "url": "https://en.wikipedia.org/wiki/Gini_coefficient"
+  },
+  {
+    "id": "arts-0245",
+    "field": "Arts and other fields",
+    "subfield": "Economics",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What is a 'Pareto efficient' allocation?",
+    "choices": [
+      "One where no one can be made better off without making someone worse off",
+      "One where prices are set by the government to cover each firm's costs",
+      "One where total wealth is as large as possible, however it is divided",
+      "One where every person receives an equal share of all goods in the economy"
+    ],
+    "answer": "One where no one can be made better off without making someone worse off",
+    "explanation": "Vilfredo Pareto.",
+    "source": "Mankiw, Principles of Economics",
+    "url": "https://en.wikipedia.org/wiki/Pareto_efficiency"
+  },
+  {
+    "id": "arts-0246",
+    "field": "Arts and other fields",
+    "subfield": "Linguistics",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What is a 'tonal language'?",
+    "choices": [
+      "A language whose words are formed by joining many morphemes",
+      "A language where pitch distinguishes the meanings of words",
+      "A language written with a separate sign for each syllable",
+      "A language where stress always falls on the last syllable"
+    ],
+    "answer": "A language where pitch distinguishes the meanings of words",
+    "explanation": "Mandarin, Yoruba and Vietnamese are tonal. The third is agglutinative; the last a syllabary.",
+    "source": "Crystal, Cambridge Encyclopedia of Language",
+    "url": "https://en.wikipedia.org/wiki/Tone_(linguistics)"
+  },
+  {
+    "id": "arts-0247",
+    "field": "Arts and other fields",
+    "subfield": "Linguistics",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What is an 'agglutinative' language?",
+    "choices": [
+      "One that has no inflections, so that word order shows grammatical roles",
+      "One that builds words by stringing together morphemes, each with one meaning",
+      "One in which a single affix often carries several grammatical meanings",
+      "One that marks the subject of an intransitive verb like the object"
+    ],
+    "answer": "One that builds words by stringing together morphemes, each with one meaning",
+    "explanation": "Turkish and Finnish are agglutinative. The second is isolating; the last fusional.",
+    "source": "Crystal, Cambridge Encyclopedia of Language",
+    "url": "https://en.wikipedia.org/wiki/Agglutination"
+  },
+  {
+    "id": "arts-0248",
+    "field": "Arts and other fields",
+    "subfield": "Linguistics",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What is a 'syllabary'?",
+    "choices": [
+      "A writing system with a symbol for each syllable",
+      "A writing system with a symbol for each sound",
+      "A writing system with symbols for consonants only",
+      "A writing system with a symbol for each word"
+    ],
+    "answer": "A writing system with a symbol for each syllable",
+    "explanation": "Japanese kana and Cherokee are syllabaries.",
+    "source": "Crystal, Cambridge Encyclopedia of Language",
+    "url": "https://en.wikipedia.org/wiki/Syllabary"
+  },
+  {
+    "id": "arts-0249",
+    "field": "Arts and other fields",
+    "subfield": "Linguistics",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What is 'pragmatics' the study of?",
+    "choices": [
+      "How words are built from smaller units of meaning",
+      "How context contributes to meaning in language use",
+      "How sounds are produced by the vocal organs",
+      "How languages change over the centuries"
+    ],
+    "answer": "How context contributes to meaning in language use",
+    "explanation": "The others are morphology, phonetics and historical linguistics.",
+    "source": "Crystal, Cambridge Encyclopedia of Language",
+    "url": "https://en.wikipedia.org/wiki/Pragmatics"
+  },
+  {
+    "id": "arts-0250",
+    "field": "Arts and other fields",
+    "subfield": "Economics",
+    "tier": 2,
+    "format": "numeric",
+    "prompt": "In what year did the euro come into use as physical banknotes and coins?",
+    "answer": "2002",
+    "toleranceAbs": 0,
+    "explanation": "It was introduced as an accounting currency in 1999.",
+    "source": "Mankiw, Principles of Economics",
+    "url": "https://en.wikipedia.org/wiki/Euro"
+  },
+  {
+    "id": "arts-0251",
+    "field": "Arts and other fields",
+    "subfield": "Architecture",
+    "tier": 2,
+    "format": "numeric",
+    "prompt": "How tall is the Burj Khalifa, to the nearest 10 metres?",
+    "answer": "830",
+    "toleranceAbs": 10,
+    "unit": "m",
+    "explanation": "828 m; completed in 2010.",
+    "source": "Fletcher, A History of Architecture",
+    "url": "https://en.wikipedia.org/wiki/Burj_Khalifa"
+  },
+  {
+    "id": "arts-0252",
+    "field": "Arts and other fields",
+    "subfield": "Music history",
+    "tier": 2,
+    "format": "free_text",
+    "prompt": "Which Finnish composer wrote Finlandia and seven symphonies?",
+    "answer": "Jean Sibelius",
+    "accepted": [
+      "Sibelius",
+      "Jean Sibelius"
+    ],
+    "explanation": "Finlandia (1899) became a symbol of Finnish nationalism.",
+    "source": "Grove Music Online",
+    "url": "https://en.wikipedia.org/wiki/Jean_Sibelius"
+  },
+  {
+    "id": "arts-0253",
+    "field": "Arts and other fields",
+    "subfield": "Art history",
+    "tier": 2,
+    "format": "free_text",
+    "prompt": "Which Belgian Surrealist painted The Treachery of Images ('Ceci n'est pas une pipe')?",
+    "answer": "René Magritte",
+    "accepted": [
+      "Magritte",
+      "René Magritte",
+      "Rene Magritte"
+    ],
+    "explanation": "Painted 1929.",
+    "source": "Grove Art Online",
+    "url": "https://en.wikipedia.org/wiki/The_Treachery_of_Images"
+  },
+  {
+    "id": "arts-0254",
+    "field": "Arts and other fields",
+    "subfield": "Linguistics",
+    "tier": 2,
+    "format": "free_text",
+    "prompt": "What is the term for a word borrowed from another language, such as 'café' in English?",
+    "answer": "loanword",
+    "accepted": [
+      "loanword",
+      "loan word",
+      "borrowing",
+      "loan"
+    ],
+    "explanation": "English has borrowed heavily from French, Latin and Norse.",
+    "source": "Crystal, Cambridge Encyclopedia of Language",
+    "url": "https://en.wikipedia.org/wiki/Loanword"
+  },
+  {
+    "id": "arts-0255",
+    "field": "Arts and other fields",
+    "subfield": "Art history",
+    "tier": 2,
+    "format": "ordering",
+    "prompt": "Put these artists in order of birth, earliest first.",
+    "answer": "Albrecht Dürer → Caravaggio → Jacques-Louis David → Claude Monet",
+    "items": [
+      "Albrecht Dürer",
+      "Caravaggio",
+      "Jacques-Louis David",
+      "Claude Monet"
+    ],
+    "explanation": "1471, 1571, 1748 and 1840.",
+    "source": "Grove Art Online",
+    "url": "https://en.wikipedia.org/wiki/Art_history"
+  },
+  {
+    "id": "arts-0256",
+    "field": "Arts and other fields",
+    "subfield": "Economics",
+    "tier": 2,
+    "format": "ordering",
+    "prompt": "Put these economic events in order, earliest first.",
+    "answer": "South Sea Bubble → Wall Street Crash → Bretton Woods conference → Introduction of the euro",
+    "items": [
+      "South Sea Bubble",
+      "Wall Street Crash",
+      "Bretton Woods conference",
+      "Introduction of the euro"
+    ],
+    "explanation": "1720, 1929, 1944 and 1999.",
+    "source": "Mankiw, Principles of Economics",
+    "url": "https://en.wikipedia.org/wiki/Economic_history"
+  },
+  {
+    "id": "arts-0257",
+    "field": "Arts and other fields",
+    "subfield": "Art history",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "Which Sienese painter made the Maestà altarpiece, carried in procession to Siena Cathedral in 1311?",
+    "choices": [
+      "Simone Martini",
+      "Duccio di Buoninsegna",
+      "Ambrogio Lorenzetti",
+      "Pietro Lorenzetti"
+    ],
+    "answer": "Duccio di Buoninsegna",
+    "explanation": "Simone Martini painted a Maestà for Siena's Palazzo Pubblico in 1315.",
+    "source": "Grove Art Online",
+    "url": "https://en.wikipedia.org/wiki/Maestà_(Duccio)"
+  },
+  {
+    "id": "arts-0258",
+    "field": "Arts and other fields",
+    "subfield": "Art history",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "What did Alois Riegl's concept of 'Kunstwollen' propose?",
+    "choices": [
+      "Each period has its own artistic will, not a decline from classical norms",
+      "Art is a language whose meaning lies in its iconographic symbols",
+      "Art is the product of the artist's material, technique and practical purpose",
+      "Art develops through a cycle of birth, maturity and decline"
+    ],
+    "answer": "Each period has its own artistic will, not a decline from classical norms",
+    "explanation": "From Late Roman Art Industry (1901). The second is Semper's materialism.",
+    "source": "Grove Art Online",
+    "url": "https://en.wikipedia.org/wiki/Alois_Riegl"
+  },
+  {
+    "id": "arts-0259",
+    "field": "Arts and other fields",
+    "subfield": "Art history",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "Which Heinrich Wölfflin pair contrasts Renaissance and Baroque art?",
+    "choices": [
+      "Naive versus sentimental",
+      "Linear versus painterly",
+      "Sacred versus profane",
+      "Apollonian versus Dionysian"
+    ],
+    "answer": "Linear versus painterly",
+    "explanation": "Principles of Art History (1915) gives five such pairs. The others are Schiller and Nietzsche.",
+    "source": "Grove Art Online",
+    "url": "https://en.wikipedia.org/wiki/Heinrich_Wölfflin"
+  },
+  {
+    "id": "arts-0260",
+    "field": "Arts and other fields",
+    "subfield": "Architecture",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "Which architect designed the Villa Rotonda near Vicenza?",
+    "choices": [
+      "Leon Battista Alberti",
+      "Donato Bramante",
+      "Giulio Romano",
+      "Andrea Palladio"
+    ],
+    "answer": "Andrea Palladio",
+    "explanation": "Begun 1567; widely imitated in 'Palladian' houses.",
+    "source": "Fletcher, A History of Architecture",
+    "url": "https://en.wikipedia.org/wiki/Villa_La_Rotonda"
+  },
+  {
+    "id": "arts-0261",
+    "field": "Arts and other fields",
+    "subfield": "Architecture",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "Which Borromini church in Rome is famous for its undulating façade and oval dome?",
+    "choices": [
+      "Santi Luca e Martina al Foro",
+      "Sant'Andrea al Quirinale",
+      "Santa Maria della Pace",
+      "San Carlo alle Quattro Fontane"
+    ],
+    "answer": "San Carlo alle Quattro Fontane",
+    "explanation": "The others are by Pietro da Cortona and Bernini.",
+    "source": "Fletcher, A History of Architecture",
+    "url": "https://en.wikipedia.org/wiki/San_Carlo_alle_Quattro_Fontane"
+  },
+  {
+    "id": "arts-0262",
+    "field": "Arts and other fields",
+    "subfield": "Music history",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "Which 14th-century composer wrote the Messe de Nostre Dame, an early complete polyphonic Mass by one composer?",
+    "choices": [
+      "Philippe de Vitry",
+      "Léonin",
+      "Pérotin",
+      "Guillaume de Machaut"
+    ],
+    "answer": "Guillaume de Machaut",
+    "explanation": "Léonin and Pérotin belonged to the Notre-Dame school of about 1200.",
+    "source": "Grove Music Online",
+    "url": "https://en.wikipedia.org/wiki/Messe_de_Nostre_Dame"
+  },
+  {
+    "id": "arts-0263",
+    "field": "Arts and other fields",
+    "subfield": "Music history",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "Which composer's Missa Papae Marcelli was said to have 'saved' polyphony at the Council of Trent?",
+    "choices": [
+      "Josquin des Prez",
+      "Giovanni Animuccia of Florence",
+      "Giovanni Pierluigi da Palestrina",
+      "Tomás Luis de Victoria"
+    ],
+    "answer": "Giovanni Pierluigi da Palestrina",
+    "explanation": "The legend is now doubted.",
+    "source": "Grove Music Online",
+    "url": "https://en.wikipedia.org/wiki/Missa_Papae_Marcelli"
+  },
+  {
+    "id": "arts-0264",
+    "field": "Arts and other fields",
+    "subfield": "Music theory",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "What is 'Schenkerian analysis'?",
+    "choices": [
+      "Analysing the timbre of a sound by breaking it into its overtones",
+      "Classifying the intervals in a pitch-class set into its interval vector",
+      "Reducing a tonal work to an underlying fundamental structure (Ursatz)",
+      "Counting how often each pitch class appears in a whole composition"
+    ],
+    "answer": "Reducing a tonal work to an underlying fundamental structure (Ursatz)",
+    "explanation": "Heinrich Schenker. The second is set theory (Forte).",
+    "source": "Grove Music Online",
+    "url": "https://en.wikipedia.org/wiki/Schenkerian_analysis"
+  },
+  {
+    "id": "arts-0265",
+    "field": "Arts and other fields",
+    "subfield": "Music theory",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "What is 'isorhythm', in 14th-century motets?",
+    "choices": [
+      "A rhythm that gradually speeds up over the course of a whole piece",
+      "A rhythm in which every voice moves together in the same note values throughout",
+      "A repeating rhythmic pattern (talea) combined with a repeating pitch pattern (color)",
+      "A rhythm built from alternating long and short notes in triple metre"
+    ],
+    "answer": "A repeating rhythmic pattern (talea) combined with a repeating pitch pattern (color)",
+    "explanation": "Associated with Vitry and Machaut. The second is homorhythm; the third a rhythmic mode.",
+    "source": "Grove Music Online",
+    "url": "https://en.wikipedia.org/wiki/Isorhythm"
+  },
+  {
+    "id": "arts-0266",
+    "field": "Arts and other fields",
+    "subfield": "Economics",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "What does the 'Mundell–Fleming trilemma' say a country cannot have at once?",
+    "choices": [
+      "Low inflation, low unemployment and a balanced government budget, all together",
+      "Free trade, full employment and a surplus in its current account",
+      "Low taxes, high public spending and a stable level of public debt",
+      "A fixed exchange rate, free capital movement and independent monetary policy"
+    ],
+    "answer": "A fixed exchange rate, free capital movement and independent monetary policy",
+    "explanation": "The 'impossible trinity'.",
+    "source": "Mankiw, Principles of Economics",
+    "url": "https://en.wikipedia.org/wiki/Impossible_trinity"
+  },
+  {
+    "id": "arts-0267",
+    "field": "Arts and other fields",
+    "subfield": "Economics",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "What does the 'Hotelling rule' say about a non-renewable resource?",
+    "choices": [
+      "Its net price should rise at the rate of interest",
+      "Its extraction should be spread evenly over time",
+      "Its price should fall as reserves are used up",
+      "Its owners should extract it all at once"
+    ],
+    "answer": "Its net price should rise at the rate of interest",
+    "explanation": "Harold Hotelling, 1931.",
+    "source": "Mankiw, Principles of Economics",
+    "url": "https://en.wikipedia.org/wiki/Hotelling%27s_rule"
+  },
+  {
+    "id": "arts-0268",
+    "field": "Arts and other fields",
+    "subfield": "Linguistics",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "What is the 'Kurgan hypothesis'?",
+    "choices": [
+      "Proto-Indo-European spread with the first farmers moving from Anatolia into Europe",
+      "Proto-Indo-European arose in northern India and spread west with migrants",
+      "Proto-Indo-European developed in Scandinavia and spread south and east",
+      "Proto-Indo-European was spoken by steppe peoples north of the Black and Caspian Seas"
+    ],
+    "answer": "Proto-Indo-European was spoken by steppe peoples north of the Black and Caspian Seas",
+    "explanation": "Marija Gimbutas (1956). The second is Renfrew's Anatolian hypothesis.",
+    "source": "Crystal, Cambridge Encyclopedia of Language",
+    "url": "https://en.wikipedia.org/wiki/Kurgan_hypothesis"
+  },
+  {
+    "id": "arts-0269",
+    "field": "Arts and other fields",
+    "subfield": "Linguistics",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "What is a 'clitic'?",
+    "choices": [
+      "A morpheme that is grammatically a word but phonologically depends on a host",
+      "A word borrowed from another language and translated part by part",
+      "A sound added between two vowels to avoid them meeting across a word gap",
+      "A word that has the same form in the singular and the plural"
+    ],
+    "answer": "A morpheme that is grammatically a word but phonologically depends on a host",
+    "explanation": "French 'je t'aime' has the clitic t'. The last is a calque.",
+    "source": "Crystal, Cambridge Encyclopedia of Language",
+    "url": "https://en.wikipedia.org/wiki/Clitic"
+  },
+  {
+    "id": "arts-0270",
+    "field": "Arts and other fields",
+    "subfield": "Economics",
+    "tier": 3,
+    "format": "numeric",
+    "prompt": "In what year was the Bretton Woods agreement made?",
+    "answer": "1944",
+    "toleranceAbs": 0,
+    "explanation": "It created the IMF and the World Bank.",
+    "source": "Mankiw, Principles of Economics",
+    "url": "https://en.wikipedia.org/wiki/Bretton_Woods_system"
+  },
+  {
+    "id": "arts-0271",
+    "field": "Arts and other fields",
+    "subfield": "Music history",
+    "tier": 3,
+    "format": "numeric",
+    "prompt": "In what year was Stravinsky's The Firebird first performed?",
+    "answer": "1910",
+    "toleranceAbs": 0,
+    "explanation": "By Diaghilev's Ballets Russes in Paris.",
+    "source": "Grove Music Online",
+    "url": "https://en.wikipedia.org/wiki/The_Firebird"
+  },
+  {
+    "id": "arts-0272",
+    "field": "Arts and other fields",
+    "subfield": "Linguistics",
+    "tier": 3,
+    "format": "free_text",
+    "prompt": "What is the term for a word or phrase translated piece by piece from another language, such as 'skyscraper' → German 'Wolkenkratzer'?",
+    "answer": "calque",
+    "accepted": [
+      "calque",
+      "loan translation"
+    ],
+    "explanation": "From French calquer, 'to trace'.",
+    "source": "Crystal, Cambridge Encyclopedia of Language",
+    "url": "https://en.wikipedia.org/wiki/Calque"
+  },
+  {
+    "id": "arts-0273",
+    "field": "Arts and other fields",
+    "subfield": "Music history",
+    "tier": 3,
+    "format": "ordering",
+    "prompt": "Put these composers of early music in order of birth, earliest first.",
+    "answer": "Pérotin → Guillaume de Machaut → Guillaume Du Fay → Josquin des Prez",
+    "items": [
+      "Pérotin",
+      "Guillaume de Machaut",
+      "Guillaume Du Fay",
+      "Josquin des Prez"
+    ],
+    "explanation": "c. 1160, c. 1300, 1397 and c. 1450.",
+    "source": "Grove Music Online",
+    "url": "https://en.wikipedia.org/wiki/Medieval_music"
   }
 ]

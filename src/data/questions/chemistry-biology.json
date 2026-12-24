@@ -3285,5 +3285,1612 @@
     "explanation": "It was the first metabolic cycle discovered, five years before the citric acid cycle.",
     "source": "Berg, Tymoczko and Stryer, Biochemistry, ch. 23",
     "url": "https://en.wikipedia.org/wiki/Urea_cycle"
+  },
+  {
+    "id": "chbi-0183",
+    "field": "Chemistry and biology",
+    "subfield": "General chemistry",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What is the chemical symbol for gold?",
+    "choices": [
+      "Gd",
+      "Au",
+      "Go",
+      "Ag"
+    ],
+    "answer": "Au",
+    "explanation": "From Latin aurum. Ag is silver (argentum); Gd is gadolinium.",
+    "source": "Housecroft and Sharpe, Inorganic Chemistry",
+    "url": "https://en.wikipedia.org/wiki/Gold"
+  },
+  {
+    "id": "chbi-0184",
+    "field": "Chemistry and biology",
+    "subfield": "General chemistry",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What is the chemical symbol for iron?",
+    "choices": [
+      "Fe",
+      "Ir",
+      "In",
+      "I"
+    ],
+    "answer": "Fe",
+    "explanation": "From Latin ferrum. Ir is iridium, In indium and I iodine.",
+    "source": "Housecroft and Sharpe, Inorganic Chemistry",
+    "url": "https://en.wikipedia.org/wiki/Iron"
+  },
+  {
+    "id": "chbi-0185",
+    "field": "Chemistry and biology",
+    "subfield": "General chemistry",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What is the chemical formula of water?",
+    "choices": [
+      "H₂O₂",
+      "OH",
+      "HO₂",
+      "H₂O"
+    ],
+    "answer": "H₂O",
+    "explanation": "H₂O₂ is hydrogen peroxide; OH is the hydroxyl radical.",
+    "source": "Housecroft and Sharpe, Inorganic Chemistry",
+    "url": "https://en.wikipedia.org/wiki/Water"
+  },
+  {
+    "id": "chbi-0186",
+    "field": "Chemistry and biology",
+    "subfield": "General chemistry",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Which gas makes up about 21% of Earth's atmosphere?",
+    "choices": [
+      "Carbon dioxide",
+      "Nitrogen",
+      "Argon",
+      "Oxygen"
+    ],
+    "answer": "Oxygen",
+    "explanation": "Nitrogen is about 78%, argon about 0.93% and CO₂ about 0.04%.",
+    "source": "Housecroft and Sharpe, Inorganic Chemistry",
+    "url": "https://en.wikipedia.org/wiki/Atmosphere_of_Earth"
+  },
+  {
+    "id": "chbi-0187",
+    "field": "Chemistry and biology",
+    "subfield": "General chemistry",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What is an acid, in the Brønsted–Lowry sense?",
+    "choices": [
+      "A proton (H⁺) acceptor",
+      "A proton (H⁺) donor",
+      "An electron-pair donor",
+      "A substance that makes OH⁻ ions"
+    ],
+    "answer": "A proton (H⁺) donor",
+    "explanation": "A base accepts protons. The third option is a Lewis base; the last is an Arrhenius base.",
+    "source": "Atkins and de Paula, Physical Chemistry",
+    "url": "https://en.wikipedia.org/wiki/Brønsted–Lowry_acid–base_theory"
+  },
+  {
+    "id": "chbi-0188",
+    "field": "Chemistry and biology",
+    "subfield": "General chemistry",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What is a covalent bond?",
+    "choices": [
+      "A bond in which atoms share electron pairs",
+      "A bond in which one atom gives electrons to another",
+      "A bond formed by a sea of free electrons around ions",
+      "A weak attraction between neighbouring polar molecules"
+    ],
+    "answer": "A bond in which atoms share electron pairs",
+    "explanation": "Ionic, intermolecular and metallic bonding are the others.",
+    "source": "Atkins and de Paula, Physical Chemistry",
+    "url": "https://en.wikipedia.org/wiki/Covalent_bond"
+  },
+  {
+    "id": "chbi-0189",
+    "field": "Chemistry and biology",
+    "subfield": "General chemistry",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Which element is the lightest?",
+    "choices": [
+      "Carbon",
+      "Helium",
+      "Hydrogen",
+      "Lithium"
+    ],
+    "answer": "Hydrogen",
+    "explanation": "Hydrogen's most common isotope has one proton and no neutrons.",
+    "source": "Housecroft and Sharpe, Inorganic Chemistry",
+    "url": "https://en.wikipedia.org/wiki/Hydrogen"
+  },
+  {
+    "id": "chbi-0190",
+    "field": "Chemistry and biology",
+    "subfield": "General chemistry",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What happens in a combustion reaction of a hydrocarbon in plenty of oxygen?",
+    "choices": [
+      "It produces oxygen and methane, absorbing light",
+      "It produces carbon dioxide and water, releasing heat",
+      "It produces hydrogen gas and pure carbon, absorbing heat",
+      "It produces carbon monoxide only, with no heat released"
+    ],
+    "answer": "It produces carbon dioxide and water, releasing heat",
+    "explanation": "Incomplete combustion in limited oxygen gives carbon monoxide and soot.",
+    "source": "Atkins and de Paula, Physical Chemistry",
+    "url": "https://en.wikipedia.org/wiki/Combustion"
+  },
+  {
+    "id": "chbi-0191",
+    "field": "Chemistry and biology",
+    "subfield": "General chemistry",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What is an alloy?",
+    "choices": [
+      "A compound formed from a metal and oxygen",
+      "A metal in its purest form",
+      "A metal dissolved in an acid",
+      "A mixture of a metal with other elements"
+    ],
+    "answer": "A mixture of a metal with other elements",
+    "explanation": "Bronze is copper and tin; steel is iron and carbon.",
+    "source": "Housecroft and Sharpe, Inorganic Chemistry",
+    "url": "https://en.wikipedia.org/wiki/Alloy"
+  },
+  {
+    "id": "chbi-0192",
+    "field": "Chemistry and biology",
+    "subfield": "General chemistry",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What is the name for a solution in which no more solute can dissolve at a given temperature?",
+    "choices": [
+      "Supercooled",
+      "Concentrated",
+      "Saturated",
+      "Dilute"
+    ],
+    "answer": "Saturated",
+    "explanation": "A supersaturated solution holds more than this, but is unstable.",
+    "source": "Atkins and de Paula, Physical Chemistry",
+    "url": "https://en.wikipedia.org/wiki/Saturation_(chemistry)"
+  },
+  {
+    "id": "chbi-0193",
+    "field": "Chemistry and biology",
+    "subfield": "Organic chemistry",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What is the main component of natural gas?",
+    "choices": [
+      "Butane",
+      "Ethane",
+      "Propane",
+      "Methane"
+    ],
+    "answer": "Methane",
+    "explanation": "Natural gas is usually 70–90% methane.",
+    "source": "Clayden, Greeves and Warren, Organic Chemistry",
+    "url": "https://en.wikipedia.org/wiki/Natural_gas"
+  },
+  {
+    "id": "chbi-0194",
+    "field": "Chemistry and biology",
+    "subfield": "Organic chemistry",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What is a polymer?",
+    "choices": [
+      "A molecule containing exactly two atoms",
+      "A substance that dissolves in both oil and water",
+      "A mixture of metals melted together",
+      "A large molecule made of many repeating units"
+    ],
+    "answer": "A large molecule made of many repeating units",
+    "explanation": "Polyethylene, DNA and proteins are polymers.",
+    "source": "Clayden, Greeves and Warren, Organic Chemistry",
+    "url": "https://en.wikipedia.org/wiki/Polymer"
+  },
+  {
+    "id": "chbi-0195",
+    "field": "Chemistry and biology",
+    "subfield": "Organic chemistry",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Which type of compound gives fruits many of their pleasant smells?",
+    "choices": [
+      "Alkanes",
+      "Esters",
+      "Amines",
+      "Thiols"
+    ],
+    "answer": "Esters",
+    "explanation": "Isoamyl acetate smells of bananas. Thiols often smell foul.",
+    "source": "Clayden, Greeves and Warren, Organic Chemistry",
+    "url": "https://en.wikipedia.org/wiki/Ester"
+  },
+  {
+    "id": "chbi-0196",
+    "field": "Chemistry and biology",
+    "subfield": "Cell biology",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What is the function of the cell membrane?",
+    "choices": [
+      "Storing the cell's genetic information",
+      "Making proteins from amino acids",
+      "Controlling what enters and leaves the cell",
+      "Producing energy from sugar"
+    ],
+    "answer": "Controlling what enters and leaves the cell",
+    "explanation": "Its phospholipid bilayer is selectively permeable.",
+    "source": "Alberts et al., Molecular Biology of the Cell",
+    "url": "https://en.wikipedia.org/wiki/Cell_membrane"
+  },
+  {
+    "id": "chbi-0197",
+    "field": "Chemistry and biology",
+    "subfield": "Cell biology",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Which structure do plant cells have that animal cells lack?",
+    "choices": [
+      "A nucleus",
+      "A cell wall",
+      "Ribosomes",
+      "Mitochondria"
+    ],
+    "answer": "A cell wall",
+    "explanation": "Plant cells also have chloroplasts and a large central vacuole.",
+    "source": "Urry et al., Campbell Biology",
+    "url": "https://en.wikipedia.org/wiki/Plant_cell"
+  },
+  {
+    "id": "chbi-0198",
+    "field": "Chemistry and biology",
+    "subfield": "Cell biology",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What is osmosis?",
+    "choices": [
+      "The engulfing of large particles by a cell membrane",
+      "Movement of solutes from low to high concentration, using ATP energy",
+      "The splitting of a cell into two daughter cells",
+      "Movement of water across a membrane toward higher solute concentration"
+    ],
+    "answer": "Movement of water across a membrane toward higher solute concentration",
+    "explanation": "Active transport, phagocytosis and cell division are the others.",
+    "source": "Alberts et al., Molecular Biology of the Cell",
+    "url": "https://en.wikipedia.org/wiki/Osmosis"
+  },
+  {
+    "id": "chbi-0199",
+    "field": "Chemistry and biology",
+    "subfield": "Cell biology",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What are prokaryotes?",
+    "choices": [
+      "Cells without a nucleus, like bacteria",
+      "Cells with a nucleus, like animal cells",
+      "Single cells that photosynthesize",
+      "Viruses that infect only bacteria"
+    ],
+    "answer": "Cells without a nucleus, like bacteria",
+    "explanation": "Bacteria and archaea are prokaryotes.",
+    "source": "Urry et al., Campbell Biology",
+    "url": "https://en.wikipedia.org/wiki/Prokaryote"
+  },
+  {
+    "id": "chbi-0200",
+    "field": "Chemistry and biology",
+    "subfield": "Genetics",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What is a gene?",
+    "choices": [
+      "A stretch of DNA that codes for a functional product",
+      "A protein that copies DNA just before the cell divides",
+      "A sugar molecule in the DNA backbone",
+      "A whole chromosome inherited from one parent"
+    ],
+    "answer": "A stretch of DNA that codes for a functional product",
+    "explanation": "Most genes code for proteins; some code for functional RNAs.",
+    "source": "Alberts et al., Molecular Biology of the Cell",
+    "url": "https://en.wikipedia.org/wiki/Gene"
+  },
+  {
+    "id": "chbi-0201",
+    "field": "Chemistry and biology",
+    "subfield": "Genetics",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What is a mutation?",
+    "choices": [
+      "A change in the environment",
+      "A change in cell size",
+      "A change in an organism's diet",
+      "A change in the DNA sequence"
+    ],
+    "answer": "A change in the DNA sequence",
+    "explanation": "Mutations can be harmful, neutral or beneficial.",
+    "source": "Alberts et al., Molecular Biology of the Cell",
+    "url": "https://en.wikipedia.org/wiki/Mutation"
+  },
+  {
+    "id": "chbi-0202",
+    "field": "Chemistry and biology",
+    "subfield": "Genetics",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What does 'recessive' mean for an allele?",
+    "choices": [
+      "Its effect shows only when two copies are present",
+      "It always causes disease when inherited",
+      "It is found only on the X chromosome",
+      "Its effect shows even with only one copy present"
+    ],
+    "answer": "Its effect shows only when two copies are present",
+    "explanation": "Cystic fibrosis is a recessive condition.",
+    "source": "Urry et al., Campbell Biology",
+    "url": "https://en.wikipedia.org/wiki/Dominance_(genetics)"
+  },
+  {
+    "id": "chbi-0203",
+    "field": "Chemistry and biology",
+    "subfield": "Human biology",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Which organ produces insulin?",
+    "choices": [
+      "The kidneys",
+      "The liver",
+      "The stomach",
+      "The pancreas"
+    ],
+    "answer": "The pancreas",
+    "explanation": "Beta cells in the islets of Langerhans make it. Banting and Best isolated it in 1921.",
+    "source": "Urry et al., Campbell Biology",
+    "url": "https://en.wikipedia.org/wiki/Insulin"
+  },
+  {
+    "id": "chbi-0204",
+    "field": "Chemistry and biology",
+    "subfield": "Human biology",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What is the largest organ of the human body?",
+    "choices": [
+      "The lungs",
+      "The brain",
+      "The liver",
+      "The skin"
+    ],
+    "answer": "The skin",
+    "explanation": "Skin covers about 1.8 m² in adults. The liver is the largest internal organ.",
+    "source": "Urry et al., Campbell Biology",
+    "url": "https://en.wikipedia.org/wiki/Skin"
+  },
+  {
+    "id": "chbi-0205",
+    "field": "Chemistry and biology",
+    "subfield": "Human biology",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Which blood vessels carry blood away from the heart?",
+    "choices": [
+      "Capillaries",
+      "Veins",
+      "Arteries",
+      "Venules"
+    ],
+    "answer": "Arteries",
+    "explanation": "The pulmonary artery carries deoxygenated blood, but still away from the heart.",
+    "source": "Urry et al., Campbell Biology",
+    "url": "https://en.wikipedia.org/wiki/Artery"
+  },
+  {
+    "id": "chbi-0206",
+    "field": "Chemistry and biology",
+    "subfield": "Human biology",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Which blood cells help the blood to clot?",
+    "choices": [
+      "Platelets",
+      "Neutrophils",
+      "Lymphocytes",
+      "Red blood cells"
+    ],
+    "answer": "Platelets",
+    "explanation": "Platelets are fragments of megakaryocytes.",
+    "source": "Urry et al., Campbell Biology",
+    "url": "https://en.wikipedia.org/wiki/Platelet"
+  },
+  {
+    "id": "chbi-0207",
+    "field": "Chemistry and biology",
+    "subfield": "Human biology",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Where in the human body does most nutrient absorption take place?",
+    "choices": [
+      "The large intestine",
+      "The small intestine",
+      "The stomach",
+      "The oesophagus"
+    ],
+    "answer": "The small intestine",
+    "explanation": "Villi and microvilli give it a surface area of about 30 m².",
+    "source": "Urry et al., Campbell Biology",
+    "url": "https://en.wikipedia.org/wiki/Small_intestine"
+  },
+  {
+    "id": "chbi-0208",
+    "field": "Chemistry and biology",
+    "subfield": "Microbiology",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What do antibiotics such as penicillin act against?",
+    "choices": [
+      "Viruses",
+      "Bacteria",
+      "Prions",
+      "Fungal spores only"
+    ],
+    "answer": "Bacteria",
+    "explanation": "They do not work on viruses, which is why they are useless against colds.",
+    "source": "Urry et al., Campbell Biology",
+    "url": "https://en.wikipedia.org/wiki/Antibiotic"
+  },
+  {
+    "id": "chbi-0209",
+    "field": "Chemistry and biology",
+    "subfield": "Microbiology",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What is a virus?",
+    "choices": [
+      "A tiny fungus that spreads through the air as spores",
+      "A protein that misfolds and causes other proteins to misfold",
+      "An infectious particle that can only reproduce inside a host cell",
+      "A single-celled organism with no nucleus that lives freely in soil"
+    ],
+    "answer": "An infectious particle that can only reproduce inside a host cell",
+    "explanation": "Viruses have DNA or RNA in a protein coat. The others are bacteria, prions and moulds.",
+    "source": "Alberts et al., Molecular Biology of the Cell",
+    "url": "https://en.wikipedia.org/wiki/Virus"
+  },
+  {
+    "id": "chbi-0210",
+    "field": "Chemistry and biology",
+    "subfield": "Ecology and evolution",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What are decomposers?",
+    "choices": [
+      "Organisms that break down dead matter and recycle nutrients",
+      "Predators at the top of a food chain",
+      "Animals that eat only living plants in an ecosystem's food web",
+      "Plants that make their own food from sunlight"
+    ],
+    "answer": "Organisms that break down dead matter and recycle nutrients",
+    "explanation": "Fungi and bacteria are the main decomposers.",
+    "source": "Begon, Townsend and Harper, Ecology",
+    "url": "https://en.wikipedia.org/wiki/Decomposer"
+  },
+  {
+    "id": "chbi-0211",
+    "field": "Chemistry and biology",
+    "subfield": "Ecology and evolution",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What is camouflage in animals?",
+    "choices": [
+      "Bright warning colours that show predators an animal is poisonous",
+      "A harmless species copying the look of a harmful one",
+      "Colouring or shape that helps an animal blend into its surroundings",
+      "Changing body shape to look larger to predators"
+    ],
+    "answer": "Colouring or shape that helps an animal blend into its surroundings",
+    "explanation": "The others are aposematism, Batesian mimicry and threat display.",
+    "source": "Begon, Townsend and Harper, Ecology",
+    "url": "https://en.wikipedia.org/wiki/Camouflage"
+  },
+  {
+    "id": "chbi-0212",
+    "field": "Chemistry and biology",
+    "subfield": "General chemistry",
+    "tier": 1,
+    "format": "numeric",
+    "prompt": "How many protons does an oxygen atom have?",
+    "answer": "8",
+    "toleranceAbs": 0,
+    "explanation": "Oxygen's atomic number is 8.",
+    "source": "Housecroft and Sharpe, Inorganic Chemistry",
+    "url": "https://en.wikipedia.org/wiki/Oxygen"
+  },
+  {
+    "id": "chbi-0213",
+    "field": "Chemistry and biology",
+    "subfield": "Human biology",
+    "tier": 1,
+    "format": "numeric",
+    "prompt": "How many chambers does the human heart have?",
+    "answer": "4",
+    "toleranceAbs": 0,
+    "explanation": "Two atria and two ventricles.",
+    "source": "Urry et al., Campbell Biology",
+    "url": "https://en.wikipedia.org/wiki/Heart"
+  },
+  {
+    "id": "chbi-0214",
+    "field": "Chemistry and biology",
+    "subfield": "Cell biology",
+    "tier": 1,
+    "format": "free_text",
+    "prompt": "What is the jelly-like fluid that fills a cell, outside the nucleus, called?",
+    "answer": "cytoplasm",
+    "accepted": [
+      "cytoplasm",
+      "cytosol"
+    ],
+    "explanation": "The cytosol is its fluid part, excluding organelles.",
+    "source": "Alberts et al., Molecular Biology of the Cell",
+    "url": "https://en.wikipedia.org/wiki/Cytoplasm"
+  },
+  {
+    "id": "chbi-0215",
+    "field": "Chemistry and biology",
+    "subfield": "General chemistry",
+    "tier": 1,
+    "format": "free_text",
+    "prompt": "Who created the first widely recognized periodic table, in 1869?",
+    "answer": "Dmitri Mendeleev",
+    "accepted": [
+      "Mendeleev",
+      "Dmitri Mendeleev",
+      "Mendeleyev",
+      "Dmitri Mendeleyev"
+    ],
+    "explanation": "He left gaps for undiscovered elements such as gallium and germanium and predicted their properties.",
+    "source": "Housecroft and Sharpe, Inorganic Chemistry",
+    "url": "https://en.wikipedia.org/wiki/Dmitri_Mendeleev"
+  },
+  {
+    "id": "chbi-0216",
+    "field": "Chemistry and biology",
+    "subfield": "General chemistry",
+    "tier": 1,
+    "format": "ordering",
+    "prompt": "Put these states of water in order of the energy of their molecules, lowest first.",
+    "answer": "Ice → Liquid water → Steam",
+    "items": [
+      "Ice",
+      "Liquid water",
+      "Steam"
+    ],
+    "explanation": "Melting and boiling each take in latent heat.",
+    "source": "Atkins and de Paula, Physical Chemistry",
+    "url": "https://en.wikipedia.org/wiki/State_of_matter"
+  },
+  {
+    "id": "chbi-0217",
+    "field": "Chemistry and biology",
+    "subfield": "Human biology",
+    "tier": 1,
+    "format": "ordering",
+    "prompt": "Put these parts of the digestive tract in the order food passes through them.",
+    "answer": "Mouth → Oesophagus → Stomach → Small intestine → Large intestine",
+    "items": [
+      "Mouth",
+      "Oesophagus",
+      "Stomach",
+      "Small intestine",
+      "Large intestine"
+    ],
+    "explanation": "The whole trip usually takes one to three days.",
+    "source": "Urry et al., Campbell Biology",
+    "url": "https://en.wikipedia.org/wiki/Human_digestive_system"
+  },
+  {
+    "id": "chbi-0218",
+    "field": "Chemistry and biology",
+    "subfield": "Cell biology",
+    "tier": 1,
+    "format": "ordering",
+    "prompt": "Put these levels of biological organization in order, simplest first.",
+    "answer": "Cell → Tissue → Organ → Organ system → Organism",
+    "items": [
+      "Cell",
+      "Tissue",
+      "Organ",
+      "Organ system",
+      "Organism"
+    ],
+    "explanation": "For example: muscle cell, muscle tissue, heart, circulatory system, human.",
+    "source": "Urry et al., Campbell Biology",
+    "url": "https://en.wikipedia.org/wiki/Biological_organisation"
+  },
+  {
+    "id": "chbi-0219",
+    "field": "Chemistry and biology",
+    "subfield": "General chemistry",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What is the electron configuration of a ground-state sodium atom?",
+    "choices": [
+      "1s² 2s² 2p⁷",
+      "1s² 2s² 2p⁶ 3s¹",
+      "1s² 2s² 2p⁵ 3s²",
+      "1s² 2s² 2p⁶ 3p¹"
+    ],
+    "answer": "1s² 2s² 2p⁶ 3s¹",
+    "explanation": "Its single 3s electron is easily lost, giving Na⁺.",
+    "source": "Housecroft and Sharpe, Inorganic Chemistry",
+    "url": "https://en.wikipedia.org/wiki/Electron_configuration"
+  },
+  {
+    "id": "chbi-0220",
+    "field": "Chemistry and biology",
+    "subfield": "General chemistry",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What does Le Chatelier's principle say about an equilibrium that is disturbed?",
+    "choices": [
+      "It stops until the disturbance is removed",
+      "It always shifts toward the products",
+      "It shifts at random in either direction",
+      "It shifts to partly counteract the disturbance"
+    ],
+    "answer": "It shifts to partly counteract the disturbance",
+    "explanation": "Adding reactant pushes it toward products; heating favours the endothermic direction.",
+    "source": "Atkins and de Paula, Physical Chemistry",
+    "url": "https://en.wikipedia.org/wiki/Le_Chatelier%27s_principle"
+  },
+  {
+    "id": "chbi-0221",
+    "field": "Chemistry and biology",
+    "subfield": "General chemistry",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "Which type of intermolecular force acts between all molecules, even nonpolar ones?",
+    "choices": [
+      "Ion–dipole forces",
+      "Hydrogen bonds",
+      "Dipole–dipole forces",
+      "London dispersion forces"
+    ],
+    "answer": "London dispersion forces",
+    "explanation": "They come from fleeting induced dipoles and grow with the number of electrons.",
+    "source": "Atkins and de Paula, Physical Chemistry",
+    "url": "https://en.wikipedia.org/wiki/London_dispersion_force"
+  },
+  {
+    "id": "chbi-0222",
+    "field": "Chemistry and biology",
+    "subfield": "General chemistry",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What is the ideal gas volume of one mole at STP (0 °C, 1 atm)?",
+    "choices": [
+      "About 1.0 L",
+      "About 8.3 L",
+      "About 24.5 L",
+      "About 22.4 L"
+    ],
+    "answer": "About 22.4 L",
+    "explanation": "At 25 °C it is about 24.5 L. IUPAC's current STP uses 1 bar, giving 22.7 L.",
+    "source": "Atkins and de Paula, Physical Chemistry",
+    "url": "https://en.wikipedia.org/wiki/Molar_volume"
+  },
+  {
+    "id": "chbi-0223",
+    "field": "Chemistry and biology",
+    "subfield": "General chemistry",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What is the conjugate base of the ammonium ion, NH₄⁺?",
+    "choices": [
+      "NH₄OH",
+      "N₂H₄",
+      "NH₂⁻",
+      "NH₃"
+    ],
+    "answer": "NH₃",
+    "explanation": "Removing a proton from an acid gives its conjugate base.",
+    "source": "Atkins and de Paula, Physical Chemistry",
+    "url": "https://en.wikipedia.org/wiki/Conjugate_acid"
+  },
+  {
+    "id": "chbi-0224",
+    "field": "Chemistry and biology",
+    "subfield": "Inorganic chemistry",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "Why are noble gases so unreactive?",
+    "choices": [
+      "Their atoms are too heavy to move",
+      "They have no electrons at all",
+      "They are always radioactive",
+      "Their outer electron shells are full"
+    ],
+    "answer": "Their outer electron shells are full",
+    "explanation": "Xenon nonetheless forms compounds such as XeF₄; Bartlett made the first in 1962.",
+    "source": "Housecroft and Sharpe, Inorganic Chemistry",
+    "url": "https://en.wikipedia.org/wiki/Noble_gas"
+  },
+  {
+    "id": "chbi-0225",
+    "field": "Chemistry and biology",
+    "subfield": "Inorganic chemistry",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What does the Haber–Bosch process produce?",
+    "choices": [
+      "Sulfuric acid from sulfur dioxide",
+      "Ammonia from nitrogen and hydrogen",
+      "Nitric acid from ammonia and oxygen",
+      "Chlorine from salt water by electrolysis"
+    ],
+    "answer": "Ammonia from nitrogen and hydrogen",
+    "explanation": "It uses an iron catalyst at high pressure. The others are the contact, Ostwald and chlor-alkali processes.",
+    "source": "Housecroft and Sharpe, Inorganic Chemistry",
+    "url": "https://en.wikipedia.org/wiki/Haber_process"
+  },
+  {
+    "id": "chbi-0226",
+    "field": "Chemistry and biology",
+    "subfield": "Inorganic chemistry",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What is the coordination number of the metal in [Co(NH₃)₆]³⁺?",
+    "choices": [
+      "6",
+      "4",
+      "9",
+      "3"
+    ],
+    "answer": "6",
+    "explanation": "Six ammonia ligands bind octahedrally.",
+    "source": "Housecroft and Sharpe, Inorganic Chemistry",
+    "url": "https://en.wikipedia.org/wiki/Coordination_number"
+  },
+  {
+    "id": "chbi-0227",
+    "field": "Chemistry and biology",
+    "subfield": "Organic chemistry",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What is an SN1 reaction's rate-determining step?",
+    "choices": [
+      "Attack of the nucleophile from the back side",
+      "Formation of a cyclic bromonium ion",
+      "Loss of the leaving group to form a carbocation",
+      "Removal of a proton next to the leaving group"
+    ],
+    "answer": "Loss of the leaving group to form a carbocation",
+    "explanation": "So rate depends only on the substrate. Tertiary substrates favour it.",
+    "source": "Clayden, Greeves and Warren, Organic Chemistry",
+    "url": "https://en.wikipedia.org/wiki/SN1_reaction"
+  },
+  {
+    "id": "chbi-0228",
+    "field": "Chemistry and biology",
+    "subfield": "Organic chemistry",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What does an aldol reaction form?",
+    "choices": [
+      "A β-hydroxy carbonyl compound from two carbonyl compounds",
+      "An ester formed from a carboxylic acid and an alcohol with acid",
+      "An alkene from an aldehyde and a phosphorus ylide",
+      "A cyclohexene from a diene and a dienophile"
+    ],
+    "answer": "A β-hydroxy carbonyl compound from two carbonyl compounds",
+    "explanation": "Dehydration of the product gives an α,β-unsaturated carbonyl. The others are esterification, the Wittig and Diels–Alder reactions.",
+    "source": "Clayden, Greeves and Warren, Organic Chemistry",
+    "url": "https://en.wikipedia.org/wiki/Aldol_reaction"
+  },
+  {
+    "id": "chbi-0229",
+    "field": "Chemistry and biology",
+    "subfield": "Organic chemistry",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "Which test distinguishes aldehydes from ketones by forming a silver mirror?",
+    "choices": [
+      "Iodoform test",
+      "Lucas test",
+      "Tollens' test",
+      "Biuret test"
+    ],
+    "answer": "Tollens' test",
+    "explanation": "Aldehydes are oxidized and reduce Ag⁺ to silver. The biuret test detects proteins.",
+    "source": "Clayden, Greeves and Warren, Organic Chemistry",
+    "url": "https://en.wikipedia.org/wiki/Tollens%27_reagent"
+  },
+  {
+    "id": "chbi-0230",
+    "field": "Chemistry and biology",
+    "subfield": "Organic chemistry",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What is the hybridization of carbon in ethyne (acetylene)?",
+    "choices": [
+      "sp",
+      "sp³",
+      "sp²",
+      "sp³d"
+    ],
+    "answer": "sp",
+    "explanation": "Its linear triple bond has one σ and two π bonds.",
+    "source": "Clayden, Greeves and Warren, Organic Chemistry",
+    "url": "https://en.wikipedia.org/wiki/Orbital_hybridisation"
+  },
+  {
+    "id": "chbi-0231",
+    "field": "Chemistry and biology",
+    "subfield": "Physical chemistry",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What does Hess's law state?",
+    "choices": [
+      "A system's entropy is zero at absolute zero for a perfect crystal",
+      "A reaction's enthalpy change is the same whatever route is taken",
+      "A reaction's rate doubles for every 10 °C rise in temperature",
+      "A gas's volume is proportional to its temperature at fixed pressure"
+    ],
+    "answer": "A reaction's enthalpy change is the same whatever route is taken",
+    "explanation": "It follows because enthalpy is a state function.",
+    "source": "Atkins and de Paula, Physical Chemistry",
+    "url": "https://en.wikipedia.org/wiki/Hess%27s_law"
+  },
+  {
+    "id": "chbi-0232",
+    "field": "Chemistry and biology",
+    "subfield": "Physical chemistry",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What does the Nernst equation give?",
+    "choices": [
+      "The rate of an electrochemical reaction",
+      "The mass deposited by a current in electrolysis",
+      "The pH at the equivalence point of a titration",
+      "A cell's potential at non-standard concentrations"
+    ],
+    "answer": "A cell's potential at non-standard concentrations",
+    "explanation": "E = E° − (RT/nF) ln Q. The third option is Faraday's laws.",
+    "source": "Atkins and de Paula, Physical Chemistry",
+    "url": "https://en.wikipedia.org/wiki/Nernst_equation"
+  },
+  {
+    "id": "chbi-0233",
+    "field": "Chemistry and biology",
+    "subfield": "Biochemistry",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What is the role of NADH in cellular respiration?",
+    "choices": [
+      "It breaks down glucose into two molecules of pyruvate",
+      "It stores phosphate groups to make ATP directly in the cytoplasm",
+      "It pumps protons across the inner membrane by itself",
+      "It carries high-energy electrons to the electron transport chain"
+    ],
+    "answer": "It carries high-energy electrons to the electron transport chain",
+    "explanation": "Each NADH yields about 2.5 ATP by oxidative phosphorylation.",
+    "source": "Nelson and Cox, Lehninger Principles of Biochemistry",
+    "url": "https://en.wikipedia.org/wiki/Nicotinamide_adenine_dinucleotide"
+  },
+  {
+    "id": "chbi-0234",
+    "field": "Chemistry and biology",
+    "subfield": "Biochemistry",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What is the end product of anaerobic glycolysis in human muscle?",
+    "choices": [
+      "Citrate",
+      "Acetyl-CoA",
+      "Ethanol",
+      "Lactate"
+    ],
+    "answer": "Lactate",
+    "explanation": "It regenerates NAD⁺ so glycolysis can continue. Yeast makes ethanol instead.",
+    "source": "Nelson and Cox, Lehninger Principles of Biochemistry",
+    "url": "https://en.wikipedia.org/wiki/Lactic_acid_fermentation"
+  },
+  {
+    "id": "chbi-0235",
+    "field": "Chemistry and biology",
+    "subfield": "Biochemistry",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What is the induced-fit model of enzyme action?",
+    "choices": [
+      "The enzyme is consumed and rebuilt in every reaction it catalyses",
+      "The substrate fits the active site exactly like a key in a lock",
+      "The active site changes shape to fit the substrate as it binds",
+      "The substrate changes the enzyme's amino acid sequence"
+    ],
+    "answer": "The active site changes shape to fit the substrate as it binds",
+    "explanation": "Koshland proposed it in 1958 as a refinement of Fischer's lock-and-key model.",
+    "source": "Nelson and Cox, Lehninger Principles of Biochemistry",
+    "url": "https://en.wikipedia.org/wiki/Enzyme"
+  },
+  {
+    "id": "chbi-0236",
+    "field": "Chemistry and biology",
+    "subfield": "Biochemistry",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "Which molecule is the main storage form of glucose in animals?",
+    "choices": [
+      "Starch",
+      "Cellulose",
+      "Glycogen",
+      "Sucrose"
+    ],
+    "answer": "Glycogen",
+    "explanation": "It is stored mainly in liver and muscle. Plants store starch.",
+    "source": "Nelson and Cox, Lehninger Principles of Biochemistry",
+    "url": "https://en.wikipedia.org/wiki/Glycogen"
+  },
+  {
+    "id": "chbi-0237",
+    "field": "Chemistry and biology",
+    "subfield": "Cell biology",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What is the function of lysosomes?",
+    "choices": [
+      "Storing calcium for muscle contraction",
+      "Packaging proteins for secretion from the cell",
+      "Making lipids and detoxifying drugs, especially in liver cells",
+      "Breaking down waste and worn-out parts with digestive enzymes"
+    ],
+    "answer": "Breaking down waste and worn-out parts with digestive enzymes",
+    "explanation": "Their interior is acidic, about pH 4.5–5. The others are smooth ER, Golgi and sarcoplasmic reticulum.",
+    "source": "Alberts et al., Molecular Biology of the Cell",
+    "url": "https://en.wikipedia.org/wiki/Lysosome"
+  },
+  {
+    "id": "chbi-0238",
+    "field": "Chemistry and biology",
+    "subfield": "Cell biology",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What do gap junctions do?",
+    "choices": [
+      "Connect neighbouring cells' cytoplasm through channels",
+      "Seal cells together so fluid cannot leak between them",
+      "Anchor cells to each other with strong protein fibres",
+      "Attach cells to the extracellular matrix below"
+    ],
+    "answer": "Connect neighbouring cells' cytoplasm through channels",
+    "explanation": "They are made of connexins. The others are tight junctions, desmosomes and hemidesmosomes.",
+    "source": "Alberts et al., Molecular Biology of the Cell",
+    "url": "https://en.wikipedia.org/wiki/Gap_junction"
+  },
+  {
+    "id": "chbi-0239",
+    "field": "Chemistry and biology",
+    "subfield": "Cell biology",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "Which phase of the cell cycle is when DNA is replicated?",
+    "choices": [
+      "G2 phase",
+      "S phase",
+      "M phase",
+      "G1 phase"
+    ],
+    "answer": "S phase",
+    "explanation": "S stands for synthesis.",
+    "source": "Alberts et al., Molecular Biology of the Cell",
+    "url": "https://en.wikipedia.org/wiki/Cell_cycle"
+  },
+  {
+    "id": "chbi-0240",
+    "field": "Chemistry and biology",
+    "subfield": "Genetics",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What is a sex-linked recessive trait's typical inheritance pattern?",
+    "choices": [
+      "More common in females, passed from fathers to daughters",
+      "More common in males, passed from carrier mothers to sons",
+      "Passed only from father to son through the Y chromosome",
+      "Equally common in both sexes, skipping no generations"
+    ],
+    "answer": "More common in males, passed from carrier mothers to sons",
+    "explanation": "Haemophilia A and red–green colour blindness are examples.",
+    "source": "Urry et al., Campbell Biology",
+    "url": "https://en.wikipedia.org/wiki/Sex_linkage"
+  },
+  {
+    "id": "chbi-0241",
+    "field": "Chemistry and biology",
+    "subfield": "Genetics",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What is a karyotype?",
+    "choices": [
+      "A map of where genes lie on a single chromosome",
+      "An image of a cell's chromosomes arranged by size and shape",
+      "A DNA sequence read from one end to the other",
+      "A complete list of all of the genes that an organism carries"
+    ],
+    "answer": "An image of a cell's chromosomes arranged by size and shape",
+    "explanation": "Karyotypes reveal trisomies such as Down syndrome.",
+    "source": "Urry et al., Campbell Biology",
+    "url": "https://en.wikipedia.org/wiki/Karyotype"
+  },
+  {
+    "id": "chbi-0242",
+    "field": "Chemistry and biology",
+    "subfield": "Genetics",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What is nondisjunction?",
+    "choices": [
+      "Loss of a gene's function by inserting a transposon",
+      "Failure of chromosomes to separate properly during division",
+      "A point mutation that changes one base for another in the DNA",
+      "Exchange of segments between homologous chromosomes"
+    ],
+    "answer": "Failure of chromosomes to separate properly during division",
+    "explanation": "It causes aneuploidies such as trisomy 21.",
+    "source": "Alberts et al., Molecular Biology of the Cell",
+    "url": "https://en.wikipedia.org/wiki/Nondisjunction"
+  },
+  {
+    "id": "chbi-0243",
+    "field": "Chemistry and biology",
+    "subfield": "Molecular biology",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What does gel electrophoresis separate DNA fragments by?",
+    "choices": [
+      "Size",
+      "Melting temperature",
+      "Colour",
+      "Base sequence"
+    ],
+    "answer": "Size",
+    "explanation": "Smaller fragments move faster through the gel toward the positive electrode.",
+    "source": "Alberts et al., Molecular Biology of the Cell",
+    "url": "https://en.wikipedia.org/wiki/Gel_electrophoresis"
+  },
+  {
+    "id": "chbi-0244",
+    "field": "Chemistry and biology",
+    "subfield": "Molecular biology",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What are restriction enzymes?",
+    "choices": [
+      "Enzymes that join DNA fragments into a single molecule",
+      "Enzymes that copy RNA into complementary DNA",
+      "Enzymes that add a poly-A tail to messenger RNA",
+      "Bacterial enzymes that cut DNA at specific sequences"
+    ],
+    "answer": "Bacterial enzymes that cut DNA at specific sequences",
+    "explanation": "They protect bacteria from phages. DNA ligase joins fragments.",
+    "source": "Alberts et al., Molecular Biology of the Cell",
+    "url": "https://en.wikipedia.org/wiki/Restriction_enzyme"
+  },
+  {
+    "id": "chbi-0245",
+    "field": "Chemistry and biology",
+    "subfield": "Immunology",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What is the difference between innate and adaptive immunity?",
+    "choices": [
+      "Adaptive immunity is specific and builds memory; innate immunity is rapid and general",
+      "Adaptive immunity works only on viruses; innate immunity works only on bacteria",
+      "Innate immunity is learned after birth; adaptive immunity is present from birth",
+      "Innate immunity uses antibodies; adaptive immunity uses only phagocytes"
+    ],
+    "answer": "Adaptive immunity is specific and builds memory; innate immunity is rapid and general",
+    "explanation": "Adaptive responses use B and T cells and take days to develop on first exposure.",
+    "source": "Murphy and Weaver, Janeway's Immunobiology",
+    "url": "https://en.wikipedia.org/wiki/Adaptive_immune_system"
+  },
+  {
+    "id": "chbi-0246",
+    "field": "Chemistry and biology",
+    "subfield": "Ecology and evolution",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What is coevolution?",
+    "choices": [
+      "A species splitting into two in the same area",
+      "Two unrelated species evolving similar traits independently",
+      "The evolution of a species within a single generation",
+      "Reciprocal evolutionary change between interacting species"
+    ],
+    "answer": "Reciprocal evolutionary change between interacting species",
+    "explanation": "Flowers and pollinators are a classic case. The second option is convergence; the third sympatric speciation.",
+    "source": "Futuyma and Kirkpatrick, Evolution",
+    "url": "https://en.wikipedia.org/wiki/Coevolution"
+  },
+  {
+    "id": "chbi-0247",
+    "field": "Chemistry and biology",
+    "subfield": "Ecology and evolution",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What is a trophic cascade?",
+    "choices": [
+      "Effects of a top predator rippling down through lower levels of a food web",
+      "The replacement of one community by another after a disturbance",
+      "The buildup of toxins in animals higher up in a food chain over time",
+      "Energy loss of about 90% as it passes from one trophic level to the next"
+    ],
+    "answer": "Effects of a top predator rippling down through lower levels of a food web",
+    "explanation": "Wolves reintroduced to Yellowstone in 1995 are often cited. The others are the 10% rule, biomagnification and succession.",
+    "source": "Begon, Townsend and Harper, Ecology",
+    "url": "https://en.wikipedia.org/wiki/Trophic_cascade"
+  },
+  {
+    "id": "chbi-0248",
+    "field": "Chemistry and biology",
+    "subfield": "General chemistry",
+    "tier": 2,
+    "format": "numeric",
+    "prompt": "What is the pH of a solution whose hydroxide concentration is 10⁻⁴ mol/L at 25 °C?",
+    "answer": "10",
+    "toleranceAbs": 0,
+    "explanation": "pOH = 4, so pH = 14 − 4 = 10.",
+    "source": "Atkins and de Paula, Physical Chemistry",
+    "url": "https://en.wikipedia.org/wiki/PH"
+  },
+  {
+    "id": "chbi-0249",
+    "field": "Chemistry and biology",
+    "subfield": "Biochemistry",
+    "tier": 2,
+    "format": "numeric",
+    "prompt": "How many standard amino acids are encoded by the universal genetic code?",
+    "answer": "20",
+    "toleranceAbs": 0,
+    "explanation": "Selenocysteine and pyrrolysine are added in some organisms by recoding stop codons.",
+    "source": "Nelson and Cox, Lehninger Principles of Biochemistry",
+    "url": "https://en.wikipedia.org/wiki/Proteinogenic_amino_acid"
+  },
+  {
+    "id": "chbi-0250",
+    "field": "Chemistry and biology",
+    "subfield": "Biochemistry",
+    "tier": 2,
+    "format": "free_text",
+    "prompt": "Which bonds link monosaccharides in a polysaccharide?",
+    "answer": "glycosidic bonds",
+    "accepted": [
+      "glycosidic bonds",
+      "glycosidic bond",
+      "glycosidic",
+      "glycosidic linkage",
+      "glycosidic linkages"
+    ],
+    "explanation": "Starch has α(1→4) bonds; cellulose has β(1→4) bonds that humans cannot digest.",
+    "source": "Nelson and Cox, Lehninger Principles of Biochemistry",
+    "url": "https://en.wikipedia.org/wiki/Glycosidic_bond"
+  },
+  {
+    "id": "chbi-0251",
+    "field": "Chemistry and biology",
+    "subfield": "Cell biology",
+    "tier": 2,
+    "format": "free_text",
+    "prompt": "What is the protein-filled 'skeleton' of fibres inside cells called?",
+    "answer": "cytoskeleton",
+    "accepted": [
+      "cytoskeleton",
+      "the cytoskeleton"
+    ],
+    "explanation": "Not to be confused with the extracellular matrix outside the cell.",
+    "source": "Alberts et al., Molecular Biology of the Cell",
+    "url": "https://en.wikipedia.org/wiki/Cytoskeleton"
+  },
+  {
+    "id": "chbi-0252",
+    "field": "Chemistry and biology",
+    "subfield": "General chemistry",
+    "tier": 2,
+    "format": "free_text",
+    "prompt": "What is the name of the number 6.022 × 10²³ per mole?",
+    "answer": "Avogadro constant",
+    "accepted": [
+      "Avogadro constant",
+      "Avogadro's number",
+      "Avogadro number",
+      "Avogadro's constant"
+    ],
+    "explanation": "Since 2019 it has been fixed exactly by definition in the SI.",
+    "source": "Atkins and de Paula, Physical Chemistry",
+    "url": "https://en.wikipedia.org/wiki/Avogadro_constant"
+  },
+  {
+    "id": "chbi-0253",
+    "field": "Chemistry and biology",
+    "subfield": "Biochemistry",
+    "tier": 2,
+    "format": "ordering",
+    "prompt": "Put these metabolites in order of how many carbon atoms they contain, fewest first.",
+    "answer": "Pyruvate → Oxaloacetate → α-Ketoglutarate → Citrate",
+    "items": [
+      "Pyruvate",
+      "Oxaloacetate",
+      "α-Ketoglutarate",
+      "Citrate"
+    ],
+    "explanation": "3, 4, 5 and 6 carbons. Citrate forms when oxaloacetate (4C) joins acetyl-CoA (2C).",
+    "source": "Nelson and Cox, Lehninger Principles of Biochemistry",
+    "url": "https://en.wikipedia.org/wiki/Citric_acid_cycle"
+  },
+  {
+    "id": "chbi-0254",
+    "field": "Chemistry and biology",
+    "subfield": "Ecology and evolution",
+    "tier": 2,
+    "format": "ordering",
+    "prompt": "Put these taxonomic ranks in order, most inclusive first.",
+    "answer": "Domain → Kingdom → Phylum → Class → Order",
+    "items": [
+      "Domain",
+      "Kingdom",
+      "Phylum",
+      "Class",
+      "Order"
+    ],
+    "explanation": "Then family, genus and species. Carl Linnaeus set up the basic hierarchy.",
+    "source": "Futuyma and Kirkpatrick, Evolution",
+    "url": "https://en.wikipedia.org/wiki/Taxonomic_rank"
+  },
+  {
+    "id": "chbi-0255",
+    "field": "Chemistry and biology",
+    "subfield": "Inorganic chemistry",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "What does the spectrochemical series rank?",
+    "choices": [
+      "Elements by the wavelengths of their strongest emission lines",
+      "Ligands by the size of the crystal-field splitting they cause",
+      "Solvents by how strongly they absorb ultraviolet light",
+      "Metals by the colour of their octahedral complexes in water"
+    ],
+    "answer": "Ligands by the size of the crystal-field splitting they cause",
+    "explanation": "CO and CN⁻ are strong-field; I⁻ and Br⁻ are weak-field.",
+    "source": "Housecroft and Sharpe, Inorganic Chemistry",
+    "url": "https://en.wikipedia.org/wiki/Spectrochemical_series"
+  },
+  {
+    "id": "chbi-0256",
+    "field": "Chemistry and biology",
+    "subfield": "Inorganic chemistry",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "What is the trans effect in square-planar complexes?",
+    "choices": [
+      "The lengthening of axial bonds in octahedral copper(II) compounds",
+      "A ligand's preference for positions next to other strong donors",
+      "A ligand's ability to speed substitution of the ligand opposite it",
+      "The tendency of two identical ligands to sit opposite each other"
+    ],
+    "answer": "A ligand's ability to speed substitution of the ligand opposite it",
+    "explanation": "It guides the synthesis of cisplatin. The third option is Jahn–Teller distortion.",
+    "source": "Housecroft and Sharpe, Inorganic Chemistry",
+    "url": "https://en.wikipedia.org/wiki/Trans_effect"
+  },
+  {
+    "id": "chbi-0257",
+    "field": "Chemistry and biology",
+    "subfield": "Organic chemistry",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "What do the Woodward–Hoffmann rules predict for a thermal 4π electrocyclic ring closure?",
+    "choices": [
+      "Conrotatory motion",
+      "Disrotatory motion",
+      "No reaction at all",
+      "Random stereochemistry"
+    ],
+    "answer": "Conrotatory motion",
+    "explanation": "Under light the 4π closure is disrotatory; 6π thermal closures are disrotatory.",
+    "source": "Clayden, Greeves and Warren, Organic Chemistry",
+    "url": "https://en.wikipedia.org/wiki/Woodward–Hoffmann_rules"
+  },
+  {
+    "id": "chbi-0258",
+    "field": "Chemistry and biology",
+    "subfield": "Organic chemistry",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "What is the anomeric effect?",
+    "choices": [
+      "An electronegative substituent at C1 of a pyranose prefers the axial position",
+      "A bulky substituent on a cyclohexane ring always prefers the equatorial position",
+      "An aldehyde sugar equilibrates between α and β forms through the open chain",
+      "Two adjacent stereocentres in a sugar invert when the ring opens in water"
+    ],
+    "answer": "An electronegative substituent at C1 of a pyranose prefers the axial position",
+    "explanation": "It is usually explained by hyperconjugation with an oxygen lone pair. The last option is mutarotation.",
+    "source": "Clayden, Greeves and Warren, Organic Chemistry",
+    "url": "https://en.wikipedia.org/wiki/Anomeric_effect"
+  },
+  {
+    "id": "chbi-0259",
+    "field": "Chemistry and biology",
+    "subfield": "Physical chemistry",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "What does the Franck–Condon principle state?",
+    "choices": [
+      "Molecules always emit light at longer wavelengths than the light they absorb",
+      "Electronic transitions happen so fast that nuclear positions don't change during them",
+      "Only transitions that change spin by zero are allowed in absorption",
+      "The rate of energy transfer falls with the sixth power of distance"
+    ],
+    "answer": "Electronic transitions happen so fast that nuclear positions don't change during them",
+    "explanation": "It explains vibronic band intensities. The others are Stokes shift, the spin selection rule and Förster transfer.",
+    "source": "Atkins and de Paula, Physical Chemistry",
+    "url": "https://en.wikipedia.org/wiki/Franck–Condon_principle"
+  },
+  {
+    "id": "chbi-0260",
+    "field": "Chemistry and biology",
+    "subfield": "Biochemistry",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "What does the chemiosmotic theory, proposed by Peter Mitchell, explain?",
+    "choices": [
+      "How substrates bind enzymes by changing their active site shape",
+      "ATP synthesis driven by a proton gradient across a membrane",
+      "Why hydrophobic amino acids fold to the inside of proteins",
+      "How hormones bind receptors and trigger second messengers"
+    ],
+    "answer": "ATP synthesis driven by a proton gradient across a membrane",
+    "explanation": "He won the 1978 Nobel Prize in Chemistry for it.",
+    "source": "Nelson and Cox, Lehninger Principles of Biochemistry",
+    "url": "https://en.wikipedia.org/wiki/Chemiosmosis"
+  },
+  {
+    "id": "chbi-0261",
+    "field": "Chemistry and biology",
+    "subfield": "Biochemistry",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "What is the role of acetyl-CoA carboxylase?",
+    "choices": [
+      "It joins acetyl-CoA and oxaloacetate to begin the citric acid cycle",
+      "It converts pyruvate into acetyl-CoA at the end of glycolysis",
+      "It catalyses the committed step of fatty acid synthesis, making malonyl-CoA",
+      "It breaks down fatty acids into acetyl-CoA units inside the mitochondria"
+    ],
+    "answer": "It catalyses the committed step of fatty acid synthesis, making malonyl-CoA",
+    "explanation": "Citrate activates it and AMP-activated kinase inhibits it. The others are β-oxidation, citrate synthase and pyruvate dehydrogenase.",
+    "source": "Nelson and Cox, Lehninger Principles of Biochemistry",
+    "url": "https://en.wikipedia.org/wiki/Acetyl-CoA_carboxylase"
+  },
+  {
+    "id": "chbi-0262",
+    "field": "Chemistry and biology",
+    "subfield": "Molecular biology",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "What is nonsense-mediated decay?",
+    "choices": [
+      "Removal of introns from pre-mRNA in the nucleus",
+      "Silencing of genes by methylated CpG islands",
+      "Breakdown of misfolded proteins by the proteasome",
+      "Destruction of mRNAs with premature stop codons"
+    ],
+    "answer": "Destruction of mRNAs with premature stop codons",
+    "explanation": "An exon junction complex left downstream of a stop codon flags the mRNA.",
+    "source": "Alberts et al., Molecular Biology of the Cell",
+    "url": "https://en.wikipedia.org/wiki/Nonsense-mediated_decay"
+  },
+  {
+    "id": "chbi-0263",
+    "field": "Chemistry and biology",
+    "subfield": "Molecular biology",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "What does the Meselson–Stahl experiment (1958) show?",
+    "choices": [
+      "The genetic code is read in triplets",
+      "DNA, not protein, is the genetic material",
+      "DNA replicates semiconservatively",
+      "Genes are made of lengths of RNA"
+    ],
+    "answer": "DNA replicates semiconservatively",
+    "explanation": "They grew E. coli in ¹⁵N then ¹⁴N and separated DNA by density. Hershey–Chase showed the second option.",
+    "source": "Alberts et al., Molecular Biology of the Cell",
+    "url": "https://en.wikipedia.org/wiki/Meselson–Stahl_experiment"
+  },
+  {
+    "id": "chbi-0264",
+    "field": "Chemistry and biology",
+    "subfield": "Genetics",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "What is linkage disequilibrium?",
+    "choices": [
+      "A population that has drifted away from Hardy–Weinberg proportions",
+      "Non-random association of alleles at different loci in a population",
+      "Unequal crossing over that duplicates part of a gene",
+      "Failure of chromosomes to separate correctly at meiosis"
+    ],
+    "answer": "Non-random association of alleles at different loci in a population",
+    "explanation": "It decays with recombination and is the basis of GWAS tagging.",
+    "source": "Futuyma and Kirkpatrick, Evolution",
+    "url": "https://en.wikipedia.org/wiki/Linkage_disequilibrium"
+  },
+  {
+    "id": "chbi-0265",
+    "field": "Chemistry and biology",
+    "subfield": "Immunology",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "What is clonal selection theory, as set out by Burnet in 1957?",
+    "choices": [
+      "Antigen acts as a template that shapes each antibody to fit it, after exposure",
+      "Every lymphocyte makes many kinds of antibody until antigen selects one",
+      "Antigen selects pre-existing lymphocytes with matching receptors, which then multiply",
+      "Antibodies are made by the liver and released whenever antigen is found"
+    ],
+    "answer": "Antigen selects pre-existing lymphocytes with matching receptors, which then multiply",
+    "explanation": "The second option is the instructive theory it replaced.",
+    "source": "Murphy and Weaver, Janeway's Immunobiology",
+    "url": "https://en.wikipedia.org/wiki/Clonal_selection"
+  },
+  {
+    "id": "chbi-0266",
+    "field": "Chemistry and biology",
+    "subfield": "Ecology and evolution",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "What is the 'Baldwin effect'?",
+    "choices": [
+      "Divergence of traits where two related species overlap in range",
+      "Loss of genetic diversity in a population after a sudden crash",
+      "Rapid evolution of island species toward giant or dwarf body sizes",
+      "Learned behaviour shaping the direction of later genetic evolution"
+    ],
+    "answer": "Learned behaviour shaping the direction of later genetic evolution",
+    "explanation": "The others are the island rule, a bottleneck and character displacement.",
+    "source": "Futuyma and Kirkpatrick, Evolution",
+    "url": "https://en.wikipedia.org/wiki/Baldwin_effect"
+  },
+  {
+    "id": "chbi-0267",
+    "field": "Chemistry and biology",
+    "subfield": "Ecology and evolution",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "What does Fisher's principle explain?",
+    "choices": [
+      "Why parasites tend to evolve lower virulence",
+      "Why most species have roughly a 1:1 sex ratio",
+      "Why males are usually larger than females",
+      "Why sexual species outnumber asexual ones"
+    ],
+    "answer": "Why most species have roughly a 1:1 sex ratio",
+    "explanation": "If one sex becomes rarer, parents producing it gain more grandchildren, restoring balance.",
+    "source": "Futuyma and Kirkpatrick, Evolution",
+    "url": "https://en.wikipedia.org/wiki/Fisher%27s_principle"
+  },
+  {
+    "id": "chbi-0268",
+    "field": "Chemistry and biology",
+    "subfield": "General chemistry",
+    "tier": 3,
+    "format": "numeric",
+    "prompt": "What is the ideal gas constant R, in J/(mol·K), to two decimal places?",
+    "answer": "8.31",
+    "toleranceAbs": 0.01,
+    "explanation": "8.314 J/(mol·K), equal to the Avogadro constant times the Boltzmann constant.",
+    "source": "Atkins and de Paula, Physical Chemistry",
+    "url": "https://en.wikipedia.org/wiki/Gas_constant"
+  },
+  {
+    "id": "chbi-0269",
+    "field": "Chemistry and biology",
+    "subfield": "Molecular biology",
+    "tier": 3,
+    "format": "numeric",
+    "prompt": "About how many base pairs does one full turn of B-DNA contain?",
+    "answer": "10.5",
+    "toleranceAbs": 0.5,
+    "explanation": "About 10.5 bp per turn, roughly 3.4 nm. Watson and Crick's model used 10.",
+    "source": "Alberts et al., Molecular Biology of the Cell",
+    "url": "https://en.wikipedia.org/wiki/Nucleic_acid_double_helix"
+  },
+  {
+    "id": "chbi-0270",
+    "field": "Chemistry and biology",
+    "subfield": "Biochemistry",
+    "tier": 3,
+    "format": "free_text",
+    "prompt": "What is the name of the protein complex that degrades ubiquitin-tagged proteins in the cell?",
+    "answer": "proteasome",
+    "accepted": [
+      "proteasome",
+      "the proteasome",
+      "26S proteasome"
+    ],
+    "explanation": "Ciechanover, Hershko and Rose won the 2004 Nobel Prize for ubiquitin-mediated degradation.",
+    "source": "Nelson and Cox, Lehninger Principles of Biochemistry",
+    "url": "https://en.wikipedia.org/wiki/Proteasome"
+  },
+  {
+    "id": "chbi-0271",
+    "field": "Chemistry and biology",
+    "subfield": "Ecology and evolution",
+    "tier": 3,
+    "format": "ordering",
+    "prompt": "Put these events in the history of life in order, earliest first.",
+    "answer": "Great Oxidation Event → Cambrian explosion → First land plants → End-Permian mass extinction → End-Cretaceous mass extinction",
+    "items": [
+      "Great Oxidation Event",
+      "Cambrian explosion",
+      "First land plants",
+      "End-Permian mass extinction",
+      "End-Cretaceous mass extinction"
+    ],
+    "explanation": "About 2.4 billion, 538 million, 470 million, 252 million and 66 million years ago.",
+    "source": "Futuyma and Kirkpatrick, Evolution",
+    "url": "https://en.wikipedia.org/wiki/Timeline_of_the_evolutionary_history_of_life"
+  },
+  {
+    "id": "chbi-0272",
+    "field": "Chemistry and biology",
+    "subfield": "Chemistry",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Which element has the chemical symbol K?",
+    "answer": "Potassium",
+    "explanation": "From the Latin kalium. Krypton is Kr.",
+    "source": "Atkins, Chemical Principles",
+    "url": "https://en.wikipedia.org/wiki/Potassium",
+    "choices": [
+      "Potassium",
+      "Krypton",
+      "Calcium",
+      "Phosphorus"
+    ]
+  },
+  {
+    "id": "chbi-0273",
+    "field": "Chemistry and biology",
+    "subfield": "Biology",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What is the covalent bond joining two amino acids in a protein called?",
+    "answer": "A peptide bond",
+    "explanation": "Formed by a condensation reaction. Glycosidic bonds join sugars; phosphodiester bonds join nucleotides; disulfide bonds link cysteine side chains.",
+    "source": "Campbell Biology",
+    "url": "https://en.wikipedia.org/wiki/Peptide_bond",
+    "choices": [
+      "A peptide bond",
+      "A glycosidic bond",
+      "A phosphodiester bond",
+      "A disulfide bond"
+    ]
   }
 ]

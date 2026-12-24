@@ -3312,5 +3312,1603 @@
     "explanation": "Popper proposed falsifiability as the criterion. The third option is the problem of induction.",
     "source": "Stanford Encyclopedia of Philosophy, 'Science and Pseudo-Science'",
     "url": "https://en.wikipedia.org/wiki/Demarcation_problem"
+  },
+  {
+    "id": "phil-0183",
+    "field": "Philosophy",
+    "subfield": "Ancient philosophy",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Which Athenian philosopher was sentenced to death by drinking hemlock?",
+    "choices": [
+      "Plato",
+      "Socrates",
+      "Aristotle",
+      "Protagoras"
+    ],
+    "answer": "Socrates",
+    "explanation": "He was convicted in 399 BCE of impiety and corrupting the youth. Plato's Phaedo describes his death.",
+    "source": "Plato, Phaedo",
+    "url": "https://en.wikipedia.org/wiki/Trial_of_Socrates"
+  },
+  {
+    "id": "phil-0184",
+    "field": "Philosophy",
+    "subfield": "Ancient philosophy",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What school did Plato found in Athens around 387 BCE?",
+    "choices": [
+      "The Lyceum",
+      "The Academy",
+      "The Garden",
+      "The Stoa"
+    ],
+    "answer": "The Academy",
+    "explanation": "Aristotle founded the Lyceum, Zeno the Stoa and Epicurus the Garden.",
+    "source": "Kenny, A New History of Western Philosophy, vol. 1",
+    "url": "https://en.wikipedia.org/wiki/Platonic_Academy"
+  },
+  {
+    "id": "phil-0185",
+    "field": "Philosophy",
+    "subfield": "Ancient philosophy",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Which Sophist said 'Man is the measure of all things'?",
+    "choices": [
+      "Protagoras",
+      "Hippias",
+      "Thrasymachus",
+      "Gorgias"
+    ],
+    "answer": "Protagoras",
+    "explanation": "Plato examines the claim in the Theaetetus.",
+    "source": "Plato, Theaetetus 152a",
+    "url": "https://en.wikipedia.org/wiki/Protagoras"
+  },
+  {
+    "id": "phil-0186",
+    "field": "Philosophy",
+    "subfield": "Ancient philosophy",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What did Socrates claim was the only thing he knew?",
+    "choices": [
+      "That he knew nothing",
+      "That virtue is pleasure",
+      "That the soul is immortal",
+      "That the gods are just"
+    ],
+    "answer": "That he knew nothing",
+    "explanation": "In Plato's Apology he says he is wiser only in not thinking he knows what he does not.",
+    "source": "Plato, Apology 21d",
+    "url": "https://en.wikipedia.org/wiki/I_know_that_I_know_nothing"
+  },
+  {
+    "id": "phil-0187",
+    "field": "Philosophy",
+    "subfield": "Ancient philosophy",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Which Roman emperor wrote the Stoic Meditations?",
+    "choices": [
+      "Cicero",
+      "Antoninus Pius",
+      "Epictetus",
+      "Marcus Aurelius"
+    ],
+    "answer": "Marcus Aurelius",
+    "explanation": "Seneca was an adviser to Nero; Epictetus a freed slave; Cicero a statesman.",
+    "source": "Stanford Encyclopedia of Philosophy, 'Marcus Aurelius'",
+    "url": "https://en.wikipedia.org/wiki/Meditations"
+  },
+  {
+    "id": "phil-0188",
+    "field": "Philosophy",
+    "subfield": "Ethics",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What is hedonism?",
+    "choices": [
+      "The view that pleasure is the highest good",
+      "The view that knowledge is the highest good",
+      "The view that duty is the highest good",
+      "The view that power is the highest good"
+    ],
+    "answer": "The view that pleasure is the highest good",
+    "explanation": "Epicurus and Bentham were hedonists of different kinds.",
+    "source": "Stanford Encyclopedia of Philosophy, 'Hedonism'",
+    "url": "https://en.wikipedia.org/wiki/Hedonism"
+  },
+  {
+    "id": "phil-0189",
+    "field": "Philosophy",
+    "subfield": "Ethics",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What is altruism?",
+    "choices": [
+      "Acting only for one's own benefit",
+      "Acting without thinking first",
+      "Acting only from a sense of duty",
+      "Acting for the benefit of others"
+    ],
+    "answer": "Acting for the benefit of others",
+    "explanation": "Auguste Comte coined the word.",
+    "source": "Stanford Encyclopedia of Philosophy, 'Altruism'",
+    "url": "https://en.wikipedia.org/wiki/Altruism"
+  },
+  {
+    "id": "phil-0190",
+    "field": "Philosophy",
+    "subfield": "Ethics",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What is the 'greatest happiness principle'?",
+    "choices": [
+      "Actions are right as they tend to promote happiness",
+      "Actions are right if most people approve of them",
+      "Actions are right if done from good intentions",
+      "Actions are right if they follow divine commands"
+    ],
+    "answer": "Actions are right as they tend to promote happiness",
+    "explanation": "Mill states it at the start of chapter 2 of Utilitarianism (1861).",
+    "source": "Mill, Utilitarianism, ch. 2",
+    "url": "https://en.wikipedia.org/wiki/Greatest_happiness_principle"
+  },
+  {
+    "id": "phil-0191",
+    "field": "Philosophy",
+    "subfield": "Ethics",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What is a moral dilemma?",
+    "choices": [
+      "A situation where every option breaks some moral requirement",
+      "A disagreement between two cultures about manners",
+      "A rule that tells you what to do in every case",
+      "A question about whether morality really exists or is only a human invention"
+    ],
+    "answer": "A situation where every option breaks some moral requirement",
+    "explanation": "Sartre's student, torn between joining the Free French and caring for his mother, is a famous example.",
+    "source": "Stanford Encyclopedia of Philosophy, 'Moral Dilemmas'",
+    "url": "https://en.wikipedia.org/wiki/Ethical_dilemma"
+  },
+  {
+    "id": "phil-0192",
+    "field": "Philosophy",
+    "subfield": "Epistemology",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What is rationalism in epistemology?",
+    "choices": [
+      "The view that reason is a main source of knowledge, independent of the senses",
+      "The view that whatever works in practice is true for that reason",
+      "The view that all knowledge comes from experience through the five senses",
+      "The view that knowledge is impossible because the senses can deceive"
+    ],
+    "answer": "The view that reason is a main source of knowledge, independent of the senses",
+    "explanation": "Descartes, Spinoza and Leibniz are the classic rationalists.",
+    "source": "Stanford Encyclopedia of Philosophy, 'Rationalism vs. Empiricism'",
+    "url": "https://en.wikipedia.org/wiki/Rationalism"
+  },
+  {
+    "id": "phil-0193",
+    "field": "Philosophy",
+    "subfield": "Epistemology",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What is the traditional definition of knowledge that Gettier challenged?",
+    "choices": [
+      "Justified true belief",
+      "Belief held by most experts",
+      "Certain and infallible belief",
+      "Belief based on the senses"
+    ],
+    "answer": "Justified true belief",
+    "explanation": "Plato's Theaetetus discusses a version of it.",
+    "source": "Stanford Encyclopedia of Philosophy, 'The Analysis of Knowledge'",
+    "url": "https://en.wikipedia.org/wiki/Definitions_of_knowledge"
+  },
+  {
+    "id": "phil-0194",
+    "field": "Philosophy",
+    "subfield": "Logic",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What is an argument's 'conclusion'?",
+    "choices": [
+      "The claim the premises are meant to support",
+      "The first statement made in the argument",
+      "A question that the argument leaves open",
+      "A statement assumed without any reason"
+    ],
+    "answer": "The claim the premises are meant to support",
+    "explanation": "Premises are the reasons given for it.",
+    "source": "Routledge Encyclopedia of Philosophy",
+    "url": "https://en.wikipedia.org/wiki/Logical_consequence"
+  },
+  {
+    "id": "phil-0195",
+    "field": "Philosophy",
+    "subfield": "Logic",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What is a 'slippery slope' argument?",
+    "choices": [
+      "Claiming something is true because an expert said so",
+      "Claiming two events are linked because one followed the other",
+      "Claiming one step will lead to a chain of extreme results",
+      "Claiming there are only two options when there are more"
+    ],
+    "answer": "Claiming one step will lead to a chain of extreme results",
+    "explanation": "The others are appeal to authority, post hoc and false dilemma.",
+    "source": "Routledge Encyclopedia of Philosophy",
+    "url": "https://en.wikipedia.org/wiki/Slippery_slope"
+  },
+  {
+    "id": "phil-0196",
+    "field": "Philosophy",
+    "subfield": "Logic",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What is the fallacy 'post hoc ergo propter hoc'?",
+    "choices": [
+      "Assuming that a claim is true because it has not been disproved",
+      "Assuming that because B followed A, A caused B",
+      "Assuming that an argument's premises are all true",
+      "Assuming that what is true of parts is true of the whole"
+    ],
+    "answer": "Assuming that because B followed A, A caused B",
+    "explanation": "The others are composition, appeal to ignorance and simply begging the question.",
+    "source": "Routledge Encyclopedia of Philosophy",
+    "url": "https://en.wikipedia.org/wiki/Post_hoc_ergo_propter_hoc"
+  },
+  {
+    "id": "phil-0197",
+    "field": "Philosophy",
+    "subfield": "Logic",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What is a tautology in logic?",
+    "choices": [
+      "A statement that can be true or false",
+      "A statement true under every interpretation",
+      "A statement false under every interpretation",
+      "A statement with no truth value at all"
+    ],
+    "answer": "A statement true under every interpretation",
+    "explanation": "'P or not P' is a tautology; 'P and not P' is a contradiction.",
+    "source": "Routledge Encyclopedia of Philosophy",
+    "url": "https://en.wikipedia.org/wiki/Tautology_(logic)"
+  },
+  {
+    "id": "phil-0198",
+    "field": "Philosophy",
+    "subfield": "Metaphysics",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What is metaphysics?",
+    "choices": [
+      "The study of right and wrong actions",
+      "The study of beauty and art",
+      "The study of valid reasoning and argument",
+      "The study of the basic nature of reality"
+    ],
+    "answer": "The study of the basic nature of reality",
+    "explanation": "The name comes from the books placed 'after the Physics' in Aristotle's works.",
+    "source": "Stanford Encyclopedia of Philosophy, 'Metaphysics'",
+    "url": "https://en.wikipedia.org/wiki/Metaphysics"
+  },
+  {
+    "id": "phil-0199",
+    "field": "Philosophy",
+    "subfield": "Metaphysics",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What is idealism in metaphysics?",
+    "choices": [
+      "The view that people should pursue high ideals",
+      "The view that reality is fundamentally mental",
+      "The view that only physical objects exist",
+      "The view that the future is already fixed"
+    ],
+    "answer": "The view that reality is fundamentally mental",
+    "explanation": "Berkeley and Hegel defended different forms.",
+    "source": "Stanford Encyclopedia of Philosophy, 'Idealism'",
+    "url": "https://en.wikipedia.org/wiki/Idealism"
+  },
+  {
+    "id": "phil-0200",
+    "field": "Philosophy",
+    "subfield": "Metaphysics",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What is dualism about mind and body?",
+    "choices": [
+      "The view that mind and body are two distinct kinds of thing",
+      "The view that only minds exist and bodies are ideas",
+      "The view that the mind is simply what the brain does, and nothing more",
+      "The view that minds and bodies are both illusions"
+    ],
+    "answer": "The view that mind and body are two distinct kinds of thing",
+    "explanation": "Descartes is the classic substance dualist.",
+    "source": "Stanford Encyclopedia of Philosophy, 'Dualism'",
+    "url": "https://en.wikipedia.org/wiki/Mind–body_dualism"
+  },
+  {
+    "id": "phil-0201",
+    "field": "Philosophy",
+    "subfield": "Political philosophy",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What is anarchism?",
+    "choices": [
+      "The view that the state should own all property and industry",
+      "The view that only the wealthy should be allowed to vote",
+      "The view that a single ruler should hold absolute power",
+      "The view that the state is unjustified and should be abolished"
+    ],
+    "answer": "The view that the state is unjustified and should be abolished",
+    "explanation": "Proudhon, Bakunin and Kropotkin are classic anarchists.",
+    "source": "Stanford Encyclopedia of Philosophy, 'Anarchism'",
+    "url": "https://en.wikipedia.org/wiki/Anarchism"
+  },
+  {
+    "id": "phil-0202",
+    "field": "Philosophy",
+    "subfield": "Political philosophy",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Who wrote The Republic, describing rule by philosopher-kings?",
+    "choices": [
+      "Thomas More",
+      "Aristotle",
+      "Plato",
+      "Cicero"
+    ],
+    "answer": "Plato",
+    "explanation": "Cicero wrote a De re publica; More wrote Utopia.",
+    "source": "Plato, Republic V",
+    "url": "https://en.wikipedia.org/wiki/Republic_(Plato)"
+  },
+  {
+    "id": "phil-0203",
+    "field": "Philosophy",
+    "subfield": "Political philosophy",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What is Rawls's main objection to utilitarianism in A Theory of Justice?",
+    "choices": [
+      "It does not take seriously the distinction between persons",
+      "It cannot measure pleasure in any precise way",
+      "It relies on the commands of a divine lawgiver",
+      "It gives too much weight to the rights of each person"
+    ],
+    "answer": "It does not take seriously the distinction between persons",
+    "explanation": "A Theory of Justice (1971), §5.",
+    "source": "Rawls, A Theory of Justice §5",
+    "url": "https://en.wikipedia.org/wiki/A_Theory_of_Justice"
+  },
+  {
+    "id": "phil-0204",
+    "field": "Philosophy",
+    "subfield": "Modern philosophy",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Which philosopher wrote Being and Nothingness (1943)?",
+    "choices": [
+      "Albert Camus",
+      "Martin Heidegger",
+      "Jean-Paul Sartre",
+      "Maurice Merleau-Ponty"
+    ],
+    "answer": "Jean-Paul Sartre",
+    "explanation": "Its subtitle is 'An Essay on Phenomenological Ontology'.",
+    "source": "Stanford Encyclopedia of Philosophy, 'Sartre'",
+    "url": "https://en.wikipedia.org/wiki/Being_and_Nothingness"
+  },
+  {
+    "id": "phil-0205",
+    "field": "Philosophy",
+    "subfield": "Modern philosophy",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Which philosopher wrote Either/Or and is often called the father of existentialism?",
+    "choices": [
+      "Arthur Schopenhauer",
+      "Søren Kierkegaard",
+      "Friedrich Nietzsche",
+      "Fyodor Dostoevsky"
+    ],
+    "answer": "Søren Kierkegaard",
+    "explanation": "Either/Or appeared in 1843 under the pseudonym Victor Eremita.",
+    "source": "Stanford Encyclopedia of Philosophy, 'Kierkegaard'",
+    "url": "https://en.wikipedia.org/wiki/Søren_Kierkegaard"
+  },
+  {
+    "id": "phil-0206",
+    "field": "Philosophy",
+    "subfield": "Modern philosophy",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What is existentialism's central idea?",
+    "choices": [
+      "People create their own meaning through free choices",
+      "Morality is given to us by society's laws",
+      "Reality is a dream from which we cannot wake",
+      "Human nature is fixed at birth by our genes and our upbringing"
+    ],
+    "answer": "People create their own meaning through free choices",
+    "explanation": "'Existence precedes essence', in Sartre's phrase.",
+    "source": "Stanford Encyclopedia of Philosophy, 'Existentialism'",
+    "url": "https://en.wikipedia.org/wiki/Existentialism"
+  },
+  {
+    "id": "phil-0207",
+    "field": "Philosophy",
+    "subfield": "Philosophy of mind",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What is the 'problem of other minds'?",
+    "choices": [
+      "How the mind can cause the body to move when they are so different",
+      "Whether animals have minds at all",
+      "How we can know that others have minds like our own",
+      "How many minds a single person can have"
+    ],
+    "answer": "How we can know that others have minds like our own",
+    "explanation": "We observe only others' behaviour, not their experience.",
+    "source": "Stanford Encyclopedia of Philosophy, 'Other Minds'",
+    "url": "https://en.wikipedia.org/wiki/Problem_of_other_minds"
+  },
+  {
+    "id": "phil-0208",
+    "field": "Philosophy",
+    "subfield": "Philosophy of religion",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What does the problem of evil challenge?",
+    "choices": [
+      "Belief that morality can exist without religion",
+      "Belief in an all-powerful, all-knowing, wholly good God",
+      "Belief that the universe had a beginning in time",
+      "Belief that humans have free will and moral responsibility"
+    ],
+    "answer": "Belief in an all-powerful, all-knowing, wholly good God",
+    "explanation": "Epicurus is credited with an early version.",
+    "source": "Stanford Encyclopedia of Philosophy, 'The Problem of Evil'",
+    "url": "https://en.wikipedia.org/wiki/Problem_of_evil"
+  },
+  {
+    "id": "phil-0209",
+    "field": "Philosophy",
+    "subfield": "Philosophy of religion",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What is agnosticism?",
+    "choices": [
+      "The view that many gods exist",
+      "The view that God's existence is unknown or unknowable",
+      "The view that God is the universe",
+      "The view that God certainly does not exist and never has existed"
+    ],
+    "answer": "The view that God's existence is unknown or unknowable",
+    "explanation": "T. H. Huxley coined the term in 1869.",
+    "source": "Stanford Encyclopedia of Philosophy, 'Atheism and Agnosticism'",
+    "url": "https://en.wikipedia.org/wiki/Agnosticism"
+  },
+  {
+    "id": "phil-0210",
+    "field": "Philosophy",
+    "subfield": "Aesthetics",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "What branch of philosophy studies beauty and art?",
+    "choices": [
+      "Ontology",
+      "Aesthetics",
+      "Epistemology",
+      "Ethics"
+    ],
+    "answer": "Aesthetics",
+    "explanation": "Baumgarten named it in 1735.",
+    "source": "Stanford Encyclopedia of Philosophy, 'Aesthetics'",
+    "url": "https://en.wikipedia.org/wiki/Aesthetics"
+  },
+  {
+    "id": "phil-0211",
+    "field": "Philosophy",
+    "subfield": "Eastern philosophy",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Which ancient Chinese text is attributed to Laozi?",
+    "choices": [
+      "Art of War",
+      "Analects",
+      "Daodejing",
+      "Mengzi"
+    ],
+    "answer": "Daodejing",
+    "explanation": "The Analects record Confucius; the Art of War is attributed to Sunzi.",
+    "source": "Stanford Encyclopedia of Philosophy, 'Laozi'",
+    "url": "https://en.wikipedia.org/wiki/Tao_Te_Ching"
+  },
+  {
+    "id": "phil-0212",
+    "field": "Philosophy",
+    "subfield": "Ancient philosophy",
+    "tier": 1,
+    "format": "numeric",
+    "prompt": "In what century BCE did Aristotle live?",
+    "answer": "4",
+    "toleranceAbs": 0,
+    "explanation": "384–322 BCE.",
+    "source": "Kenny, A New History of Western Philosophy, vol. 1",
+    "url": "https://en.wikipedia.org/wiki/Aristotle"
+  },
+  {
+    "id": "phil-0213",
+    "field": "Philosophy",
+    "subfield": "Modern philosophy",
+    "tier": 1,
+    "format": "numeric",
+    "prompt": "In what year did Thomas More publish Utopia?",
+    "answer": "1516",
+    "toleranceAbs": 0,
+    "explanation": "It was written in Latin and published in Leuven.",
+    "source": "More, Utopia (1516)",
+    "url": "https://en.wikipedia.org/wiki/Utopia_(book)"
+  },
+  {
+    "id": "phil-0214",
+    "field": "Philosophy",
+    "subfield": "Ethics",
+    "tier": 1,
+    "format": "free_text",
+    "prompt": "Which philosopher formulated the 'categorical imperative'?",
+    "answer": "Immanuel Kant",
+    "accepted": [
+      "Kant",
+      "Immanuel Kant"
+    ],
+    "explanation": "In the Groundwork (1785): act only on maxims you could will to be universal law.",
+    "source": "Stanford Encyclopedia of Philosophy, 'Kant's Moral Philosophy'",
+    "url": "https://en.wikipedia.org/wiki/Categorical_imperative"
+  },
+  {
+    "id": "phil-0215",
+    "field": "Philosophy",
+    "subfield": "Ancient philosophy",
+    "tier": 1,
+    "format": "free_text",
+    "prompt": "Who succeeded Aristotle as head of the Lyceum and wrote the Characters?",
+    "answer": "Theophrastus",
+    "explanation": "He led the school from c. 322 BCE. Strato of Lampsacus followed him.",
+    "source": "Kenny, A New History of Western Philosophy, vol. 1",
+    "url": "https://en.wikipedia.org/wiki/Theophrastus",
+    "accepted": [
+      "Theophrastus",
+      "Theophrastos"
+    ]
+  },
+  {
+    "id": "phil-0216",
+    "field": "Philosophy",
+    "subfield": "Modern philosophy",
+    "tier": 1,
+    "format": "ordering",
+    "prompt": "Put these existentialist works in order of publication, earliest first.",
+    "answer": "Fear and Trembling → Thus Spoke Zarathustra → Being and Time → The Myth of Sisyphus",
+    "items": [
+      "Fear and Trembling",
+      "Thus Spoke Zarathustra",
+      "Being and Time",
+      "The Myth of Sisyphus"
+    ],
+    "explanation": "Kierkegaard 1843, Nietzsche 1883–85, Heidegger 1927 and Camus 1942.",
+    "source": "Stanford Encyclopedia of Philosophy",
+    "url": "https://en.wikipedia.org/wiki/Existentialism"
+  },
+  {
+    "id": "phil-0217",
+    "field": "Philosophy",
+    "subfield": "Ancient philosophy",
+    "tier": 1,
+    "format": "ordering",
+    "prompt": "Put these Hellenistic and Roman thinkers in order of birth, earliest first.",
+    "answer": "Zeno of Citium → Cicero → Seneca → Marcus Aurelius",
+    "items": [
+      "Zeno of Citium",
+      "Cicero",
+      "Seneca",
+      "Marcus Aurelius"
+    ],
+    "explanation": "c. 334 BCE, 106 BCE, c. 4 BCE and 121 CE.",
+    "source": "Kenny, A New History of Western Philosophy, vol. 1",
+    "url": "https://en.wikipedia.org/wiki/Hellenistic_philosophy"
+  },
+  {
+    "id": "phil-0218",
+    "field": "Philosophy",
+    "subfield": "Political philosophy",
+    "tier": 1,
+    "format": "ordering",
+    "prompt": "Put these works of political philosophy in order of publication, earliest first.",
+    "answer": "The Prince → Leviathan → The Social Contract → On Liberty",
+    "items": [
+      "The Prince",
+      "Leviathan",
+      "The Social Contract",
+      "On Liberty"
+    ],
+    "explanation": "1532, 1651, 1762 and 1859.",
+    "source": "Kenny, A New History of Western Philosophy",
+    "url": "https://en.wikipedia.org/wiki/Political_philosophy"
+  },
+  {
+    "id": "phil-0219",
+    "field": "Philosophy",
+    "subfield": "Ancient philosophy",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What is Aristotle's 'unmoved mover'?",
+    "choices": [
+      "The soul of each living thing, which moves its body from within at every moment",
+      "The force of nature that makes heavy bodies fall toward the centre of the cosmos",
+      "The eternal first cause of motion, itself unchanging, that moves by being desired",
+      "The craftsman god who shaped the world from chaos, looking to eternal Forms"
+    ],
+    "answer": "The eternal first cause of motion, itself unchanging, that moves by being desired",
+    "explanation": "Metaphysics Λ. The last option is Plato's Demiurge.",
+    "source": "Aristotle, Metaphysics XII",
+    "url": "https://en.wikipedia.org/wiki/Unmoved_mover"
+  },
+  {
+    "id": "phil-0220",
+    "field": "Philosophy",
+    "subfield": "Ancient philosophy",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What did Parmenides argue about change?",
+    "choices": [
+      "Change is constant, since everything is always in flux like a river",
+      "Change is caused by Love and Strife in alternation",
+      "Change happens through the mixing of four elements",
+      "Change is impossible, since what is cannot come from what is not"
+    ],
+    "answer": "Change is impossible, since what is cannot come from what is not",
+    "explanation": "The others are Heraclitus and Empedocles.",
+    "source": "Kenny, A New History of Western Philosophy, vol. 1",
+    "url": "https://en.wikipedia.org/wiki/Parmenides"
+  },
+  {
+    "id": "phil-0221",
+    "field": "Philosophy",
+    "subfield": "Ancient philosophy",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "In Plato's Republic, what does the 'ring of Gyges' story ask?",
+    "choices": [
+      "Whether a person who could act unseen would still be just",
+      "Whether wealth corrupts those who inherit it young",
+      "Whether a ruler should be chosen by lot or by merit and training",
+      "Whether a city needs an army to defend its borders"
+    ],
+    "answer": "Whether a person who could act unseen would still be just",
+    "explanation": "Glaucon tells it in Book II.",
+    "source": "Plato, Republic 359d",
+    "url": "https://en.wikipedia.org/wiki/Ring_of_Gyges"
+  },
+  {
+    "id": "phil-0222",
+    "field": "Philosophy",
+    "subfield": "Ancient philosophy",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What is ataraxia in Epicurean and Pyrrhonian thought?",
+    "choices": [
+      "Justice, harmony of the soul's parts",
+      "Tranquillity, freedom from disturbance",
+      "Wisdom, the knowledge of the Forms",
+      "Courage, the mean between fear and rashness"
+    ],
+    "answer": "Tranquillity, freedom from disturbance",
+    "explanation": "For Pyrrhonists it follows suspension of judgment (epochē).",
+    "source": "Stanford Encyclopedia of Philosophy, 'Epicurus'",
+    "url": "https://en.wikipedia.org/wiki/Ataraxia"
+  },
+  {
+    "id": "phil-0223",
+    "field": "Philosophy",
+    "subfield": "Medieval philosophy",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What is Aquinas's view of the relation of faith and reason?",
+    "choices": [
+      "They concern entirely separate subjects and never overlap at all",
+      "They always conflict, so faith must be chosen over reason in every single case",
+      "They cannot truly conflict; reason can prove some truths and faith reveals others",
+      "They are the same thing, so every article of faith can be proved by reason"
+    ],
+    "answer": "They cannot truly conflict; reason can prove some truths and faith reveals others",
+    "explanation": "Some truths, like the Trinity, are known only by revelation.",
+    "source": "Stanford Encyclopedia of Philosophy, 'Saint Thomas Aquinas'",
+    "url": "https://en.wikipedia.org/wiki/Thomas_Aquinas"
+  },
+  {
+    "id": "phil-0224",
+    "field": "Philosophy",
+    "subfield": "Medieval philosophy",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "Which Islamic philosopher wrote The Incoherence of the Incoherence, defending Aristotle against al-Ghazali?",
+    "choices": [
+      "Avicenna (Ibn Sina)",
+      "Averroes (Ibn Rushd)",
+      "al-Kindi",
+      "al-Farabi"
+    ],
+    "answer": "Averroes (Ibn Rushd)",
+    "explanation": "Ibn Rushd's commentaries on Aristotle earned him the name 'the Commentator' in Latin Europe.",
+    "source": "Stanford Encyclopedia of Philosophy, 'Ibn Rushd'",
+    "url": "https://en.wikipedia.org/wiki/The_Incoherence_of_the_Incoherence"
+  },
+  {
+    "id": "phil-0225",
+    "field": "Philosophy",
+    "subfield": "Medieval philosophy",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What is Avicenna's 'floating man' thought experiment meant to show?",
+    "choices": [
+      "The soul must rise toward heaven when it is freed from the weight of the body",
+      "A mind with no body could not think of anything at all",
+      "A person could be aware of their own existence without any sensory input",
+      "Bodies float when they lose the weight of their souls"
+    ],
+    "answer": "A person could be aware of their own existence without any sensory input",
+    "explanation": "It anticipates Descartes' cogito.",
+    "source": "Stanford Encyclopedia of Philosophy, 'Ibn Sina'",
+    "url": "https://en.wikipedia.org/wiki/Floating_man"
+  },
+  {
+    "id": "phil-0226",
+    "field": "Philosophy",
+    "subfield": "Modern philosophy",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What did Locke mean by 'primary qualities'?",
+    "choices": [
+      "Properties that God gives objects when he first creates them",
+      "Properties that an object has only when someone observes it",
+      "Properties that exist only in the mind, such as colour and taste",
+      "Properties in objects themselves, such as size, shape and motion"
+    ],
+    "answer": "Properties in objects themselves, such as size, shape and motion",
+    "explanation": "Secondary qualities are powers to produce sensations like colour.",
+    "source": "Locke, Essay II.viii",
+    "url": "https://en.wikipedia.org/wiki/Primary/secondary_quality_distinction"
+  },
+  {
+    "id": "phil-0227",
+    "field": "Philosophy",
+    "subfield": "Modern philosophy",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What is Hume's view of causation?",
+    "choices": [
+      "We observe only constant conjunction, and our idea of necessity comes from habit",
+      "Causes are God's direct actions on the occasion of each event",
+      "Every event's cause can be deduced a priori from the event itself",
+      "We see causes directly producing their effects through a necessary connection"
+    ],
+    "answer": "We observe only constant conjunction, and our idea of necessity comes from habit",
+    "explanation": "The last option is Malebranche's occasionalism.",
+    "source": "Hume, Enquiry Concerning Human Understanding §7",
+    "url": "https://en.wikipedia.org/wiki/Problem_of_causation"
+  },
+  {
+    "id": "phil-0228",
+    "field": "Philosophy",
+    "subfield": "Modern philosophy",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What is Kant's distinction between phenomena and noumena?",
+    "choices": [
+      "Things known by the senses versus things known only by pure reason alone",
+      "Things as they appear to us versus things as they are in themselves",
+      "Things that exist now versus things that once existed",
+      "Things in space versus things in time"
+    ],
+    "answer": "Things as they appear to us versus things as they are in themselves",
+    "explanation": "For Kant we can know only phenomena.",
+    "source": "Kant, Critique of Pure Reason, A235/B294",
+    "url": "https://en.wikipedia.org/wiki/Noumenon"
+  },
+  {
+    "id": "phil-0229",
+    "field": "Philosophy",
+    "subfield": "Modern philosophy",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What is Nietzsche's 'eternal recurrence'?",
+    "choices": [
+      "The belief that history moves in great cycles of civilizations rising and falling",
+      "The thought that one's life might repeat endlessly, used as a test of affirming it",
+      "The doctrine that souls are reborn in new bodies according to their deeds",
+      "The idea that every culture eventually returns to the values of its founders"
+    ],
+    "answer": "The thought that one's life might repeat endlessly, used as a test of affirming it",
+    "explanation": "It appears in The Gay Science §341 and Zarathustra.",
+    "source": "Stanford Encyclopedia of Philosophy, 'Nietzsche'",
+    "url": "https://en.wikipedia.org/wiki/Eternal_return"
+  },
+  {
+    "id": "phil-0230",
+    "field": "Philosophy",
+    "subfield": "Modern philosophy",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What does Hegel's 'master–slave dialectic' in the Phenomenology of Spirit concern?",
+    "choices": [
+      "How reason overcomes religion in the course of history",
+      "How self-consciousness arises through a struggle for recognition",
+      "How economic classes rise and fall through violent revolutions over time",
+      "How the state grows out of the family and civil society"
+    ],
+    "answer": "How self-consciousness arises through a struggle for recognition",
+    "explanation": "Kojève's 1930s lectures made it central to French thought.",
+    "source": "Stanford Encyclopedia of Philosophy, 'Hegel'",
+    "url": "https://en.wikipedia.org/wiki/Lord–bondsman_dialectic"
+  },
+  {
+    "id": "phil-0231",
+    "field": "Philosophy",
+    "subfield": "Ethics",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What is moral realism?",
+    "choices": [
+      "The view that there are objective moral facts",
+      "The view that morality is a useful fiction",
+      "The view that morality varies by culture",
+      "The view that moral claims express feelings"
+    ],
+    "answer": "The view that there are objective moral facts",
+    "explanation": "Error theory, expressivism and relativism are the others.",
+    "source": "Stanford Encyclopedia of Philosophy, 'Moral Realism'",
+    "url": "https://en.wikipedia.org/wiki/Moral_realism"
+  },
+  {
+    "id": "phil-0232",
+    "field": "Philosophy",
+    "subfield": "Ethics",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What is J. L. Mackie's 'argument from queerness'?",
+    "choices": [
+      "Moral words cannot be defined in terms of natural properties",
+      "Objective values would be strange entities, known by a strange faculty",
+      "Moral views differ too widely across cultures to be objective at all",
+      "Moral facts cannot be derived from facts about the natural world"
+    ],
+    "answer": "Objective values would be strange entities, known by a strange faculty",
+    "explanation": "From Ethics: Inventing Right and Wrong (1977), with the argument from relativity (second option).",
+    "source": "Mackie, Ethics: Inventing Right and Wrong (1977)",
+    "url": "https://en.wikipedia.org/wiki/J._L._Mackie"
+  },
+  {
+    "id": "phil-0233",
+    "field": "Philosophy",
+    "subfield": "Ethics",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What is G. E. Moore's 'open question argument'?",
+    "choices": [
+      "For any natural property N, 'Is N good?' stays a meaningful question",
+      "For any action, we can ask what would happen if everyone did it",
+      "For any moral rule, there is a case where breaking it is right",
+      "For any value, we can ask why it is good and never reach an answer"
+    ],
+    "answer": "For any natural property N, 'Is N good?' stays a meaningful question",
+    "explanation": "Moore concluded that goodness is a simple, non-natural property. Principia Ethica (1903).",
+    "source": "Moore, Principia Ethica (1903)",
+    "url": "https://en.wikipedia.org/wiki/Open-question_argument"
+  },
+  {
+    "id": "phil-0234",
+    "field": "Philosophy",
+    "subfield": "Ethics",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What is supererogation?",
+    "choices": [
+      "Acts that duty requires but give no benefit",
+      "Acts that are good to do but beyond what duty requires",
+      "Acts that are neither good nor bad",
+      "Acts that are forbidden by morality but sometimes excused by the law"
+    ],
+    "answer": "Acts that are good to do but beyond what duty requires",
+    "explanation": "Saints and heroes are classic examples. Urmson's 1958 paper revived the topic.",
+    "source": "Stanford Encyclopedia of Philosophy, 'Supererogation'",
+    "url": "https://en.wikipedia.org/wiki/Supererogation"
+  },
+  {
+    "id": "phil-0235",
+    "field": "Philosophy",
+    "subfield": "Ethics",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What is the trolley problem's 'footbridge' variant meant to show?",
+    "choices": [
+      "Many people would let five die rather than cause harm through any action at all",
+      "Many judge pushing someone to stop the trolley wrong, though the numbers match the switch case",
+      "Most people value the lives of strangers less than the lives of their own family",
+      "Most people would refuse to pull a lever to save five people at the cost of one person on the side track"
+    ],
+    "answer": "Many judge pushing someone to stop the trolley wrong, though the numbers match the switch case",
+    "explanation": "Judith Jarvis Thomson introduced it in 1976 and 1985, after Philippa Foot's original.",
+    "source": "Stanford Encyclopedia of Philosophy, 'Doing vs. Allowing Harm'",
+    "url": "https://en.wikipedia.org/wiki/Trolley_problem"
+  },
+  {
+    "id": "phil-0236",
+    "field": "Philosophy",
+    "subfield": "Epistemology",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What is the 'brain in a vat' scenario a version of?",
+    "choices": [
+      "Moral relativism about values",
+      "Radical skepticism about the external world",
+      "Utilitarian reasoning about pleasure and pain",
+      "Behaviourism about the mind"
+    ],
+    "answer": "Radical skepticism about the external world",
+    "explanation": "Putnam's Reason, Truth and History (1981) argued that the claim 'I am a brain in a vat' refutes itself.",
+    "source": "Stanford Encyclopedia of Philosophy, 'Skepticism'",
+    "url": "https://en.wikipedia.org/wiki/Brain_in_a_vat"
+  },
+  {
+    "id": "phil-0237",
+    "field": "Philosophy",
+    "subfield": "Epistemology",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What is externalism about justification?",
+    "choices": [
+      "Justification requires proof from self-evident axioms",
+      "Justification comes from the testimony of other people alone",
+      "Justification depends only on what the believer can reflect on",
+      "Justification can depend on factors the believer has no access to"
+    ],
+    "answer": "Justification can depend on factors the believer has no access to",
+    "explanation": "Reliabilism is a form of externalism. The second option is internalism.",
+    "source": "Stanford Encyclopedia of Philosophy, 'Internalist vs. Externalist Conceptions'",
+    "url": "https://en.wikipedia.org/wiki/Internalism_and_externalism"
+  },
+  {
+    "id": "phil-0238",
+    "field": "Philosophy",
+    "subfield": "Philosophy of mind",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What is the 'Chinese nation' (or China brain) thought experiment, by Ned Block, aimed against?",
+    "choices": [
+      "Identity theory: different species have pains with very different brain states",
+      "Behaviourism: people could feel pain without ever showing any pain behaviour",
+      "Functionalism: a population simulating a brain's roles seems not to be conscious",
+      "Dualism: a mind could not exist without a single physical brain to house it"
+    ],
+    "answer": "Functionalism: a population simulating a brain's roles seems not to be conscious",
+    "explanation": "From 'Troubles with Functionalism' (1978).",
+    "source": "Block, 'Troubles with Functionalism' (1978)",
+    "url": "https://en.wikipedia.org/wiki/China_brain"
+  },
+  {
+    "id": "phil-0239",
+    "field": "Philosophy",
+    "subfield": "Philosophy of mind",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What is 'multiple realizability'?",
+    "choices": [
+      "A person can have several minds in one body, as in split-brain cases",
+      "A single brain state can give rise to several distinct thoughts at once",
+      "The same mental state can be realized by different physical systems",
+      "Any physical system can be interpreted as running any computer program"
+    ],
+    "answer": "The same mental state can be realized by different physical systems",
+    "explanation": "Putnam used it against the mind–brain identity theory.",
+    "source": "Stanford Encyclopedia of Philosophy, 'Multiple Realizability'",
+    "url": "https://en.wikipedia.org/wiki/Multiple_realizability"
+  },
+  {
+    "id": "phil-0240",
+    "field": "Philosophy",
+    "subfield": "Philosophy of mind",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What is the 'philosophical zombie' used to argue?",
+    "choices": [
+      "That consciousness is not entailed by physical facts",
+      "That machines can never imitate human speech",
+      "That behaviour proves the presence of a mind",
+      "That the dead can one day be revived by advances in science"
+    ],
+    "answer": "That consciousness is not entailed by physical facts",
+    "explanation": "Chalmers argues zombies are conceivable and so possible. Critics deny the inference.",
+    "source": "Stanford Encyclopedia of Philosophy, 'Zombies'",
+    "url": "https://en.wikipedia.org/wiki/Philosophical_zombie"
+  },
+  {
+    "id": "phil-0241",
+    "field": "Philosophy",
+    "subfield": "Philosophy of science",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What is inference to the best explanation?",
+    "choices": [
+      "Accepting a hypothesis because it would best explain the evidence",
+      "Accepting a hypothesis only after it has been proved deductively",
+      "Accepting a hypothesis because the majority of scientists accept it",
+      "Accepting a hypothesis because it was the first one proposed"
+    ],
+    "answer": "Accepting a hypothesis because it would best explain the evidence",
+    "explanation": "Peirce called it abduction. Harman named it in 1965.",
+    "source": "Stanford Encyclopedia of Philosophy, 'Abduction'",
+    "url": "https://en.wikipedia.org/wiki/Abductive_reasoning"
+  },
+  {
+    "id": "phil-0242",
+    "field": "Philosophy",
+    "subfield": "Philosophy of science",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What is Lakatos's 'research programme'?",
+    "choices": [
+      "A hard core of theory protected by a changeable belt of auxiliary hypotheses",
+      "A set of rules that any scientific method must always follow",
+      "A single bold conjecture that scientists then try their very hardest to refute by experiment",
+      "A period of normal science interrupted by sudden revolutions"
+    ],
+    "answer": "A hard core of theory protected by a changeable belt of auxiliary hypotheses",
+    "explanation": "Programmes are progressive or degenerating. The second option is Popper; the third Kuhn.",
+    "source": "Stanford Encyclopedia of Philosophy, 'Imre Lakatos'",
+    "url": "https://en.wikipedia.org/wiki/Imre_Lakatos"
+  },
+  {
+    "id": "phil-0243",
+    "field": "Philosophy",
+    "subfield": "Philosophy of language",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What is a 'speech act'?",
+    "choices": [
+      "A word that names a physical object",
+      "A sentence that is grammatically correct",
+      "Any sound made by a human voice, including coughs and laughter",
+      "An utterance that does something, like promising or ordering"
+    ],
+    "answer": "An utterance that does something, like promising or ordering",
+    "explanation": "Austin's How to Do Things with Words (1962). Searle classified them.",
+    "source": "Stanford Encyclopedia of Philosophy, 'Speech Acts'",
+    "url": "https://en.wikipedia.org/wiki/Speech_act"
+  },
+  {
+    "id": "phil-0244",
+    "field": "Philosophy",
+    "subfield": "Political philosophy",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What is communitarianism, as defended by Sandel and MacIntyre?",
+    "choices": [
+      "The view that persons are shaped by communities, against liberalism's 'unencumbered self'",
+      "The view that all property should be held in common by the community as a whole, not by individuals",
+      "The view that small communities should govern themselves without any state",
+      "The view that the majority's wishes should decide all moral questions"
+    ],
+    "answer": "The view that persons are shaped by communities, against liberalism's 'unencumbered self'",
+    "explanation": "Sandel's Liberalism and the Limits of Justice (1982) criticized Rawls.",
+    "source": "Stanford Encyclopedia of Philosophy, 'Communitarianism'",
+    "url": "https://en.wikipedia.org/wiki/Communitarianism"
+  },
+  {
+    "id": "phil-0245",
+    "field": "Philosophy",
+    "subfield": "Political philosophy",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What did Machiavelli advise a prince in The Prince?",
+    "choices": [
+      "That a prince must follow the Church's teaching in all things",
+      "That it is safer to be feared than loved, if one cannot be both",
+      "That a ruler must always keep his word to earn trust",
+      "That power should be shared with an elected assembly"
+    ],
+    "answer": "That it is safer to be feared than loved, if one cannot be both",
+    "explanation": "Chapter 17. He also praised the virtù needed to master fortune.",
+    "source": "Machiavelli, The Prince, ch. 17",
+    "url": "https://en.wikipedia.org/wiki/The_Prince"
+  },
+  {
+    "id": "phil-0246",
+    "field": "Philosophy",
+    "subfield": "Aesthetics",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What is Kant's view of judgments of beauty in the Critique of Judgment?",
+    "choices": [
+      "They depend on the object's usefulness",
+      "They are true if experts agree",
+      "They are statements of personal preference only",
+      "They are disinterested yet claim universal agreement"
+    ],
+    "answer": "They are disinterested yet claim universal agreement",
+    "explanation": "The 'Analytic of the Beautiful' (1790).",
+    "source": "Stanford Encyclopedia of Philosophy, 'Kant's Aesthetics'",
+    "url": "https://en.wikipedia.org/wiki/Critique_of_Judgment"
+  },
+  {
+    "id": "phil-0247",
+    "field": "Philosophy",
+    "subfield": "Eastern philosophy",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What is wu wei in Daoism?",
+    "choices": [
+      "Withdrawal from the world into a monastery",
+      "Total suspension of all thought and desire",
+      "Effortless action that does not force things",
+      "Strict obedience to ritual and social roles"
+    ],
+    "answer": "Effortless action that does not force things",
+    "explanation": "It is often translated 'non-action'. Confucians stressed ritual (li).",
+    "source": "Stanford Encyclopedia of Philosophy, 'Daoism'",
+    "url": "https://en.wikipedia.org/wiki/Wu_wei"
+  },
+  {
+    "id": "phil-0248",
+    "field": "Philosophy",
+    "subfield": "Eastern philosophy",
+    "tier": 2,
+    "format": "multiple_choice",
+    "prompt": "What is the Mohist principle of 'impartial care' (jian ai)?",
+    "choices": [
+      "One should care most for one's ruler, then for one's father and kin",
+      "One should care only for those who care for you",
+      "One should care for all people equally, not just one's family",
+      "One should care for nothing, to avoid suffering"
+    ],
+    "answer": "One should care for all people equally, not just one's family",
+    "explanation": "Mencius attacked Mozi for denying special duties to one's father.",
+    "source": "Stanford Encyclopedia of Philosophy, 'Mohism'",
+    "url": "https://en.wikipedia.org/wiki/Mohism"
+  },
+  {
+    "id": "phil-0249",
+    "field": "Philosophy",
+    "subfield": "Modern philosophy",
+    "tier": 2,
+    "format": "numeric",
+    "prompt": "In what year did Wittgenstein's Philosophical Investigations appear?",
+    "answer": "1953",
+    "toleranceAbs": 0,
+    "explanation": "It was published two years after his death, in German with Anscombe's English translation.",
+    "source": "Wittgenstein, Philosophical Investigations (1953)",
+    "url": "https://en.wikipedia.org/wiki/Philosophical_Investigations"
+  },
+  {
+    "id": "phil-0250",
+    "field": "Philosophy",
+    "subfield": "Philosophy of science",
+    "tier": 2,
+    "format": "numeric",
+    "prompt": "In what year did Thomas Kuhn publish The Structure of Scientific Revolutions?",
+    "answer": "1962",
+    "toleranceAbs": 0,
+    "explanation": "It appeared in the International Encyclopedia of Unified Science series.",
+    "source": "Kuhn, The Structure of Scientific Revolutions (1962)",
+    "url": "https://en.wikipedia.org/wiki/The_Structure_of_Scientific_Revolutions"
+  },
+  {
+    "id": "phil-0251",
+    "field": "Philosophy",
+    "subfield": "Ancient philosophy",
+    "tier": 2,
+    "format": "free_text",
+    "prompt": "What Greek term did Aristotle use for the intellectual and moral 'excellence' or virtue of a thing?",
+    "answer": "arete",
+    "accepted": [
+      "arete",
+      "aretē",
+      "areté"
+    ],
+    "explanation": "Moral virtues come from habit; intellectual ones from teaching.",
+    "source": "Aristotle, Nicomachean Ethics II",
+    "url": "https://en.wikipedia.org/wiki/Arete"
+  },
+  {
+    "id": "phil-0252",
+    "field": "Philosophy",
+    "subfield": "Political philosophy",
+    "tier": 2,
+    "format": "free_text",
+    "prompt": "Which 20th-century thinker wrote The Origins of Totalitarianism (1951)?",
+    "answer": "Hannah Arendt",
+    "accepted": [
+      "Arendt",
+      "Hannah Arendt"
+    ],
+    "explanation": "It traces antisemitism and imperialism into Nazism and Stalinism.",
+    "source": "Stanford Encyclopedia of Philosophy, 'Hannah Arendt'",
+    "url": "https://en.wikipedia.org/wiki/The_Origins_of_Totalitarianism"
+  },
+  {
+    "id": "phil-0253",
+    "field": "Philosophy",
+    "subfield": "Logic",
+    "tier": 2,
+    "format": "free_text",
+    "prompt": "Which Polish logician defined truth for formal languages in 1933?",
+    "answer": "Alfred Tarski",
+    "accepted": [
+      "Tarski",
+      "Alfred Tarski"
+    ],
+    "explanation": "His T-schema: 'Snow is white' is true if and only if snow is white.",
+    "source": "Stanford Encyclopedia of Philosophy, 'Tarski's Truth Definitions'",
+    "url": "https://en.wikipedia.org/wiki/Alfred_Tarski"
+  },
+  {
+    "id": "phil-0254",
+    "field": "Philosophy",
+    "subfield": "Medieval philosophy",
+    "tier": 2,
+    "format": "ordering",
+    "prompt": "Put these medieval philosophers in order of birth, earliest first.",
+    "answer": "Boethius → Anselm → Aquinas → William of Ockham",
+    "items": [
+      "Boethius",
+      "Anselm",
+      "Aquinas",
+      "William of Ockham"
+    ],
+    "explanation": "c. 477, 1033, 1225 and c. 1287.",
+    "source": "Kenny, A New History of Western Philosophy, vol. 2",
+    "url": "https://en.wikipedia.org/wiki/Medieval_philosophy"
+  },
+  {
+    "id": "phil-0255",
+    "field": "Philosophy",
+    "subfield": "Ethics",
+    "tier": 2,
+    "format": "ordering",
+    "prompt": "Put these works of ethics in order of publication, earliest first.",
+    "answer": "Nicomachean Ethics → Groundwork of the Metaphysics of Morals → Utilitarianism → After Virtue",
+    "items": [
+      "Nicomachean Ethics",
+      "Groundwork of the Metaphysics of Morals",
+      "Utilitarianism",
+      "After Virtue"
+    ],
+    "explanation": "c. 340 BCE, 1785, 1861 and 1981.",
+    "source": "Kenny, A New History of Western Philosophy",
+    "url": "https://en.wikipedia.org/wiki/Ethics"
+  },
+  {
+    "id": "phil-0256",
+    "field": "Philosophy",
+    "subfield": "Metaphysics",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "What is the 'problem of the many', posed by Peter Unger and Peter Geach?",
+    "choices": [
+      "Many overlapping candidates seem equally good to be the one cloud or cat",
+      "Many people share one name, so names seem to refer to no one in particular",
+      "Many possible worlds exist, so it is unclear which one is the actual world",
+      "Many properties can belong to one object, so the object seems to be many"
+    ],
+    "answer": "Many overlapping candidates seem equally good to be the one cloud or cat",
+    "explanation": "Lewis suggested the candidates are 'almost one'.",
+    "source": "Stanford Encyclopedia of Philosophy, 'The Problem of the Many'",
+    "url": "https://en.wikipedia.org/wiki/Problem_of_the_many"
+  },
+  {
+    "id": "phil-0257",
+    "field": "Philosophy",
+    "subfield": "Metaphysics",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "What is 'Humean supervenience', as David Lewis described it?",
+    "choices": [
+      "Every causal fact supervenes on God's will at each moment",
+      "Every moral fact supervenes on facts about human emotions",
+      "Every mental fact supervenes on facts about bodily behaviour and dispositions",
+      "Everything supervenes on the spatiotemporal arrangement of local qualities"
+    ],
+    "answer": "Everything supervenes on the spatiotemporal arrangement of local qualities",
+    "explanation": "Laws, chances and causation are then fixed by the 'mosaic' of particular facts.",
+    "source": "Lewis, Philosophical Papers, vol. II (1986)",
+    "url": "https://en.wikipedia.org/wiki/Humean_supervenience"
+  },
+  {
+    "id": "phil-0258",
+    "field": "Philosophy",
+    "subfield": "Metaphysics",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "What is 'trope theory'?",
+    "choices": [
+      "Words for properties are metaphors that refer to nothing real",
+      "Properties are particular instances, like this red, not shared universals",
+      "Properties exist only in the minds that perceive them",
+      "Objects are nothing but bundles of shared universal properties, like redness"
+    ],
+    "answer": "Properties are particular instances, like this red, not shared universals",
+    "explanation": "D. C. Williams called tropes 'the alphabet of being'.",
+    "source": "Stanford Encyclopedia of Philosophy, 'Tropes'",
+    "url": "https://en.wikipedia.org/wiki/Trope_(philosophy)"
+  },
+  {
+    "id": "phil-0259",
+    "field": "Philosophy",
+    "subfield": "Epistemology",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "What is 'epistemic injustice', as Miranda Fricker defined it?",
+    "choices": [
+      "Being punished by the law for spreading ideas that are true but unwelcome",
+      "Refusing to share knowledge with others for one's own personal advantage",
+      "Being denied access to education because of one's social class or background",
+      "Wronging someone in their capacity as a knower, as through prejudiced disbelief"
+    ],
+    "answer": "Wronging someone in their capacity as a knower, as through prejudiced disbelief",
+    "explanation": "She distinguished testimonial and hermeneutical injustice. Epistemic Injustice (2007).",
+    "source": "Fricker, Epistemic Injustice (2007)",
+    "url": "https://en.wikipedia.org/wiki/Epistemic_injustice"
+  },
+  {
+    "id": "phil-0260",
+    "field": "Philosophy",
+    "subfield": "Epistemology",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "What is 'pragmatic encroachment'?",
+    "choices": [
+      "Pragmatic reasons can justify belief without evidence",
+      "Usefulness is the only test of a belief's truth",
+      "Practical stakes can affect whether someone knows",
+      "Practical knowledge always outranks theoretical"
+    ],
+    "answer": "Practical stakes can affect whether someone knows",
+    "explanation": "Stanley and Fantl and McGrath defend it; it is related to interest-relative invariantism.",
+    "source": "Stanford Encyclopedia of Philosophy, 'Pragmatic Encroachment'",
+    "url": "https://en.wikipedia.org/wiki/Pragmatic_encroachment"
+  },
+  {
+    "id": "phil-0261",
+    "field": "Philosophy",
+    "subfield": "Philosophy of mind",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "What is 'higher-order thought' theory of consciousness?",
+    "choices": [
+      "A state is conscious when one has a thought that one is in that state",
+      "A state is conscious when it has a high degree of integrated information",
+      "A state is conscious when it is broadcast widely across the brain",
+      "A state is conscious when it is a representation of some external object"
+    ],
+    "answer": "A state is conscious when one has a thought that one is in that state",
+    "explanation": "Rosenthal defends it. The others are global workspace, integrated information and first-order representationalism.",
+    "source": "Stanford Encyclopedia of Philosophy, 'Higher-Order Theories of Consciousness'",
+    "url": "https://en.wikipedia.org/wiki/Higher-order_theories_of_consciousness"
+  },
+  {
+    "id": "phil-0262",
+    "field": "Philosophy",
+    "subfield": "Philosophy of language",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "What is a 'rigid designator', in Kripke's sense?",
+    "choices": [
+      "A term that can be used only by experts within one specialist community",
+      "A term whose meaning is fixed by a description that only one object satisfies",
+      "A term whose reference changes with the context in which it is uttered",
+      "A term that refers to the same object in every possible world where it exists"
+    ],
+    "answer": "A term that refers to the same object in every possible world where it exists",
+    "explanation": "Proper names and natural-kind terms are rigid; 'the inventor of bifocals' is not. The last option is an indexical.",
+    "source": "Kripke, Naming and Necessity (1980)",
+    "url": "https://en.wikipedia.org/wiki/Rigid_designator"
+  },
+  {
+    "id": "phil-0263",
+    "field": "Philosophy",
+    "subfield": "Philosophy of language",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "What is Davidson's 'principle of charity' in interpretation?",
+    "choices": [
+      "Interpret ambiguous words in their most common everyday sense",
+      "Interpret texts as their authors would want them to be read",
+      "Interpret speakers so that most of their beliefs come out true",
+      "Interpret speakers in the way that is kindest to their character"
+    ],
+    "answer": "Interpret speakers so that most of their beliefs come out true",
+    "explanation": "Radical interpretation must assume broad agreement to get started.",
+    "source": "Stanford Encyclopedia of Philosophy, 'Donald Davidson'",
+    "url": "https://en.wikipedia.org/wiki/Principle_of_charity"
+  },
+  {
+    "id": "phil-0264",
+    "field": "Philosophy",
+    "subfield": "Logic",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "What is the 'liar paradox' response called 'dialetheism'?",
+    "choices": [
+      "Some contradictions are true, so the liar sentence is both true and false",
+      "The liar sentence is false, since saying it is true leads to absurdity",
+      "The liar sentence is meaningless, so it is neither true nor false at all",
+      "The liar sentence belongs to a higher language level than its own predicate"
+    ],
+    "answer": "Some contradictions are true, so the liar sentence is both true and false",
+    "explanation": "Graham Priest defends it, with a paraconsistent logic. The third option is Tarski's hierarchy.",
+    "source": "Stanford Encyclopedia of Philosophy, 'Dialetheism'",
+    "url": "https://en.wikipedia.org/wiki/Dialetheism"
+  },
+  {
+    "id": "phil-0265",
+    "field": "Philosophy",
+    "subfield": "Ethics",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "What is the 'buck-passing' account of value, defended by T. M. Scanlon?",
+    "choices": [
+      "To be good is to promote the greatest balance of pleasure over pain overall",
+      "To be good is to have other properties that give reasons to respond favourably",
+      "To be good is to be what an ideal observer would approve of after reflection",
+      "To be good is to be commanded by a perfectly loving and wise divine being"
+    ],
+    "answer": "To be good is to have other properties that give reasons to respond favourably",
+    "explanation": "What We Owe to Each Other (1998), ch. 2.",
+    "source": "Scanlon, What We Owe to Each Other (1998)",
+    "url": "https://en.wikipedia.org/wiki/Value_theory"
+  },
+  {
+    "id": "phil-0266",
+    "field": "Philosophy",
+    "subfield": "Ethics",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "What is 'ethical intuitionism', as held by W. D. Ross?",
+    "choices": [
+      "We know moral truths by deducing them from human nature",
+      "We know moral truths, such as prima facie duties, by intuition",
+      "Moral truths are made true by the attitudes of a society",
+      "Moral truths are whatever a fully informed observer would approve"
+    ],
+    "answer": "We know moral truths, such as prima facie duties, by intuition",
+    "explanation": "The Right and the Good (1930) lists duties such as fidelity, gratitude and non-maleficence.",
+    "source": "Stanford Encyclopedia of Philosophy, 'William David Ross'",
+    "url": "https://en.wikipedia.org/wiki/Ethical_intuitionism"
+  },
+  {
+    "id": "phil-0267",
+    "field": "Philosophy",
+    "subfield": "Political philosophy",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "What is 'republicanism' as freedom from domination, in Philip Pettit's sense?",
+    "choices": [
+      "Being free means having enough resources to pursue one's chosen goals",
+      "Being free means not being subject to another's arbitrary power, even if unused",
+      "Being free means taking part in self-government as an active citizen",
+      "Being free means having no laws at all restricting what one may do in private life"
+    ],
+    "answer": "Being free means not being subject to another's arbitrary power, even if unused",
+    "explanation": "Pettit's Republicanism (1997) and Skinner's Liberty before Liberalism (1998).",
+    "source": "Pettit, Republicanism (1997)",
+    "url": "https://en.wikipedia.org/wiki/Republicanism"
+  },
+  {
+    "id": "phil-0268",
+    "field": "Philosophy",
+    "subfield": "Eastern philosophy",
+    "tier": 3,
+    "format": "multiple_choice",
+    "prompt": "What is the Nyāya school of Indian philosophy best known for?",
+    "choices": [
+      "Atomism and the theory of the categories of being (padārtha)",
+      "Ritual interpretation of the Vedas (mīmāṃsā)",
+      "Dualism of spirit (puruṣa) and matter (prakṛti)",
+      "Logic and the theory of valid means of knowledge (pramāṇa)"
+    ],
+    "answer": "Logic and the theory of valid means of knowledge (pramāṇa)",
+    "explanation": "Gautama's Nyāya Sūtras. The others are Vaiśeṣika, Sāṃkhya and Mīmāṃsā.",
+    "source": "Stanford Encyclopedia of Philosophy, 'Nyaya'",
+    "url": "https://en.wikipedia.org/wiki/Nyaya"
+  },
+  {
+    "id": "phil-0269",
+    "field": "Philosophy",
+    "subfield": "Modern philosophy",
+    "tier": 3,
+    "format": "numeric",
+    "prompt": "In what year did Kant publish 'What Is Enlightenment?' ('Sapere aude!')?",
+    "answer": "1784",
+    "toleranceAbs": 0,
+    "explanation": "It appeared in the Berlinische Monatsschrift in December 1784.",
+    "source": "Kant, 'Beantwortung der Frage: Was ist Aufklärung?' (1784)",
+    "url": "https://en.wikipedia.org/wiki/What_Is_Enlightenment%3F"
+  },
+  {
+    "id": "phil-0270",
+    "field": "Philosophy",
+    "subfield": "Logic",
+    "tier": 3,
+    "format": "numeric",
+    "prompt": "In what year did Gödel publish his incompleteness theorems?",
+    "answer": "1931",
+    "toleranceAbs": 0,
+    "explanation": "'On Formally Undecidable Propositions of Principia Mathematica and Related Systems I'.",
+    "source": "Gödel, Monatshefte für Mathematik und Physik 38 (1931)",
+    "url": "https://en.wikipedia.org/wiki/Gödel%27s_incompleteness_theorems"
+  },
+  {
+    "id": "phil-0271",
+    "field": "Philosophy",
+    "subfield": "Philosophy of language",
+    "tier": 3,
+    "format": "free_text",
+    "prompt": "What name did Wittgenstein give to the overlapping similarities among things called 'games', with no common essence?",
+    "answer": "family resemblance",
+    "accepted": [
+      "family resemblance",
+      "family resemblances",
+      "Familienähnlichkeit"
+    ],
+    "explanation": "Philosophical Investigations §§66–67.",
+    "source": "Wittgenstein, Philosophical Investigations §67",
+    "url": "https://en.wikipedia.org/wiki/Family_resemblance"
+  },
+  {
+    "id": "phil-0272",
+    "field": "Philosophy",
+    "subfield": "Philosophy of mind",
+    "tier": 3,
+    "format": "ordering",
+    "prompt": "Put these works on the mind in order of publication, earliest first.",
+    "answer": "Ryle, The Concept of Mind → Nagel, 'What Is It Like to Be a Bat?' → Searle, 'Minds, Brains, and Programs' → Chalmers, The Conscious Mind",
+    "items": [
+      "Ryle, The Concept of Mind",
+      "Nagel, 'What Is It Like to Be a Bat?'",
+      "Searle, 'Minds, Brains, and Programs'",
+      "Chalmers, The Conscious Mind"
+    ],
+    "explanation": "1949, 1974, 1980 and 1996.",
+    "source": "Stanford Encyclopedia of Philosophy",
+    "url": "https://en.wikipedia.org/wiki/Philosophy_of_mind"
+  },
+  {
+    "id": "phil-0273",
+    "field": "Philosophy",
+    "subfield": "Ancient philosophy",
+    "tier": 1,
+    "format": "multiple_choice",
+    "prompt": "Whose treatises did his pupil Porphyry arrange into six sets of nine, the Enneads?",
+    "answer": "Plotinus",
+    "explanation": "Porphyry published them around 301 CE. Ammonius was Plotinus's teacher.",
+    "source": "Kenny, A New History of Western Philosophy, vol. 1",
+    "url": "https://en.wikipedia.org/wiki/Enneads",
+    "choices": [
+      "Plotinus",
+      "Proclus",
+      "Iamblichus",
+      "Ammonius Saccas"
+    ]
   }
 ]
